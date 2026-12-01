@@ -1,9 +1,9 @@
 {{-- Split hero: copy + bullets on the left, quiz card on the right. --}}
 @once
-    @push('preload')<link rel="preload" as="image" href="{{ bg_url($b['image'], 1600) }}" fetchpriority="high">@endpush
+    @push('preload'){!! preload_bg($b['image']) !!}@endpush
 @endonce
 <section class="lph" aria-labelledby="lph-title-{{ $i }}">
-    <div class="lph__bg" style="background-image:url('{{ bg_url($b['image'], 1600) }}')"></div>
+    <div class="lph__bg" style="{{ bg_vars($b['image']) }}"></div>
     <div class="lph__inner">
         <div class="lph__copy">
             @if (! empty($b['review_badge']))

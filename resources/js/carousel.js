@@ -10,24 +10,45 @@ export function carousel({ autoplay = 0, loop = true } = {}) {
         timer: null,
         maxIndex: 0,
         target: 0,
+        step: 0,
+        list: [],
+        visible: false,
+        raf: 0,
         init() {
             this.track = this.$refs.track;
-            this.measure();
-            this.track.addEventListener('scroll', () => this.sync(), { passive: true });
-            window.addEventListener('resize', () => this.measure(), { passive: true });
+            // measure after the first paint so start-up doesn't force a synchronous layout per carousel
+            requestAnimationFrame(() => this.measure());
+            // scroll -> at most one index sync per frame, using the cached slide width (no forced layout per event)
+            this.track.addEventListener('scroll', () => {
+                if (this.raf) return;
+                this.raf = requestAnimationFrame(() => { this.raf = 0; this.sync(); });
+            }, { passive: true });
+            let rt;
+            window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => this.measure(), 150); }, { passive: true });
             if (autoplay && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                this.play();
+                // autoplay only while the carousel is on screen
+                if ('IntersectionObserver' in window) {
+                    new IntersectionObserver((entries) => {
+                        this.visible = entries.some((e) => e.isIntersecting);
+                        this.visible ? this.play() : this.stop();
+                    }).observe(this.$el);
+                } else {
+                    this.visible = true;
+                    this.play();
+                }
                 this.$el.addEventListener('mouseenter', () => this.stop());
-                this.$el.addEventListener('mouseleave', () => this.play());
+                this.$el.addEventListener('mouseleave', () => { if (this.visible) this.play(); });
                 this.$el.addEventListener('focusin', () => this.stop());
             }
         },
-        slides() { return [...this.track.children].filter((el) => el.offsetWidth > 0); },
+        slides() { return this.list; },
         measure() {
-            const s = this.slides();
+            this.list = [...this.track.children].filter((el) => el.offsetWidth > 0);
+            const s = this.list;
             if (!s.length) return;
             const w = s[0].getBoundingClientRect().width;
             const gap = parseFloat(getComputedStyle(this.track).columnGap) || 0;
+            this.step = w + gap;
             this.perView = Math.max(1, Math.round((this.track.clientWidth + gap) / (w + gap)));
             // one pagination mark per slide (Swiper loop mode on the reference); positions past the end clamp
             this.maxIndex = Math.max(0, s.length - this.perView);
@@ -35,10 +56,8 @@ export function carousel({ autoplay = 0, loop = true } = {}) {
             this.sync();
         },
         sync() {
-            const s = this.slides();
-            if (!s.length) return;
-            const w = s[0].getBoundingClientRect().width + (parseFloat(getComputedStyle(this.track).columnGap) || 0);
-            this.index = Math.min(this.pages - 1, Math.round(this.track.scrollLeft / w));
+            if (!this.list.length || !this.step) return;
+            this.index = Math.min(this.pages - 1, Math.round(this.track.scrollLeft / this.step));
             if (this.index >= this.maxIndex && this.target > this.maxIndex) this.index = this.target;
         },
         go(i) {

@@ -11,6 +11,8 @@
 <div x-data x-init="@if ($reopen) $store.modal.open('{{ $reopen }}') @endif">
     @foreach (config('forms.modals') as $key)
         @php $cfg = config('forms.forms.'.$key); @endphp
+        {{-- rendered only while open: keeps ~10 hidden forms out of the initial Alpine/DOM work --}}
+        <template x-if="$store.modal.current === '{{ $key }}'">
         <div class="qmodal" x-show="$store.modal.current === '{{ $key }}'" x-cloak
              role="dialog" aria-modal="true" aria-labelledby="qm-{{ $key }}-title"
              @keydown.escape.window="$store.modal.close()" x-trap.noscroll.inert="$store.modal.current === '{{ $key }}'">
@@ -24,5 +26,6 @@
                 <x-enquiry-form :form="$key" />
             </div>
         </div>
+        </template>
     @endforeach
 </div>

@@ -1,6 +1,6 @@
 <section class="stcd" aria-labelledby="stcd-{{ $i }}">
     <div class="st-wrap">
-        <div class="stcd__box" style="background-image:url('{{ bg_url($b['image'] ?? null, 1600) }}')">
+        <div class="stcd__box" style="{{ bg_vars($b['image'] ?? null) }}">
             <div class="stcd__left">
                 <x-countdown :deadline="$b['deadline'] ?? null" />
                 <h2 class="stcd__title" id="stcd-{{ $i }}">{{ $b['title'] }}</h2>

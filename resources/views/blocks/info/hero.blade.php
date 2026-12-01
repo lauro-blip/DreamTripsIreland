@@ -1,6 +1,6 @@
 {{-- Older-template hero: dark band ("About Us") or photo ("Discover the best value"), with the quiz card in a red frame. --}}
 @php $isPhoto = ($b['variant'] ?? 'photo') === 'photo'; @endphp
-<section class="ih {{ $isPhoto ? 'ih--photo' : 'ih--dark' }}" @if ($isPhoto) style="background-image:url('{{ bg_url($b['image'] ?? 'images/wp/2026/06/moher.webp', 1600) }}')" @endif aria-labelledby="ih-{{ $i }}">
+<section class="ih {{ $isPhoto ? 'ih--photo' : 'ih--dark' }}" @if ($isPhoto) style="{{ bg_vars($b['image'] ?? 'images/wp/2026/06/moher.webp') }}" @endif aria-labelledby="ih-{{ $i }}">
     <div class="ih__inner">
         <h1 class="ih__title" id="ih-{{ $i }}">{{ $b['title'] }}@if (! empty($b['title_highlight']))<br><span>{{ $b['title_highlight'] }}</span>@endif</h1>
         @if (! empty($b['quiz']))

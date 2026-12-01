@@ -1,4 +1,4 @@
-<section class="lpplan sec-pad-x" style="background-image:url('{{ bg_url($b['image'] ?? null, 1600) }}')" aria-labelledby="lpplan-{{ $i }}">
+<section class="lpplan sec-pad-x" style="{{ bg_vars($b['image'] ?? null) }}" aria-labelledby="lpplan-{{ $i }}">
     <div class="wrap-wide">
         <div class="lpplan__box">
             <h2 class="lpplan__title" id="lpplan-{{ $i }}">{{ $b['title'] }}<br><span>{{ $b['title_highlight'] }}</span></h2>

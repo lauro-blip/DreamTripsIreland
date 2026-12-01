@@ -7,7 +7,7 @@
 @endphp
 
 @push('preload')
-    <link rel="preload" as="image" href="{{ bg_url($hero, 1600) }}" fetchpriority="high">
+    {!! preload_bg($hero) !!}
 @endpush
 @push('schema')
     <script type="application/ld+json">{!! json_encode(\App\Support\Schema::trip($p), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
@@ -19,7 +19,7 @@
 @section('content')
 <div class="pkgpage">
     {{-- Hero --}}
-    <section class="pk-hero" style="background-image:url('{{ bg_url($hero, 1600) }}')">
+    <section class="pk-hero" style="{{ bg_vars($hero) }}">
         <h1 class="pk-hero__title">{{ $p->title }}</h1>
         <i class="icon icon-map-marker1 pk-hero__pin" aria-hidden="true"></i>
         <div class="pk-hero__badge">

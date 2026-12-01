@@ -1,5 +1,5 @@
-@once @push('preload')<link rel="preload" as="image" href="{{ bg_url($b['image'], 1600) }}" fetchpriority="high">@endpush @endonce
-<section class="sth" style="background-image:url('{{ bg_url($b['image'], 1600) }}')" aria-labelledby="sth-{{ $i }}">
+@once @push('preload'){!! preload_bg($b['image']) !!}@endpush @endonce
+<section class="sth" style="{{ bg_vars($b['image']) }}" aria-labelledby="sth-{{ $i }}">
     <div class="sth__inner">
         <div class="sth__left">
             @if (! empty($b['countdown']))

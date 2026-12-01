@@ -1,5 +1,5 @@
 @php $l = $page->c('lifetime'); @endphp
-<section class="lifetime" style="background-image:url('{{ bg_url($l['image'], 1600) }}')" aria-labelledby="lifetime-title">
+<section class="lifetime" style="{{ bg_vars($l['image']) }}" aria-labelledby="lifetime-title">
     <div class="lifetime__inner">
         <h2 class="h-caps lifetime__title" id="lifetime-title">{{ $l['title'] }}</h2>
         <p class="lifetime__sub">{{ $l['subtitle'] }}</p>

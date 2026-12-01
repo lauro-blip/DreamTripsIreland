@@ -1,7 +1,7 @@
 @extends('layouts.site', ['seo' => ['title' => 'Page not found - '.setting('brand_name'), 'noindex' => true], 'bodyClass' => 'page-404'])
 
 @section('content')
-    <section class="e404" style="background-image:url('{{ bg_url('images/wp/2026/06/moher.webp', 1600) }}')">
+    <section class="e404" style="{{ bg_vars('images/wp/2026/06/moher.webp') }}">
         <div class="e404__box">
             <p class="eyebrow">Error 404</p>
             <h1 class="e404__title">This page has wandered off the Wild Atlantic Way</h1>

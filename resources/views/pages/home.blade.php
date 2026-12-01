@@ -1,7 +1,7 @@
 @extends('layouts.site', ['headerVariant' => 'home', 'seo' => $seo, 'bodyClass' => 'page-home'])
 
 @push('preload')
-    <link rel="preload" as="image" href="{{ bg_url($page->c('hero.image'), 1600) }}" imagesrcset="{{ \App\Support\Media::srcset($page->c('hero.image')) }}" imagesizes="100vw" fetchpriority="high">
+    {!! preload_bg($page->c('hero.image')) !!}
 @endpush
 
 @push('schema')

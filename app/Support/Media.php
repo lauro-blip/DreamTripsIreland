@@ -70,24 +70,27 @@ class Media
             return null;
         }
 
-        return Cache::rememberForever('imgset:'.$path, function () use ($path) {
+        // cache relative paths only; absolute URLs are built per request (host/scheme can differ)
+        $set = Cache::rememberForever('imgset2:'.$path, function () use ($path) {
             $base = substr($path, 0, -5);
             $parts = [];
             foreach (self::WIDTHS as $w) {
                 if (is_file(public_path("{$base}-{$w}w.webp"))) {
-                    $parts[] = asset("{$base}-{$w}w.webp")." {$w}w";
+                    $parts[] = ["{$base}-{$w}w.webp", $w];
                 }
             }
             if (! $parts) {
-                return null;
+                return [];
             }
             [$full] = self::size($path);
             if ($full) {
-                $parts[] = asset($path)." {$full}w";
+                $parts[] = [$path, $full];
             }
 
-            return implode(', ', $parts);
+            return $parts;
         });
+
+        return $set ? implode(', ', array_map(fn ($p) => asset($p[0]).' '.$p[1].'w', $set)) : null;
     }
 
     /** Smallest variant at least $min px wide (for CSS background images). */

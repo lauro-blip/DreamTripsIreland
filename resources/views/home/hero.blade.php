@@ -6,7 +6,7 @@
     $trust = $trust ?? (\App\Models\Page::bySlug('home')->c('trust.items', []));
 @endphp
 <section class="hero" aria-labelledby="hero-title">
-    <div class="hero__bg" style="background-image:url('{{ bg_url($h['image'], 1600) }}')"></div>
+    <div class="hero__bg" style="{{ bg_vars($h['image']) }}"></div>
     <div class="hero__content">
         <div class="review-pill">
             <span class="stars" aria-hidden="true">@for ($i = 0; $i < 5; $i++)<x-icon name="star" />@endfor</span>

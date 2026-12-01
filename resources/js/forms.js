@@ -1,3 +1,4 @@
+import Alpine from 'alpinejs';
 /*
  * Enquiry form behaviour (shared by every form) + the homepage hero quiz.
  * Server-side validation is authoritative; this only improves the experience.
@@ -38,10 +39,11 @@ export function enquiryForm(formKey) {
                 if (input && f.classList.contains('has-error')) input.setAttribute('aria-invalid', 'true');
             });
 
-            // package context passed when a modal is opened from a package card
-            window.addEventListener('modal-opened', (e) => {
-                if (e.detail.key !== this.formKey) return;
-                const ctx = e.detail.context || {};
+            // Modal forms are only rendered while their modal is open (x-if), so the context
+            // (package id/name, tour type) is read from the store when the form initialises.
+            const store = Alpine.store('modal');
+            if (store.current && store.current === this.formKey) {
+                const ctx = store.context || {};
                 if (this.$refs.packageId) this.$refs.packageId.value = ctx.id || '';
                 this.packageName = ctx.name || '';
                 if (ctx.tourType) {
@@ -49,7 +51,7 @@ export function enquiryForm(formKey) {
                     if (sel) sel.value = ctx.tourType;
                 }
                 this.$nextTick(() => this.renderCaptcha());
-            });
+            }
 
             // render the captcha when the form scrolls into view (inline forms)
             if (this.$refs.captcha && 'IntersectionObserver' in window) {

@@ -6,7 +6,7 @@
 
 @section('content')
     <article class="post">
-        <header class="post__head" @if ($post->featured_image) style="background-image:url('{{ bg_url($post->featured_image, 1600) }}')" @endif>
+        <header class="post__head" @if ($post->featured_image) style="{{ bg_vars($post->featured_image) }}" @endif>
             <div class="post__head-inner">
                 <p class="post__meta">{{ $post->categories->pluck('name')->implode(', ') }} · <time datetime="{{ $post->published_at?->toDateString() }}">{{ $post->published_at?->format('F j, Y') }}</time></p>
                 <h1 class="post__title">{{ $post->title }}</h1>
