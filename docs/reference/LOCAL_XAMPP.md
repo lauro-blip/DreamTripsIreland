@@ -73,6 +73,7 @@ php artisan test
 | `could not find driver` | Enable `extension=pdo_mysql` in php.ini |
 | Image upload says "Unsupported image type" | Enable `extension=gd` (WebP support is built into XAMPP's GD) |
 | Styles missing / Vite manifest error | Run `npm run build` (or keep `npm run dev` running) |
+| Fonts 404 after a build; the CSS contains `url(../../../../C:/code/...)` | You built from Git Bash in a `/c/...` path (drive-letter case mismatch). Run `npm run build` from PowerShell or cmd in `C:\code\dreamtripsireland` |
 | Forms always fail "confirm you are not a robot" | Tick the checkbox; check the reCAPTCHA keys in `.env` or Site settings; the server must reach google.com |
 | Changes to `.env` ignored | `php artisan config:clear` |
 | Page content changes in the JSON files not showing | `php artisan db:seed --class=PageSeeder` (this overwrites edits made in the admin) |
