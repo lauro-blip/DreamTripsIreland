@@ -5,7 +5,7 @@
     <section class="guide sec-pad-x">
         <div class="wrap-wide">
             <nav class="tours__chips blog__cats" aria-label="Blog categories">
-                <a href="{{ u('/blogs') }}" class="tours__chip {{ ! $activeCategory ? 'is-active' : '' }}">All</a>
+                <a href="{{ u('/blog-archive') }}" class="tours__chip {{ ! $activeCategory ? 'is-active' : '' }}">All</a>
                 @foreach ($categories as $cat)
                     <a href="{{ u('/category/'.$cat->slug) }}" class="tours__chip {{ $activeCategory?->id === $cat->id ? 'is-active' : '' }}">{{ $cat->name }}</a>
                 @endforeach

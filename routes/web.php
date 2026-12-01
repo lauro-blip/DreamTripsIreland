@@ -21,20 +21,24 @@ Route::get('/sitemap.xml', [SeoController::class, 'sitemap'])->name('sitemap');
 Route::get('/robots.txt', [SeoController::class, 'robots'])->name('robots');
 
 // Packages
-Route::get('/tours/', [PackageController::class, 'index'])->name('packages.index');
+// The reference 301-redirects /tours/ to /tours-for-seniors/ (CONTENT_TO_CONFIRM); the package listing remains at /all-tours/.
+Route::get('/tours/', fn () => redirect(u('/tours-for-seniors'), 301));
+Route::get('/all-tours/', [PackageController::class, 'index'])->name('packages.index');
 Route::get('/package/{slug}/', [PackageController::class, 'show'])->where('slug', '[a-z0-9\-]+')->name('packages.show');
 
 // Blog
-Route::get('/blogs/', [PostController::class, 'index'])->name('posts.index');
+// /blogs/ is a content page on the reference (featured posts + categories); the full post archive stays available.
+Route::get('/blogs/', fn () => app(\App\Http\Controllers\PageController::class)->show('blogs'))->name('posts.index');
+Route::get('/blog-archive/', [PostController::class, 'index'])->name('posts.archive');
 Route::get('/category/{path}/', [PostController::class, 'category'])->where('path', '[a-z0-9\-/]+')->name('posts.category');
 
 // Legacy aliases that the live site links to
-Route::redirect('/home/', '/', 301);
-Route::redirect('/women-tours/', '/tours-for-women/', 301);
-Route::redirect('/senior-tours/', '/tours-for-seniors/', 301);
-Route::redirect('/tours-for-senior/', '/tours-for-seniors/', 301);
-Route::redirect('/contact/', '/contact-us/', 301);
-Route::redirect('/get-quote/', '/contact-us/', 301);
+Route::get('/home/', fn () => redirect(u('/'), 301));
+Route::get('/women-tours/', fn () => redirect(u('/tours-for-women'), 301));
+Route::get('/senior-tours/', fn () => redirect(u('/tours-for-seniors'), 301));
+Route::get('/tours-for-senior/', fn () => redirect(u('/tours-for-seniors'), 301));
+Route::get('/contact/', fn () => redirect(u('/contact-us'), 301));
+Route::get('/get-quote/', fn () => redirect(u('/contact-us'), 301));
 
 require __DIR__.'/admin.php';
 

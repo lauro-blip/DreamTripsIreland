@@ -1,0 +1,59 @@
+/* /blogs/ content page — measured on the reference at 1440 (Montserrat, container 1240px). */
+@layer components {
+    .bidx { padding: 40px 20px 0; background: #fff; font-family: var(--font-montserrat); }
+    .bidx__top { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 682px 408px; justify-content: space-between; align-items: start; }
+    .bidx__feat-img img { display: block; width: 682px; max-width: 100%; height: 515px; object-fit: cover; border-radius: 20px; box-shadow: 0 0 10px 4px rgba(255, 128, 64, .18); }
+    .bidx__h { font: 700 20px/20px var(--font-montserrat); color: #000; }
+    .bidx__h.is-green, .bidx__h a:hover { color: #1e9f5e; }
+    .bidx__feat .bidx__h { margin-top: 20px; }
+    .bidx__p { margin-top: 20px; font: 400 19px/25px var(--font-montserrat); color: #323232; }
+    .bidx__list { margin-top: 20px; display: grid; gap: 0; }
+    .bidx__list li { display: grid; grid-template-columns: 194px 194px; gap: 20px; align-items: center; height: 184px; }
+    .bidx__thumb { width: 194px; height: 194px; object-fit: contain; }
+    .bidx__cats { max-width: 1120px; margin: 90px auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+    .bidx__cat-img { display: block; width: 100%; height: 383px; object-fit: contain; margin-top: 20px; }
+    .bidx__cat .bidx__p { margin-top: 19px; }
+    .bidx__more { display: inline-flex; margin-top: 30px; padding: 9px 30px; border-radius: 30px; background: #e65c00; color: #fff; font: 700 13px/18px var(--font-montserrat); text-transform: uppercase; }
+
+    .qrev { padding: 150px 20px 0; background: #fff; }
+    .qrev__grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; list-style: none; padding: 0; }
+    .qrev__card { position: relative; height: 489px; margin: 0; padding: 30px; background: #fff; border-right: 8px solid #e6e6e6; text-align: center; overflow: hidden; display: flex; flex-direction: column; align-items: center; }
+    .qrev__corner { position: absolute; top: 0; right: 0; width: 80px; height: 80px; border-bottom-left-radius: 80px; background: #e65c00; color: #fff; font: 700 44px/1 Georgia, serif; padding: 12px 0 0 22px; text-align: left; letter-spacing: -8px; }
+    .qrev__ava { width: 70px; height: 70px; border-radius: 50%; object-fit: cover; }
+    .qrev__ava--initial { display: grid; place-items: center; background: #1e9f5e; color: #fff; font: 600 28px/1 var(--font-montserrat); }
+    .qrev figcaption { margin-top: 20px; display: flex; flex-direction: column; gap: 6px; }
+    .qrev__name { font: 700 16px/20px var(--font-montserrat); color: #1e9f5e; }
+    .qrev__date { font: 400 14px/18px var(--font-montserrat); color: #777; }
+    .qrev__stars { display: flex; gap: 6px; margin-top: 12px; color: #f6bb06; }
+    .qrev__stars svg { width: 14px; height: 14px; fill: currentColor; }
+    .qrev__text { margin: 20px 0 0; font: 400 16px/24px var(--font-montserrat); color: rgba(0, 0, 0, .5); }
+
+    .ctoday { padding: 36px 20px 73px; background: #fff; }
+    .ctoday__wrap { max-width: 1240px; margin: 0 auto; }
+    .ctoday__title { font: 700 35px/42px var(--font-montserrat); color: #000; }
+    .ctoday__title span { color: #1e9f5e; }
+    .ctoday__text { margin-top: 20px; }
+    .ctoday__text p { font: 400 19px/25px var(--font-montserrat); color: #323232; }
+    .ctoday__text p + p { margin-top: 25px; }
+    .ctoday__cta { margin-top: 44px; text-align: center; }
+    .ctoday__btn { width: 279px; height: 65px; border: 0; border-radius: 40px; background: #e65c00; color: #fff; font: 600 24px/25px var(--font-montserrat); cursor: pointer; }
+    .ctoday__btn:hover { background: #c94f00; }
+
+    @media (max-width: 1024px) {
+        .bidx__top { grid-template-columns: 1fr; gap: 40px; }
+        .bidx__feat-img img { width: 100%; height: auto; aspect-ratio: 682 / 515; }
+        .bidx__list { grid-template-columns: 1fr 1fr; gap: 20px; }
+        .bidx__list li { grid-template-columns: 120px 1fr; height: auto; }
+        .bidx__thumb { width: 120px; height: 120px; }
+        .qrev__grid { grid-template-columns: 1fr; max-width: 520px; }
+        .qrev__card { height: auto; }
+    }
+    @media (max-width: 767px) {
+        .bidx__cats { grid-template-columns: 1fr; margin-top: 50px; }
+        .bidx__list { grid-template-columns: 1fr; }
+        .bidx__cat-img { height: auto; }
+        .bidx__p, .ctoday__text p { font-size: 16px; line-height: 24px; }
+        .qrev { padding-top: 60px; }
+        .ctoday__title { font-size: 28px; line-height: 34px; }
+    }
+}

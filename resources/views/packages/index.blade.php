@@ -5,14 +5,14 @@
     <section class="ithx-hero"><h1>{{ $activeCategory ? $activeCategory->name.' Tours' : 'Ireland Tours & Vacation Packages' }}</h1></section>
     <section class="tours sec-pad-x">
         <div class="wrap-wide">
-            <form method="GET" action="{{ u('/tours') }}" class="tours__filters" aria-label="Filter tours">
+            <form method="GET" action="{{ u('/all-tours') }}" class="tours__filters" aria-label="Filter tours">
                 <div class="tours__chips" role="list">
-                    <a role="listitem" href="{{ u('/tours') }}{{ $activeDestination ? '?destination='.$activeDestination->slug : '' }}" class="tours__chip {{ ! $activeCategory ? 'is-active' : '' }}">All tours</a>
+                    <a role="listitem" href="{{ u('/all-tours') }}{{ $activeDestination ? '?destination='.$activeDestination->slug : '' }}" class="tours__chip {{ ! $activeCategory ? 'is-active' : '' }}">All tours</a>
                     @foreach ($categories as $cat)
-                        <a role="listitem" href="{{ u('/tours') }}?category={{ $cat->slug }}{{ $activeDestination ? '&destination='.$activeDestination->slug : '' }}"
+                        <a role="listitem" href="{{ u('/all-tours') }}?category={{ $cat->slug }}{{ $activeDestination ? '&destination='.$activeDestination->slug : '' }}"
                            class="tours__chip {{ $activeCategory?->id === $cat->id ? 'is-active' : '' }}" @if ($activeCategory?->id === $cat->id) aria-current="true" @endif>{{ $cat->name }}</a>
                         @foreach ($cat->children as $child)
-                            <a role="listitem" href="{{ u('/tours') }}?category={{ $child->slug }}" class="tours__chip tours__chip--sub {{ $activeCategory?->id === $child->id ? 'is-active' : '' }}">{{ $child->name }}</a>
+                            <a role="listitem" href="{{ u('/all-tours') }}?category={{ $child->slug }}" class="tours__chip tours__chip--sub {{ $activeCategory?->id === $child->id ? 'is-active' : '' }}">{{ $child->name }}</a>
                         @endforeach
                     @endforeach
                 </div>
@@ -31,7 +31,7 @@
 
             <p class="tours__count" role="status">{{ $packages->count() }} {{ \Illuminate\Support\Str::plural('tour', $packages->count()) }}</p>
             @if ($packages->isEmpty())
-                <p class="tours__empty">No tours match these filters yet. <a href="{{ u('/tours') }}">See all tours</a> or <button type="button" class="linklike" @click="$store.modal.open('quote')">ask us for a custom itinerary</button>.</p>
+                <p class="tours__empty">No tours match these filters yet. <a href="{{ u('/all-tours') }}">See all tours</a> or <button type="button" class="linklike" @click="$store.modal.open('quote')">ask us for a custom itinerary</button>.</p>
             @else
                 <ul class="lpp__grid">
                     @foreach ($packages as $pkg)

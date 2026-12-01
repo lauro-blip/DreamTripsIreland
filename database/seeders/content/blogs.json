@@ -1,0 +1,56 @@
+{
+ "page": {
+  "title": "Blogs",
+  "template": "info",
+  "seo_title": "Blogs - DreamTripsIreland",
+  "meta_description": "Ireland travel guides from Dream Trips Ireland: family days out, castle tours, national parks, historical places, food and drink and haunted hotspots."
+ },
+ "content": {
+  "blocks": [
+   {
+    "type": "hero",
+    "variant": "photo",
+    "title": "Discover the Best Value",
+    "title_highlight": "Vacation to Ireland",
+    "quiz": true,
+    "image": "images/wp/2023/12/rectangle-3067-686fbae9e8fd3.webp"
+   },
+   {
+    "type": "blog_index",
+    "featured": {
+     "post": "family-trip-to-ireland-5-fun-days-1",
+     "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-1.webp",
+     "text": "When it comes to family days out in Ireland, we certainly are spoilt for choice. We have a vast range of zoos, parks and family-oriented attractions for visitors to pick and choose from, ensuring that you and your brood are never bored…"
+    },
+    "list": [
+     {"post": "nine-best-castle-tours-in-ireland", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-1-1.webp"},
+     {"post": "touring-ireland-six-national-parks-3", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-2-1.webp"},
+     {"post": "historical-places-in-ireland-3", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-3-1.webp"},
+     {"post": "family-trip-to-ireland-5-fun-days-1", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-4.webp"}
+    ],
+    "categories": [
+     {"post": "food-drink", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-2.webp",
+      "text": "1. Galway City Seafood Selection Ireland’s cultural heart is Galway City. Offering a cornucopia of fresh, delicious seafood, the city has endless places to sample native mussels, crab, snapper and more. Make sure to snack on some of Galway’s locally-sourced, fresh seafood during our Irish Gold tour if you want a real taste of Ireland. …"},
+     {"post": "haunted-hotspots", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-3.webp", "highlight": true,
+      "text": "1. Charleville Castle A Gothic castle hiding in the oak forests of Co. Offaly, Charleville is a favourite spot for ghost hunters and history fanatics everywhere. Tour the eerie halls and learn all the secrets of the fortification, which has a surprisingly spooky past. A chauffeur driven tour to Charleville is a must. 2. …"}
+    ]
+   },
+   {
+    "type": "quote_reviews",
+    "placement": "testimonials",
+    "limit": 3
+   },
+   {
+    "type": "contact_today",
+    "title_highlight": "Contact Us",
+    "title_rest": "Today",
+    "paras": [
+     "Are you finally ready to bite the bullet and treat yourself to the vacation you sooo deserve? Then it’s time to get in touch with us! Contact us at Dream Trips Ireland where we will answer any questions or queries you may have.",
+     "We’ll help you to build your Irish dream vacation from scratch and you’ll be assigned a travel guide who has a vast and in-depth knowledge of our Ireland trips. This guide will be with you from beginning to end, ready to help you with any problems.",
+     "Click here to contact us, ask us a question or schedule a phone call to talk about our Ireland package deals. We will provide you with information on any and all of our Ireland trip packages, helping you get to grips with planning and deciding. We can’t wait to hear from you!"
+    ],
+    "button": "Get Free Quote"
+   }
+  ]
+ }
+}

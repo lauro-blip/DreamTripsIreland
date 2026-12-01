@@ -13,7 +13,7 @@
     "title": "Discover the Best Value",
     "title_highlight": "Vacation to Ireland",
     "quiz": true,
-    "image": "images/wp/2026/06/moher.webp"
+    "image": "images/wp/2023/12/rectangle-3067-686fbae9e8fd3.webp"
    },
    {
     "type": "icon_row",
@@ -33,7 +33,8 @@
       "title": "Best Deals",
       "text": "Our packages are pocket friendly and fun filled. We ensure that you enjoy every moment"
      }
-    ]
+    ],
+    "variant": "dark"
    },
    {
     "type": "reviews"
@@ -42,14 +43,16 @@
     "type": "testimonials",
     "title": "Our Testimonials",
     "placement": "testimonials",
-    "layout": "masonry"
+    "layout": "carousel",
+    "badge": "images/wp/2024/10/Frame-12.webp"
    },
    {
     "type": "rich",
     "title": "Ready to Start?",
-    "html": "<p>As you can see, Dream Trips Ireland provide the very best in self-driving vacations of Ireland. Our experience spans over a decade and our staff are expertly prepared to help you get the best out of our Ireland car tours.</p>",
+    "html": "<p>As you can see, Dream Trips Ireland provide the very best in self-driving vacations of Ireland. Our experience spans over a decade and our staff are expertly prepared to help you get the best out of our Ireland car tours.  Click here to enquire about booking one of our Ireland driving tours today. We can customise any vacation to suit your needs, desires and availability. We want to ensure you take a vacation to remember for all the right reasons.  If you’re interested in Ireland and Scotland self drive tours, please don’t hesitate to get in touch for more information. Your best driving tour of Ireland is just a click away!</p>",
     "button": "Get Free Quote",
-    "image": "images/wp/2024/10/Frame-12.webp"
+    "image": "images/wp/2024/10/Rectangle-3075-2.webp",
+    "variant": "split-dark"
    },
    {
     "type": "band"

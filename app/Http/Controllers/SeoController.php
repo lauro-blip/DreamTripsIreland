@@ -15,8 +15,7 @@ class SeoController extends Controller
 
         Page::where('is_published', true)->where('noindex', false)->where('slug', '!=', 'home')->get(['slug', 'updated_at'])
             ->each(fn ($p) => $urls->push(['loc' => u('/'.$p->slug), 'lastmod' => $p->updated_at]));
-        $urls->push(['loc' => u('/tours'), 'lastmod' => Package::max('updated_at')]);
-        $urls->push(['loc' => u('/blogs'), 'lastmod' => Post::max('updated_at')]);
+        // /blogs/ is a page record (listed with the pages above)
         Package::published()->get(['slug', 'updated_at'])->each(fn ($p) => $urls->push(['loc' => $p->url(), 'lastmod' => $p->updated_at]));
         Post::published()->get(['slug', 'updated_at'])->each(fn ($p) => $urls->push(['loc' => $p->url(), 'lastmod' => $p->updated_at]));
 

@@ -1,4 +1,4 @@
-<section class="irich {{ ! empty($b['image']) ? 'irich--img' : '' }}" @if (! empty($b['title'])) aria-labelledby="irich-{{ $i }}" @endif>
+<section class="irich {{ ! empty($b['image']) ? 'irich--img' : '' }} {{ ($b['variant'] ?? '') === 'split-dark' ? 'irich--split' : '' }}" @if (! empty($b['title'])) aria-labelledby="irich-{{ $i }}" @endif>
     <div class="irich__inner">
         <div class="irich__body prose-dti">
             @if (! empty($b['title']))<h2 id="irich-{{ $i }}">{{ $b['title'] }}</h2>@endif

@@ -11,7 +11,7 @@
                 <li><a href="{{ u('/self-drive') }}">Self Drive Tours</a></li>
                 <li><a href="{{ u('/private-escorted') }}">Chauffeur Driven Tours</a></li>
                 <li><a href="{{ u('/coach-tours') }}">Coach Tours</a></li>
-                <li><a href="{{ u('/tours') }}">All Tours</a></li>
+                <li><a href="{{ u('/all-tours') }}">All Tours</a></li>
                 <li><a href="{{ u('/contact-us') }}">Contact Us</a></li>
             </ul>
             <button type="button" class="btn" @click="$store.modal.open('quote')">Get a Free Quote</button>

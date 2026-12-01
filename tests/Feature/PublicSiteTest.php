@@ -23,7 +23,7 @@ class PublicSiteTest extends TestCase
     public static function corePages(): array
     {
         return array_map(fn ($p) => [$p], [
-            '/', '/tours/', '/self-drive/', '/private-escorted/', '/coach-tours/', '/coach-tours-small-group/', '/coach-tours-large-group/',
+            '/', '/all-tours/', '/blog-archive/', '/self-drive/', '/private-escorted/', '/coach-tours/', '/coach-tours-small-group/', '/coach-tours-large-group/',
             '/new-coach-tours/', '/group-tours/', '/small-group-tours/', '/solo-tours/', '/tours-for-women/', '/tours-for-seniors/',
             '/about-us/', '/travel-agents/', '/testimonial/', '/contact-us/', '/faqs/', '/group-payment/', '/blogs/',
             '/terms-and-conditions/', '/privacy-policy/', '/thank-you/',
@@ -48,6 +48,8 @@ class PublicSiteTest extends TestCase
     {
         $this->get('/about-us')->assertStatus(301)->assertHeader('Location', url('/about-us').'/');
         $this->get('/no-such-page-here/')->assertNotFound();
+        // mirrors the reference site's redirect
+        $this->get('/tours/')->assertStatus(301)->assertHeader('Location', url('/tours-for-seniors').'/');
     }
 
     public function test_forms_show_exact_unticked_consent_with_links_in_new_tab(): void
