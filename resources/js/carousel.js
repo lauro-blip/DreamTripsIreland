@@ -4,6 +4,10 @@
  */
 export function carousel({ autoplay = 0, loop = true } = {}) {
     return {
+        // Declared here on purpose: Alpine stores a property that a component never declared on the outermost
+        // scope (the <main> root), so an undeclared `track` was shared by every carousel on the page and the
+        // last one to initialise won. Arrows, dots and autoplay then moved the wrong slides.
+        track: null,
         index: 0,
         pages: 1,
         perView: 1,
