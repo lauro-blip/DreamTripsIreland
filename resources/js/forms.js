@@ -151,6 +151,21 @@ export function heroQuiz(totalSteps, startAtEnd = false) {
         back() {
             if (this.step > 1) this.step--;
         },
+        /* Dropdown and date steps advance on their own once a value is picked (like the picture tiles).
+           Picks made by typing or arrow keys don't advance, because the browser fires `change` on every
+           keystroke there; those users press Enter or Next. */
+        markInput(e) {
+            const el = e.currentTarget;
+            if (e.type === 'pointerdown') delete el.dataset.kb;
+            else if (!['Tab', 'Shift', 'Enter', 'Escape'].includes(e.key)) el.dataset.kb = '1';
+        },
+        autoNext(e) {
+            const el = e.currentTarget;
+            if (!el.value || el.dataset.kb) return;
+            if (el.type === 'date' && (!/^\d{4}-\d{2}-\d{2}$/.test(el.value) || (el.min && el.value < el.min))) return;
+            const from = this.step;
+            setTimeout(() => { if (this.step === from) this.next(); }, 180);
+        },
     };
 }
 

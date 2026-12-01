@@ -1,7 +1,12 @@
 @php
     // reused by landing pages: pass $hero (array) to override the homepage content
     $h = $hero ?? $page->c('hero');
-    $h['micro'] = $h['micro'] ?? [['icon' => 'padlock-1', 'text' => 'Zero Obligation'], ['icon' => 'shield', 'text' => '100% Free'], ['icon' => 'hours-support', 'text' => '24hr Response']];
+    // "Zero Obligation" / "100% Free" / "24hr Response" sit at the bottom of the quiz box; anything left in `micro` stays under it in the hero.
+    $quizPoints = $h['quiz_points'] ?? [['icon' => 'padlock-1', 'text' => 'Zero Obligation'], ['icon' => 'shield', 'text' => '100% Free'], ['icon' => 'hours-support', 'text' => '24hr Response']];
+    $inQuiz = array_column($quizPoints, 'text');
+    $h['micro'] = array_values(array_filter($h['micro'] ?? [], fn ($m) => ! in_array($m['text'], $inQuiz, true)));
+    // the subtitle ("Explore 100s of Deals Today") is the quiz box heading
+    $quizHead = $h['subtitle'] ?? null;
     $h['review_pill'] = $h['review_pill'] ?? setting('review_summary');
     $trust = $trust ?? (\App\Models\Page::bySlug('home')->c('trust.items', []));
 @endphp
@@ -13,15 +18,15 @@
             <p class="review-pill__text">{{ $h['review_pill'] }}</p>
         </div>
         <h1 class="hero__title" id="hero-title">{{ $h['title'] }}<br><span>{{ $h['title_highlight'] }}</span></h1>
-        <p class="hero__sub">{{ $h['subtitle'] }}</p>
+        @include('home.hero-quiz', ['quizHead' => $quizHead, 'quizPoints' => $quizPoints])
 
-        @include('home.hero-quiz')
-
-        <ul class="hero__micro">
-            @foreach ($h['micro'] as $m)
-                <li><x-ico :name="$m['icon']" />{{ $m['text'] }}</li>
-            @endforeach
-        </ul>
+        @if ($h['micro'])
+            <ul class="hero__micro">
+                @foreach ($h['micro'] as $m)
+                    <li><x-ico :name="$m['icon']" />{{ $m['text'] }}</li>
+                @endforeach
+            </ul>
+        @endif
     </div>
 
     {{-- Trust bar: 4 columns on desktop, swipe carousel on mobile --}}

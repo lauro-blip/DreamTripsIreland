@@ -12,6 +12,9 @@
     <input type="hidden" name="form_key" value="hero_quiz">
     <input type="hidden" name="page_url" value="{{ url()->current() }}" x-init="$el.value = location.href">
 
+    {{-- optional heading and reassurance points inside the quiz box (homepage-style hero passes them) --}}
+    @if (! empty($quizHead))<p class="quiz__head">{{ $quizHead }}</p>@endif
+
     <div class="eform__summary" role="alert" x-show="summary" x-text="summary" @if (! $err->any()) x-cloak @endif>
         @if ($err->any()) Please correct the highlighted fields below. @endif
     </div>
@@ -36,12 +39,11 @@
                 </ul>
             @elseif ($s['kind'] === 'date')
                 <label for="{{ $uid }}-{{ $s['key'] }}" class="eform__label">{{ $s['question'] }}</label>
-                <input id="{{ $uid }}-{{ $s['key'] }}" type="date" name="{{ $s['name'] }}" class="quiz__input" min="{{ now()->toDateString() }}" value="{{ old(str_replace(['[', ']'], ['.', ''], $s['name'])) }}">
-                <div class="quiz__nav"><button type="button" class="quiz__next" @click="next()">Next</button></div>
+                <input id="{{ $uid }}-{{ $s['key'] }}" type="date" @pointerdown="markInput($event)" @keydown="markInput($event)" @change="autoNext($event)" @keydown.enter.prevent="next()" name="{{ $s['name'] }}" class="quiz__input" min="{{ now()->toDateString() }}" value="{{ old(str_replace(['[', ']'], ['.', ''], $s['name'])) }}">
             @else
                 <label for="{{ $uid }}-{{ $s['key'] }}" class="eform__label">{{ $s['question'] }}</label>
                 <div class="eform__field is-select">
-                    <select id="{{ $uid }}-{{ $s['key'] }}" name="{{ $s['name'] }}" class="quiz__input">
+                    <select id="{{ $uid }}-{{ $s['key'] }}" @pointerdown="markInput($event)" @keydown="markInput($event)" @change="autoNext($event)" @keydown.enter.prevent="next()" name="{{ $s['name'] }}" class="quiz__input">
                         <option value="">Please select...</option>
                         @foreach ($s['options'] as $o)
                             <option value="{{ $o['value'] }}" @selected(old(str_replace(['[', ']'], ['.', ''], $s['name'])) === $o['value'])>{{ $o['label'] }}</option>
@@ -49,7 +51,6 @@
                     </select>
                     <span class="eform__chev" aria-hidden="true"><x-icon name="chevron-down" /></span>
                 </div>
-                <div class="quiz__nav"><button type="button" class="quiz__next" @click="next()">Next</button></div>
             @endif
         </fieldset>
     @endforeach
@@ -87,4 +88,12 @@
         </div>
         @include('components.form.consent-and-submit', ['uid' => $uid, 'err' => $err, 'submitLabel' => 'Submit'])
     </fieldset>
+
+    @if (! empty($quizPoints))
+        <ul class="quiz__points">
+            @foreach ($quizPoints as $m)
+                <li><x-ico :name="$m['icon']" />{{ $m['text'] }}</li>
+            @endforeach
+        </ul>
+    @endif
 </form>

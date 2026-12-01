@@ -59,3 +59,10 @@ The QA measurements are in the final report. Known remaining deltas:
 - **Testimonials page:** +18% height at desktop, because verified Google reviews are shown where live has mostly empty Trustpilot widgets.
 - **Group Payment** (+22%) and **Blogs** (+11%) at 390px: phone layouts stack more content than live.
 - **Lighthouse performance:** below the 90 target on this development machine (see final report). Verify on the production host.
+
+## 7. Deliberate changes requested by the client
+- **Homepage hero quiz (2026-12-01):**
+  - "Explore 100s of Deals Today" is now the heading inside the quiz box, instead of a line under the hero title.
+  - "Zero Obligation", "100% Free" and "24hr Response" sit at the bottom of the quiz box (`hero.quiz_points`). The hero no longer has an icon list under the quiz.
+  - The date and dropdown steps have no Next button: they advance when a value is picked, and keyboard users press Enter.
+  - The same applies to the coach sub-pages that use the homepage-style hero.

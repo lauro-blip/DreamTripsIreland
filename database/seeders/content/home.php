@@ -13,7 +13,8 @@ return [
         'title_highlight' => 'Vacation to Ireland',
         'subtitle' => 'Explore 100s of Deals Today',
         'image' => 'images/wp/2026/06/moher.webp',
-        'micro' => [
+        // shown at the bottom of the quiz box (client request 2026-12-01; on the live site they sit under the quiz in the hero)
+        'quiz_points' => [
             ['icon' => 'padlock-1', 'text' => 'Zero Obligation'],
             ['icon' => 'shield', 'text' => '100% Free'],
             ['icon' => 'hours-support', 'text' => '24hr Response'],
