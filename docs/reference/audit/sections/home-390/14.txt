@@ -1,0 +1,139 @@
+# section 14 id=5a7c6c21 y=13091 h=756 w=390
+div.e-con-boxed.e-parent @0,0 390x756 bg:rgb(17, 49, 28) pad:0px 15px
+ div.e-con-inner @15,0 360x756 pad:45px 0px gap:20px
+    h3.elementor-heading-title @15,45 360x77 "What Our Travelers Say" font:Lora 32px/38.4px w800 uppercase ls2px c:rgb(255, 255, 255) ta:center
+  div.e-con-full @15,142 360x12 gap:10px
+         svg @64,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @64,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @76,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @76,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @88,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @88,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @100,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @100,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @112,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @112,142 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+     h2.elementor-heading-title @134,142 191x12 "Excellent • 213+ Reviews on Google" font:Manrope 12px/12px w300 c:rgb(255, 255, 255)
+       div.e-con-boxed @-1065,194 360x492
+        div.e-con-inner @-1065,194 360x492 gap:20px
+         div.e-con-full @-1065,194 360x492 bg:rgba(238, 252, 242, 0.15) border:1px 1px 1px 1px solid rgba(214, 194, 194, 0.17) r:8px shadow:rgba(0, 0, 0, 0.17) 0px 6px 17px -4px pad:20px 10px
+          div.e-con-full @-1054,215 338x72 gap:20px
+               i.icon.icon-quote2 @-1054,215 50x50 icon:icon icon-quote2 50px c:rgb(255, 158, 13)
+             img.attachment-large.size-large.wp-image-117194 @-756,215 40x40 "" src:~/2026/02/google-g-logo.png fit:fill
+          div.e-con-full @-1054,287 338x46 gap:10px
+                 svg @-1054,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-1054,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-1035,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-1035,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-1016,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-1016,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-997,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-997,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-978,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-978,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            p @-1054,348 338x203 "“I recently planned a trip to Scotland and want to say just how please" font:Manrope 15px/22.5px w400 i c:rgb(255, 255, 255)
+             span.elementor-divider-separator @-1054,580 338x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(214, 194, 194, 0.42)/rgb(51, 51, 51)
+          div.e-con-full @-1054,596 338x69 r:100px pad:5px
+           div.e-con-full @-1049,601 328x59 pad:5px gap:5px
+              h6.elementor-heading-title @-1044,606 82x16 "Fred Farley" font:Inter 16px/16px w500 c:rgb(255, 255, 255)
+            div.e-con-full @-1044,627 318x28 gap:20px
+               p @-1044,627 261x14 "3 weeks ago" font:Inter Tight 12px/14px w300 c:rgb(245, 245, 245)
+       div.e-con-boxed @-705,194 360x492
+        div.e-con-inner @-705,194 360x492 gap:20px
+         div.e-con-full @-705,194 360x470 bg:rgba(238, 252, 242, 0.15) border:1px 1px 1px 1px solid rgba(214, 194, 194, 0.17) r:8px shadow:rgba(0, 0, 0, 0.17) 0px 6px 17px -4px pad:20px 10px
+          div.e-con-full @-694,215 338x72 gap:20px
+               i.icon.icon-quote2 @-694,215 50x50 icon:icon icon-quote2 50px c:rgb(255, 158, 13)
+             img.attachment-large.size-large.wp-image-117194 @-396,215 40x40 "" src:~/2026/02/google-g-logo.png fit:fill
+          div.e-con-full @-694,287 338x46 gap:10px
+                 svg @-694,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-694,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-675,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-675,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-656,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-656,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-637,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-637,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-618,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-618,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            p @-694,348 338x180 "Kyron was awesome.Always a quick response with any questions we had.CI" font:Manrope 15px/22.5px w400 i c:rgb(255, 255, 255)
+             span.elementor-divider-separator @-694,557 338x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(214, 194, 194, 0.42)/rgb(51, 51, 51)
+          div.e-con-full @-694,573 338x69 r:100px pad:5px
+           div.e-con-full @-689,578 328x59 pad:5px gap:5px
+              h6.elementor-heading-title @-684,583 157x16 "LISA ROCHELL-KIRK" font:Inter 16px/16px w500 c:rgb(255, 255, 255)
+            div.e-con-full @-684,604 318x28 gap:20px
+               p @-684,604 261x14 "4 months ago" font:Inter Tight 12px/14px w300 c:rgb(245, 245, 245)
+       div.e-con-boxed @-345,194 360x492
+        div.e-con-inner @-345,194 360x492 gap:20px
+         div.e-con-full @-345,194 360x492 bg:rgba(238, 252, 242, 0.15) border:1px 1px 1px 1px solid rgba(214, 194, 194, 0.17) r:8px shadow:rgba(0, 0, 0, 0.17) 0px 6px 17px -4px pad:20px 10px
+          div.e-con-full @-334,215 338x72 gap:20px
+               i.icon.icon-quote2 @-334,215 50x50 icon:icon icon-quote2 50px c:rgb(255, 158, 13)
+             img.attachment-large.size-large.wp-image-117194 @-36,215 40x40 "" src:~/2026/02/google-g-logo.png fit:fill
+          div.e-con-full @-334,287 338x46 gap:10px
+                 svg @-334,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-334,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-315,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-315,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-296,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-296,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-277,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-277,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-258,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @-258,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            p @-334,348 338x203 "“Our Dream Trip We decide to go to Ireland. Reviewed a lot of agencies" font:Manrope 15px/22.5px w400 i c:rgb(255, 255, 255)
+             span.elementor-divider-separator @-334,580 338x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(214, 194, 194, 0.42)/rgb(51, 51, 51)
+          div.e-con-full @-334,596 338x69 r:100px pad:5px
+           div.e-con-full @-329,601 328x59 pad:5px gap:5px
+              h6.elementor-heading-title @-324,606 114x16 "Julian Mchalffey" font:Inter 16px/16px w500 c:rgb(255, 255, 255)
+            div.e-con-full @-324,627 318x28 gap:20px
+               p @-324,627 261x14 "11 months ago" font:Inter Tight 12px/14px w300 c:rgb(245, 245, 245)
+       div.e-con-boxed @15,194 360x492
+        div.e-con-inner @15,194 360x492 gap:20px
+         div.e-con-full @15,194 360x492 bg:rgba(238, 252, 242, 0.15) border:1px 1px 1px 1px solid rgba(214, 194, 194, 0.17) r:8px shadow:rgba(0, 0, 0, 0.17) 0px 6px 17px -4px pad:20px 10px
+          div.e-con-full @26,215 338x72 gap:20px
+               i.icon.icon-quote2 @26,215 50x50 icon:icon icon-quote2 50px c:rgb(255, 158, 13)
+             img.attachment-large.size-large.wp-image-117194 @324,215 40x40 "" src:~/2026/02/google-g-logo.png fit:fill
+          div.e-con-full @26,287 338x46 gap:10px
+                 svg @26,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @26,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @45,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @45,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @64,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @64,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @83,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @83,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @102,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @102,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            p @26,348 338x203 "“I recently planned a trip to Scotland and want to say just how please" font:Manrope 15px/22.5px w400 i c:rgb(255, 255, 255)
+             span.elementor-divider-separator @26,580 338x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(214, 194, 194, 0.42)/rgb(51, 51, 51)
+          div.e-con-full @26,596 338x69 r:100px pad:5px
+           div.e-con-full @31,601 328x59 pad:5px gap:5px
+              h6.elementor-heading-title @36,606 82x16 "Fred Farley" font:Inter 16px/16px w500 c:rgb(255, 255, 255)
+            div.e-con-full @36,627 318x28 gap:20px
+               p @36,627 261x14 "3 weeks ago" font:Inter Tight 12px/14px w300 c:rgb(245, 245, 245)
+       div.e-con-boxed @375,194 360x492
+        div.e-con-inner @375,194 360x492 gap:20px
+         div.e-con-full @375,194 360x470 bg:rgba(238, 252, 242, 0.15) border:1px 1px 1px 1px solid rgba(214, 194, 194, 0.17) r:8px shadow:rgba(0, 0, 0, 0.17) 0px 6px 17px -4px pad:20px 10px
+          div.e-con-full @386,215 338x72 gap:20px
+               i.icon.icon-quote2 @386,215 50x50 icon:icon icon-quote2 50px c:rgb(255, 158, 13)
+             img.attachment-large.size-large.wp-image-117194 @684,215 40x40 "" src:~/2026/02/google-g-logo.png fit:fill
+          div.e-con-full @386,287 338x46 gap:10px
+                 svg @386,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @386,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @405,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @405,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @424,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @424,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @443,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @443,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @462,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+                 svg @462,302 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            p @386,348 338x180 "Kyron was awesome.Always a quick response with any questions we had.CI" font:Manrope 15px/22.5px w400 i c:rgb(255, 255, 255)
+             span.elementor-divider-separator @386,557 338x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(214, 194, 194, 0.42)/rgb(51, 51, 51)
+          div.e-con-full @386,573 338x69 r:100px pad:5px
+           div.e-con-full @391,578 328x59 pad:5px gap:5px
+              h6.elementor-heading-title @396,583 157x16 "LISA ROCHELL-KIRK" font:Inter 16px/16px w500 c:rgb(255, 255, 255)
+            div.e-con-full @396,604 318x28 gap:20px
+               p @396,604 261x14 "4 months ago" font:Inter Tight 12px/14px w300 c:rgb(245, 245, 245)
+     span.swiper-pagination-bullet @119,696 40x4 font:-apple-system 15px/15px w400 c:rgb(51, 51, 51) ta:center bg:rgb(255, 255, 255) op:0.2
+     span.swiper-pagination-bullet @175,696 40x4 font:-apple-system 15px/15px w400 c:rgb(51, 51, 51) ta:center bg:rgb(255, 255, 255) op:0.2
+     span.swiper-pagination-bullet.swiper-pagination-bullet-active @231,696 40x4 font:-apple-system 15px/15px w400 c:rgb(51, 51, 51) ta:center bg:rgb(255, 255, 255)

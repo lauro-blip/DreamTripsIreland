@@ -1,0 +1,111 @@
+# section 1 id=f83bc97 y=58 h=79 w=1440
+div.e-con-full.e-parent.e-lazyloaded @0,0 1440x79 bg:rgba(19, 51, 30, 0.78) shadow:rgba(0, 0, 0, 0.094) 0px 5.45336px 7.79052px -2.33716px
+ div.e-con-boxed @0,0 1440x79 bg:rgba(21, 110, 55, 0)
+  div.e-con-inner @25,0 1390x79
+   div.e-con-full @25,0 250x79 pad:7px 0px gap:20px
+      a @25,7 250x65 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:
+       img.attachment-full.size-full.wp-image-94741 @25,7 150x65 "" src:~/2023/10/dtitransparent-686fbae91b8b3-1.webp fit:fill
+   div.e-con-full @275,0 1140x79 pad:10px gap:20px
+       div.elementskit-menu-container.elementskit-menu-offcanvas-elements.elementskit-navbar-nav-default @285,14 1120x50 bgi:linear-gradient(0deg, rgba(255, 255, 255, 0) 0px, rgba(255, 255, 255, 0) 100%) auto 0% 0%
+         li.menu-item.menu-item-type-post_type.menu-item-object-page @399,14 94x50 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+          a.ekit-menu-nav-link.active @399,14 94x50 "Home" font:Inter 17px/25.5px w400 c:rgb(255, 255, 255) pad:0px 29px 0px 20px href:/
+         li.menu-item.menu-item-type-post_type.menu-item-object-page @493,14 123x50 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+          a.ekit-menu-nav-link @493,14 123x50 "Self Drive" font:Inter 17px/25.5px w400 c:rgb(255, 253, 253) pad:0px 29px 0px 20px href:/self-drive/
+         li.menu-item.menu-item-type-post_type.menu-item-object-page @616,14 177x50 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+          a.ekit-menu-nav-link @616,14 177x50 "Chauffeur Driven" font:Inter 17px/25.5px w400 c:rgb(255, 253, 253) pad:0px 29px 0px 20px href:/private-escorted/
+         li.menu-item.menu-item-type-post_type.menu-item-object-page @793,14 167x50 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+          a.ekit-menu-nav-link @793,14 167x50 "Coach Tours" font:Inter 17px/25.5px w400 c:rgb(255, 253, 253) pad:0px 29px 0px 20px href:/coach-tours/
+           i.icon.icon-down-arrow1.elementskit-submenu-indicator @914,31 11x17 icon:icon icon-down-arrow1 elementskit-submenu-indicator 11px c:rgb(255, 255, 255)
+            div.e-con-boxed.e-parent.e-lazyloaded @-1,74 1440x484 bg:rgb(234, 248, 241) pad:0px 60px
+             div.e-con-inner @69,74 1300x484 gap:20px
+              div.e-con-full @69,74 1300x484
+               div.e-con-full @69,74 650x484 pad:20px 10px 30px 20px gap:15px
+                div.e-con-full @89,103 620x425 bgi:url("~/2026/06/coach1-scaled-1.webp") cover 0% 50% pad:45px gap:20px
+                 div.e-con-full @134,148 530x176 gap:20px
+                    h5.elementor-heading-title @134,148 530x40 font:Inter 40px/40px w600 c:rgb(255, 255, 255)
+                     a @134,146 242x44 "Coach Tours" font:Inter 40px/40px w600 c:rgb(255, 255, 255) href:https://goirishtours.com/coach-tours/
+                     span.elementor-divider-separator @134,213 100x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:left border:1px 0px 0px 0px solid rgb(255, 158, 13)/rgb(51, 51, 51)
+                    p.elementor-heading-title @134,239 530x75 "Discover Ireland’s beauty and culture with Dream Trips Ireland’s luxur" font:Inter Tight 18px/25px w300 c:rgb(255, 255, 255)
+                 div.e-con-full @134,429 530x54 gap:20px
+                     a.elementor-button.elementor-button-link @134,439 220x44 font:Inter 18px/18px w400 uppercase c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:13px 20px href:/coach-tours/ popup:#instant-quote
+                      span.elementor-button-content-wrapper @154,452 180x18 font:Inter 18px/18px w400 uppercase c:rgb(255, 255, 255) ta:center
+                       span.elementor-button-text @178,452 132x18 "Coach Tours" font:Inter 18px/18px w400 uppercase c:rgb(255, 255, 255) ta:center
+               div.e-con-full @719,83 650x466 pad:20px 20px 20px 10px gap:15px
+                 div. @729,103 620x132 border:1px 1px 1px 1px solid rgb(215, 228, 220)
+                  a.elementor-cta @730,104 618x130 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/coach-tours-small-group/
+                    div.elementor-cta__bg.elementor-bg @730,104 190x130 bgi:url("~/2026/06/Small-Group-Escorted-300x278.webp") cover 50% 50%
+                   div.elementor-cta__content @920,104 428x130 bg:rgb(249, 250, 250) pad:15px
+                    h4.elementor-cta__title.elementor-cta__content-item.elementor-content-item @935,137 398x24 "Small Group" font:Inter 20px/24px w600 c:rgb(21, 68, 38)
+                    div.elementor-cta__description.elementor-cta__content-item.elementor-content-item @935,171 398x31 "Enjoy a more personal way to explore Ireland with smaller groups, expe" font:Inter Tight 13px/15.6px w300 c:rgb(5, 20, 11)
+                 div. @729,250 620x132 border:1px 1px 1px 1px solid rgb(215, 228, 220)
+                  a.elementor-cta @730,251 618x130 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/coach-tours-large-group/
+                    div.elementor-cta__bg.elementor-bg @730,251 190x130 bgi:url("~/2026/06/coach-300x169.png") cover 50% 50%
+                   div.elementor-cta__content @920,251 428x130 bg:rgb(249, 250, 250) pad:15px
+                    h4.elementor-cta__title.elementor-cta__content-item.elementor-content-item @935,284 398x24 "Large Group" font:Inter 20px/24px w600 c:rgb(21, 68, 38)
+                    div.elementor-cta__description.elementor-cta__content-item.elementor-content-item @935,318 398x31 "Explore Ireland together with family, friends, or larger groups, enjoy" font:Inter Tight 13px/15.6px w300 c:rgb(5, 20, 11)
+                 div. @729,397 620x132 border:1px 1px 1px 1px solid rgb(215, 228, 220)
+                  a.elementor-cta @730,398 618x130 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/new-coach-tours/
+                    div.elementor-cta__bg.elementor-bg @730,398 190x130 bgi:url("~/2026/05/Rectangle-3069-3-300x296.png") cover 50% 50%
+                   div.elementor-cta__content @920,398 428x130 bg:rgb(249, 250, 250) pad:15px
+                    h4.elementor-cta__title.elementor-cta__content-item.elementor-content-item @935,431 398x24 "New Coach Tours" font:Inter 20px/24px w600 c:rgb(21, 68, 38)
+                    div.elementor-cta__description.elementor-cta__content-item.elementor-content-item @935,465 398x31 "Discover our latest coach tour packages, featuring exciting itinerarie" font:Inter Tight 13px/15.6px w300 c:rgb(5, 20, 11)
+         li.menu-item.menu-item-type-custom.menu-item-object-custom @960,14 170x50 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+          a.ekit-menu-nav-link.ekit-menu-dropdown-toggle @960,14 170x50 "Travel Styles" font:Inter 17px/25.5px w400 c:rgb(255, 253, 253) pad:0px 29px 0px 20px
+           i.icon.icon-down-arrow1.elementskit-submenu-indicator @1084,31 11x17 icon:icon icon-down-arrow1 elementskit-submenu-indicator 11px c:rgb(255, 255, 255)
+            div.e-con-boxed.e-parent.e-lazyloaded @-1,79 1440x279
+             div.e-con-inner @149,79 1140x279 shadow:rgba(0, 0, 0, 0.18) 0px 8px 13px 0px
+              div.e-con-full @149,79 570x279 bg:rgb(255, 255, 255) pad:10px
+                   a @169,99 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/small-group-tours/
+                    img.attachment-full.size-full.wp-image-126023 @169,99 103x103 "" src:~/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp fit:fill
+                   h4.elementor-image-box-title @287,119 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+                    a @287,119 151x20 "Small Group Tour" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/small-group-tours/
+                   p.elementor-image-box-description @287,148 412x42 "Discover breathtaking scenery and authentic local culture on expertly " font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+                  span.elementor-divider-separator @173,218 523x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center border:1px 0px 0px 0px solid rgb(218, 218, 218)/rgb(51, 51, 51)
+                   a @169,235 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/group-tours
+                    img.attachment-full.size-full.wp-image-89368 @169,235 103x103 "" src:~/2023/11/group-tour-photo-683996700c667.webp fit:fill
+                   h3.elementor-image-box-title @287,255 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+                    a @287,255 98x20 "Group Tour" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/group-tours
+                   p.elementor-image-box-description @287,284 412x42 "Nothing beats the joy of exploring Ireland with your friends, family, " font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+              div.e-con-full @719,79 570x279 bg:rgb(255, 255, 255) pad:10px
+                   a @739,99 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/women-tours/
+                    img.attachment-full.size-full.wp-image-129924 @739,99 103x103 "" src:~/2026/07/tours-for-women-photo-2-683996717aefe.webp fit:fill
+                   h4.elementor-image-box-title @857,119 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+                    a @857,119 147x20 "Tours for Women" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/women-tours/
+                   p.elementor-image-box-description @857,148 412x42 "Our women’s group tours are built on what matters most: connection, co" font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+                  span.elementor-divider-separator @743,218 523x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center border:1px 0px 0px 0px solid rgb(218, 218, 218)/rgb(51, 51, 51)
+                   a @739,235 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/senior-tours/
+                    img.attachment-full.size-full.wp-image-129935 @739,235 103x103 "" src:~/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp fit:fill
+                   h4.elementor-image-box-title @857,255 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+                    a @857,255 149x20 "Tours for Seniors" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/senior-tours/
+                   p.elementor-image-box-description @857,284 412x42 "Enjoy the perfect blend of comfort, companionship, and cultural discov" font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+         li.menu-item.menu-item-type-post_type.menu-item-object-page @1130,14 142x50 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+          a.ekit-menu-nav-link @1130,14 142x50 "About Us" font:Inter 17px/25.5px w400 c:rgb(255, 253, 253) pad:0px 29px 0px 20px href:/about-us/
+           i.icon.icon-down-arrow1.elementskit-submenu-indicator @1226,31 11x17 icon:icon icon-down-arrow1 elementskit-submenu-indicator 11px c:rgb(255, 255, 255)
+            div.e-con-boxed.e-parent.e-lazyloaded @-1,79 1440x279
+             div.e-con-inner @149,79 1140x279 shadow:rgba(0, 0, 0, 0.18) 0px 8px 13px 0px
+              div.e-con-full @149,79 570x279 bg:rgb(255, 255, 255) pad:10px
+                   a @169,99 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/about-us/
+                    img.attachment-full.size-full.wp-image-104481 @169,99 103x103 "" src:~/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg fit:fill
+                   h4.elementor-image-box-title @287,119 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+                    a @287,119 80x20 "About Us" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/about-us/
+                   p.elementor-image-box-description @287,148 412x42 "We take pride in crafting unforgettable adventures that bring Ireland’" font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+                  span.elementor-divider-separator @173,218 523x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center border:1px 0px 0px 0px solid rgb(218, 218, 218)/rgb(51, 51, 51)
+                   a @169,256 103x57 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/travel-agents/
+                    img.attachment-full.size-full.wp-image-124359 @169,256 103x57 "" src:~/2025/10/dti-group-1536x857.webp fit:fill
+                   h3.elementor-image-box-title @287,243 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+                    a @287,243 129x20 "Meet The Team" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/travel-agents/
+                   p.elementor-image-box-description @287,272 412x63 "Our passionate travel experts, local guides, and customer care special" font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+              div.e-con-full @719,79 570x279 bg:rgb(255, 255, 255) pad:10px
+                   a @739,99 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/testimonial/
+                    img.attachment-full.size-full.wp-image-104484 @739,99 103x103 "" src:~/2025/10/Loughcrew-Cairns-16-1-1.jpg fit:fill
+                   h4.elementor-image-box-title @857,119 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+                    a @857,119 109x20 "Testimonials" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/testimonial/
+                   p.elementor-image-box-description @857,148 412x42 "Discover what our clients have to say about their experiences with us." font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+                  span.elementor-divider-separator @743,218 523x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center border:1px 0px 0px 0px solid rgb(218, 218, 218)/rgb(51, 51, 51)
+                   a @739,235 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/terms-and-conditions/
+                    img.attachment-full.size-full.wp-image-104482 @739,235 103x103 "" src:~/2025/10/Rectangle-3089-1-2.png fit:fill
+                   h4.elementor-image-box-title @857,245 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+                    a @857,245 189x20 "Terms and Conditions" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/terms-and-conditions/
+                   p.elementor-image-box-description @857,274 412x63 "You must be aware that on payment of any deposit or fee(s) you are agr" font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+         li.menu-item.menu-item-type-post_type.menu-item-object-page @1272,14 133x50 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+          a.ekit-menu-nav-link @1272,14 133x50 "Contact Us" font:Inter 17px/25.5px w400 c:rgb(255, 253, 253) pad:0px 29px 0px 20px href:/contact-us/

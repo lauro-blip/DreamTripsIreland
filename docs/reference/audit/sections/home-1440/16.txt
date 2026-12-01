@@ -1,0 +1,42 @@
+# section 16 id=80c5210 y=8970 h=889 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x889 bg:rgb(250, 248, 245) pad:0px 60px
+ div.e-con-inner @60,0 1320x889 pad:90px 0px gap:20px
+    h3.elementor-heading-title @60,90 1320x45 "Frequently Asked Questions" font:Lora 48px/45px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+      summary.e-n-accordion-item-title @324,185 792x77 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @349,210 601x27 font:-apple-system 16px/24px w400 c:rgb(255, 158, 13)
+        div.e-n-accordion-item-title-text @349,210 601x27 "What makes DreamTrips Ireland different from other tour companies?" font:Lora 18px/27px w600 c:rgb(255, 158, 13)
+       span.e-n-accordion-item-title-icon @1078,216 13x15 font:-apple-system 16px/24px w400 c:rgb(255, 158, 13)
+        span.e-opened @1078,216 13x15 font:-apple-system 16px/24px w400 c:rgb(255, 158, 13)
+         svg @1078,216 13x15 svg:e-font-icon-svg e-fas-chevron-down fill:rgb(19, 32, 28)
+      div.e-con-full @324,262 792x102 bg:rgb(236, 232, 223) pad:10px 20px 20px gap:20px
+         p @344,272 752x58 "We’re Irish-founded and Irish-run. Our team of local experts crafts be" font:Manrope 16px/19.2px w400 ls0.8px c:rgb(26, 26, 26)
+      summary.e-n-accordion-item-title @324,374 792x77 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @349,399 298x27 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @349,399 298x27 "Can I customize my tour itinerary?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @1078,405 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @1078,405 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @1078,405 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)
+      summary.e-n-accordion-item-title @324,461 792x77 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @349,486 324x27 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @349,486 324x27 "What's included in the tour packages?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @1078,492 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @1078,492 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @1078,492 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)
+      summary.e-n-accordion-item-title @324,548 792x77 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @349,573 291x27 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @349,573 291x27 "How far in advance should I book?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @1078,579 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @1078,579 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @1078,579 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)
+      summary.e-n-accordion-item-title @324,635 792x77 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @349,660 344x27 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @349,660 344x27 "Do you offer group tours or just private?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @1078,666 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @1078,666 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @1078,666 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)
+      summary.e-n-accordion-item-title @324,722 792x77 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @349,747 230x27 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @349,747 230x27 "Is Ireland safe for tourists?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @1078,753 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @1078,753 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @1078,753 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)

@@ -1,0 +1,1105 @@
+[
+ {
+  "i": 0,
+  "doc": "header",
+  "id": "2e8cfdd",
+  "cls": "elementor-element elementor-element-2e8cfdd elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-p",
+  "y": 0,
+  "h": 67,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "1390px / 1390px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "ENQUIRE",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "40px",
+    "padding": "16px 40px 15px",
+    "font": "Inter, sans-serif 16px 700",
+    "border": "0px none rgb(0, 0, 0)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": "+1 866-217-6803 info@dreamtripsireland.com ENQUIRE"
+ },
+ {
+  "i": 1,
+  "doc": "header",
+  "id": "844b618",
+  "cls": "elementor-element elementor-element-844b618 e-con-full e-flex e-con e-parent e-lazyloaded elementor-sticky",
+  "y": 67,
+  "h": 79,
+  "w": 1440,
+  "bg": "rgb(19, 51, 30)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "3px",
+    "padding": "8px 16px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "1px solid rgb(255, 176, 0)"
+   },
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "13px 20px",
+    "font": "Inter, sans-serif 18px 400",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgba(51, 51, 51, 0.5)",
+    "radius": "3px",
+    "padding": "8px 16px",
+    "font": "Montserrat, sans-serif 16px 400",
+    "border": "0px none rgba(0, 0, 0, 0.5)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/10/dtitransparent-686fbae91b8b3-1.webp",
+    "w": 150,
+    "h": 65,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/group-tour-photo-683996700c667.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/tours-for-women-photo-2-683996717aefe.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/dti-group-1536x857.webp",
+    "w": 103,
+    "h": 57,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Loughcrew-Cairns-16-1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Rectangle-3089-1-2.png",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Home Self Drive Chauffeur Driven Coach Tours Travel Styles About Us Contact Us"
+ },
+ {
+  "i": 2,
+  "doc": "wp-post",
+  "id": "9fa89e2",
+  "cls": "elementor-element elementor-element-9fa89e2 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 141,
+  "h": 484,
+  "w": 1440,
+  "bg": "rgb(234, 248, 241)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1300px / 1300px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "13px 20px",
+    "font": "Inter, sans-serif 18px 400",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": {
+   "text": "",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 3,
+  "doc": "wp-post",
+  "id": "e9dcada",
+  "cls": "elementor-element elementor-element-e9dcada e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 279,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/group-tour-photo-683996700c667.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/tours-for-women-photo-2-683996717aefe.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "Inter, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 4,
+  "doc": "wp-post",
+  "id": "d481cac",
+  "cls": "elementor-element elementor-element-d481cac e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 279,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/dti-group-1536x857.webp",
+    "w": 103,
+    "h": 57,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Loughcrew-Cairns-16-1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Rectangle-3089-1-2.png",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "Inter, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 5,
+  "doc": "wp-page",
+  "id": "ea750ba",
+  "cls": "elementor-element elementor-element-ea750ba e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 650,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "DISCOVER THE BEST VALUE\nVACATION TO IRELAND",
+    "family": "Inter, sans-serif",
+    "size": "56px",
+    "weight": "700",
+    "lh": "65px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Explore 100s Of Deals Today",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/12/ireland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/12/Scotland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "DISCOVER THE BEST VALUE VACATION TO IRELAND Explore 100s Of Deals Today Would you like to visit Scotland or Ireland? Ireland Scotland"
+ },
+ {
+  "i": 6,
+  "doc": "container",
+  "id": "546ff3ad",
+  "cls": "elementor-element elementor-element-546ff3ad e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 650,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "DISCOVER THE BEST VALUE\nVACATION TO IRELAND",
+    "family": "Inter, sans-serif",
+    "size": "56px",
+    "weight": "700",
+    "lh": "65px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Explore 100s Of Deals Today",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/12/ireland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/12/Scotland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "DISCOVER THE BEST VALUE VACATION TO IRELAND Explore 100s Of Deals Today Would you like to visit Scotland or Ireland? Ireland Scotland"
+ },
+ {
+  "i": 7,
+  "doc": "wp-page",
+  "id": "83bb847",
+  "cls": "elementor-element elementor-element-83bb847 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 796,
+  "h": 1609,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "10px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Your Family Trip To Ireland: 5 Fun Days Out",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "The Nine Best Castle Tours In Ireland",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Touring Ireland: Our Six National Parks",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "The Top 5 Historical Places in Ireland",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Your Family Trip To Ireland: 5 Fun Days Out",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Food & Drink",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Haunted Hotspots",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(30, 159, 94)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "READ MORE",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "40px",
+    "padding": "10px 30px",
+    "font": "Montserrat, sans-serif 16px 700",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "READ MORE",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "40px",
+    "padding": "10px 30px",
+    "font": "Montserrat, sans-serif 16px 700",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-1.webp",
+    "w": 682,
+    "h": 515,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-1-1.png",
+    "w": 194,
+    "h": 194,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-2-1.png",
+    "w": 194,
+    "h": 194,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-3-1.png",
+    "w": 194,
+    "h": 194,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-4.png",
+    "w": 194,
+    "h": 194,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-2.png",
+    "w": 535,
+    "h": 383,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-3.png",
+    "w": 535,
+    "h": 383,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "When it comes to family days out in Ireland, we certainly are spoilt for choice. We have a vast range of zoos, parks and family-oriented attractions for visitor",
+   "family": "Montserrat, sans-serif",
+   "size": "19px",
+   "weight": "400",
+   "lh": "25px",
+   "color": "rgb(50, 50, 50)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Your Family Trip To Ireland: 5 Fun Days Out When it comes to family days out in Ireland, we certainly are spoilt for choice. We have a vast range of zoos, parks and family-oriented attractions for visitors to pick and choose from, ensuring that you and your brood are never bored… The Nine Best Castle Tours In Ireland Touring Ireland: Our Six National Parks The Top 5 Historical Places in Ireland Your Family Trip To Ireland: 5 Fun Days Out Food & Drink 1. Galway City Seafood Selection Ireland’s cultural heart is Galway City. Offering a cornucopia of fresh, delicious seafood, the city has endless"
+ },
+ {
+  "i": 8,
+  "doc": "wp-page",
+  "id": "f96175b",
+  "cls": "elementor-element elementor-element-f96175b e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 2405,
+  "h": 620,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "10px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/11/p1-1-3.png",
+    "w": 70,
+    "h": 70,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/p1-1-4.png",
+    "w": 70,
+    "h": 70,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/p1-1-5.png",
+    "w": 70,
+    "h": 70,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "My husband,three teenage grandchildren and i had a lovely vacation in Ireland this summer. Tina was very helpful with her suggestions and bookings for us, and G",
+   "family": "Montserrat, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "lh": "24px",
+   "color": "rgba(0, 0, 0, 0.5)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Laura King Sept 2022 My husband,three teenage grandchildren and i had a lovely vacation in Ireland this summer. Tina was very helpful with her suggestions and bookings for us, and Goirish provided a driver and van for us. Dennis was our driver, and I doubt you could find a sweeter and more accommodating man in all of Ireland. Stacy Pettijohn Sept 2022 My husband and I just returned from a 10 night trip. We flew into Dublin and did a self driving tour staying in many places. This trip was planned in 2019 prior to Covid. We were so excited to finally go and it did not disappoint. Every accommoda"
+ },
+ {
+  "i": 9,
+  "doc": "wp-page",
+  "id": "8a5e099",
+  "cls": "elementor-element elementor-element-8a5e099 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 2975,
+  "h": 471,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "10px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Contact Us Today",
+    "family": "Montserrat, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Free Quote",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "40px",
+    "padding": "20px 40px",
+    "font": "Montserrat, sans-serif 25px 700",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": {
+   "text": "Are you finally ready to bite the bullet and treat yourself to the vacation you sooo deserve? Then it’s time to get in touch with us! Contact us at Dream Trips ",
+   "family": "Montserrat, sans-serif",
+   "size": "19px",
+   "weight": "400",
+   "lh": "25px",
+   "color": "rgb(50, 50, 50)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Contact Us Today Are you finally ready to bite the bullet and treat yourself to the vacation you sooo deserve? Then it’s time to get in touch with us! Contact us at Dream Trips Ireland where we will answer any questions or queries you may have. We’ll help you to build your Irish dream vacation from scratch and you’ll be assigned a travel guide who has a vast and in-depth knowledge of our Ireland trips. This guide will be with you from beginning to end, ready to help you with any problems. Click here to contact us, ask us a question or schedule a phone call to talk about our Ireland package dea"
+ },
+ {
+  "i": 10,
+  "doc": "footer",
+  "id": "1b3faa4",
+  "cls": "elementor-element elementor-element-1b3faa4 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 3496,
+  "h": 363,
+  "w": 1440,
+  "bg": "rgb(19, 51, 30)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1390px / 1320px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "Hamburger Toggle Menu",
+    "bg": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "0px 15px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "0px none rgb(51, 51, 51)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/01/DTItransparent-1536x660.png",
+    "w": 252,
+    "h": 98,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25.2px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Call Now +1 866-217-6803 Email info@dreamtripsireland.com Address Kilroys House , Patrick Street, Mullingar ,Co. Westmeath, N91 N6CW Quick Links Home Solo Tours Group Tours Tours for Women Tours for Seniors About Us We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries, we make every Irish adventure seamless, authentic, and unforgettable."
+ },
+ {
+  "i": 11,
+  "doc": "footer",
+  "id": "b2f710c",
+  "cls": "elementor-element elementor-element-b2f710c e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 3859,
+  "h": 70,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1390px / 1320px",
+  "heads": [
+   {
+    "tag": "H6",
+    "text": "© 2026 Dreamtripsireland. All rights reserved",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "300",
+    "lh": "18px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "© 2026 Dreamtripsireland. All rights reserved Facebook Instagram"
+ },
+ {
+  "i": 12,
+  "doc": "footer",
+  "id": "4d7db1a",
+  "cls": "elementor-element elementor-element-4d7db1a sticky-footer-cta e-flex e-con-boxed e-con e-parent e-lazyloaded elementor-s",
+  "y": 900,
+  "h": 188,
+  "w": 127,
+  "bg": "rgb(245, 245, 245)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1390px / 107px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 20px 300",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ },
+ {
+  "i": 13,
+  "doc": "footer",
+  "id": "4d7db1a",
+  "cls": "elementor-element elementor-element-4d7db1a sticky-footer-cta e-flex e-con-boxed e-con e-parent e-lazyloaded elementor-s",
+  "y": 900,
+  "h": 72,
+  "w": 1440,
+  "bg": "rgb(245, 245, 245)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1390px / 1390px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 20px 300",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ }
+]

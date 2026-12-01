@@ -1,0 +1,24 @@
+# section 21 id=1344e65 y=13806 h=347 w=1440
+div.e-con-full.e-parent @0,0 1440x347 bg:rgb(17, 49, 28) pad:75px 0px 60px gap:20px
+   h3.elementor-heading-title @268,75 904x45 "We Are Featured In" font:Lora 40px/45px w600 c:rgb(255, 255, 255) ta:center
+       img.swiper-slide-image @-2148,207 209x66 "Layer_1-3.png" src:~/2026/05/Layer_1-3.png fit:fill
+       img.swiper-slide-image @-1902,203 204x75 "Go-Irish-Tours-Logo-min-1-1-1-2-3-1.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-3-1.png fit:fill
+       img.swiper-slide-image @-1654,204 193x72 "logo.png" src:~/2026/05/logo.png fit:fill
+       img.swiper-slide-image @-1416,202 204x76 "Go-Irish-Tours-Logo-min-1-1-1-2-3.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-3.png fit:fill
+       img.swiper-slide-image @-1182,214 223x52 "grt-white.png" src:~/2026/05/grt-white.png fit:fill
+       img.swiper-slide-image @-939,211 223x59 "white-logo.webp" src:~/2026/05/white-logo-1.webp fit:fill
+       img.swiper-slide-image @-686,203 204x75 "Go-Irish-Tours-Logo-min-1-1-1-2-2-1.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-2-1.png fit:fill
+       img.swiper-slide-image @-448,213 215x54 "gold-logo-1-2.png" src:~/2026/05/gold-logo-1-2.png fit:fill
+       img.swiper-slide-image @-209,200 223x81 "Go-Irish-Tours-Logo-min-1-1-1-2-1.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-1.png fit:fill
+       img.swiper-slide-image @42,207 209x66 "Layer_1-3.png" src:~/2026/05/Layer_1-3.png fit:fill
+       img.swiper-slide-image @288,203 204x75 "Go-Irish-Tours-Logo-min-1-1-1-2-3-1.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-3-1.png fit:fill
+       img.swiper-slide-image @536,204 193x72 "logo.png" src:~/2026/05/logo.png fit:fill
+       img.swiper-slide-image @774,202 204x76 "Go-Irish-Tours-Logo-min-1-1-1-2-3.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-3.png fit:fill
+       img.swiper-slide-image @1008,214 223x52 "grt-white.png" src:~/2026/05/grt-white.png fit:fill
+       img.swiper-slide-image @1251,211 223x59 "white-logo.webp" src:~/2026/05/white-logo-1.webp fit:fill
+       img.swiper-slide-image @1504,203 204x75 "Go-Irish-Tours-Logo-min-1-1-1-2-2-1.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-2-1.png fit:fill
+       img.swiper-slide-image @1742,213 215x54 "gold-logo-1-2.png" src:~/2026/05/gold-logo-1-2.png fit:fill
+       img.swiper-slide-image @1981,200 223x81 "Go-Irish-Tours-Logo-min-1-1-1-2-1.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-1.png fit:fill
+       img.swiper-slide-image @2232,207 209x66 "Layer_1-3.png" src:~/2026/05/Layer_1-3.png fit:fill
+       img.swiper-slide-image @2478,203 204x75 "Go-Irish-Tours-Logo-min-1-1-1-2-3-1.png" src:~/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-3-1.png fit:fill
+       img.swiper-slide-image @2726,204 193x72 "logo.png" src:~/2026/05/logo.png fit:fill

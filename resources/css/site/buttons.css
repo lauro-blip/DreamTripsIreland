@@ -1,0 +1,36 @@
+/* Buttons — square-cornered Elementor buttons measured from the reference. */
+@layer components {
+    .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        font-family: var(--font-sans); font-weight: 600; font-size: 16px; line-height: 1;
+        text-transform: uppercase; letter-spacing: 2px; text-align: center;
+        background: var(--color-orange); color: #fff; border: 1px solid var(--color-orange);
+        border-radius: 0; padding: 20px 30px; transition: background-color .3s, color .3s, border-color .3s, transform .3s;
+        cursor: pointer;
+    }
+    .btn:hover { background: #e68a00; border-color: #e68a00; }
+    .btn .icon { font-size: 16px; }
+
+    /* "GET A QUOTE" on cards: Manrope 14/600, 12×24 */
+    .btn-card { font-size: 14px; font-weight: 600; letter-spacing: 1px; padding: 12px 24px; }
+    .btn-card-bold { font-size: 14px; font-weight: 700; letter-spacing: 1px; padding: 12px 15px; }
+
+    /* Outline variants */
+    .btn-outline-white { background: transparent; color: #fff; border-color: #fff; }
+    .btn-outline-white:hover { background: #fff; color: var(--color-green-900); border-color: #fff; }
+    .btn-outline-gold { background: transparent; color: #fff; border-color: var(--color-orange-line); font-family: 'Roboto', var(--font-ui); font-weight: 500; font-size: 15px; letter-spacing: 0; text-transform: none; padding: 12px 24px; }
+    .btn-outline-gold:hover { background: var(--color-orange-line); border-color: var(--color-orange-line); }
+
+    /* Dark CTA (LET US HANDLE IT INSTEAD) */
+    .btn-dark { background: var(--color-green-900); border-color: var(--color-green-900); }
+    .btn-dark:hover { background: #0b2213; border-color: #0b2213; }
+
+    /* Header "ENQUIRE" — outline on the homepage, filled pill on inner pages */
+    .btn-enquire { font-size: 16px; font-weight: 700; letter-spacing: 0; padding: 10px 40px; background: transparent; border-color: #fff; }
+    .btn-enquire:hover { background: var(--color-orange); border-color: var(--color-orange); }
+    .header--solid .btn-enquire { background: var(--color-orange); border-color: var(--color-orange); border-radius: 30px; color: var(--color-navy-950); }
+
+    .link-arrow { display: inline-flex; align-items: center; gap: 6px; font-family: 'Roboto', var(--font-ui); font-weight: 500; font-size: 15px; color: #fff; }
+    .link-arrow .icon { font-size: 15px; transition: transform .3s; }
+    .link-arrow:hover .icon { transform: translateX(4px); }
+}

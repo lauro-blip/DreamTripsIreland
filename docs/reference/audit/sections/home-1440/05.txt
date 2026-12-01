@@ -1,0 +1,68 @@
+# section 5 id=3875dae y=-43 h=910 w=1440
+div.e-con-full.e-parent.e-lazyloaded @0,0 1440x910 bgi:url("~/2026/06/moher.webp") cover 50% 50% gap:10px
+ div.e-con-full @0,0 1440x778 pad:200px 60px 20px gap:20px
+  div.e-con-full @520,190 400x38 bg:rgba(0, 0, 0, 0.18) border:1px 1px 1px 1px solid rgba(255, 176, 0, 0.22) r:90px pad:10px gap:10px
+         svg @544,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+         svg @544,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @560,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+         svg @560,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @576,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+         svg @576,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @592,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+         svg @592,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @608,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+         svg @608,201 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+     h2.elementor-heading-title @634,201 263x16 "Excellent • 213 + Reviews on Google" font:Manrope 16px/16px w400 c:rgb(255, 255, 255)
+    h1.elementor-heading-title @298,248 845x116 "Discover the Best Value" font:Lora 56px/56px w800 uppercase ls3px c:rgb(255, 255, 255) ta:center
+     span @425,306 590x59 "Vacation to Ireland" font:Lora 46px/56px w800 uppercase ls3px c:rgb(255, 158, 13) ta:center
+  div.e-con-full @361,384 719x374 gap:20px
+     h2.elementor-heading-title @546,383 349x32 "Explore 100s of Deals Today" font:Manrope 24px/30px w700 capitalize c:rgb(255, 255, 255) ta:center
+    div. @361,434 719x261 bg:rgb(255, 255, 255) pad:40px 10px 20px
+                        span.nf-label-span. @538,480 364x24 "Would you like to visit Scotland or Ireland?" font:-apple-system 18px/27px w700 c:rgb(51, 51, 51) ta:center
+                         li @557,516 158x122 font:-apple-system 16px/0px w400 c:rgb(51, 51, 51) ta:center border:1px 1px 1px 1px solid rgba(0, 0, 0, 0.2)
+                          label @558,517 156x120 font:-apple-system 18px/20px w400 c:rgb(51, 51, 51) ta:center
+                            img @611,532 50x50 "" src:~/2023/12/ireland.png fit:fill
+                           span @608,583 55x24 "Ireland" font:-apple-system 18px/20px w400 c:rgb(51, 51, 51) ta:center
+                         li @725,516 158x122 font:-apple-system 16px/0px w400 c:rgb(51, 51, 51) ta:center border:1px 1px 1px 1px solid rgba(0, 0, 0, 0.2)
+                          label @726,517 156x120 font:-apple-system 18px/20px w400 c:rgb(51, 51, 51) ta:center
+                            img @779,532 50x50 "" src:~/2023/12/Scotland.png fit:fill
+                           span @770,583 69x24 "Scotland" font:-apple-system 18px/20px w400 c:rgb(51, 51, 51) ta:center
+      li.elementor-icon-list-item.elementor-inline-item @560,738 107x20 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+       span.elementor-icon-list-icon @560,739 15x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+        i.icon.icon-padlock-1 @560,739 15x18 icon:icon icon-padlock-1 12px c:rgb(200, 169, 107)
+       span.elementor-icon-list-text @575,738 92x20 "Zero Obligation" font:Jost 13px/19.5px w400 c:rgb(245, 245, 245) ta:center pad:0px 0px 0px 5px
+      li.elementor-icon-list-item.elementor-inline-item @683,738 79x20 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+       span.elementor-icon-list-icon @683,739 15x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+        i.icon.icon-shield @683,739 15x18 icon:icon icon-shield 12px c:rgb(200, 169, 107)
+       span.elementor-icon-list-text @698,738 64x20 "100% Free" font:Jost 13px/19.5px w400 c:rgb(245, 245, 245) ta:center pad:0px 0px 0px 5px
+      li.elementor-icon-list-item.elementor-inline-item @778,738 103x20 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+       span.elementor-icon-list-icon @778,739 15x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+        i.icon.icon-hours-support @778,739 15x18 icon:icon icon-hours-support 12px c:rgb(200, 169, 107)
+       span.elementor-icon-list-text @793,738 88x20 "24hr Response" font:Jost 13px/19.5px w400 c:rgb(245, 245, 245) ta:center pad:0px 0px 0px 5px
+ div.e-con-boxed @0,788 1440x123 bg:rgb(19, 51, 30)
+  div.e-con-inner @150,788 1140x123 pad:10px 0px gap:20px
+   div.e-con-full @150,798 1140x103 pad:10px gap:20px
+    div.e-con-full.elementor-hidden-mobile @160,808 265x83 r:10px pad:20px gap:20px
+         span.elementor-icon @190,833 32x32 font:-apple-system 32px/32px w400 c:rgb(255, 158, 13) ta:center
+          i.icon.icon-map-marker1 @190,833 32x32 icon:icon icon-map-marker1 32px c:rgb(255, 158, 13)
+         h3.elementor-icon-box-title @237,836 159x17 font:Lora 14px/16.8px w800 c:rgb(255, 255, 255)
+          span @237,835 159x18 "Prioritizing Your Safety" font:Lora 14px/16.8px w800 c:rgb(255, 255, 255)
+         p.elementor-icon-box-description @237,852 159x18 "Highest safety standards" font:Manrope 12px/18px w400 c:rgba(255, 255, 255, 0.7)
+    div.e-con-full.elementor-hidden-mobile @445,808 265x83 r:10px pad:20px gap:20px
+         span.elementor-icon @486,833 32x32 font:-apple-system 32px/32px w400 c:rgb(255, 158, 13) ta:center
+          i.icon.icon-badge @486,833 32x32 icon:icon icon-badge 32px c:rgb(255, 158, 13)
+         h3.elementor-icon-box-title @533,836 136x17 font:Lora 14px/16.8px w800 c:rgb(255, 255, 255)
+          span @533,835 136x18 "Local Travel Experts" font:Lora 14px/16.8px w800 c:rgb(255, 255, 255)
+         p.elementor-icon-box-description @533,852 136x18 "Expert local knowledge" font:Manrope 12px/18px w400 c:rgba(255, 255, 255, 0.7)
+    div.e-con-full.elementor-hidden-mobile @730,808 265x83 r:10px pad:20px gap:20px
+         span.elementor-icon @769,833 32x32 font:-apple-system 32px/32px w400 c:rgb(255, 158, 13) ta:center
+          i.icon.icon-clock-1 @769,833 32x32 icon:icon icon-clock-1 32px c:rgb(255, 158, 13)
+         h3.elementor-icon-box-title @816,836 139x17 font:Lora 14px/16.8px w800 c:rgb(255, 255, 255)
+          span @816,835 139x18 "15+ Years Experience" font:Lora 14px/16.8px w800 c:rgb(255, 255, 255)
+         p.elementor-icon-box-description @816,852 139x18 "Since 2010" font:Manrope 12px/18px w400 c:rgba(255, 255, 255, 0.7)
+    div.e-con-full.elementor-hidden-mobile @1015,808 265x83 r:10px pad:20px gap:20px
+         span.elementor-icon @1071,833 32x32 font:-apple-system 32px/32px w400 c:rgb(255, 158, 13) ta:center
+          svg @1071,833 32x32 svg:e-font-icon-svg e-fas-headset fill:rgb(255, 158, 13)
+         h3.elementor-icon-box-title @1118,836 107x17 font:Lora 14px/16.8px w800 c:rgb(255, 255, 255)
+          span @1118,835 89x18 "24/7 Support" font:Lora 14px/16.8px w800 c:rgb(255, 255, 255)
+         p.elementor-icon-box-description @1118,852 107x18 "Always here for you" font:Manrope 12px/18px w400 c:rgba(255, 255, 255, 0.7)

@@ -1,0 +1,18 @@
+# section 0 id=e2dec34 y=0 h=58 w=1440
+div.elementor-hidden-tablet.elementor-hidden-mobile.e-con-boxed @0,0 1440x58 bg:rgba(0, 28, 37, 0)
+ div.e-con-inner @25,0 1390x58
+  div.e-con-full @25,4 695x50 pad:10px gap:20px
+      li.elementor-icon-list-item.elementor-inline-item @35,14 153x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+       a @35,14 152x30 font:Manrope 16px/24px w400 c:rgb(204, 51, 102) href:tel:+1%20866-217-6803
+        span.elementor-icon-list-icon @35,14 25x30 font:Manrope 16px/24px w400 c:rgb(204, 51, 102)
+         i.icon.icon-phone-handset @35,14 25x30 icon:icon icon-phone-handset 20px c:rgb(255, 255, 255)
+        span.elementor-icon-list-text @60,17 127x24 "+1 866-217-6803" font:Manrope 16px/24px w400 c:rgb(255, 255, 255) pad:0px 0px 0px 5px
+      li.elementor-icon-list-item.elementor-inline-item @228,14 239x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+       a @228,14 239x30 font:Manrope 16px/24px w400 c:rgb(204, 51, 102) href:mailto:info@dreamtripsireland.com
+        span.elementor-icon-list-icon @228,14 25x30 font:Manrope 16px/24px w400 c:rgb(204, 51, 102)
+         i.icon.icon-envelope2 @228,14 25x30 icon:icon icon-envelope2 20px c:rgb(255, 255, 255)
+        span.elementor-icon-list-text @253,17 214x24 "info@dreamtripsireland.com" font:Manrope 16px/24px w400 c:rgb(255, 255, 255) pad:0px 0px 0px 5px
+  div.e-con-full @720,0 695x58 pad:10px gap:20px
+      a.elementor-button.elementor-button-link @1254,10 151x38 font:Manrope 16px/16px w700 c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:10px 40px href:# popup:#save-1000-quote
+       span.elementor-button-content-wrapper @1295,21 69x16 font:Manrope 16px/16px w700 c:rgb(255, 255, 255) ta:center
+        span.elementor-button-text @1295,21 69x16 "ENQUIRE" font:Manrope 16px/16px w700 c:rgb(255, 255, 255) ta:center

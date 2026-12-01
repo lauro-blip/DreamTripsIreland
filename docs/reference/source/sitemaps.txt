@@ -1,0 +1,3 @@
+https://dreamtripsireland.com/page-sitemap.xml
+https://dreamtripsireland.com/post-sitemap.xml
+https://dreamtripsireland.com/sitemap-misc.xml

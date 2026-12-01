@@ -1,0 +1,1045 @@
+[
+ {
+  "i": 0,
+  "doc": "header",
+  "id": "2e8cfdd",
+  "cls": "elementor-element elementor-element-2e8cfdd elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-p",
+  "y": 0,
+  "h": 67,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "1390px / 1390px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "ENQUIRE",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "40px",
+    "padding": "16px 40px 15px",
+    "font": "Inter, sans-serif 16px 700",
+    "border": "0px none rgb(0, 0, 0)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": "+1 866-217-6803 info@dreamtripsireland.com ENQUIRE"
+ },
+ {
+  "i": 1,
+  "doc": "header",
+  "id": "844b618",
+  "cls": "elementor-element elementor-element-844b618 e-con-full e-flex e-con e-parent e-lazyloaded elementor-sticky",
+  "y": 67,
+  "h": 79,
+  "w": 1440,
+  "bg": "rgb(19, 51, 30)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "3px",
+    "padding": "8px 16px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "1px solid rgb(255, 176, 0)"
+   },
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "13px 20px",
+    "font": "Inter, sans-serif 18px 400",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgba(51, 51, 51, 0.5)",
+    "radius": "3px",
+    "padding": "8px 16px",
+    "font": "Montserrat, sans-serif 16px 400",
+    "border": "0px none rgba(0, 0, 0, 0.5)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/10/dtitransparent-686fbae91b8b3-1.webp",
+    "w": 150,
+    "h": 65,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/group-tour-photo-683996700c667.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/tours-for-women-photo-2-683996717aefe.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/dti-group-1536x857.webp",
+    "w": 103,
+    "h": 57,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Loughcrew-Cairns-16-1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Rectangle-3089-1-2.png",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Home Self Drive Chauffeur Driven Coach Tours Travel Styles About Us Contact Us"
+ },
+ {
+  "i": 2,
+  "doc": "wp-post",
+  "id": "9fa89e2",
+  "cls": "elementor-element elementor-element-9fa89e2 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 141,
+  "h": 484,
+  "w": 1440,
+  "bg": "rgb(234, 248, 241)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1300px / 1300px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "13px 20px",
+    "font": "Inter, sans-serif 18px 400",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": {
+   "text": "",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 3,
+  "doc": "wp-post",
+  "id": "e9dcada",
+  "cls": "elementor-element elementor-element-e9dcada e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 279,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/group-tour-photo-683996700c667.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/tours-for-women-photo-2-683996717aefe.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "Inter, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 4,
+  "doc": "wp-post",
+  "id": "d481cac",
+  "cls": "elementor-element elementor-element-d481cac e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 279,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/dti-group-1536x857.webp",
+    "w": 103,
+    "h": 57,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Loughcrew-Cairns-16-1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Rectangle-3089-1-2.png",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "Inter, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 5,
+  "doc": "wp-page",
+  "id": "9af65e9",
+  "cls": "elementor-element elementor-element-9af65e9 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 650,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "DISCOVER THE BEST VALUE\nVACATION TO IRELAND",
+    "family": "Inter, sans-serif",
+    "size": "56px",
+    "weight": "700",
+    "lh": "65px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Explore 100s Of Deals Today",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/12/ireland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/12/Scotland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "DISCOVER THE BEST VALUE VACATION TO IRELAND Explore 100s Of Deals Today Would you like to visit Scotland or Ireland? Ireland Scotland"
+ },
+ {
+  "i": 6,
+  "doc": "container",
+  "id": "546ff3ad",
+  "cls": "elementor-element elementor-element-546ff3ad e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 650,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "DISCOVER THE BEST VALUE\nVACATION TO IRELAND",
+    "family": "Inter, sans-serif",
+    "size": "56px",
+    "weight": "700",
+    "lh": "65px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Explore 100s Of Deals Today",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/12/ireland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/12/Scotland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "DISCOVER THE BEST VALUE VACATION TO IRELAND Explore 100s Of Deals Today Would you like to visit Scotland or Ireland? Ireland Scotland"
+ },
+ {
+  "i": 7,
+  "doc": "wp-page",
+  "id": "7728fa5",
+  "cls": "elementor-element elementor-element-7728fa5 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 796,
+  "h": 792,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "10px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Group Payment",
+    "family": "Montserrat, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(30, 159, 94)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Your Package Offers",
+    "family": "Montserrat, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(30, 159, 94)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Why pick DreamTripsIreland to organise my Group Tour?",
+    "family": "Montserrat, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(30, 159, 94)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": {
+   "text": "Helping Individuals and Groups in planning, organising and booking tours to Ireland is what we specialize in. We will put everything in for you place from start",
+   "family": "Montserrat, sans-serif",
+   "size": "19px",
+   "weight": "400",
+   "lh": "25px",
+   "color": "rgb(50, 50, 50)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Group Payment Helping Individuals and Groups in planning, organising and booking tours to Ireland is what we specialize in. We will put everything in for you place from start to finish, including accommodation, attractions and any other requirements a you and a Group might have. Maybe you are an experienced traveler or a first timer, DreamTripsIreland specializes in providing customized tours for groups step by step from start to finish. Your Package Offers We offer escorted bus tours of Ireland where you can travel with other passionate passengers on a coach where your group will have your ow"
+ },
+ {
+  "i": 8,
+  "doc": "wp-page",
+  "id": "0b1d609",
+  "cls": "elementor-element elementor-element-0b1d609 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 1587,
+  "h": 1233,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "10px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "When you make a group booking with us you really only have two things to do.",
+    "family": "Montserrat, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "35px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/11/customer_support.png",
+    "w": 1240,
+    "h": 255,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/o-ONLINE-BOOKING-facebook.jpg",
+    "w": 1000,
+    "h": 500,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "We want to take the stress and pressure out of organising and planning a group event so our online booking system allows you can do it all from your own home.",
+   "family": "Montserrat, sans-serif",
+   "size": "19px",
+   "weight": "400",
+   "lh": "25px",
+   "color": "rgb(50, 50, 50)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "We want to take the stress and pressure out of organising and planning a group event so our online booking system allows you can do it all from your own home. When you make a group booking with us you really only have two things to do. 1. Book a package for your group. 2. Add the names and email address of all the people you wish to invite then sit back and let us do everything else for you."
+ },
+ {
+  "i": 9,
+  "doc": "wp-page",
+  "id": "4a923b9",
+  "cls": "elementor-element elementor-element-4a923b9 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 2820,
+  "h": 804,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "10px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "We will create a Group Account for you automatically and send you administrative level access so you can monitor the pay",
+    "family": "Montserrat, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(30, 159, 94)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "For the Invitees",
+    "family": "Montserrat, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(30, 159, 94)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": {
+   "text": "You will not need to spend time contacting everyone as we will send out individual invitations details to each of your invitees where they can go to view detail",
+   "family": "Montserrat, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "lh": "24px",
+   "color": "rgb(0, 0, 0)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "We will create a Group Account for you automatically and send you administrative level access so you can monitor the payment status of your group. You will not need to spend time contacting everyone as we will send out individual invitations details to each of your invitees where they can go to view details of the group’s itinerary so you don’t have have to contact everyone to tell them. Your Group Account will automatically sends out reminder messages to your invitees reminding theme to make payments in times so you don’t have to worry about chasing after invitees. You will not have to worry "
+ },
+ {
+  "i": 10,
+  "doc": "wp-page",
+  "id": "e7163a3",
+  "cls": "elementor-element elementor-element-e7163a3 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 3624,
+  "h": 924,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Toll Free Number 1-800-686-5645",
+    "family": "Montserrat, sans-serif",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(50, 50, 50)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/11/customer-support-20121.jpg",
+    "w": 316,
+    "h": 204,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "You will not have to arrange to hand over your money to a group organizer or make a visit to the bank.",
+   "family": "Montserrat, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "lh": "24px",
+   "color": "rgb(0, 0, 0)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "You will not have to arrange to hand over your money to a group organizer or make a visit to the bank. You do not have to worry about forgetting the date to pay your deposit and final payment. You will receive automated reminders about important dates. You will know who is invited and has decided to attend. The group system can allows invitees to see who is going to a group event if option is selected by the Organiser Again we take all the hassle away from you and your group when planning, organising and this is what one of our happy customers had to say. “The on-line payment system was easy t"
+ },
+ {
+  "i": 11,
+  "doc": "footer",
+  "id": "1b3faa4",
+  "cls": "elementor-element elementor-element-1b3faa4 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 4548,
+  "h": 363,
+  "w": 1440,
+  "bg": "rgb(19, 51, 30)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1390px / 1320px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "Hamburger Toggle Menu",
+    "bg": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "0px 15px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "0px none rgb(51, 51, 51)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/01/DTItransparent-1536x660.png",
+    "w": 252,
+    "h": 98,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25.2px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Call Now +1 866-217-6803 Email info@dreamtripsireland.com Address Kilroys House , Patrick Street, Mullingar ,Co. Westmeath, N91 N6CW Quick Links Home Solo Tours Group Tours Tours for Women Tours for Seniors About Us We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries, we make every Irish adventure seamless, authentic, and unforgettable."
+ },
+ {
+  "i": 12,
+  "doc": "footer",
+  "id": "b2f710c",
+  "cls": "elementor-element elementor-element-b2f710c e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 4911,
+  "h": 70,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1390px / 1320px",
+  "heads": [
+   {
+    "tag": "H6",
+    "text": "© 2026 Dreamtripsireland. All rights reserved",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "300",
+    "lh": "18px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "© 2026 Dreamtripsireland. All rights reserved Facebook Instagram"
+ },
+ {
+  "i": 13,
+  "doc": "footer",
+  "id": "4d7db1a",
+  "cls": "elementor-element elementor-element-4d7db1a sticky-footer-cta e-flex e-con-boxed e-con e-parent e-lazyloaded elementor-s",
+  "y": 900,
+  "h": 104,
+  "w": 364,
+  "bg": "rgb(245, 245, 245)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1390px / 344px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 20px 300",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ },
+ {
+  "i": 14,
+  "doc": "footer",
+  "id": "4d7db1a",
+  "cls": "elementor-element elementor-element-4d7db1a sticky-footer-cta e-flex e-con-boxed e-con e-parent e-lazyloaded elementor-s",
+  "y": 900,
+  "h": 72,
+  "w": 1440,
+  "bg": "rgb(245, 245, 245)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1390px / 1390px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 20px 300",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ }
+]

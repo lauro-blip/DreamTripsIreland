@@ -1,0 +1,26 @@
+# section 13 id=1990d3d y=7406 h=632 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x632 bgi:url("~/2026/02/embark1.jpg") cover 50% 50% pad:0px 60px 0px 120px
+ div.e-con-inner @120,0 1260x632 pad:90px 0px gap:20px
+    div.elementor-heading-title @426,90 649x45 "A Lifetime Experience." font:Lora 48px/45px w800 uppercase ls2px c:rgb(255, 255, 255) ta:center
+    div.elementor-heading-title @623,155 255x29 "Fulfill Your Bucket List" font:Manrope 24px/28.8px w700 i c:rgb(255, 158, 13) ta:center
+  div.e-con-full @120,224 1260x180 pad:10px gap:20px
+   div.eael-image-masking-22a1fa5.e-con-full @130,234 295x160 bg:rgba(0, 0, 0, 0.18) border:1px 1px 1px 1px solid rgba(255, 176, 0, 0.33) r:10px pad:20px gap:10px
+        i.icon.icon-map-marker1 @262,255 32x32 icon:icon icon-map-marker1 32px c:rgb(255, 158, 13)
+        span.elementor-counter-number @251,303 54x40 "214" font:Lora 36px/40px w700 c:rgb(255, 255, 255) ta:center
+      p.elementor-heading-title @224,353 107x20 "Irish Locations" font:Manrope 16px/20px w400 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @445,234 295x160 bg:rgba(0, 0, 0, 0.18) border:1px 1px 1px 1px solid rgba(255, 176, 0, 0.33) r:10px pad:20px gap:10px
+        i.icon.icon-car11 @577,255 32x32 icon:icon icon-car11 32px c:rgb(255, 158, 13)
+        span.elementor-counter-number @565,303 55x40 "149" font:Lora 36px/40px w700 c:rgb(255, 255, 255) ta:center
+      p.elementor-heading-title @545,353 95x20 "Private Tours" font:Manrope 16px/20px w400 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @760,234 295x160 bg:rgba(0, 0, 0, 0.18) border:1px 1px 1px 1px solid rgba(255, 176, 0, 0.33) r:10px pad:20px gap:10px
+        svg @892,255 32x32 svg:e-font-icon-svg e-fas-user-tie fill:rgb(255, 158, 13)
+        span.elementor-counter-number @891,303 34x40 "12" font:Lora 36px/40px w700 c:rgb(255, 255, 255) ta:center
+      p.elementor-heading-title @842,353 131x20 "Personal  Advisors" font:Manrope 16px/20px w400 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @1075,234 295x160 bg:rgba(0, 0, 0, 0.18) border:1px 1px 1px 1px solid rgba(255, 176, 0, 0.33) r:10px pad:20px gap:10px
+        i.icon.icon-hours-support @1207,255 32x32 icon:icon icon-hours-support 32px c:rgb(255, 158, 13)
+        span.elementor-counter-number @1214,303 17x40 "7" font:Lora 36px/40px w700 c:rgb(255, 255, 255) ta:center
+      p.elementor-heading-title @1173,353 99x20 "Days Support" font:Manrope 16px/20px w400 c:rgb(255, 255, 255) ta:center
+  div.e-con-full @120,454 1260x88 pad:10px gap:20px
+      a.elementor-button.elementor-button-link @575,484 350x48 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:15px 30px href:# popup:#instant-quote-popup
+       span.elementor-button-content-wrapper @605,499 290x18 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        span.elementor-button-text @671,499 159x18 "Get Free Quote" font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center

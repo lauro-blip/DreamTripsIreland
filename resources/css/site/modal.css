@@ -1,0 +1,18 @@
+/* Quote modals — measured from #instant-quote-popup / #save-1000-quote. */
+@layer components {
+    .qmodal { position: fixed; inset: 0; z-index: 100; display: flex; align-items: flex-start; justify-content: center; padding: 36px 10px; overflow-y: auto; }
+    .qmodal__overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, .65); }
+    .qmodal__box { position: relative; width: 750px; max-width: 100%; background: #fff; border-radius: 18px; padding: 28px 32px; box-shadow: 0 30px 80px rgba(0, 0, 0, .25); font-family: var(--font-system); color: #333; }
+    .qmodal__close { position: absolute; top: 16px; right: 16px; width: 50px; height: 50px; border-radius: 50%; border: 0; background: transparent; color: #5f5f5f; font-size: 22px; line-height: 33px; }
+    .qmodal__close:hover { background: #f2f2f2; }
+    .qmodal__head { text-align: center; margin-bottom: 24px; }
+    .qmodal__pill { display: inline-block; min-width: 280px; padding: 6px 16px; border-radius: 999px; background: #fff3e6; color: #ea9216; font: 600 14px/21px var(--font-ui); letter-spacing: 1.5px; text-transform: uppercase; }
+    .qmodal__title { margin-top: 12px; font: 700 26px/33.8px var(--font-system); text-transform: uppercase; color: #333; }
+    .qmodal__title .hl { color: #ea9216; }
+    @media (max-width: 767px) {
+        .qmodal__box { padding: 20px 16px; }
+        .qmodal__close { top: 16px; right: 16px; }
+        .qmodal__pill { font-size: 12px; line-height: 18px; padding: 5px 12px; min-width: 0; width: 280px; max-width: 80%; }
+        .qmodal__title { font-size: 20px; line-height: 26px; }
+    }
+}

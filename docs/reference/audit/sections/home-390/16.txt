@@ -1,0 +1,67 @@
+# section 16 id=d7c4e81 y=14652 h=671 w=390
+div.e-con-boxed.e-parent @0,0 390x671 bg:rgb(246, 244, 238) pad:0px 15px
+ div.e-con-inner @15,0 360x671 pad:45px 0px gap:20px
+    h3.elementor-heading-title @15,45 360x60 "Discover the Best of Ireland" font:Lora 32px/30px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+    p @15,125 360x81 "An inside look at the landscapes, culture, and unforgettable experienc" font:Manrope 18px/27px w400 c:rgb(33, 43, 58) ta:center
+       div.e-con-boxed @-1095,240 360x370 pad:0px 10px
+        div.e-con-inner @-1085,240 340x370 pad:10px 0px gap:20px
+         div.e-con-full @-1085,250 340x350 r:8px pad:20px gap:5px
+           div. @-1065,519 95x24 r:5px pad:5px 20px
+            h2.elementor-heading-title @-1045,524 55x14 "Ireland" font:Manrope 14px/14px w400 uppercase c:rgb(255, 176, 0)
+           div. @-1065,548 274x32 r:5px pad:5px 20px
+            h2.elementor-heading-title @-1045,553 234x22 "Loughcrew Cairns" font:Lora 22px/22px w600 uppercase c:rgb(255, 255, 255)
+       div.e-con-boxed @-725,240 360x370 pad:0px 10px
+        div.e-con-inner @-715,240 340x370 pad:10px 0px gap:20px
+         div.e-con-full @-715,250 340x350 r:8px pad:20px gap:5px
+           div. @-695,519 109x24 r:5px pad:5px 20px
+            h2.elementor-heading-title @-675,524 69x14 "CO. Clare" font:Manrope 14px/14px w400 uppercase c:rgb(255, 176, 0)
+           div. @-695,548 239x32 r:5px pad:5px 20px
+            h2.elementor-heading-title @-675,553 199x22 "Cliffs of Moher" font:Lora 22px/22px w600 uppercase c:rgb(255, 255, 255)
+       div.e-con-boxed @-355,240 360x370 pad:0px 10px
+        div.e-con-inner @-345,240 340x370 pad:10px 0px gap:20px
+         div.e-con-full @-345,250 340x350 r:8px pad:20px gap:5px
+           div. @-325,519 126x24 r:5px pad:5px 20px
+            h2.elementor-heading-title @-305,524 86x14 "West Coast" font:Manrope 14px/14px w400 uppercase c:rgb(255, 176, 0)
+           div. @-325,548 270x32 r:5px pad:5px 20px
+            h2.elementor-heading-title @-305,553 230x22 "Wild Atlantic Way" font:Lora 22px/22px w600 uppercase c:rgb(255, 255, 255)
+       div.e-con-boxed @15,240 360x370 pad:0px 10px
+        div.e-con-inner @25,240 340x370 pad:10px 0px gap:20px
+         div.e-con-full @25,250 340x350 r:8px pad:20px gap:5px
+           div. @45,519 111x24 r:5px pad:5px 20px
+            h2.elementor-heading-title @65,524 71x14 "N. Ireland" font:Manrope 14px/14px w400 uppercase c:rgb(255, 176, 0)
+           div. @45,548 254x32 r:5px pad:5px 20px
+            h2.elementor-heading-title @65,553 214x22 "Giant's Causeway" font:Lora 22px/22px w600 uppercase c:rgb(255, 255, 255)
+       div.e-con-boxed @385,240 360x370 pad:0px 10px
+        div.e-con-inner @395,240 340x370 pad:10px 0px gap:20px
+         div.e-con-full @395,250 340x350 r:8px pad:20px gap:5px
+           div. @415,519 107x24 r:5px pad:5px 20px
+            h2.elementor-heading-title @435,524 67x14 "CO. Kerry" font:Manrope 14px/14px w400 uppercase c:rgb(255, 176, 0)
+           div. @415,548 210x32 r:5px pad:5px 20px
+            h2.elementor-heading-title @435,553 170x22 "Ring of Kerry" font:Lora 22px/22px w600 uppercase c:rgb(255, 255, 255)
+       div.e-con-boxed @755,240 360x370 pad:0px 10px
+        div.e-con-inner @765,240 340x370 pad:10px 0px gap:20px
+         div.e-con-full @765,250 340x350 r:8px pad:20px gap:5px
+           div. @785,519 103x24 r:5px pad:5px 20px
+            h2.elementor-heading-title @805,524 63x14 "CO. Mayo" font:Manrope 14px/14px w400 uppercase c:rgb(255, 176, 0)
+           div. @785,548 235x32 r:5px pad:5px 20px
+            h2.elementor-heading-title @805,553 195x22 "Ashford Castle" font:Lora 22px/22px w600 uppercase c:rgb(255, 255, 255)
+       div.e-con-boxed @1125,240 360x370 pad:0px 10px
+        div.e-con-inner @1135,240 340x370 pad:10px 0px gap:20px
+         div.e-con-full @1135,250 340x350 r:8px pad:20px gap:5px
+           div. @1155,519 95x24 r:5px pad:5px 20px
+            h2.elementor-heading-title @1175,524 55x14 "Ireland" font:Manrope 14px/14px w400 uppercase c:rgb(255, 176, 0)
+           div. @1155,548 274x32 r:5px pad:5px 20px
+            h2.elementor-heading-title @1175,553 234x22 "Loughcrew Cairns" font:Lora 22px/22px w600 uppercase c:rgb(255, 255, 255)
+       div.e-con-boxed @1495,240 360x370 pad:0px 10px
+        div.e-con-inner @1505,240 340x370 pad:10px 0px gap:20px
+         div.e-con-full @1505,250 340x350 r:8px pad:20px gap:5px
+           div. @1525,519 109x24 r:5px pad:5px 20px
+            h2.elementor-heading-title @1545,524 69x14 "CO. Clare" font:Manrope 14px/14px w400 uppercase c:rgb(255, 176, 0)
+           div. @1525,548 239x32 r:5px pad:5px 20px
+            h2.elementor-heading-title @1545,553 199x22 "Cliffs of Moher" font:Lora 22px/22px w600 uppercase c:rgb(255, 255, 255)
+     span.swiper-pagination-bullet @45,620 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(4, 97, 65) op:0.2
+     span.swiper-pagination-bullet @97,620 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(4, 97, 65) op:0.2
+     span.swiper-pagination-bullet.swiper-pagination-bullet-active @149,620 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(4, 97, 65)
+     span.swiper-pagination-bullet @201,620 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(4, 97, 65) op:0.2
+     span.swiper-pagination-bullet @253,620 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(4, 97, 65) op:0.2
+     span.swiper-pagination-bullet @305,620 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(4, 97, 65) op:0.2

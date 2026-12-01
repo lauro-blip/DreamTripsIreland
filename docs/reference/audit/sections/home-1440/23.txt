@@ -1,0 +1,40 @@
+# section 23 id=cdfe887 y=14939 h=362 w=1440
+div.e-con-boxed.e-parent @0,0 1440x362 bg:rgb(19, 51, 30) pad:0px 60px
+ div.e-con-inner @60,0 1320x362 pad:60px 0px gap:20px
+  div.e-con-full @60,60 1320x242 pad:2px
+   div.e-con-full @62,62 1316x238
+    div.e-con-full @62,62 1316x238
+     div.e-con-full @62,62 461x238 gap:10px
+      div.e-con-full @62,62 461x19
+         div.elementor-heading-title @62,62 93x19 "Call Now" font:Inter 22px/19.36px w700 c:rgb(255, 255, 255) ta:center
+      div.e-con-full @62,91 461x24
+          a @62,93 121x20 "+1 866-217-6803" font:Inter Tight 16px/24.2px w300 c:rgb(255, 255, 255) href:tel:%20+1%20866-217-6803
+      div.e-con-full @62,136 461x24
+         div.elementor-heading-title @62,138 59x19 "Email" font:Inter 22px/19.36px w700 c:rgb(255, 255, 255) ta:center
+      div.e-con-full @62,170 461x24
+         div.elementor-heading-title @62,170 461x24 "info@dreamtripsireland.com" font:Inter Tight 16px/24.2px w300 c:rgb(255, 255, 255)
+      div.e-con-full @62,219 461x24
+         div.elementor-heading-title @62,221 88x19 "Address" font:Inter 22px/19.36px w700 c:rgb(255, 255, 255) ta:center
+      div.e-con-full @62,253 461x24
+         div.elementor-heading-title @62,253 461x24 "Kilroys House, Patrick Street, Mullingar, Co." font:Inter Tight 16px/24.2px w300 c:rgb(255, 255, 255)
+     div.e-con-full @523,62 428x238 gap:20px
+      div.e-con-full @523,62 428x19
+         div.elementor-heading-title @523,62 428x19 "Quick Links" font:Inter 22px/19.36px w700 c:rgb(255, 255, 255)
+      div.e-con-full @523,101 428x180
+         div.eael-simple-menu-container.eael-simple-menu-align-left.eael-simple-menu-dropdown-align-left @523,101 428x180 bg:rgba(2, 1, 1, 0)
+           li.menu-item.menu-item-type-post_type.menu-item-object-page @523,101 428x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+            a @523,101 428x30 "Home" font:Inter Tight 16px/30px w300 c:rgb(255, 255, 255) ta:left bg:rgba(2, 1, 1, 0) pad:0px 20px href:/home/
+           li.menu-item.menu-item-type-post_type.menu-item-object-page @523,131 428x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+            a @523,131 428x30 "Solo Tours" font:Inter Tight 16px/30px w300 c:rgb(255, 255, 255) ta:left bg:rgba(2, 1, 1, 0) pad:0px 20px href:/solo-tours/
+           li.menu-item.menu-item-type-post_type.menu-item-object-page @523,161 428x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+            a @523,161 428x30 "Group Tours" font:Inter Tight 16px/30px w300 c:rgb(255, 255, 255) ta:left bg:rgba(2, 1, 1, 0) pad:0px 20px href:/the-ultimate-ireland-group-trip-limited-spots-available/
+           li.menu-item.menu-item-type-post_type.menu-item-object-page @523,191 428x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+            a @523,191 428x30 "Tours for Women" font:Inter Tight 16px/30px w300 c:rgb(255, 255, 255) ta:left bg:rgba(2, 1, 1, 0) pad:0px 20px href:/tours-for-women/
+           li.menu-item.menu-item-type-post_type.menu-item-object-page @523,221 428x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+            a @523,221 428x30 "Tours for Seniors" font:Inter Tight 16px/30px w300 c:rgb(255, 255, 255) ta:left bg:rgba(2, 1, 1, 0) pad:0px 20px href:/tours-for-seniors/
+           li.menu-item.menu-item-type-post_type.menu-item-object-page @523,251 428x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+            a @523,251 428x30 "About Us" font:Inter Tight 16px/30px w300 c:rgb(255, 255, 255) ta:left bg:rgba(2, 1, 1, 0) pad:0px 20px href:/about-us/
+     div.e-con-full @950,62 428x238 gap:20px
+      div.e-con-full @950,62 428x238
+         img.attachment-2048x2048.size-2048x2048.wp-image-69743 @950,62 252x98 "" src:~/2025/01/DTItransparent.png fit:fill
+         p @950,160 428x126 "We create personalized journeys that bring Ireland’s beauty, culture, " font:Inter Tight 18px/25.2px w300 c:rgb(255, 255, 255)

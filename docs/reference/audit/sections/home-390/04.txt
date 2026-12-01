@@ -1,0 +1,69 @@
+# section 4 id=8f48706 y=2085 h=2021 w=390
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 390x2021 bg:rgb(17, 49, 28) pad:0px 15px
+ div.e-con-inner @15,0 360x2021 pad:45px 0px gap:20px
+    h3.elementor-heading-title @15,45 360x77 "Choose Your Irish Experience" font:Lora 32px/38.4px w800 uppercase ls2px c:rgb(255, 255, 255) ta:center
+    p @15,142 360x81 "Whether you crave independence or prefer the comfort of a guide, we ha" font:Manrope 18px/27px w400 c:rgb(255, 255, 255) ta:center
+  div.e-grid.e-con-full @15,257 360x1719 pad:10px gap:30px
+   div.e-con-full @25,267 340x546 bg:rgb(27, 62, 38) gap:20px
+    div.e-con-full @25,267 340x250 bgi:url("~/2026/05/Rectangle-3069-2.png") cover 50% 50% pad:20px gap:20px
+         span.elementor-icon @45,382 48x48 font:-apple-system 24px/24px w400 c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) r:50% pad:12px
+          i.icon.icon-car-2 @57,394 24x24 icon:icon icon-car-2 24px c:rgb(255, 255, 255)
+         h3.elementor-icon-box-title @45,448 300x31 font:Lora 26px/31.2px w700 ls1px c:rgb(255, 255, 255)
+          span @45,447 211x33 "Self Drive Trips" font:Lora 26px/31.2px w700 ls1px c:rgb(255, 255, 255)
+         p.elementor-icon-box-description @45,479 300x18 "Explore at your own pace" font:Manrope 12px/18px w400 c:rgb(245, 245, 245)
+    div.e-con-full @25,537 340x276 pad:20px gap:20px
+       p @45,557 300x77 "A self drive vacation with 7 days a week back up and peace of mind! A " font:Manrope 16px/19.2px w400 c:rgb(255, 255, 255)
+        a.elementor-button.elementor-button-link @45,654 84x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center bg:rgba(97, 206, 112, 0) r:3px href:https://staging.dreamtripsireland.com/self-drive/
+         span.elementor-button-content-wrapper @45,654 84x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+          span.elementor-button-icon @114,654 15x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+           i.icon.icon-right-arrow2 @114,654 15x17 icon:icon icon-right-arrow2 15px c:rgb(255, 255, 255)
+          span.elementor-button-text @45,654 64x17 "More Info" font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+     div.e-con-full @45,692 300x101 gap:20px
+         a.elementor-button.elementor-button-link @45,692 300x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 24px href:# popup:#self-drive-popup
+          span.elementor-button-content-wrapper @70,705 250x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+           span.elementor-button-text @145,705 99x14 "Get A Quote" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+         a.elementor-button.elementor-button-link @45,752 300x41 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center bg:rgba(97, 206, 112, 0) border:1px 1px 1px 1px solid rgb(238, 183, 43) pad:12px 24px href:# popup:#self-drive-popup
+          span.elementor-button-content-wrapper @70,765 250x15 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+           span.elementor-button-text @133,765 123x15 "Ask Us A Question" font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @25,843 340x546 bg:rgb(27, 62, 38) gap:20px
+    div.e-con-full @25,843 340x250 bgi:url("~/2026/05/Rectangle-3069-3.png") cover 50% 50% pad:20px gap:20px
+         span.elementor-icon @45,958 48x48 font:-apple-system 24px/24px w400 c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) r:50% pad:12px
+          svg @57,970 24x24 svg:e-font-icon-svg e-fas-bus-alt fill:rgb(255, 255, 255)
+         h3.elementor-icon-box-title @45,1024 300x31 font:Lora 26px/31.2px w700 ls1px c:rgb(255, 255, 255)
+          span @45,1023 165x33 "Coach Tours" font:Lora 26px/31.2px w700 ls1px c:rgb(255, 255, 255)
+         p.elementor-icon-box-description @45,1055 300x18 "Guided Group experiences" font:Manrope 12px/18px w400 c:rgb(245, 245, 245)
+    div.e-con-full @25,1113 340x276 pad:20px gap:20px
+       p @45,1133 300x77 "Our coach tours are renowned for the newest line of buses with the bes" font:Manrope 16px/19.2px w400 c:rgb(255, 255, 255)
+        a.elementor-button.elementor-button-link @45,1231 84x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center bg:rgba(97, 206, 112, 0) r:3px href:https://staging.dreamtripsireland.com/coach-tours/
+         span.elementor-button-content-wrapper @45,1231 84x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+          span.elementor-button-icon @114,1231 15x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+           i.icon.icon-right-arrow2 @114,1231 15x17 icon:icon icon-right-arrow2 15px c:rgb(255, 255, 255)
+          span.elementor-button-text @45,1231 64x17 "More Info" font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+     div.e-con-full @45,1269 300x101 gap:20px
+         a.elementor-button.elementor-button-link @45,1269 300x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 24px href:# popup:#popup-coach
+          span.elementor-button-content-wrapper @70,1282 250x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+           span.elementor-button-text @145,1282 99x14 "Get A Quote" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+         a.elementor-button.elementor-button-link @45,1329 300x41 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center bg:rgba(97, 206, 112, 0) border:1px 1px 1px 1px solid rgb(238, 183, 43) pad:12px 24px href:# popup:#coach-tours-popup
+          span.elementor-button-content-wrapper @70,1342 250x15 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+           span.elementor-button-text @133,1342 123x15 "Ask Us A Question" font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @25,1420 340x546 bg:rgb(27, 62, 38) gap:20px
+    div.e-con-full @25,1420 340x250 bgi:url("~/2026/05/Rectangle-3069-4.png") cover 50% 50% pad:20px gap:20px
+         span.elementor-icon @45,1534 48x48 font:-apple-system 24px/24px w400 c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) r:50% pad:12px
+          i.icon.icon-car11 @57,1546 24x24 icon:icon icon-car11 24px c:rgb(255, 255, 255)
+         h3.elementor-icon-box-title @45,1600 300x31 font:Lora 26px/31.2px w700 ls1px c:rgb(255, 255, 255)
+          span @45,1599 233x33 "Chauffeur Driven" font:Lora 26px/31.2px w700 ls1px c:rgb(255, 255, 255)
+         p.elementor-icon-box-description @45,1632 300x18 "Luxury & Exclusivity" font:Manrope 12px/18px w400 c:rgb(245, 245, 245)
+    div.e-con-full @25,1690 340x276 pad:20px gap:20px
+       p @45,1710 300x77 "Sit back and relax. Our escorted tours include a tour guide who will d" font:Manrope 16px/19.2px w400 c:rgb(255, 255, 255)
+        a.elementor-button.elementor-button-link @45,1807 84x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center bg:rgba(97, 206, 112, 0) r:3px href:https://staging.dreamtripsireland.com/private-escorted/
+         span.elementor-button-content-wrapper @45,1807 84x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+          span.elementor-button-icon @114,1807 15x17 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+           i.icon.icon-right-arrow2 @114,1807 15x17 icon:icon icon-right-arrow2 15px c:rgb(255, 255, 255)
+          span.elementor-button-text @45,1807 64x17 "More Info" font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+     div.e-con-full @45,1845 300x101 gap:20px
+         a.elementor-button.elementor-button-link @45,1845 300x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 24px href:# popup:#popup-chauffeur
+          span.elementor-button-content-wrapper @70,1858 250x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+           span.elementor-button-text @145,1858 99x14 "Get A Quote" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+         a.elementor-button.elementor-button-link @45,1905 300x41 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center bg:rgba(97, 206, 112, 0) border:1px 1px 1px 1px solid rgb(238, 183, 43) pad:12px 24px href:# popup:#chauffeur-driven-popup
+          span.elementor-button-content-wrapper @70,1918 250x15 font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center
+           span.elementor-button-text @133,1918 123x15 "Ask Us A Question" font:Roboto 15px/15px w500 c:rgb(255, 255, 255) ta:center

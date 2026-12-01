@@ -1,0 +1,5 @@
+# section 8 id=1b9061b y=2866 h=223 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x223 bg:rgb(236, 232, 223) pad:0px 60px
+ div.e-con-inner @150,0 1140x223 pad:90px 0px 0px gap:20px
+    h3.elementor-heading-title @444,90 553x45 "Featured Packages" font:Lora 48px/45px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+    p @378,155 684x54 "Every journey is fully customizable. These are our most loved itinerar" font:Manrope 18px/27px w400 c:rgb(24, 24, 24) ta:center

@@ -1,0 +1,6 @@
+# section 14 id=b362974 y=8038 h=329 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x329 bg:rgba(246, 244, 238, 0.4)
+ div.e-con-inner @150,0 1140x329 pad:75px 0px 60px gap:20px
+    h2.elementor-heading-title @574,75 292x14 "Every detail expertly handled." font:Manrope 14px/14px w700 uppercase ls2px c:rgb(255, 158, 13)
+    h3.elementor-heading-title @153,109 1135x45 "What Makes Traveling With Us So Easy" font:Lora 48px/45px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+    p @264,174 912x81 "Travel Ireland without the worry. Dream Trips Ireland handles the deta" font:Manrope 18px/27px w400 c:rgb(24, 24, 24) ta:center

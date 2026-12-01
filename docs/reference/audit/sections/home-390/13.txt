@@ -1,0 +1,42 @@
+# section 13 id=80c5210 y=12048 h=1043 w=390
+div.e-con-boxed.e-parent @0,0 390x1043 bg:rgb(250, 248, 245) pad:0px 15px
+ div.e-con-inner @15,0 360x1043 pad:45px 0px gap:20px
+    h3.elementor-heading-title @15,45 360x60 "Frequently Asked Questions" font:Lora 32px/30px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+      summary.e-n-accordion-item-title @15,145 360x131 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @40,170 287x81 font:-apple-system 16px/24px w400 c:rgb(255, 158, 13)
+        div.e-n-accordion-item-title-text @40,170 287x81 "What makes DreamTrips Ireland different from other tour companies?" font:Lora 18px/27px w600 c:rgb(255, 158, 13)
+       span.e-n-accordion-item-title-icon @337,203 13x15 font:-apple-system 16px/24px w400 c:rgb(255, 158, 13)
+        span.e-opened @337,203 13x15 font:-apple-system 16px/24px w400 c:rgb(255, 158, 13)
+         svg @337,203 13x15 svg:e-font-icon-svg e-fas-chevron-down fill:rgb(19, 32, 28)
+      div.e-con-full @15,276 360x179 bg:rgb(236, 232, 223) pad:10px 20px 20px gap:20px
+         p @35,286 320x134 "We’re Irish-founded and Irish-run. Our team of local experts crafts be" font:Manrope 16px/19.2px w400 ls0.8px c:rgb(26, 26, 26)
+      summary.e-n-accordion-item-title @15,465 360x104 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @40,490 287x54 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @40,490 287x54 "Can I customize my tour itinerary?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @337,509 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @337,509 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @337,509 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)
+      summary.e-n-accordion-item-title @15,579 360x104 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @40,604 287x54 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @40,604 287x54 "What's included in the tour packages?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @337,623 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @337,623 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @337,623 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)
+      summary.e-n-accordion-item-title @15,693 360x104 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @40,718 287x54 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @40,718 287x54 "How far in advance should I book?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @337,737 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @337,737 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @337,737 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)
+      summary.e-n-accordion-item-title @15,807 360x104 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @40,832 287x54 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @40,832 287x54 "Do you offer group tours or just private?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @337,851 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @337,851 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @337,851 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)
+      summary.e-n-accordion-item-title @15,921 360x77 bg:rgb(236, 232, 223) r:2px pad:25px
+       span.e-n-accordion-item-title-header @40,946 230x27 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        div.e-n-accordion-item-title-text @40,946 230x27 "Is Ireland safe for tourists?" font:Lora 18px/27px w600 c:rgb(19, 32, 28)
+       span.e-n-accordion-item-title-icon @337,952 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+        span.e-closed @337,952 13x15 font:-apple-system 16px/24px w400 c:rgb(19, 32, 28)
+         svg @337,952 13x15 svg:e-font-icon-svg e-fas-chevron-up fill:rgb(19, 32, 28)

@@ -1,0 +1,33 @@
+# section 6 id=30e1a80 y=867 h=1030 w=1440
+div.e-con-full.e-parent.e-lazyloaded @0,0 1440x1030 gap:20px
+ div.e-con-boxed @0,0 1440x1030 bgi:radial-gradient(at 8% 18%, rgba(4, 108, 172, 0.04) 0%, rgba(0, 0, 0, 0) 45%), radial-gradient(at 95% 90%, rgba(184, 153, 104, 0.05) 0%, rgba(0, 0, 0, 0) 50%) auto, auto 0% 0%, 0% 0% pad:0px 60px
+  div.e-con-inner @60,0 1320x1030 pad:90px 0px gap:20px
+   div.e-con-full @60,90 1320x850 gap:60px
+    div.e-con-full @60,90 630x850 gap:20px
+       img.attachment-2048x2048.size-2048x2048.wp-image-127647 @60,90 630x850 "" src:~/2026/06/day-71-1536x864.webp fit:cover
+    div.e-con-full @750,90 630x850 pad:10px gap:20px
+       h2.elementor-heading-title @760,149 610x16 "Why Book with Dream trips ireland" font:Manrope 16px/16px w700 uppercase ls2px c:rgb(255, 158, 13)
+       h2.elementor-heading-title @760,185 610x88 "Ireland Getaways," font:Lora 42px/44px w700 ls2px c:rgb(24, 24, 24)
+        span @760,224 583x54 "Vacation Packages & Tours" font:Lora 42px/44px w700 ls2px c:rgb(255, 176, 0)
+       p @760,293 610x81 "Dream Trips Ireland is a travel company specializing in tailor-made pa" font:Source Sans 3 18px/27px w400 c:rgb(122, 122, 122)
+       p @760,388 610x81 "With their deep understanding of Irish culture, history, and landscape" font:Source Sans 3 18px/27px w400 c:rgb(122, 122, 122)
+         span.elementor-icon @760,521 40x40 font:-apple-system 40px/40px w400 c:rgb(4, 97, 65) ta:center
+          i.icon.icon-clipboard11 @760,521 40x40 icon:icon icon-clipboard11 40px c:rgb(4, 97, 65)
+         h3.elementor-icon-box-title @825,511 545x23 font:Lora 18px/23.4px w700 ls-0.18px c:rgb(24, 24, 24)
+          span @825,511 202x23 "Irish-Owned Since 2010" font:Lora 18px/23.4px w700 ls-0.18px c:rgb(24, 24, 24)
+         p.elementor-icon-box-description @825,540 545x38 "Trusted local experts with years of experience creating unforgettable " font:Manrope 16px/19.2px w400 c:rgb(122, 122, 122)
+        span.elementor-divider-separator @760,599 488x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgb(232, 238, 243)/rgb(51, 51, 51)
+         span.elementor-icon @760,629 40x40 font:-apple-system 40px/40px w400 c:rgb(4, 97, 65) ta:center
+          i.icon.icon-Safe-house @760,629 40x40 icon:icon icon-Safe-house 40px c:rgb(4, 97, 65)
+         h3.elementor-icon-box-title @825,629 545x23 font:Lora 18px/23.4px w700 ls-0.18px c:rgb(24, 24, 24)
+          span @825,629 259x23 "100% Customizable Itineraries" font:Lora 18px/23.4px w700 ls-0.18px c:rgb(24, 24, 24)
+         p.elementor-icon-box-description @825,658 545x19 "Every trip is tailored to your interests, travel style, and budget." font:Manrope 16px/19.2px w400 c:rgb(122, 122, 122)
+        span.elementor-divider-separator @760,698 488x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgb(232, 238, 243)/rgb(51, 51, 51)
+         span.elementor-icon @760,728 40x40 font:-apple-system 40px/40px w400 c:rgb(4, 97, 65) ta:center
+          i.icon.icon-phone-handset @760,728 40x40 icon:icon icon-phone-handset 40px c:rgb(4, 97, 65)
+         h3.elementor-icon-box-title @825,728 545x23 font:Lora 18px/23.4px w700 ls-0.18px c:rgb(24, 24, 24)
+          span @825,728 191x23 "7 Days a Week Support" font:Lora 18px/23.4px w700 ls-0.18px c:rgb(24, 24, 24)
+         p.elementor-icon-box-description @825,756 545x19 "Travel with confidence knowing help is available whenever you need it." font:Manrope 16px/19.2px w400 c:rgb(122, 122, 122)
+        a.elementor-button.elementor-button-link @760,825 305x56 font:Manrope 16px/16px w600 uppercase ls2px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) r:3px pad:20px 30px 20px 20px href:# popup:#instant-quote-popup
+         span.elementor-button-content-wrapper @780,845 255x16 font:Manrope 16px/16px w600 uppercase ls2px c:rgb(255, 255, 255) ta:center
+          span.elementor-button-text @821,845 173x16 "Get a free quote" font:Manrope 16px/16px w600 uppercase ls2px c:rgb(255, 255, 255) ta:center

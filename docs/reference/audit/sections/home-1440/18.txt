@@ -1,0 +1,29 @@
+# section 18 id=822d5f6 y=10627 h=830 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x830 pad:0px 60px
+ div.e-con-inner @60,0 1320x830 pad:90px 0px gap:20px
+    h3.elementor-heading-title @422,90 596x90 "3 Easy Steps to Book Your Ireland Tour" font:Lora 48px/45px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+    p @324,200 792x27 "Enjoy a stress-free Irish journey with every detail expertly arranged." font:Manrope 18px/27px w400 c:rgb(33, 43, 58) ta:center
+       div.e-con-boxed @60,261 433x370 pad:0px 10px
+        div.e-con-inner @70,261 413x370 pad:10px 0px gap:20px
+         div.e-con-full.elementor-invisible @70,271 413x350 bg:rgb(17, 49, 28) bgi:repeating-linear-gradient(45deg, rgba(255, 158, 13, 0), rgba(255, 158, 13, 0.03) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 20px) auto 0% 0% r:10px pad:30px gap:20px
+              i.icon.icon-clipboard11 @252,359 50x50 icon:icon icon-clipboard11 50px c:rgb(255, 255, 255)
+            h4.elementor-heading-title @90,291 93x68 "01" font:Poppins 68px/68px w900 capitalize ls1px c:rgba(255, 158, 13, 0.36) ta:center
+            h4.elementor-heading-title @160,435 234x22 "Get Your Free Quote" font:Lora 22px/22px w700 capitalize ls1px c:rgb(255, 255, 255) ta:center
+            p @100,477 353x42 "Share your travel plans and preferences—we’ll craft a quote just for y" font:Manrope 16px/20.8px w400 c:rgb(255, 255, 255) ta:center
+       div.e-con-boxed @503,261 433x370 pad:0px 10px
+        div.e-con-inner @513,261 413x370 pad:10px 0px gap:20px
+         div.e-con-full.elementor-invisible @513,271 413x350 bg:rgb(17, 49, 28) bgi:repeating-linear-gradient(45deg, rgba(255, 158, 13, 0), rgba(255, 158, 13, 0.03) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 20px) auto 0% 0% r:10px pad:30px gap:20px
+              i.icon.icon-map1 @695,359 50x50 icon:icon icon-map1 50px c:rgb(255, 255, 255)
+            h4.elementor-heading-title @533,291 93x68 "02" font:Poppins 68px/68px w900 capitalize ls1px c:rgba(255, 158, 13, 0.36) ta:center
+            h3.elementor-heading-title @594,435 252x22 "Review Your Itinerary" font:Lora 22px/22px w700 capitalize ls1px c:rgb(255, 255, 255) ta:center
+            p @543,477 353x42 "Receive a personalized itinerary with pricing, tailored to your unique" font:Manrope 16px/20.8px w400 c:rgb(255, 255, 255) ta:center
+       div.e-con-boxed @947,261 433x370 pad:0px 10px
+        div.e-con-inner @957,261 413x370 pad:10px 0px gap:20px
+         div.e-con-full.elementor-invisible @957,271 413x350 bg:rgb(17, 49, 28) bgi:repeating-linear-gradient(45deg, rgba(255, 158, 13, 0), rgba(255, 158, 13, 0.03) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 20px) auto 0% 0% r:10px pad:30px gap:20px
+              i.icon.icon-shield @1138,349 50x50 icon:icon icon-shield 50px c:rgb(255, 255, 255)
+            h4.elementor-heading-title @977,291 93x68 "03" font:Poppins 68px/68px w900 capitalize ls1px c:rgba(255, 158, 13, 0.36) ta:center
+            h3.elementor-heading-title @1027,425 272x22 "Travel with Confidence" font:Lora 22px/22px w700 capitalize ls1px c:rgb(255, 255, 255) ta:center
+            p @987,467 353x62 "We manage your hotels, transport, and experiences—so you can simply ar" font:Manrope 16px/20.8px w400 c:rgb(255, 255, 255) ta:center
+     a.elementor-button.elementor-button-link @527,682 385x58 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:20px 30px href:# popup:#instant-quote-popup
+      span.elementor-button-content-wrapper @557,702 325x18 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+       span.elementor-button-text @557,702 325x18 "Start Your Ireland Dream Trip" font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center

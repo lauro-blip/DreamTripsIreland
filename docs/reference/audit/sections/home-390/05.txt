@@ -1,0 +1,5 @@
+# section 5 id=1b9061b y=4106 h=220 w=390
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 390x220 bg:rgb(236, 232, 223) pad:0px 15px
+ div.e-con-inner @15,0 360x220 pad:45px 0px 0px gap:20px
+    h3.elementor-heading-title @15,45 360x60 "Featured Packages" font:Lora 32px/30px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+    p @15,125 360x81 "Every journey is fully customizable. These are our most loved itinerar" font:Manrope 18px/27px w400 c:rgb(24, 24, 24) ta:center

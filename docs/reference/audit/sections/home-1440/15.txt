@@ -1,0 +1,75 @@
+# section 15 id=357c38f y=8367 h=603 w=1440
+div.e-con-full.e-parent.e-lazyloaded @0,0 1440x603
+ div.e-con-full @0,0 720x603 bg:rgb(17, 49, 28) pad:60px gap:20px
+  div.e-con-full @60,60 600x483 gap:15px
+      li.elementor-icon-list-item @60,60 600x21 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+       span.elementor-icon-list-icon @60,60 18x21 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+        i.icon.icon-tick @60,60 18x21 icon:icon icon-tick 14px c:rgb(255, 255, 255)
+       span.elementor-icon-list-text @78,60 162x21 "213+ Satisfied Travelers" font:Manrope 14px/21px w600 c:rgb(255, 255, 255) pad:0px 0px 0px 5px
+     h3.elementor-heading-title @60,89 600x36 "With DreamTripsIreland" font:Lora 30px/36px w800 c:rgb(255, 255, 255)
+    div. @60,150 600x65 bg:rgba(255, 255, 255, 0.19) border:1px 1px 1px 1px solid rgba(255, 255, 255, 0.35) r:5px pad:5px 5px 5px 10px
+       span.elementor-icon @71,166 18x18 font:-apple-system 18px/18px w400 c:rgb(255, 255, 255) ta:center
+        svg @71,166 18x18 svg:e-font-icon-svg e-fas-check-square fill:rgb(255, 255, 255)
+       h3.elementor-icon-box-title @104,164 550x19 font:Lora 16px/19.2px w600 ls1px c:rgb(255, 255, 255)
+        span @104,163 137x20 "Expert Planning" font:Lora 16px/19.2px w600 ls1px c:rgb(255, 255, 255)
+       p.elementor-icon-box-description @104,186 550x23 "Carefully crafted itineraries by Ireland specialists" font:Manrope 15px/22.5px w400 c:rgb(255, 255, 255)
+    div. @60,230 600x65 bg:rgba(255, 255, 255, 0.19) border:1px 1px 1px 1px solid rgba(255, 255, 255, 0.35) r:5px pad:5px 5px 5px 10px
+       span.elementor-icon @71,246 18x18 font:-apple-system 18px/18px w400 c:rgb(255, 255, 255) ta:center
+        svg @71,246 18x18 svg:e-font-icon-svg e-fas-check-square fill:rgb(255, 255, 255)
+       h3.elementor-icon-box-title @104,244 550x19 font:Lora 16px/19.2px w600 ls1px c:rgb(255, 255, 255)
+        span @104,243 123x20 "Insider Access" font:Lora 16px/19.2px w600 ls1px c:rgb(255, 255, 255)
+       p.elementor-icon-box-description @104,266 550x23 "Local guides and exclusive venue partnerships" font:Manrope 15px/22.5px w400 c:rgb(255, 255, 255)
+    div. @60,309 600x65 bg:rgba(255, 255, 255, 0.19) border:1px 1px 1px 1px solid rgba(255, 255, 255, 0.35) r:5px pad:5px 5px 5px 10px
+       span.elementor-icon @71,325 18x18 font:-apple-system 18px/18px w400 c:rgb(255, 255, 255) ta:center
+        svg @71,325 18x18 svg:e-font-icon-svg e-fas-check-square fill:rgb(255, 255, 255)
+       h3.elementor-icon-box-title @104,323 550x19 font:Lora 16px/19.2px w600 ls1px c:rgb(255, 255, 255)
+        span @104,322 172x20 "Transparent Pricing" font:Lora 16px/19.2px w600 ls1px c:rgb(255, 255, 255)
+       p.elementor-icon-box-description @104,346 550x23 "Fast quotes with no hidden surprises" font:Manrope 15px/22.5px w400 c:rgb(255, 255, 255)
+    div. @60,389 600x65 bg:rgba(255, 255, 255, 0.19) border:1px 1px 1px 1px solid rgba(255, 255, 255, 0.35) r:5px pad:5px 5px 5px 10px
+       span.elementor-icon @71,405 18x18 font:-apple-system 18px/18px w400 c:rgb(255, 255, 255) ta:center
+        svg @71,405 18x18 svg:e-font-icon-svg e-fas-check-square fill:rgb(255, 255, 255)
+       h3.elementor-icon-box-title @104,403 550x19 font:Lora 16px/19.2px w600 ls1px c:rgb(255, 255, 255)
+        span @104,402 135x20 "Total Flexibility" font:Lora 16px/19.2px w600 ls1px c:rgb(255, 255, 255)
+       p.elementor-icon-box-description @104,425 550x23 "Tours designed for any group size" font:Manrope 15px/22.5px w400 c:rgb(255, 255, 255)
+      a.elementor-button.elementor-button-link @60,484 600x59 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:20px 30px href:# popup:#instant-quote-popup
+       span.elementor-button-content-wrapper @90,504 540x19 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        span.elementor-button-icon @489,504 19x19 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+         i.icon.icon-right-arrow @489,504 19x19 icon:icon icon-right-arrow 18px c:rgb(255, 255, 255)
+        span.elementor-button-text @212,504 263x19 "Start Your Journey Now" font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+ div.e-con-full @720,0 720x603 bg:rgb(234, 248, 241) pad:60px gap:20px
+  div.e-con-full @780,60 600x480 gap:15px
+      li.elementor-icon-list-item @780,60 600x21 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+       span.elementor-icon-list-icon @780,60 18x21 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+        i.icon.icon-briefcase1 @780,60 18x21 icon:icon icon-briefcase1 14px c:rgb(255, 158, 13)
+       span.elementor-icon-list-text @798,60 167x21 "Common DIY Challenges" font:Manrope 14px/21px w600 c:rgb(0, 28, 37) pad:0px 0px 0px 5px
+     h3.elementor-heading-title @780,89 600x36 "Doing it" font:Lora 30px/36px w800 c:rgb(0, 28, 37)
+      span @903,88 118x38 "Yourself" font:Lora 30px/36px w800 c:rgb(255, 158, 13)
+    div. @780,150 600x64 bg:rgb(255, 255, 255) border:1px 1px 1px 1px solid rgba(255, 255, 255, 0.35) r:5px pad:5px 5px 5px 10px
+       span.elementor-icon @791,166 18x18 font:-apple-system 18px/18px w400 c:rgb(230, 92, 0) ta:center
+        svg @791,166 18x18 svg:e-font-icon-svg e-fas-window-close fill:rgb(230, 92, 0)
+       h3.elementor-icon-box-title @824,164 550x19 font:Lora 16px/19.2px w600 ls1px c:rgb(0, 28, 37)
+        span @824,163 137x20 "Expert Planning" font:Lora 16px/19.2px w600 ls1px c:rgb(0, 28, 37)
+       p.elementor-icon-box-description @824,185 550x23 "Hours spent researching routes and availability" font:Manrope 15px/22.5px w400 c:rgb(0, 28, 37)
+    div. @780,229 600x64 bg:rgb(255, 255, 255) border:1px 1px 1px 1px solid rgba(255, 255, 255, 0.35) r:5px pad:5px 5px 5px 10px
+       span.elementor-icon @791,245 18x18 font:-apple-system 18px/18px w400 c:rgb(230, 92, 0) ta:center
+        svg @791,245 18x18 svg:e-font-icon-svg e-fas-window-close fill:rgb(230, 92, 0)
+       h3.elementor-icon-box-title @824,243 550x19 font:Lora 16px/19.2px w600 ls1px c:rgb(0, 28, 37)
+        span @824,242 158x20 "No Priority Access" font:Lora 16px/19.2px w600 ls1px c:rgb(0, 28, 37)
+       p.elementor-icon-box-description @824,264 550x23 "Miss out on pre-booked slots at popular sites" font:Manrope 15px/22.5px w400 c:rgb(0, 28, 37)
+    div. @780,307 600x64 bg:rgb(255, 255, 255) border:1px 1px 1px 1px solid rgba(255, 255, 255, 0.35) r:5px pad:5px 5px 5px 10px
+       span.elementor-icon @791,323 18x18 font:-apple-system 18px/18px w400 c:rgb(230, 92, 0) ta:center
+        svg @791,323 18x18 svg:e-font-icon-svg e-fas-window-close fill:rgb(230, 92, 0)
+       h3.elementor-icon-box-title @824,321 550x19 font:Lora 16px/19.2px w600 ls1px c:rgb(0, 28, 37)
+        span @824,320 133x20 "Schedule Chaos" font:Lora 16px/19.2px w600 ls1px c:rgb(0, 28, 37)
+       p.elementor-icon-box-description @824,343 550x23 "Risk cramming too much into limited time" font:Manrope 15px/22.5px w400 c:rgb(0, 28, 37)
+    div. @780,386 600x64 bg:rgb(255, 255, 255) border:1px 1px 1px 1px solid rgba(255, 255, 255, 0.35) r:5px pad:5px 5px 5px 10px
+       span.elementor-icon @791,402 18x18 font:-apple-system 18px/18px w400 c:rgb(230, 92, 0) ta:center
+        svg @791,402 18x18 svg:e-font-icon-svg e-fas-window-close fill:rgb(230, 92, 0)
+       h3.elementor-icon-box-title @824,400 550x19 font:Lora 16px/19.2px w600 ls1px c:rgb(0, 28, 37)
+        span @824,399 178x20 "Limited Connections" font:Lora 16px/19.2px w600 ls1px c:rgb(0, 28, 37)
+       p.elementor-icon-box-description @824,421 550x23 "Fewer options without supplier relationships" font:Manrope 15px/22.5px w400 c:rgb(0, 28, 37)
+      a.elementor-button.elementor-button-link @780,480 600x60 font:Inter 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(17, 49, 28) pad:20px 30px href:# popup:#instant-quote-popup
+       span.elementor-button-content-wrapper @810,500 540x20 font:Inter 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        span.elementor-button-icon @1215,500 19x20 font:Inter 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+         i.icon.icon-arrow-right @1215,500 19x20 icon:icon icon-arrow-right 18px c:rgb(255, 255, 255)
+        span.elementor-button-text @926,500 273x20 "Let Us Handle It Instead" font:Inter 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center

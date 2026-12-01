@@ -1,0 +1,1900 @@
+[
+ {
+  "i": 0,
+  "doc": "header",
+  "id": "2e8cfdd",
+  "cls": "elementor-element elementor-element-2e8cfdd elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-p",
+  "y": 0,
+  "h": 67,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "1390px / 1390px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "ENQUIRE",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "40px",
+    "padding": "16px 40px 15px",
+    "font": "Inter, sans-serif 16px 700",
+    "border": "0px none rgb(0, 0, 0)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": "+1 866-217-6803 info@dreamtripsireland.com ENQUIRE"
+ },
+ {
+  "i": 1,
+  "doc": "header",
+  "id": "844b618",
+  "cls": "elementor-element elementor-element-844b618 e-con-full e-flex e-con e-parent e-lazyloaded elementor-sticky",
+  "y": 67,
+  "h": 79,
+  "w": 1440,
+  "bg": "rgb(19, 51, 30)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "3px",
+    "padding": "8px 16px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "1px solid rgb(255, 176, 0)"
+   },
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "13px 20px",
+    "font": "Inter, sans-serif 18px 400",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgba(51, 51, 51, 0.5)",
+    "radius": "3px",
+    "padding": "8px 16px",
+    "font": "Montserrat, sans-serif 16px 400",
+    "border": "0px none rgba(0, 0, 0, 0.5)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/10/dtitransparent-686fbae91b8b3-1.webp",
+    "w": 150,
+    "h": 65,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/group-tour-photo-683996700c667.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/tours-for-women-photo-2-683996717aefe.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/dti-group-1536x857.webp",
+    "w": 103,
+    "h": 57,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Loughcrew-Cairns-16-1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Rectangle-3089-1-2.png",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Home Self Drive Chauffeur Driven Coach Tours Travel Styles About Us Contact Us"
+ },
+ {
+  "i": 2,
+  "doc": "wp-post",
+  "id": "9fa89e2",
+  "cls": "elementor-element elementor-element-9fa89e2 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 141,
+  "h": 484,
+  "w": 1440,
+  "bg": "rgb(234, 248, 241)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1300px / 1300px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "13px 20px",
+    "font": "Inter, sans-serif 18px 400",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": {
+   "text": "",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 3,
+  "doc": "wp-post",
+  "id": "e9dcada",
+  "cls": "elementor-element elementor-element-e9dcada e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 279,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/group-tour-photo-683996700c667.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/tours-for-women-photo-2-683996717aefe.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "Inter, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 4,
+  "doc": "wp-post",
+  "id": "d481cac",
+  "cls": "elementor-element elementor-element-d481cac e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 279,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/dti-group-1536x857.webp",
+    "w": 103,
+    "h": 57,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Loughcrew-Cairns-16-1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Rectangle-3089-1-2.png",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "Inter, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 5,
+  "doc": "wp-page",
+  "id": "beb2502",
+  "cls": "elementor-element elementor-element-beb2502 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 300,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "MEET THE TEAM",
+    "family": "Inter, sans-serif",
+    "size": "56px",
+    "weight": "700",
+    "lh": "65px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "MEET THE TEAM"
+ },
+ {
+  "i": 6,
+  "doc": "wp-page",
+  "id": "2213424",
+  "cls": "elementor-element elementor-element-2213424 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 496,
+  "h": 1962,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "10px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Jessica Murphy",
+    "family": "Inter, sans-serif",
+    "size": "20.91px",
+    "weight": "600",
+    "lh": "20.91px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Sales Manager",
+    "family": "Inter, sans-serif",
+    "size": "14px",
+    "weight": "600",
+    "lh": "14px",
+    "color": "rgb(112, 105, 105)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Saoirse",
+    "family": "Inter, sans-serif",
+    "size": "20.91px",
+    "weight": "600",
+    "lh": "20.91px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Senior Travel Advisor",
+    "family": "Inter, sans-serif",
+    "size": "14px",
+    "weight": "600",
+    "lh": "14px",
+    "color": "rgb(112, 105, 105)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Colin",
+    "family": "Inter, sans-serif",
+    "size": "20.91px",
+    "weight": "600",
+    "lh": "20.91px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Senior Travel Advisor",
+    "family": "Inter, sans-serif",
+    "size": "14px",
+    "weight": "600",
+    "lh": "14px",
+    "color": "rgb(112, 105, 105)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Kyron",
+    "family": "Inter, sans-serif",
+    "size": "20.91px",
+    "weight": "600",
+    "lh": "20.91px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Senior Travel Advisor",
+    "family": "Inter, sans-serif",
+    "size": "14px",
+    "weight": "600",
+    "lh": "14px",
+    "color": "rgb(112, 105, 105)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Yasmina",
+    "family": "Inter, sans-serif",
+    "size": "20.91px",
+    "weight": "600",
+    "lh": "20.91px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Senior Travel Advisor",
+    "family": "Inter, sans-serif",
+    "size": "14px",
+    "weight": "600",
+    "lh": "14px",
+    "color": "rgb(112, 105, 105)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Brian",
+    "family": "Inter, sans-serif",
+    "size": "20.91px",
+    "weight": "600",
+    "lh": "20.91px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Senior Travel Advisor",
+    "family": "Inter, sans-serif",
+    "size": "14px",
+    "weight": "600",
+    "lh": "14px",
+    "color": "rgb(112, 105, 105)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "See More",
+    "bg": "rgb(0, 151, 67)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "20px",
+    "padding": "12px 24px",
+    "font": "Roboto, sans-serif 15px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "See More",
+    "bg": "rgb(0, 151, 67)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "20px",
+    "padding": "12px 24px",
+    "font": "Roboto, sans-serif 15px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "See More",
+    "bg": "rgb(0, 151, 67)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "20px",
+    "padding": "12px 24px",
+    "font": "Roboto, sans-serif 15px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "See More",
+    "bg": "rgb(0, 151, 67)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "20px",
+    "padding": "12px 24px",
+    "font": "Roboto, sans-serif 15px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "See More",
+    "bg": "rgb(0, 151, 67)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "20px",
+    "padding": "12px 24px",
+    "font": "Roboto, sans-serif 15px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "See More",
+    "bg": "rgb(0, 151, 67)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "20px",
+    "padding": "12px 24px",
+    "font": "Roboto, sans-serif 15px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": {
+   "text": "I love helping people experience the best of Ireland in a way that feels effortless, personal, and genuinely memorable.",
+   "family": "Inter, sans-serif",
+   "size": "16.73px",
+   "weight": "400",
+   "lh": "25.095px",
+   "color": "rgb(84, 84, 84)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Jessica Murphy Sales Manager I love helping people experience the best of Ireland in a way that feels effortless, personal, and genuinely memorable. See More Saoirse Senior Travel Advisor I love turning ideas into itineraries that feel effortless but still packed with the best of Ireland. See More Colin Senior Travel Advisor I like to keep things simple and genuine, helping you experience Ireland the way locals do. See More Kyron Senior Travel Advisor I focus on making every trip feel smooth, well-planned, and tailored exactly to what you’re looking for. See More Yasmina Senior Travel Advisor "
+ },
+ {
+  "i": 7,
+  "doc": "wp-page",
+  "id": "14c2443",
+  "cls": "elementor-element elementor-element-14c2443 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 2557,
+  "h": 389,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Megan-White.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Christopher-Wilson.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Sarah-Brown.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Laura-Martinez.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Andrew-Thompson.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Megan-White.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Christopher-Wilson.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Sarah-Brown.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Laura-Martinez.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Andrew-Thompson.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Our Testimonials Megan White September 2022 “I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.” Christopher Wilson March 2022 “What an amazing trip! No hidden fees, just great experiences from start to finish. I’m already planning my next visit!” Sarah Brown August 2022 “Such an incredible experience! They made sure we saw the real Ireland, not just the tourist spots. Everything was perfect.” Laura Martinez July 2023 “This was the perfect mix of adventure and relaxation. Dream Trips Ireland handled everyth"
+ },
+ {
+  "i": 8,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Megan-White.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Megan White September 2022 “I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”"
+ },
+ {
+  "i": 9,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Christopher-Wilson.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“What an amazing trip! No hidden fees, just great experiences from start to finish. I’m already planning my next visit!”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Christopher Wilson March 2022 “What an amazing trip! No hidden fees, just great experiences from start to finish. I’m already planning my next visit!”"
+ },
+ {
+  "i": 10,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Sarah-Brown.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“Such an incredible experience! They made sure we saw the real Ireland, not just the tourist spots. Everything was perfect.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Sarah Brown August 2022 “Such an incredible experience! They made sure we saw the real Ireland, not just the tourist spots. Everything was perfect.”"
+ },
+ {
+  "i": 11,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Laura-Martinez.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“This was the perfect mix of adventure and relaxation. Dream Trips Ireland handled everything, and we could just enjoy ourselves. I’ll never forget it.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Laura Martinez July 2023 “This was the perfect mix of adventure and relaxation. Dream Trips Ireland handled everything, and we could just enjoy ourselves. I’ll never forget it.”"
+ },
+ {
+  "i": 12,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Andrew-Thompson.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“We had the best time! The guides were so passionate about Ireland, and they showed us places we never would’ve found on our own.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Andrew Thompson October 2023 “We had the best time! The guides were so passionate about Ireland, and they showed us places we never would’ve found on our own.”"
+ },
+ {
+  "i": 13,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Megan-White.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Megan White September 2022 “I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”"
+ },
+ {
+  "i": 14,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Christopher-Wilson.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“What an amazing trip! No hidden fees, just great experiences from start to finish. I’m already planning my next visit!”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Christopher Wilson March 2022 “What an amazing trip! No hidden fees, just great experiences from start to finish. I’m already planning my next visit!”"
+ },
+ {
+  "i": 15,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Sarah-Brown.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“Such an incredible experience! They made sure we saw the real Ireland, not just the tourist spots. Everything was perfect.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Sarah Brown August 2022 “Such an incredible experience! They made sure we saw the real Ireland, not just the tourist spots. Everything was perfect.”"
+ },
+ {
+  "i": 16,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Laura-Martinez.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“This was the perfect mix of adventure and relaxation. Dream Trips Ireland handled everything, and we could just enjoy ourselves. I’ll never forget it.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Laura Martinez July 2023 “This was the perfect mix of adventure and relaxation. Dream Trips Ireland handled everything, and we could just enjoy ourselves. I’ll never forget it.”"
+ },
+ {
+  "i": 17,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Andrew-Thompson.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“We had the best time! The guides were so passionate about Ireland, and they showed us places we never would’ve found on our own.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Andrew Thompson October 2023 “We had the best time! The guides were so passionate about Ireland, and they showed us places we never would’ve found on our own.”"
+ },
+ {
+  "i": 18,
+  "doc": "loop-item",
+  "id": "f359556",
+  "cls": "elementor-element elementor-element-f359556 e-flex e-con-boxed e-con e-parent",
+  "y": 2665,
+  "h": 281,
+  "w": 367,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 15px",
+  "innerMax": "375px / 337px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Megan-White.jpg",
+    "w": 55,
+    "h": 55,
+    "fit": "fill",
+    "radius": "50%"
+   }
+  ],
+  "para": {
+   "text": "“I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”",
+   "family": "Roboto, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "18px",
+   "color": "rgb(122, 122, 122)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Megan White September 2022 “I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”"
+ },
+ {
+  "i": 19,
+  "doc": "wp-page",
+  "id": "9865bd6",
+  "cls": "elementor-element elementor-element-9865bd6 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 3046,
+  "h": 684,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "3px",
+    "padding": "0px",
+    "font": "Poppins, sans-serif 15.59px 500",
+    "border": "0px none rgb(0, 28, 37)"
+   },
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "3px",
+    "padding": "0px",
+    "font": "Poppins, sans-serif 15.59px 500",
+    "border": "0px none rgb(0, 28, 37)"
+   },
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "3px",
+    "padding": "0px",
+    "font": "Poppins, sans-serif 15.59px 500",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/The-Wild-Atlantic-Way-1024x576.jpg",
+    "w": 353,
+    "h": 199,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Slieve-League-Cliffs-1024x576.jpg",
+    "w": 353,
+    "h": 199,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2024/10/Coastal-Villages-1024x576.jpg",
+    "w": 353,
+    "h": 199,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "YOUR INSIDER’S GUIDE TO IRELAND Explore Our Travel Guide BLOG OCTOBER 22, 2024 Breathtaking Road Trip Routes to Explore Across Ireland Read More BLOG OCTOBER 22, 2024 Discover Ireland’s Hidden Gems You Can’t Miss Read More BLOG OCTOBER 22, 2024 The 10 Best Ways to Explore Ireland Like a Local Read More"
+ },
+ {
+  "i": 20,
+  "doc": "loop-item",
+  "id": "cf66818",
+  "cls": "elementor-element elementor-element-cf66818 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 3260,
+  "h": 450,
+  "w": 353,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "3px",
+    "padding": "0px",
+    "font": "Poppins, sans-serif 15.59px 500",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/The-Wild-Atlantic-Way-1024x576.jpg",
+    "w": 353,
+    "h": 199,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "BLOG OCTOBER 22, 2024 Breathtaking Road Trip Routes to Explore Across Ireland Read More"
+ },
+ {
+  "i": 21,
+  "doc": "loop-item",
+  "id": "cf66818",
+  "cls": "elementor-element elementor-element-cf66818 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 3260,
+  "h": 449,
+  "w": 353,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "3px",
+    "padding": "0px",
+    "font": "Poppins, sans-serif 15.59px 500",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Slieve-League-Cliffs-1024x576.jpg",
+    "w": 353,
+    "h": 199,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "BLOG OCTOBER 22, 2024 Discover Ireland’s Hidden Gems You Can’t Miss Read More"
+ },
+ {
+  "i": 22,
+  "doc": "loop-item",
+  "id": "cf66818",
+  "cls": "elementor-element elementor-element-cf66818 e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 3260,
+  "h": 449,
+  "w": 353,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "3px",
+    "padding": "0px",
+    "font": "Poppins, sans-serif 15.59px 500",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/10/Coastal-Villages-1024x576.jpg",
+    "w": 353,
+    "h": 199,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "BLOG OCTOBER 22, 2024 The 10 Best Ways to Explore Ireland Like a Local Read More"
+ },
+ {
+  "i": 23,
+  "doc": "wp-page",
+  "id": "75b5b53",
+  "cls": "elementor-element elementor-element-75b5b53 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 3831,
+  "h": 310,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2024/09/Frame-289413.png",
+    "w": 91,
+    "h": 90,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2024/09/Frame-289413-1.png",
+    "w": 91,
+    "h": 90,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2024/09/Frame-289413-2.png",
+    "w": 91,
+    "h": 90,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2024/09/Frame-289413-3.png",
+    "w": 91,
+    "h": 90,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "Customer Support Customizable Itineraries Safety First Approaches Experienced Local Guides"
+ },
+ {
+  "i": 24,
+  "doc": "wp-page",
+  "id": "4faaac4",
+  "cls": "elementor-element elementor-element-4faaac4 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 4141,
+  "h": 503,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Based on 456 reviews",
+    "family": "Roboto, sans-serif",
+    "size": "14px",
+    "weight": "700",
+    "lh": "22px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "Excellent Based on 456 reviews March 2021 From Start to Finish: An Unforgettable Tour Experience \"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free.\" Michael Johnson August 2021 Epic Journeys: Our Remarkable Tour Adventure \"The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it.\" Emily Davis April 2022 Breathtaking Views and Exceptional Service: A Dream Tour \"Dream Trips Ireland gave us an experience we’ll never forget! The local g"
+ },
+ {
+  "i": 25,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "March 2021 From Start to Finish: An Unforgettable Tour Experience \"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free.\" Michael Johnson"
+ },
+ {
+  "i": 26,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "August 2021 Epic Journeys: Our Remarkable Tour Adventure \"The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it.\" Emily Davis"
+ },
+ {
+  "i": 27,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "April 2022 Breathtaking Views and Exceptional Service: A Dream Tour \"Dream Trips Ireland gave us an experience we’ll never forget! The local guides really made the difference. If you want an authentic trip, this is it.\" John Smith"
+ },
+ {
+  "i": 28,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "Febuary 2023 Epic Journeys: Our Remarkable Tour Adventure \"This trip exceeded all my expectations! Ireland is breathtaking, and Dream Trips Ireland gave us a truly unique and memorable adventure.\" David Miller"
+ },
+ {
+  "i": 29,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "September 2023 A Perfect Blend of Culture and Beauty: Amazing Tour \"I was blown away by the attention to detail. They knew all the best places, and the personalized itinerary made the trip so special.\" Jessica Williams"
+ },
+ {
+  "i": 30,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "March 2021 From Start to Finish: An Unforgettable Tour Experience \"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free.\" Michael Johnson"
+ },
+ {
+  "i": 31,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent e-lazyloaded",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "August 2021 Epic Journeys: Our Remarkable Tour Adventure \"The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it.\" Emily Davis"
+ },
+ {
+  "i": 32,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "April 2022 Breathtaking Views and Exceptional Service: A Dream Tour \"Dream Trips Ireland gave us an experience we’ll never forget! The local guides really made the difference. If you want an authentic trip, this is it.\" John Smith"
+ },
+ {
+  "i": 33,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "Febuary 2023 Epic Journeys: Our Remarkable Tour Adventure \"This trip exceeded all my expectations! Ireland is breathtaking, and Dream Trips Ireland gave us a truly unique and memorable adventure.\" David Miller"
+ },
+ {
+  "i": 34,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "September 2023 A Perfect Blend of Culture and Beauty: Amazing Tour \"I was blown away by the attention to detail. They knew all the best places, and the personalized itinerary made the trip so special.\" Jessica Williams"
+ },
+ {
+  "i": 35,
+  "doc": "loop-item",
+  "id": "77e4cfa",
+  "cls": "elementor-element elementor-element-77e4cfa e-con-full e-flex e-con e-parent",
+  "y": 4201,
+  "h": 383,
+  "w": 278,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "20px",
+  "innerMax": null,
+  "heads": [],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "March 2021 From Start to Finish: An Unforgettable Tour Experience \"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free.\" Michael Johnson"
+ },
+ {
+  "i": 36,
+  "doc": "footer",
+  "id": "1b3faa4",
+  "cls": "elementor-element elementor-element-1b3faa4 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 4644,
+  "h": 363,
+  "w": 1440,
+  "bg": "rgb(19, 51, 30)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1390px / 1320px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "Hamburger Toggle Menu",
+    "bg": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "0px 15px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "0px none rgb(51, 51, 51)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/01/DTItransparent-1536x660.png",
+    "w": 252,
+    "h": 98,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25.2px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Call Now +1 866-217-6803 Email info@dreamtripsireland.com Address Kilroys House , Patrick Street, Mullingar ,Co. Westmeath, N91 N6CW Quick Links Home Solo Tours Group Tours Tours for Women Tours for Seniors About Us We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries, we make every Irish adventure seamless, authentic, and unforgettable."
+ },
+ {
+  "i": 37,
+  "doc": "footer",
+  "id": "b2f710c",
+  "cls": "elementor-element elementor-element-b2f710c e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 5007,
+  "h": 70,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1390px / 1320px",
+  "heads": [
+   {
+    "tag": "H6",
+    "text": "© 2026 Dreamtripsireland. All rights reserved",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "300",
+    "lh": "18px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "© 2026 Dreamtripsireland. All rights reserved Facebook Instagram"
+ },
+ {
+  "i": 38,
+  "doc": "footer",
+  "id": "4d7db1a",
+  "cls": "elementor-element elementor-element-4d7db1a sticky-footer-cta e-flex e-con-boxed e-con e-parent e-lazyloaded elementor-s",
+  "y": 900,
+  "h": 104,
+  "w": 364,
+  "bg": "rgb(245, 245, 245)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1390px / 344px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 20px 300",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ },
+ {
+  "i": 39,
+  "doc": "footer",
+  "id": "4d7db1a",
+  "cls": "elementor-element elementor-element-4d7db1a sticky-footer-cta e-flex e-con-boxed e-con e-parent e-lazyloaded elementor-s",
+  "y": 900,
+  "h": 72,
+  "w": 1440,
+  "bg": "rgb(245, 245, 245)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1390px / 1390px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 20px 300",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ }
+]

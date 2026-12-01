@@ -1,0 +1,8 @@
+# section 24 id=8b08c2b y=15301 h=78 w=1440
+div.e-con-boxed.e-parent @0,0 1440x78 bg:rgb(0, 28, 37) pad:0px 60px
+ div.e-con-inner @60,0 1320x78 pad:20px 0px gap:20px
+  div.e-con-boxed @60,20 1320x38
+   div.e-con-inner @150,20 1140x38
+    div.e-con-full @150,20 570x38 pad:10px gap:20px
+       h6.elementor-heading-title @160,30 374x18 "© 2026 Dream Trips Ireland. All rights reserved" font:Inter 18px/18px w300 c:rgb(255, 255, 255)
+    div.e-con-full @720,20 570x38 pad:10px gap:20px

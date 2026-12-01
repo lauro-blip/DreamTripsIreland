@@ -1,0 +1,3866 @@
+[
+ {
+  "i": 0,
+  "doc": "header",
+  "id": "2e8cfdd",
+  "cls": "elementor-element elementor-element-2e8cfdd elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-p",
+  "y": 0,
+  "h": 67,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "1390px / 1390px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "ENQUIRE",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "40px",
+    "padding": "16px 40px 15px",
+    "font": "Inter, sans-serif 16px 700",
+    "border": "0px none rgb(0, 0, 0)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": "+1 866-217-6803 info@dreamtripsireland.com ENQUIRE"
+ },
+ {
+  "i": 1,
+  "doc": "header",
+  "id": "844b618",
+  "cls": "elementor-element elementor-element-844b618 e-con-full e-flex e-con e-parent e-lazyloaded elementor-sticky",
+  "y": 67,
+  "h": 79,
+  "w": 1440,
+  "bg": "rgb(19, 51, 30)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": null,
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "radius": "3px",
+    "padding": "8px 16px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "1px solid rgb(255, 176, 0)"
+   },
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "13px 20px",
+    "font": "Inter, sans-serif 18px 400",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "X",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgba(51, 51, 51, 0.5)",
+    "radius": "3px",
+    "padding": "8px 16px",
+    "font": "Montserrat, sans-serif 16px 400",
+    "border": "0px none rgba(0, 0, 0, 0.5)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2023/10/dtitransparent-686fbae91b8b3-1.webp",
+    "w": 150,
+    "h": 65,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/group-tour-photo-683996700c667.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/tours-for-women-photo-2-683996717aefe.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/dti-group-1536x857.webp",
+    "w": 103,
+    "h": 57,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Loughcrew-Cairns-16-1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Rectangle-3089-1-2.png",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Home Self Drive Chauffeur Driven Coach Tours Travel Styles About Us Contact Us"
+ },
+ {
+  "i": 2,
+  "doc": "wp-post",
+  "id": "9fa89e2",
+  "cls": "elementor-element elementor-element-9fa89e2 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 141,
+  "h": 484,
+  "w": 1440,
+  "bg": "rgb(234, 248, 241)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1300px / 1300px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(21, 68, 38)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "13px 20px",
+    "font": "Inter, sans-serif 18px 400",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": {
+   "text": "",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 3,
+  "doc": "wp-post",
+  "id": "e9dcada",
+  "cls": "elementor-element elementor-element-e9dcada e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 279,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/11/group-tour-photo-683996700c667.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/tours-for-women-photo-2-683996717aefe.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "Inter, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 4,
+  "doc": "wp-post",
+  "id": "d481cac",
+  "cls": "elementor-element elementor-element-d481cac e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 279,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/dti-group-1536x857.webp",
+    "w": 103,
+    "h": 57,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Loughcrew-Cairns-16-1-1.jpg",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/10/Rectangle-3089-1-2.png",
+    "w": 103,
+    "h": 103,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "",
+   "family": "Inter, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": ""
+ },
+ {
+  "i": 5,
+  "doc": "wp-page",
+  "id": "2818b538",
+  "cls": "elementor-element elementor-element-2818b538 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 146,
+  "h": 630,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "url(\"https://dreamtripsireland.com/wp-content/uploads/2025/05/tour-for-senior-hero-68257ac23566b.webp\")",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H1",
+    "text": "Experience Ireland in Comfort — Crafted for Seniors",
+    "family": "Inter, sans-serif",
+    "size": "50px",
+    "weight": "700",
+    "lh": "60px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Relaxed pace, rich culture, and exceptional care—designed with you in mind.",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "400",
+    "lh": "26px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "- Sandra Fowlow, USA",
+    "family": "Roboto, sans-serif",
+    "size": "16px",
+    "weight": "600",
+    "lh": "16px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "COMPLETE THE SURVEY BELOW",
+    "family": "Inter, sans-serif",
+    "size": "30px",
+    "weight": "600",
+    "lh": "40px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "uppercase",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "Excellent",
+    "family": "Inter, sans-serif",
+    "size": "25px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "410 reviews on",
+    "family": "Roboto, sans-serif",
+    "size": "19px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(124, 124, 124)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "- Sandra Fowlow, USA",
+    "family": "Roboto, sans-serif",
+    "size": "16px",
+    "weight": "600",
+    "lh": "16px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/05/Sandra-Fowlow-USA.png",
+    "w": 72,
+    "h": 72,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/67e4ecf73792942c25e11e6e.webp",
+    "w": 100,
+    "h": 39,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/12/ireland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2023/12/Scotland.png",
+    "w": 50,
+    "h": 50,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 117,
+    "h": 20,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/6293828e30fb025780ee2960-1-1-1.png",
+    "w": 100,
+    "h": 33,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/Sandra-Fowlow-USA.png",
+    "w": 0,
+    "h": 0,
+    "fit": "fill",
+    "radius": "50%"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/67e4ecf73792942c25e11e6e.webp",
+    "w": 0,
+    "h": 0,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "Our travel expert was Kyron and he provided exceptional service. He responded quickly, answered all questions, was very polite and likeable. I think what struck",
+   "family": "Inter, sans-serif",
+   "size": "16px",
+   "weight": "300",
+   "lh": "24px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Experience Ireland in Comfort — Crafted for Seniors Relaxed pace, rich culture, and exceptional care—designed with you in mind. Our travel expert was Kyron and he provided exceptional service. He responded quickly, answered all questions, was very polite and likeable. I think what struck me the most was how passionate he was to ensure that your experience in Ireland would truly be your “Dream Vacation”. I highly recommend it! - Sandra Fowlow, USA COMPLETE THE SURVEY BELOW Would you like to visit Scotland or Ireland? Ireland Scotland Excellent 410 reviews on"
+ },
+ {
+  "i": 6,
+  "doc": "wp-page",
+  "id": "69c7ee08",
+  "cls": "elementor-element elementor-element-69c7ee08 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 775,
+  "h": 596,
+  "w": 1440,
+  "bg": "rgb(242, 255, 246)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Why Senior Travelers Feel at Home with Dream Trips Ireland",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "35px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Comfort Comes First",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Relaxed, Easy-going Travel",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 97, 65)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Safety, Clarity & Support",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 97, 65)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Rich Experiences, Your Way",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 97, 65)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Comfort Comes First",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Relaxed, Easy-going Travel",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 97, 65)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Safety, Clarity & Support",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 97, 65)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Rich Experiences, Your Way",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 97, 65)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Comfort Comes First",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Relaxed, Easy-going Travel",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 97, 65)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Safety, Clarity & Support",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 97, 65)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": {
+   "text": "You’ll stay in handpicked accommodations that combine Irish charm with real comfort—think walk-in showers, easily accessible rooms, and cozy lounges to relax in",
+   "family": "Inter, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "lh": "24px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Why Senior Travelers Feel at Home with Dream Trips Ireland Comfort Comes First You’ll stay in handpicked accommodations that combine Irish charm with real comfort—think walk-in showers, easily accessible rooms, and cozy lounges to relax in after a day of gentle exploring. Relaxed, Easy-going Travel Our tours are paced with care—no early-morning scrambles or long, exhausting drives. We believe in slow travel that lets you truly experience each place without feeling rushed. Safety, Clarity & Support From detailed itineraries to 7-day-a-week local support while you're in Ireland, we’re with you a"
+ },
+ {
+  "i": 7,
+  "doc": "wp-page",
+  "id": "0640005",
+  "cls": "elementor-element elementor-element-0640005 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 1371,
+  "h": 301,
+  "w": 1440,
+  "bg": "rgb(1, 74, 26)",
+  "bgImage": "none",
+  "padding": "0px 30px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Inquire Now and Learn How to Save $1000",
+    "family": "Inter, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "45.5px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Let’s Plan Your Dream Senior Tour of Ireland",
+    "family": "Inter, sans-serif",
+    "size": "30px",
+    "weight": "500",
+    "lh": "39px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Save Up to $1,000 Now",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "8px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 19px 700",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/04/group-147-67ff39ae3ccda.webp",
+    "w": 184,
+    "h": 184,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "Enjoy peace of mind, comfort, and up to $1,000 in savings on your Irish getaway.",
+   "family": "Inter, sans-serif",
+   "size": "18px",
+   "weight": "400",
+   "lh": "27px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Inquire Now and Learn How to Save $1000 Let’s Plan Your Dream Senior Tour of Ireland Enjoy peace of mind, comfort, and up to $1,000 in savings on your Irish getaway. Save Up to $1,000 Now"
+ },
+ {
+  "i": 8,
+  "doc": "wp-page",
+  "id": "d5e9302",
+  "cls": "elementor-element elementor-element-d5e9302 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 1672,
+  "h": 620,
+  "w": 1440,
+  "bg": "rgb(242, 255, 246)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1250px / 1250px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "GET OUR EXCLUSIVE SENIOR TRAVEL DEALS",
+    "family": "Inter, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get Your Exclusive Deal Now!",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "8px",
+    "padding": "15px 40px",
+    "font": "Inter, sans-serif 24px 700",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/05/couple-walking-canal-sallins-grand-canal-greenway-co-kildare-social-media-3-1-68385bb0ec73c.webp",
+    "w": 590,
+    "h": 480,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "From peaceful spiritual retreats to breathtaking coastal drives and charming village stays, our senior tours are thoughtfully tailored to your pace and passions",
+   "family": "Inter, sans-serif",
+   "size": "18px",
+   "weight": "400",
+   "lh": "27px",
+   "color": "rgb(84, 84, 84)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "GET OUR EXCLUSIVE SENIOR TRAVEL DEALS From peaceful spiritual retreats to breathtaking coastal drives and charming village stays, our senior tours are thoughtfully tailored to your pace and passions. Enjoy the perfect blend of comfort, companionship, and cultural discovery—while we handle every detail for a worry-free Irish experience. Get Your Exclusive Deal Now!"
+ },
+ {
+  "i": 9,
+  "doc": "wp-page",
+  "id": "208705e9",
+  "cls": "elementor-element elementor-element-208705e9 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 2292,
+  "h": 1042,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Choose How You Want to Experience Ireland",
+    "family": "Inter, sans-serif",
+    "size": "45px",
+    "weight": "700",
+    "lh": "54px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Every senior traveler is unique—which is why we offer flexible travel styles to match your pace, preferences, and comfor",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "23.4px",
+    "color": "rgb(84, 89, 95)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Self-Drive Adventures",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Guided Coach Tours",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Chauffeur-Driven Luxury Tours",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Self-Drive Adventures",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Guided Coach Tours",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Chauffeur-Driven Luxury Tours",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Self-Drive Adventures",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Guided Coach Tours",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Chauffeur-Driven Luxury Tours",
+    "family": "Montserrat, sans-serif",
+    "size": "21px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   },
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   },
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/04/Layer_1.png",
+    "w": 88,
+    "h": 78,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Layer_1-1.png",
+    "w": 88,
+    "h": 87,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Layer_1-2.png",
+    "w": 55,
+    "h": 79,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Layer_1.png",
+    "w": 88,
+    "h": 78,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Layer_1-1.png",
+    "w": 88,
+    "h": 87,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "19 reviews",
+   "family": "Inter, sans-serif",
+   "size": "15px",
+   "weight": "500",
+   "lh": "18px",
+   "color": "rgb(36, 167, 82)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Choose How You Want to Experience Ireland Every senior traveler is unique—which is why we offer flexible travel styles to match your pace, preferences, and comfort level. Self-Drive Adventures Custom Built Itinerary 19 reviews For seniors who love the freedom of the open road—explore independently with the confidence of a detailed itinerary, 7 days a week support, and local recommendations. Great for couples or small groups … Get a Quote Ask a Travel Expert Guided Coach Tours Custom Built Itinerary 27 reviews Relax in comfort with expertly guided tours aboard shared or private coaches. Perfect"
+ },
+ {
+  "i": 10,
+  "doc": "wp-page",
+  "id": "142d3585",
+  "cls": "elementor-element elementor-element-142d3585 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 3334,
+  "h": 1245,
+  "w": 1440,
+  "bg": "rgb(255, 251, 241)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1250px / 1250px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Why Seniors Love Private Chauffeur Tours",
+    "family": "Inter, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Travel with Total Ease",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Door-to-Door Comfort",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Personal Insight from a Local",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Flexible Days, Your Pace",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Care You Can Feel",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Perfect for Senior Travelers Who Want:",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/05/group-148-2-682592cb32b06-643x1024-2.webp",
+    "w": 605,
+    "h": 963,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "At Dream Trips Ireland, we offer both self-drive and private chauffeur options—but many senior travelers find that having a personal driver makes all the differ",
+   "family": "Inter, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "lh": "24px",
+   "color": "rgb(63, 63, 63)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Why Seniors Love Private Chauffeur Tours At Dream Trips Ireland, we offer both self-drive and private chauffeur options—but many senior travelers find that having a personal driver makes all the difference. Here’s why: Travel with Total Ease No need to focus on the road or navigate unfamiliar places—just sit back, relax, and take in the stunning views. Your private chauffeur handles the details so you can enjoy every moment without a worry. Door-to-Door Comfort From hotel pickups to scenic photo stops, your driver takes you exactly where you want to go. No maps, no parking—just smooth, comfort"
+ },
+ {
+  "i": 11,
+  "doc": "wp-page",
+  "id": "2cde5bf2",
+  "cls": "elementor-element elementor-element-2cde5bf2 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 4639,
+  "h": 269,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1250px / 1250px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Big Adventures, Even Bigger Savings",
+    "family": "Inter, sans-serif",
+    "size": "36px",
+    "weight": "700",
+    "lh": "46.8px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "2025 Summer Flash Sale",
+    "family": "Inter, sans-serif",
+    "size": "30px",
+    "weight": "700",
+    "lh": "45px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Book your Senior Tour of Ireland now and save up to $1,000 on easy, enriching travel made just for you.",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Inquire Today for Your Offer",
+    "bg": "rgb(252, 252, 252)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "8px",
+    "padding": "15px 20px",
+    "font": "Inter, sans-serif 24px 700",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/05/Group-136-1.png",
+    "w": 169,
+    "h": 215,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/70015872-jema-ger-1640-07-1-removebg-preview-67e5516168a21.webp",
+    "w": 83,
+    "h": 83,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "Big Adventures, Even Bigger Savings 2025 Summer Flash Sale Book your Senior Tour of Ireland now and save up to $1,000 on easy, enriching travel made just for you. Inquire Today for Your Offer"
+ },
+ {
+  "i": 12,
+  "doc": "wp-page",
+  "id": "43f0dc22",
+  "cls": "elementor-element elementor-element-43f0dc22 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 4908,
+  "h": 1005,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Best Packages for Senior Travelers",
+    "family": "Inter, sans-serif",
+    "size": "45px",
+    "weight": "700",
+    "lh": "35px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Live in Luxury",
+    "family": "Montserrat, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "From $1638",
+    "family": "Inter, sans-serif",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "From $1399",
+    "family": "Inter, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Relaxed Pace",
+    "family": "Montserrat, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "From $1238",
+    "family": "Inter, sans-serif",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "From $999",
+    "family": "Inter, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "The Full Circle",
+    "family": "Montserrat, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "From $4750",
+    "family": "Inter, sans-serif",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "From\n$4100",
+    "family": "Inter, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Live in Luxury",
+    "family": "Montserrat, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "From $1638",
+    "family": "Inter, sans-serif",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   },
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   },
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "14 reviews",
+   "family": "Inter, sans-serif",
+   "size": "15px",
+   "weight": "500",
+   "lh": "18px",
+   "color": "rgb(4, 97, 65)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Best Packages for Senior Travelers 25 people booked today Live in Luxury 14 reviews From $1638 From $1399 Deal ends today Free GPS Customised Itinerary 7 Days Customer Support Explore Ireland’s beauty on a 10-day luxury tour with gourmet dining and stays in castles and five-star hotels. Enjoy majestic landscapes, charming towns, and rich culture for unforgettable memories. Get a Quote Ask a Travel Expert 33 people booked today Relaxed Pace 20 reviews From $1238 From $999 Only 12 hours left Free GPS Customised Itinerary 7 Days Customer Support Explore Ireland with this 9-night itinerary, starti"
+ },
+ {
+  "i": 13,
+  "doc": "wp-page",
+  "id": "311c0a5",
+  "cls": "elementor-element elementor-element-311c0a5 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 5913,
+  "h": 1001,
+  "w": 1440,
+  "bg": "rgba(230, 92, 0, 0.05)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "These Fully Guided Coach Tours Are Perfect For Solo Travelers Looking To Experience Ireland In Comfort And Connection—Co",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "600",
+    "lh": "25px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Jewels of Ireland",
+    "family": "Montserrat, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "From $3360",
+    "family": "Inter, sans-serif",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "From $3121",
+    "family": "Inter, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Irish Adventure",
+    "family": "Montserrat, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "From $1409",
+    "family": "Inter, sans-serif",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "From $1170",
+    "family": "Inter, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Irish Gold",
+    "family": "Montserrat, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "From $1730",
+    "family": "Inter, sans-serif",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "From\n$1580",
+    "family": "Inter, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Jewels of Ireland",
+    "family": "Montserrat, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "From $3360",
+    "family": "Inter, sans-serif",
+    "size": "17px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   },
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   },
+   {
+    "text": "Get a Quote",
+    "bg": "rgb(4, 97, 65)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel Expert",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(255, 158, 13)",
+    "radius": "8px",
+    "padding": "13px 40px",
+    "font": "Inter, sans-serif 22px 600",
+    "border": "2px solid rgb(255, 158, 13)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126-1.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Group-126.png",
+    "w": 126,
+    "h": 123,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 90,
+    "h": 15,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "14 reviews",
+   "family": "Inter, sans-serif",
+   "size": "15px",
+   "weight": "500",
+   "lh": "18px",
+   "color": "rgb(4, 97, 65)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "These Fully Guided Coach Tours Are Perfect For Solo Travelers Looking To Experience Ireland In Comfort And Connection—Complete With Curated Activities, Expert Guides, And Likeminded Adventurers. 25 people booked today Jewels of Ireland 14 reviews From $3360 From $3121 Deal ends today Local Irish Guides 5 Star Rated on Google Guaranteed Departures Travel in comfort through Ireland’s most beloved regions, including Dublin, Galway, the Cliffs of Moher, and the Giant’s Causeway. Enjoy enriching excursions, daily breakfasts, and a warm farewell dinner in Dublin. Get a Quote Ask a Travel Expert 33 p"
+ },
+ {
+  "i": 14,
+  "doc": "wp-page",
+  "id": "2e9c217b",
+  "cls": "elementor-element elementor-element-2e9c217b e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 6914,
+  "h": 20,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "min(100%, 1140px) / 1140px",
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Galway",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Friendly and artsy, Galway is known for its live music",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Killarney",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Gentle walks, jaunting car rides, and stunning lakes",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Belfast",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "A senior friendly city with fascinating history",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Dublin",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Accessible, walkable, full of music, museums, and Irish warmth",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Galway",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Friendly and artsy, Galway is known for its live music",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Killarney",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Gentle walks, jaunting car rides, and stunning lakes",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Ask a Travel expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask a Travel expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ },
+ {
+  "i": 15,
+  "doc": "wp-page",
+  "id": "67a187e2",
+  "cls": "elementor-element elementor-element-67a187e2 e-grid elementor-hidden-mobile e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 6934,
+  "h": 1100,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1250px / 1250px",
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Dublin",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Accessible, walkable, full of music, museums, and Irish warmth",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Galway",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Friendly and artsy, Galway is known for its live music",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Killarney",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Gentle walks, jaunting car rides, and stunning lakes",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Belfast",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "32px",
+    "weight": "500",
+    "lh": "38.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "A senior friendly city with fascinating history",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "20px",
+    "weight": "400",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Ask A Travel Expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask A Travel Expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask A Travel Expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Ask A Travel Expert",
+    "bg": "rgb(230, 92, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "7px",
+    "padding": "12px 15px",
+    "font": "Inter, sans-serif 18px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": "Dublin Accessible, walkable, full of music, museums, and Irish warmth Ask A Travel Expert Galway Friendly and artsy, Galway is known for its live music Ask A Travel Expert Killarney Gentle walks, jaunting car rides, and stunning lakes Ask A Travel Expert Belfast A senior friendly city with fascinating history Ask A Travel Expert"
+ },
+ {
+  "i": 16,
+  "doc": "wp-page",
+  "id": "2e31dc7f",
+  "cls": "elementor-element elementor-element-2e31dc7f e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 8034,
+  "h": 498,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1250px / 1250px",
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "GET\n$1,000\nOFF",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "32px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "GET$1,000OFF",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "32px",
+    "color": "rgb(0, 28, 37)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Special Offers for Senior Travelers",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "Senior Group Organizers Save 50% with 6+ Travelers",
+    "family": "Inter, sans-serif",
+    "size": "28px",
+    "weight": "700",
+    "lh": "36.4px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get 50% Discount Now!",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "8px",
+    "padding": "15px 30px",
+    "font": "Inter, sans-serif 24px 700",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [],
+  "para": {
+   "text": "Experience Ireland in comfort and ease. Our senior-friendly tours are designed for connection, culture, and care—so you can relax and enjoy every moment. We han",
+   "family": "Inter, sans-serif",
+   "size": "20px",
+   "weight": "300",
+   "lh": "30px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "00 DAYS 22 HOURS 40 MIN 37 SEC GET $1,000 OFF Special Offers for Senior Travelers Senior Group Organizers Save 50% with 6+ Travelers Experience Ireland in comfort and ease. Our senior-friendly tours are designed for connection, culture, and care—so you can relax and enjoy every moment. We handle the details, you make the memories. Get 50% Discount Now!"
+ },
+ {
+  "i": 17,
+  "doc": "wp-page",
+  "id": "4afae6cb",
+  "cls": "elementor-element elementor-element-4afae6cb e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 8531,
+  "h": 885,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Forge Your Own Path",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Slow Travel, Rich Stories, And Unforgettable Irish Moments.",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Self-Drive Vs. Private Chauffeur: Which Irish Tour Style Is Right For You?",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Discover Ireland With Confidence, Comfort, And A Sense Of Wonder",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Slow Travel, Rich Stories, And Unforgettable Irish Moments.",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Self-Drive Vs. Private Chauffeur: Which Irish Tour Style Is Right For You?",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Discover Ireland With Confidence, Comfort, And A Sense Of Wonder",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Slow Travel, Rich Stories, And Unforgettable Irish Moments.",
+    "family": "Montserrat, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "27px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "capitalize",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 128, 35)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "50px",
+    "padding": "13px 15px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 128, 35)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "50px",
+    "padding": "13px 15px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 128, 35)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "50px",
+    "padding": "13px 15px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 128, 35)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "50px",
+    "padding": "13px 15px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 128, 35)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "50px",
+    "padding": "13px 15px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   },
+   {
+    "text": "Read More",
+    "bg": "rgb(255, 128, 35)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "50px",
+    "padding": "13px 15px",
+    "font": "Inter, sans-serif 22px 500",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/05/Frame-1000008857-1.png",
+    "w": 38,
+    "h": 38,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/Frame-1000008857-1.png",
+    "w": 32,
+    "h": 32,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/Frame-1000008857.png",
+    "w": 33,
+    "h": 33,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/Frame-1000008857-1.png",
+    "w": 38,
+    "h": 38,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/Frame-1000008857-1.png",
+    "w": 32,
+    "h": 32,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/Frame-1000008857.png",
+    "w": 33,
+    "h": 33,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/Frame-1000008857-1.png",
+    "w": 38,
+    "h": 38,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "Looking for relaxed yet meaningful travel ideas? Discover seven senior-friendly experiences that combine culture, comfort, and beauty across Ireland’s most icon",
+   "family": "Inter, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "lh": "24px",
+   "color": "rgb(84, 84, 84)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Forge Your Own Path Slow Travel, Rich Stories, And Unforgettable Irish Moments. Looking for relaxed yet meaningful travel ideas? Discover seven senior-friendly experiences that combine culture, comfort, and beauty across Ireland’s most iconic and serene locations. Read More Self-Drive Vs. Private Chauffeur: Which Irish Tour Style Is Right For You? Planning a trip to Ireland? Discover the pros and cons of self-drive tours versus private chauffeur experiences to find the perfect travel style for your dream Irish adventure. Read More Discover Ireland With Confidence, Comfort, And A Sense Of Wonde"
+ },
+ {
+  "i": 18,
+  "doc": "wp-page",
+  "id": "35aea97",
+  "cls": "elementor-element elementor-element-35aea97 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 9416,
+  "h": 595,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1200px / 1200px",
+  "heads": [
+   {
+    "tag": "H2",
+    "text": "Self-Drive vs. Private Chauffeur: Which Irish Tour Style is Right for You? Two ways to see Ireland — one unforgettable j",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(51, 51, 51)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "Soulful Escapes: Wellness Retreats in Ireland Made for Women’s Travel",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(51, 51, 51)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H2",
+    "text": "The Ultimate Girls’ Getaway: 7 Towns in Ireland Every Women’s Group Will Love",
+    "family": "Roboto, sans-serif",
+    "size": "20px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(51, 51, 51)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Load More",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(204, 51, 102)",
+    "radius": "3px",
+    "padding": "16px 32px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "0px solid rgb(204, 51, 102)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/05/selfdrive-the-vee-drive-the-vee-clogheen-co-tipperary-master-1-6838581bcbadb.webp",
+    "w": 377,
+    "h": 251,
+    "fit": "cover",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/inisheer-island-co-social-media-1-680f65b12caff-768x496.webp",
+    "w": 377,
+    "h": 243,
+    "fit": "cover",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/caherconnell-stone-fort-and-sheepdog-demonstrations-co-clare-social-media-680f65ad061e6-768x512.webp",
+    "w": 377,
+    "h": 251,
+    "fit": "cover",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "Self-Drive vs. Private Chauffeur: Which Irish Tour Style is Right for You? Two ways to see Ireland — one unforgettable journey. Read More Soulful Escapes: Wellness Retreats in Ireland Made for Women’s Travel Read More The Ultimate Girls’ Getaway: 7 Towns in Ireland Every Women’s Group Will Love Read More"
+ },
+ {
+  "i": 19,
+  "doc": "wp-page",
+  "id": "788b1b2d",
+  "cls": "elementor-element elementor-element-788b1b2d e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 10011,
+  "h": 612,
+  "w": 1440,
+  "bg": "rgb(255, 251, 241)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Special Organizer Perks",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "Exclusive Personalized Travel Guide",
+    "family": "Inter, sans-serif",
+    "size": "23px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Custom Itinerary With Insider Tips",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "Handpicked Attractions",
+    "family": "Inter, sans-serif",
+    "size": "23px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Comprehensive Pre-Travel Checklist",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "Travel Checklist",
+    "family": "Inter, sans-serif",
+    "size": "23px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Packing Lists, Visa Tips, And More",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "Early Access To Special Offers",
+    "family": "Inter, sans-serif",
+    "size": "23px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Get First Access To Exclusive Deals",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "Exclusive Personalized Travel Guide",
+    "family": "Inter, sans-serif",
+    "size": "23px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Custom Itinerary With Insider Tips",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H5",
+    "text": "Handpicked Attractions",
+    "family": "Inter, sans-serif",
+    "size": "23px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Get a Custom Quote Today",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "8px",
+    "padding": "15px 40px",
+    "font": "Inter, sans-serif 24px 700",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": "Special Organizer Perks Exclusive Personalized Travel Guide Custom Itinerary With Insider Tips Handpicked Attractions Comprehensive Pre-Travel Checklist Travel Checklist Packing Lists, Visa Tips, And More Early Access To Special Offers Get First Access To Exclusive Deals Exclusive Personalized Travel Guide Custom Itinerary With Insider Tips Handpicked Attractions Comprehensive Pre-Travel Checklist Travel Checklist Packing Lists, Visa Tips, And More Early Access To Special Offers Get First Access To Exclusive Deals Exclusive Personalized Travel Guide Custom Itinerary With Insider Tips Handpicke"
+ },
+ {
+  "i": 20,
+  "doc": "wp-page",
+  "id": "99baa25",
+  "cls": "elementor-element elementor-element-99baa25 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 10623,
+  "h": 1439,
+  "w": 1440,
+  "bg": "rgba(0, 0, 0, 0)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Gallery",
+    "family": "Inter, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "40px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Cliffs Of Moher",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Ring Of Kerry",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Giant's Causeway",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "The Wild Atlantic Way",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Blarney Castle",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Killarney National Park",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "The Guinness Storehouse",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "The Rock Of Cashel",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Blarney Castle",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Killarney National Park",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "The Guinness Storehouse",
+    "family": "Inter, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "50px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "capitalize",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": {
+   "text": "From Majestic Castles To Breathtaking Coastal Views, Vibrant Cities To Peaceful Countryside, Ireland Is The Perfect Place To Celebrate Special Moments With Your",
+   "family": "Inter, sans-serif",
+   "size": "20px",
+   "weight": "400",
+   "lh": "25px",
+   "color": "rgb(84, 84, 84)",
+   "transform": "capitalize",
+   "ls": "normal"
+  },
+  "text": "Gallery From Majestic Castles To Breathtaking Coastal Views, Vibrant Cities To Peaceful Countryside, Ireland Is The Perfect Place To Celebrate Special Moments With Your Loved Ones. Whether It’s A Family Getaway, A Friend Reunion, Or A Milestone Celebration—Ireland Is Waiting! Cliffs Of Moher Ring Of Kerry Giant's Causeway The Wild Atlantic Way Blarney Castle Killarney National Park The Guinness Storehouse The Rock Of Cashel"
+ },
+ {
+  "i": 21,
+  "doc": "wp-page",
+  "id": "5ffd6b8f",
+  "cls": "elementor-element elementor-element-5ffd6b8f e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 12063,
+  "h": 670,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Stress-Free Payments with Our Easy Online Booking System",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "No More Payment Headaches",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Secure & Convenient",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Instant Booking Confirmation",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Flexible Payment Options",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "No More Payment Headaches",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Secure & Convenient",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Instant Booking Confirmation",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Flexible Payment Options",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "No More Payment Headaches",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Secure & Convenient",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Instant Booking Confirmation",
+    "family": "Inter, sans-serif",
+    "size": "20px",
+    "weight": "700",
+    "lh": "25px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/04/group-130-67dd3cda40f20.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-133-67dd3cdac1693.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-134-67dd3cda42a88.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-135-67dd3cdab61d7.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-130-67dd3cda40f20.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-133-67dd3cdac1693.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-134-67dd3cda42a88.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-135-67dd3cdab61d7.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-130-67dd3cda40f20.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/group-133-67dd3cdac1693.webp",
+    "w": 57,
+    "h": 56,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "Whether you're traveling solo, with a spouse, or in a group of friends—each traveler can pay individually online. No need to collect or manage payments for othe",
+   "family": "Inter, sans-serif",
+   "size": "18px",
+   "weight": "400",
+   "lh": "22px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Stress-Free Payments with Our Easy Online Booking System No More Payment Headaches Whether you're traveling solo, with a spouse, or in a group of friends—each traveler can pay individually online. No need to collect or manage payments for others. Secure & Convenient Enjoy fast, reliable transactions with top-level security—so you can book with confidence. Instant Booking Confirmation Once your trip details are set, your booking is confirmed right away. No delays, no confusion. Flexible Payment Options Choose from a range of payment methods to suit your preferences—making it simple and stress-f"
+ },
+ {
+  "i": 22,
+  "doc": "wp-page",
+  "id": "7e50aa97",
+  "cls": "elementor-element elementor-element-7e50aa97 e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 12733,
+  "h": 705,
+  "w": 1440,
+  "bg": "rgb(255, 255, 255)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "See What Our Groups Experienced",
+    "family": "Inter, sans-serif",
+    "size": "40px",
+    "weight": "700",
+    "lh": "52px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Margaret H.",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Stacy Pettijohn",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Frank & Ellie G.",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Margaret H.",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Stacy Pettijohn",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Frank & Ellie G.",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Margaret H.",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Stacy Pettijohn",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H6",
+    "text": "Frank & Ellie G.",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lh": "23px",
+    "color": "rgb(1, 74, 26)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/04/icomoon-free-quotes-right-67dd4868c8d38.webp",
+    "w": 41,
+    "h": 40,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/cape-clear-ferries-tour-co-cork-master-682ea8ca92a7e.webp",
+    "w": 65,
+    "h": 65,
+    "fit": "fill",
+    "radius": "50px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 117,
+    "h": 20,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/mulranny-beach-great-western-greenway-co-mayo-social-media-2-682eaa345c94c.webp",
+    "w": 65,
+    "h": 65,
+    "fit": "fill",
+    "radius": "50px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 117,
+    "h": 20,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/icomoon-free-quotes-right-67dd4868c8d38.webp",
+    "w": 41,
+    "h": 40,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/05/couple-walking-canal-sallins-grand-canal-greenway-co-kildare-social-media-682eaaf71b50f.webp",
+    "w": 65,
+    "h": 65,
+    "fit": "fill",
+    "radius": "50px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/frame-51208-67dcf319dcfae.webp",
+    "w": 117,
+    "h": 20,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/icomoon-free-quotes-right-67dd4868c8d38.webp",
+    "w": 41,
+    "h": 40,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/icomoon-free-quotes-right-67dd4868c8d38.webp",
+    "w": 41,
+    "h": 40,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "11 Days Ago",
+   "family": "Inter, sans-serif",
+   "size": "13px",
+   "weight": "300",
+   "lh": "20px",
+   "color": "rgb(119, 117, 117)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "See What Our Groups Experienced Margaret H. 11 Days Ago We always wanted to see Ireland, and Dream Trips Ireland made it more than we ever imagined. Everything was perfectly organized—from the gentle-paced sightseeing to our lovely stays in charming towns. Our chauffeur, Declan, felt like family by the end! This was our first international trip since retiring, and now we’re already planning the next one. Thank you, DTI! Stacy Pettijohn 7 Days Ago What impressed me most was how relaxed and smooth everything felt. We weren’t herded around—we had time to really enjoy each place. Glendalough broug"
+ },
+ {
+  "i": 23,
+  "doc": "wp-page",
+  "id": "28f088de",
+  "cls": "elementor-element elementor-element-28f088de e-flex e-con-boxed e-con e-parent e-lazyloaded",
+  "y": 13438,
+  "h": 394,
+  "w": 1440,
+  "bg": "rgb(1, 74, 26)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Important Information",
+    "family": "Inter, sans-serif",
+    "size": "30px",
+    "weight": "700",
+    "lh": "35px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H3",
+    "text": "Last Chance to Save - Inquire Your Dream Ireland Vacation Today!",
+    "family": "Inter, sans-serif",
+    "size": "30px",
+    "weight": "700",
+    "lh": "35px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/04/Frame-1000008299.webp",
+    "w": 53,
+    "h": 53,
+    "fit": "fill",
+    "radius": "0px"
+   },
+   {
+    "src": "/wp-content/uploads/2025/04/Frame-1000008298.webp",
+    "w": 53,
+    "h": 53,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "All packages include accommodation, transportation within Ireland, guided tours, and select meals.",
+   "family": "Inter, sans-serif",
+   "size": "24px",
+   "weight": "500",
+   "lh": "32px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Important Information All packages include accommodation, transportation within Ireland, guided tours, and select meals. Booking is easy—secure your spot with a deposit and pay online! Last Chance to Save - Inquire Your Dream Ireland Vacation Today! Don’t miss out on the best all-inclusive travel deals in Ireland. Take our quick survey to unlock exclusive discounts and plan your perfect trip!"
+ },
+ {
+  "i": 24,
+  "doc": "wp-page",
+  "id": "77bc5f0b",
+  "cls": "elementor-element elementor-element-77bc5f0b e-flex e-con-boxed e-con e-parent",
+  "y": 13831,
+  "h": 830,
+  "w": 1440,
+  "bg": "rgb(250, 250, 250)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Frequently Asked Questions",
+    "family": "Inter, sans-serif",
+    "size": "35px",
+    "weight": "700",
+    "lh": "40px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": {
+   "text": "Comfortable walking shoes, layers for Ireland’s changing weather, and a sense of adventure. We'll send you a full packing guide once you're booked.",
+   "family": "Inter, sans-serif",
+   "size": "18px",
+   "weight": "400",
+   "lh": "25px",
+   "color": "rgb(84, 89, 95)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Frequently Asked Questions How do I book a senior tour with Dream Trips Ireland? What should I pack for a senior-friendly tour? Are your tours suitable for travelers with limited mobility? What if I need to cancel my tour? Do you offer group discounts?"
+ },
+ {
+  "i": 25,
+  "doc": "wp-page",
+  "id": "59fb26b5",
+  "cls": "elementor-element elementor-element-59fb26b5 e-flex e-con-boxed e-con e-parent",
+  "y": 14661,
+  "h": 580,
+  "w": 1440,
+  "bg": "rgb(215, 244, 225)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1290px / 1290px",
+  "heads": [
+   {
+    "tag": "H3",
+    "text": "Download Our Free Travel Magazines",
+    "family": "Inter, sans-serif",
+    "size": "50px",
+    "weight": "700",
+    "lh": "65px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   },
+   {
+    "tag": "H4",
+    "text": "Explore the World from Your Screen! Download our free travel magazine today and uncover breathtaking destinations, exper",
+    "family": "Inter, sans-serif",
+    "size": "25px",
+    "weight": "500",
+    "lh": "32.5px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "Download Now",
+    "bg": "rgb(238, 118, 6)",
+    "color": "rgb(0, 28, 37)",
+    "radius": "12px",
+    "padding": "17px 15px",
+    "font": "Inter, sans-serif 28px 600",
+    "border": "0px none rgb(0, 28, 37)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/04/group-142-67fcbcc2f351a.webp",
+    "w": 604,
+    "h": 440,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": null,
+  "text": "Download Our Free Travel Magazines Explore the World from Your Screen! Download our free travel magazine today and uncover breathtaking destinations, expert tips and exclusive travel insights. Start planning your next adventure now! Download Now"
+ },
+ {
+  "i": 26,
+  "doc": "footer",
+  "id": "1b3faa4",
+  "cls": "elementor-element elementor-element-1b3faa4 e-flex e-con-boxed e-con e-parent",
+  "y": 15241,
+  "h": 363,
+  "w": 1440,
+  "bg": "rgb(19, 51, 30)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1390px / 1320px",
+  "heads": [],
+  "btns": [
+   {
+    "text": "Hamburger Toggle Menu",
+    "bg": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "0px 15px",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px 400",
+    "border": "0px none rgb(51, 51, 51)"
+   }
+  ],
+  "imgs": [
+   {
+    "src": "/wp-content/uploads/2025/01/DTItransparent-1536x660.png",
+    "w": 252,
+    "h": 98,
+    "fit": "fill",
+    "radius": "0px"
+   }
+  ],
+  "para": {
+   "text": "We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries",
+   "family": "\"Inter Tight\", sans-serif",
+   "size": "18px",
+   "weight": "300",
+   "lh": "25.2px",
+   "color": "rgb(255, 255, 255)",
+   "transform": "none",
+   "ls": "normal"
+  },
+  "text": "Call Now +1 866-217-6803 Email info@dreamtripsireland.com Address Kilroys House , Patrick Street, Mullingar ,Co. Westmeath, N91 N6CW Quick Links Home Solo Tours Group Tours Tours for Women Tours for Seniors About Us We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries, we make every Irish adventure seamless, authentic, and unforgettable."
+ },
+ {
+  "i": 27,
+  "doc": "footer",
+  "id": "b2f710c",
+  "cls": "elementor-element elementor-element-b2f710c e-flex e-con-boxed e-con e-parent",
+  "y": 15605,
+  "h": 70,
+  "w": 1440,
+  "bg": "rgb(0, 28, 37)",
+  "bgImage": "none",
+  "padding": "0px 60px",
+  "innerMax": "1390px / 1320px",
+  "heads": [
+   {
+    "tag": "H6",
+    "text": "© 2026 Dreamtripsireland. All rights reserved",
+    "family": "Inter, sans-serif",
+    "size": "18px",
+    "weight": "300",
+    "lh": "18px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [],
+  "imgs": [],
+  "para": null,
+  "text": "© 2026 Dreamtripsireland. All rights reserved Facebook Instagram"
+ },
+ {
+  "i": 28,
+  "doc": "footer",
+  "id": "4d7db1a",
+  "cls": "elementor-element elementor-element-4d7db1a sticky-footer-cta e-flex e-con-boxed e-con e-parent e-lazyloaded elementor-s",
+  "y": 900,
+  "h": 188,
+  "w": 20,
+  "bg": "rgb(245, 245, 245)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1390px / 0px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 20px 300",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ },
+ {
+  "i": 29,
+  "doc": "footer",
+  "id": "4d7db1a",
+  "cls": "elementor-element elementor-element-4d7db1a sticky-footer-cta e-flex e-con-boxed e-con e-parent e-lazyloaded elementor-s",
+  "y": 900,
+  "h": 72,
+  "w": 1440,
+  "bg": "rgb(245, 245, 245)",
+  "bgImage": "none",
+  "padding": "0px 10px",
+  "innerMax": "1390px / 1390px",
+  "heads": [
+   {
+    "tag": "H5",
+    "text": "",
+    "family": "Inter, sans-serif",
+    "size": "22px",
+    "weight": "400",
+    "lh": "22px",
+    "color": "rgb(5, 20, 11)",
+    "transform": "none",
+    "ls": "normal"
+   }
+  ],
+  "btns": [
+   {
+    "text": "",
+    "bg": "rgb(255, 158, 13)",
+    "color": "rgb(255, 255, 255)",
+    "radius": "0px",
+    "padding": "15px",
+    "font": "Inter, sans-serif 20px 300",
+    "border": "0px none rgb(255, 255, 255)"
+   }
+  ],
+  "imgs": [],
+  "para": null,
+  "text": ""
+ }
+]

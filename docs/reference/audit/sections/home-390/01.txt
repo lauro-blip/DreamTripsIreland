@@ -1,0 +1,10 @@
+# section 1 id=f83bc97 y=0 h=71 w=390
+div.e-con-full.e-parent.e-lazyloaded @0,0 390x71 bg:rgb(19, 51, 30) shadow:rgba(0, 0, 0, 0.12) 0px 7px 10px -3px
+ div.e-con-boxed @0,0 390x71 bg:rgba(21, 110, 55, 0) pad:0px 10px
+  div.e-con-inner @10,0 370x71 pad:5px 0px 0px
+   div.e-con-full @10,5 130x66 pad:7px 0px gap:20px
+      a @10,12 130x50 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:
+       img.attachment-full.size-full.wp-image-94741 @10,12 117x50 "" src:~/2023/10/dtitransparent-686fbae91b8b3-1.webp fit:fill
+   div.e-con-full @140,5 241x66 pad:10px gap:20px
+       a.elementor-icon @335,20 35x35 font:-apple-system 35px/35px w400 c:rgb(255, 136, 62) ta:center href:#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEwNjY2MCIsInRvZ2dsZSI6ZmFsc2V9
+        i.icon.icon-menu-3 @335,20 35x35 icon:icon icon-menu-3 35px c:rgb(255, 136, 62)

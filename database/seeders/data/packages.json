@@ -1,0 +1,2348 @@
+[
+ {
+  "wp_id": 62150,
+  "slug": "historical-ireland-2",
+  "title": "Historical Ireland",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": true,
+  "was_price": 1628,
+  "price": 1389,
+  "discount_label": "15% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Discover Ireland’s rich history on this 11-day tour from Dublin. Explore ancient castles, museums, and breathtaking sites like Trinity College, Newgrange, and Blarney Castle. Perfect for history and culture enthusiasts.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Newgrange Passage Tomb",
+   "Lismore Castle",
+   "Rock of Cashel",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Cliffs of Moher",
+   "Galway City",
+   "Connemara",
+   "Aran Islands",
+   "Croagh Patrick"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin 1 night",
+    "nights": null
+   },
+   {
+    "place": "Meath 1 night",
+    "nights": null
+   },
+   {
+    "place": "Waterford 1 night",
+    "nights": null
+   },
+   {
+    "place": "Cork 1 night",
+    "nights": null
+   },
+   {
+    "place": "Kerry 2 nights",
+    "nights": null
+   },
+   {
+    "place": "Clare 1 night",
+    "nights": null
+   },
+   {
+    "place": "Galway 2 nights",
+    "nights": null
+   },
+   {
+    "place": "Mayo 1 night",
+    "nights": null
+   },
+   {
+    "place": "Dublin 1 night",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-historical-ireland.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-4.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-4.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Day-1-2.jpg",
+  "appears_on": [
+   "group-tours",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-18T05:49:30"
+ },
+ {
+  "wp_id": 62259,
+  "slug": "haunted-ireland",
+  "title": "Haunted Ireland",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": false,
+  "was_price": 1089,
+  "price": 850,
+  "discount_label": "22% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Experience Ireland's haunted side on this 8-day tour, from $850. Explore eerie forests, haunted castles, and folklore for a thrilling, supernatural adventure. Perfect for mythology and ghost enthusiasts.",
+  "highlights": [
+   "Cabra Castle & Dún na Rí Forest",
+   "Castle Leslie Estate",
+   "Mount Falcon Estate, Mayo",
+   "Kylemore Abbey & Dunguaire Castle",
+   "Adare Castle & Desmond Hall",
+   "Waterford Castle",
+   "Leap Castle",
+   "Hill of Uisneach & Loughcrew Cairns",
+   "Galway’s Abbeyglen Castle Hotel",
+   "Dublin Departure"
+  ],
+  "overnights": [
+   {
+    "place": "Cavan",
+    "nights": "1"
+   },
+   {
+    "place": "Monaghan",
+    "nights": "1"
+   },
+   {
+    "place": "Mayo",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Limerick",
+    "nights": "1"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   },
+   {
+    "place": "Meath",
+    "nights": "1"
+   }
+  ],
+  "nights": 7,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-haunted-ireland.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-3.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-3.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Day-1.jpg",
+  "appears_on": [
+   "group-tours",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-21T02:07:35"
+ },
+ {
+  "wp_id": 62299,
+  "slug": "honeymoon",
+  "title": "Honeymoon",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": false,
+  "was_price": 1138,
+  "price": 899,
+  "discount_label": "21% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Celebrate your honeymoon in Ireland. Explore enchanting castles, stunning landscapes, and picturesque countryside, staying in historic castles or cozy B&Bs for unforgettable memories.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Cliffs of Moher"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Midlands",
+    "nights": "1"
+   }
+  ],
+  "nights": 6,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-honeymoon.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-4-1.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-4-1.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Day-1.jpeg",
+  "appears_on": [
+   "group-tours",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-21T02:16:38"
+ },
+ {
+  "wp_id": 62316,
+  "slug": "live-in-luxury",
+  "title": "Live in Luxury",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": false,
+  "was_price": 989,
+  "price": 1178,
+  "discount_label": null,
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Explore Ireland's beauty on a 10-day luxury tour with gourmet dining and stays in castles and five-star hotels. Enjoy majestic landscapes, charming towns, and rich culture for unforgettable memories.",
+  "highlights": [
+   "Belvedere House and Gardens",
+   "Cliffs of Moher",
+   "The Burren",
+   "Aran Islands",
+   "Galway City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Waterford Crystal",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Limerick City"
+  ],
+  "overnights": [
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Mayo",
+    "nights": "1"
+   },
+   {
+    "place": "Dublin",
+    "nights": "2"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Limerick",
+    "nights": "1"
+   }
+  ],
+  "nights": 10,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-historical-ireland.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-6.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-6.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Day-1-2.jpeg",
+  "appears_on": [
+   "group-tours",
+   "home",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-21T02:33:47"
+ },
+ {
+  "wp_id": 62338,
+  "slug": "relaxed-pace",
+  "title": "Relaxed Pace",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": false,
+  "was_price": 1199,
+  "price": 999,
+  "discount_label": "17% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Explore Ireland with this 9-night itinerary, starting at $999. Discover iconic landmarks like Blarney Castle and the Cliffs of Moher, while enjoying a perfect mix of guided tours and free time.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Cliffs of Moher",
+   "Galway City",
+   "Aran Islands"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Cork",
+    "nights": "2"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Meath",
+    "nights": "1"
+   }
+  ],
+  "nights": 9,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-historical-ireland.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-6-1.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-6-1.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-21T104600.527.jpg",
+  "appears_on": [
+   "group-tours",
+   "home",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-21T02:46:37"
+ },
+ {
+  "wp_id": 62371,
+  "slug": "short-break-away",
+  "title": "Short Break Away",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": false,
+  "was_price": 311,
+  "price": 445,
+  "discount_label": null,
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Experience the best of southern Ireland in five days. Starting and ending in Dublin, explore ancient castles, picturesque coastlines, and captivating cultural landmarks for a quick yet unforgettable adventure.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "1"
+   },
+   {
+    "place": "Midland",
+    "nights": "1"
+   },
+   {
+    "place": "Dublin",
+    "nights": "1"
+   }
+  ],
+  "nights": 5,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-honeymoon.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-7.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-7.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/11/Untitled-design-20.jpg",
+  "appears_on": [
+   "group-tours",
+   "home",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-21T03:42:58"
+ },
+ {
+  "wp_id": 62382,
+  "slug": "southern-loop",
+  "title": "Southern Loop",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": false,
+  "was_price": 799,
+  "price": 699,
+  "discount_label": "13% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Set off on a Southern Ireland adventure with our popular Southern Loop self-driving tour. Starting in Dublin, explore charming towns, historic landmarks, and stunning landscapes in Cork, Galway, and beyond for unforgettable memories.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Cliffs of Moher",
+   "Galway City"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Midlands",
+    "nights": "1"
+   }
+  ],
+  "nights": 7,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-historical-ireland.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-8.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-8.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-21T122557.620.jpg",
+  "appears_on": [
+   "group-tours",
+   "home",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-21T04:29:29"
+ },
+ {
+  "wp_id": 62390,
+  "slug": "the-full-circle",
+  "title": "The Full Circle",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": false,
+  "was_price": 1699,
+  "price": 1599,
+  "discount_label": "6% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Explore Southern Ireland on our Southern Loop self-driving tour. Start in Dublin, visit charming towns, historic landmarks, and breathtaking landscapes in Cork, Galway, and The Burren, before ending in the serene Midlands.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Cliffs of Moher",
+   "Galway City",
+   "Aran Islands",
+   "Croagh Patrick",
+   "Giant’s Causeway",
+   "Belfast City",
+   "Newgrange Passage Tomb"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "2"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Mayo",
+    "nights": "1"
+   },
+   {
+    "place": "Donegal",
+    "nights": "1"
+   },
+   {
+    "place": "Belfast",
+    "nights": "2"
+   },
+   {
+    "place": "Meath",
+    "nights": "1"
+   }
+  ],
+  "nights": 14,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/full-circle.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-9.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-9.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-10.jpg",
+  "appears_on": [
+   "group-tours",
+   "home",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-21T05:16:13"
+ },
+ {
+  "wp_id": 62405,
+  "slug": "wild-atlantic-way",
+  "title": "Wild Atlantic Way",
+  "tour_types": [
+   "self-drive"
+  ],
+  "featured": false,
+  "was_price": 1399,
+  "price": 1299,
+  "discount_label": "7% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support",
+   "Irish Owned",
+   "Local Experts"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Experience the Wild Atlantic Way on a 13-day \"Malin to Mizen\" tour from Donegal to Cork. Discover dramatic coastal scenery, historic landmarks, and vibrant culture for an unforgettable Irish adventure.",
+  "highlights": [
+   "Newgrange Passage Tomb",
+   "Blue Stack Mountain",
+   "Croagh Patrick",
+   "Connemara",
+   "Cliffs of Moher",
+   "Limerick City",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Blarney Castle and Blarney Stone",
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse"
+  ],
+  "overnights": [
+   {
+    "place": "Meath",
+    "nights": "1"
+   },
+   {
+    "place": "Donegal",
+    "nights": "2"
+   },
+   {
+    "place": "Sligo",
+    "nights": "1"
+   },
+   {
+    "place": "Mayo",
+    "nights": "2"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Dublin",
+    "nights": "1"
+   }
+  ],
+  "nights": 12,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/full-circle.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-11.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-11.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-11.jpg",
+  "appears_on": [
+   "group-tours",
+   "home",
+   "self-drive",
+   "small-group-tours"
+  ],
+  "wp_date": "2024-10-21T05:50:56"
+ },
+ {
+  "wp_id": 62417,
+  "slug": "haunted-ireland-2",
+  "title": "Haunted Ireland",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 1229,
+  "price": 990,
+  "discount_label": "19% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Join our exclusive tour and explore Ireland's eerie legends and mystical secrets. Visit sites like Dún na Rí Forest and Dunboyne Castle, uncovering tales of Cú Chulainn and the Bloody Chapel. Perfect for folklore enthusiasts.",
+  "highlights": [
+   "Cabra Castle & Dún na Rí Forest",
+   "Castle Leslie Estate",
+   "Mount Falcon Estate, Mayo",
+   "Kylemore Abbey & Dunguaire Castle",
+   "Adare Castle & Desmond Hall",
+   "Waterford Castle",
+   "Leap Castle",
+   "Hill of Uisneach & Loughcrew Cairns",
+   "Galway’s Abbeyglen Castle Hotel",
+   "Dublin Departure"
+  ],
+  "overnights": [
+   {
+    "place": "Cavan",
+    "nights": "1"
+   },
+   {
+    "place": "Monaghan",
+    "nights": "1"
+   },
+   {
+    "place": "Mayo",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Limerick",
+    "nights": "1"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   },
+   {
+    "place": "Meath",
+    "nights": "1"
+   }
+  ],
+  "nights": 7,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-haunted-ireland.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-27.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-27.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-21T144826.637.jpg",
+  "appears_on": [
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-21T06:37:22"
+ },
+ {
+  "wp_id": 62426,
+  "slug": "historical-ireland",
+  "title": "Historical Ireland",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 3839,
+  "price": 3600,
+  "discount_label": "6% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Embark on an 11-day journey through Ireland’s rich history, culture, and stunning landscapes. Starting in Dublin, visit iconic landmarks like Trinity College, Newgrange, and Blarney Castle, while exploring picturesque counties like Waterford, Mayo, and Kerry.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Newgrange Passage Tomb",
+   "Lismore Castle",
+   "Rock of Cashel",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Cliffs of Moher",
+   "Galway City",
+   "Connemara",
+   "Aran Islands",
+   "Croagh Patrick"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin 1 night",
+    "nights": null
+   },
+   {
+    "place": "Meath 1 night",
+    "nights": null
+   },
+   {
+    "place": "Waterford 1 night",
+    "nights": null
+   },
+   {
+    "place": "Cork 1 night",
+    "nights": null
+   },
+   {
+    "place": "Kerry 2 nights",
+    "nights": null
+   },
+   {
+    "place": "Clare 1 night",
+    "nights": null
+   },
+   {
+    "place": "Galway 2 nights",
+    "nights": null
+   },
+   {
+    "place": "Mayo 1 night",
+    "nights": null
+   },
+   {
+    "place": "Dublin 1 night",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-historical-ireland.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-28.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-28.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-28-1.jpg",
+  "appears_on": [
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-21T08:35:14"
+ },
+ {
+  "wp_id": 62438,
+  "slug": "honeymoon-2",
+  "title": "Honeymoon",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 2000,
+  "price": 1930,
+  "discount_label": "4% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Join an unforgettable 11-day journey through Ireland’s history, culture, and landscapes. Starting in Dublin, explore landmarks like Trinity College, Newgrange, and Blarney Castle, while discovering counties like Waterford, Mayo, and Kerry. Perfect for curious travelers.",
+  "highlights": [
+   "Dublin",
+   "Ring of Kerry",
+   "Cliffs of Moher",
+   "Galway",
+   "Killarney National Park"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Midlands",
+    "nights": "1"
+   }
+  ],
+  "nights": 6,
+  "map_image": null,
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-29.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-29.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-21T163331.592.jpg",
+  "appears_on": [
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-21T08:55:39"
+ },
+ {
+  "wp_id": 62440,
+  "slug": "irelands-spiritual-tour",
+  "title": "Ireland’s Spiritual Tour",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 1849,
+  "price": 1700,
+  "discount_label": "8% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Experience a transformative 10-day Spiritual Tour of Ireland with a personalized itinerary, chauffeur, and diverse accommodations. Explore sacred sites like Knock Shrine, Glenstal Abbey, and Clonmacnoise Monastery. Enjoy traditional Irish breakfasts, stunning landscapes, and expert guidance. Flexible payment plans available. Book now for an unforgettable spiritual adventure!",
+  "highlights": [],
+  "overnights": [],
+  "nights": null,
+  "map_image": null,
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-30.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-30.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-21T171841.624.jpg",
+  "appears_on": [
+   "home",
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-21T09:19:29"
+ },
+ {
+  "wp_id": 62449,
+  "slug": "live-in-luxury-2",
+  "title": "Live in Luxury",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 1399,
+  "price": 1566,
+  "discount_label": null,
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Experience Ireland's beauty on a 10-day luxury tour. Enjoy gourmet dining and stays in stately manor houses, castles, and five-star hotels. Explore iconic landmarks, charming counties, and lively cities from Clare to Limerick.",
+  "highlights": [
+   "Belvedere House and Gardens",
+   "Cliffs of Moher",
+   "The Burren",
+   "Aran Islands",
+   "Galway City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Waterford Crystal",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Limerick City"
+  ],
+  "overnights": [
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Mayo",
+    "nights": "1"
+   },
+   {
+    "place": "Dublin",
+    "nights": "2"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Limerick",
+    "nights": "1"
+   }
+  ],
+  "nights": 10,
+  "map_image": null,
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-31.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-31.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-21T174755.951.jpg",
+  "appears_on": [
+   "home",
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-21T09:49:02"
+ },
+ {
+  "wp_id": 62455,
+  "slug": "short-break-away-2",
+  "title": "Short Break Away",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 549,
+  "price": 624,
+  "discount_label": null,
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Discover Ireland's beauty on this 5-day tour, perfect for travelers short on time. Starting in Dublin, explore southern Ireland's stunning landscapes, historic landmarks, and vibrant culture for an unforgettable introduction.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "1"
+   },
+   {
+    "place": "Midland",
+    "nights": "1"
+   },
+   {
+    "place": "Dublin",
+    "nights": "1"
+   }
+  ],
+  "nights": 5,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-honeymoon.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-32.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-32.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-21T181220.367.jpg",
+  "appears_on": [
+   "home",
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-21T10:14:33"
+ },
+ {
+  "wp_id": 62460,
+  "slug": "wild-atlantic-way-2",
+  "title": "Wild Atlantic Way",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 4299,
+  "price": 4100,
+  "discount_label": "5% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Set off on a breathtaking journey along Ireland’s Wild Atlantic Way, from Donegal's cliffs to Cork’s southernmost point. Enjoy stunning coastal views, charming towns, historic landmarks, and rich Irish culture on this unforgettable road trip.",
+  "highlights": [
+   "Newgrange Passage Tomb",
+   "Blue Stack Mountain",
+   "Croagh Patrick",
+   "Connemara",
+   "Cliffs of Moher",
+   "Limerick City",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Blarney Castle and Blarney Stone",
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse"
+  ],
+  "overnights": [
+   {
+    "place": "Meath",
+    "nights": "1"
+   },
+   {
+    "place": "Donegal",
+    "nights": "2"
+   },
+   {
+    "place": "Sligo",
+    "nights": "1"
+   },
+   {
+    "place": "Mayo",
+    "nights": "2"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Dublin",
+    "nights": "1"
+   }
+  ],
+  "nights": 12,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/full-circle.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-35.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-35.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-21T183747.617.jpg",
+  "appears_on": [
+   "home",
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-21T10:38:30"
+ },
+ {
+  "wp_id": 62543,
+  "slug": "southern-loop-2",
+  "title": "Southern Loop",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 1999,
+  "price": 1930,
+  "discount_label": "3% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Discover Southern Ireland on the popular Southern Loop self-driving tour. Starting in Dublin, explore charming towns like Cork and Galway, iconic sites like Kilmainham Gaol, and breathtaking landscapes, concluding in the serene Midlands.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Cliffs of Moher",
+   "Galway City"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Midlands",
+    "nights": "1"
+   }
+  ],
+  "nights": 7,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/self-drive-historical-ireland.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-33.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-33.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-33.jpg",
+  "appears_on": [
+   "home",
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-22T02:05:23"
+ },
+ {
+  "wp_id": 62570,
+  "slug": "the-full-circle-2",
+  "title": "The Full Circle",
+  "tour_types": [
+   "chauffeur-driven"
+  ],
+  "featured": false,
+  "was_price": 4999,
+  "price": 4100,
+  "discount_label": "18% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Join a 14-day guided tour around Ireland’s iconic attractions, from the Cliffs of Moher to the Guinness Storehouse. Experience Ireland’s rich culture, stunning landscapes, and historic sites for an unforgettable adventure. Perfect for exploring the Emerald Isle.",
+  "highlights": [
+   "Dublin City",
+   "Trinity College and Book of Kells",
+   "Guinness Storehouse",
+   "Blarney Castle and Blarney Stone",
+   "Ring of Kerry",
+   "Dingle Peninsula",
+   "Cliffs of Moher",
+   "Galway City",
+   "Aran Islands",
+   "Croagh Patrick",
+   "Giant’s Causeway",
+   "Belfast City",
+   "Newgrange Passage Tomb"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "2"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Kerry",
+    "nights": "2"
+   },
+   {
+    "place": "Clare",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Mayo",
+    "nights": "1"
+   },
+   {
+    "place": "Donegal",
+    "nights": "1"
+   },
+   {
+    "place": "Belfast",
+    "nights": "2"
+   },
+   {
+    "place": "Meath",
+    "nights": "1"
+   }
+  ],
+  "nights": 14,
+  "map_image": "https://storage.googleapis.com/goeurotours/06/full-circle.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-34.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-34.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Dunbrody-Famine-Ship-94-1.jpg",
+  "appears_on": [
+   "home",
+   "private-escorted"
+  ],
+  "wp_date": "2024-10-22T02:20:28"
+ },
+ {
+  "wp_id": 62623,
+  "slug": "best-of-ireland-south",
+  "title": "Irish Classic Tour",
+  "tour_types": [
+   "large-coach-tours",
+   "small-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 2999,
+  "price": 2524,
+  "discount_label": "16% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Discover Ireland’s beauty on this 13-day journey, starting in Dublin. Explore iconic landmarks like the Cliffs of Moher, Blarney Castle, and the Waterford Crystal factory. Enjoy stunning scenery, charming towns, and a full circuit of the Emerald Isle.",
+  "highlights": [],
+  "overnights": [],
+  "nights": null,
+  "map_image": "https://storage.googleapis.com/goeurotours/10/16612599743491.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-15.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-15.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-22T135206.678.jpg",
+  "appears_on": [
+   "coach-tours-large-group",
+   "coach-tours-small-group"
+  ],
+  "wp_date": "2024-10-22T05:40:19"
+ },
+ {
+  "wp_id": 62793,
+  "slug": "irish-adventure",
+  "title": "Irish Adventure",
+  "tour_types": [
+   "large-coach-tours",
+   "small-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 1200,
+  "price": 1170,
+  "discount_label": "3% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Experience Ireland’s countryside as a skilled farmer herds sheep with his loyal dogs. Then, explore Titanic’s last port of call on a guided tour, revealing the ship’s final voyage and its historical impact. A perfect mix of rural charm and historic intrigue.",
+  "highlights": [
+   "Waterford Crystal Factory Tour",
+   "Cliffs of Moher",
+   "Blarney Castle",
+   "Giant’s Causeway",
+   "Knock Shrine",
+   "Titanic Belfast"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   },
+   {
+    "place": "Killarney",
+    "nights": "2"
+   },
+   {
+    "place": "Galway",
+    "nights": "1"
+   },
+   {
+    "place": "Derry",
+    "nights": "1"
+   },
+   {
+    "place": "Belfast",
+    "nights": "1"
+   }
+  ],
+  "nights": 7,
+  "map_image": "https://storage.googleapis.com/goeurotours/10/16615626022936-map.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-16.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-16.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-22T141003.665.jpg",
+  "appears_on": [
+   "coach-tours-large-group",
+   "coach-tours-small-group"
+  ],
+  "wp_date": "2024-10-22T06:13:47"
+ },
+ {
+  "wp_id": 62810,
+  "slug": "irish-gold",
+  "title": "Irish Gold",
+  "tour_types": [
+   "large-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 1599,
+  "price": 1580,
+  "discount_label": "1% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Enjoy authentic Irish coffee and live music at the cozy Marine Bar in Dungarvan. Explore Ireland’s rich history with expert guides on walking tours of Trinity College, Galway's vibrant streets, and historic Waterford. A perfect blend of culture, history, and local flavor.",
+  "highlights": [
+   "Sean’s Bar in Athlone – the Oldest Pub in Europe (CIE Tours Exclusive)",
+   "Blarney Castle",
+   "Trinity College and The Book of Kells",
+   "Cliffs of Moher",
+   "House of Waterford Crystal",
+   "Jaunting Car Ride",
+   "Ring of Kerry Highlights",
+   "Kylemore Abbey & Gardens"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "2"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Killarney",
+    "nights": "2"
+   },
+   {
+    "place": "Dungarvan",
+    "nights": "1"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   }
+  ],
+  "nights": 8,
+  "map_image": null,
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-17.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-17.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-22T142831.570.jpg",
+  "appears_on": [
+   "coach-tours-large-group"
+  ],
+  "wp_date": "2024-10-22T06:32:53"
+ },
+ {
+  "wp_id": 62822,
+  "slug": "irish-odyssey",
+  "title": "Irish Odyssey",
+  "tour_types": [
+   "large-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 2399,
+  "price": 2270,
+  "discount_label": "5% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Savor an authentic Irish coffee at the South Pole Inn while learning about Tom Crean’s heroic South Pole expedition. Enjoy a step dancing performance at Cabra Castle Hotel, then taste local craft beer at Clarke's Bar in Drogheda for a perfect Irish cultural experience.",
+  "highlights": [
+   "Ballintubber Abbey",
+   "Belleek Pottery",
+   "Brú na Boinne Visitor Center",
+   "Cliffs of Moher",
+   "Giant’s Causeway",
+   "Kilmainham Gaol",
+   "Kylemore Abbey",
+   "Titanic Belfast"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "2"
+   },
+   {
+    "place": "Cork",
+    "nights": "1"
+   },
+   {
+    "place": "Killarney",
+    "nights": "2"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Derry",
+    "nights": "2"
+   },
+   {
+    "place": "Kingscourt",
+    "nights": "1"
+   },
+   {
+    "place": "Meath",
+    "nights": "1"
+   }
+  ],
+  "nights": 11,
+  "map_image": "https://storage.googleapis.com/goeurotours/10/od-map-890x1024-1.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-21.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-21.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-22T145023.668.jpg",
+  "appears_on": [
+   "coach-tours-large-group"
+  ],
+  "wp_date": "2024-10-22T06:51:03"
+ },
+ {
+  "wp_id": 62849,
+  "slug": "jewels-of-ireland",
+  "title": "Jewels Of Ireland",
+  "tour_types": [
+   "large-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 3299,
+  "price": 3121,
+  "discount_label": "5% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support",
+   "Irish Owned",
+   "Local Experts"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Explore Ireland’s breathtaking landscapes and heritage on this curated tour. Visit cities like Dublin and Galway, and landmarks like the Cliffs of Moher and Giant's Causeway. Enjoy authentic experiences, daily breakfast, and a farewell dinner in Dublin. Secure your spot today!",
+  "highlights": [
+   "Blasket Centre",
+   "Brú na Bóinne",
+   "Kylemore Abbey",
+   "Donegal Castle",
+   "Giant’s Causeway",
+   "Slieve League Cliffs",
+   "Belleek Pottery",
+   "Titanic Belfast",
+   "Hillsborough Castle"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "2"
+   },
+   {
+    "place": "Kinsale",
+    "nights": "1"
+   },
+   {
+    "place": "Killarney",
+    "nights": "2"
+   },
+   {
+    "place": "Shannon",
+    "nights": "1"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Donegal",
+    "nights": "2"
+   },
+   {
+    "place": "Belfast",
+    "nights": "1"
+   },
+   {
+    "place": "Kingscourt",
+    "nights": "1"
+   },
+   {
+    "place": "Meath",
+    "nights": "1"
+   }
+  ],
+  "nights": 13,
+  "map_image": "https://storage.googleapis.com/goeurotours/10/jew-map-1.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-22.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-22.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Rectangle-3075-1.png",
+  "appears_on": [
+   "coach-tours-large-group"
+  ],
+  "wp_date": "2024-10-22T07:20:12"
+ },
+ {
+  "wp_id": 62878,
+  "slug": "taste-of-ireland",
+  "title": "Taste of Ireland",
+  "tour_types": [
+   "new-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 1299,
+  "price": 1215,
+  "discount_label": "6% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support",
+   "Irish Owned",
+   "Local Experts"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Discover Ireland's magic with our Taste of Ireland tour, visiting iconic spots like Blarney Castle and the Cliffs of Moher. Choose from 5, 6, or 7-day options for a flexible, unforgettable adventure.",
+  "highlights": [
+   "Skellig Experience",
+   "Medieval Castle Banquet",
+   "Blarney Castle",
+   "Dublin Castle",
+   "Cliffs of Moher",
+   "Ring of Kerry",
+   "Sheepdog Demonstration",
+   "Merry Ploughboy Pub"
+  ],
+  "overnights": [
+   {
+    "place": "Clayton Hotel Limerick",
+    "nights": null
+   },
+   {
+    "place": "Academy Plaza Hotel, Dublin",
+    "nights": null
+   },
+   {
+    "place": "Clayton Hotel Ballsbridge, Dublin",
+    "nights": null
+   },
+   {
+    "place": "Killarney Towers Hotel, Killarney",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://www.cietours.com/sites/default/files/2023-10-package-images/16977643708381.png",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-23.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-23.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-22T151302.684.jpg",
+  "appears_on": [
+   "new-coach-tours"
+  ],
+  "wp_date": "2024-10-22T07:48:46"
+ },
+ {
+  "wp_id": 62881,
+  "slug": "ireland-south-daytripper",
+  "title": "Ireland South Daytripper",
+  "tour_types": [
+   "new-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 2000,
+  "price": 1995,
+  "discount_label": "0% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Enjoy a hassle-free Irish getaway, based in the charming village of Adare. Explore iconic southern sites like the Cliffs of Moher, Blarney Castle, and Galway on exciting day trips without the stress of moving. Book now for an immersive South Ireland adventure!",
+  "highlights": [
+   "Taylor’s Three Rock",
+   "Ring of Kerry Highlights",
+   "Cliffs of Moher",
+   "Cobh",
+   "South Pole Inn",
+   "Dingle Peninsula",
+   "Sheepdog Demonstration",
+   "Blarney Castle",
+   "Dublin Tour",
+   "Jaunting Car Ride in Kilkenny"
+  ],
+  "overnights": [
+   {
+    "place": "The Dunraven Adare",
+    "nights": null
+   },
+   {
+    "place": "Aloft Dublin City Hotel",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": null,
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-24.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-24.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-29.jpg",
+  "appears_on": [
+   "new-coach-tours"
+  ],
+  "wp_date": "2024-10-22T07:56:04"
+ },
+ {
+  "wp_id": 62885,
+  "slug": "evergreen-ireland-north",
+  "title": "Evergreen Ireland North",
+  "tour_types": [
+   "new-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 1020,
+  "price": 1015,
+  "discount_label": "0% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Explore Northern Ireland’s stunning beauty on our winter tours. Visit iconic spots like the Giant’s Causeway, Carlingford, and Donegal. Enjoy scenic wonders, vibrant cities, and cozy fireside moments for an unforgettable experience.",
+  "highlights": [
+   "Sean’s Bar in Athlone",
+   "Galway",
+   "Giant’s Causeway",
+   "Crosskeys Inn",
+   "Carlingford",
+   "The Merry Ploughboy Pub",
+   "Titanic Belfast",
+   "Sheepdog Demonstration"
+  ],
+  "overnights": [
+   {
+    "place": "Station House Hotel – Letterkenny, Donegal",
+    "nights": null
+   },
+   {
+    "place": "Academy Plaza Hotel, Dublin",
+    "nights": null
+   },
+   {
+    "place": "Galway Bay Hotel",
+    "nights": null
+   },
+   {
+    "place": "AC Hotel by Marriott Belfast",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://storage.googleapis.com/goeurotours/10/16977645783280.png",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-25.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-25.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-22T155408.508.jpg",
+  "appears_on": [
+   "new-coach-tours"
+  ],
+  "wp_date": "2024-10-22T08:00:04"
+ },
+ {
+  "wp_id": 62888,
+  "slug": "evergreen-ireland-south",
+  "title": "Evergreen Ireland South",
+  "tour_types": [
+   "new-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 1100,
+  "price": 1065,
+  "discount_label": "3% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Join our Southern Ireland tours and explore must-see attractions like the Cliffs of Moher, Blarney Castle, and the Ring of Kerry. Enjoy a perfect mix of guided exploration and free time to discover Ireland's hidden gems. Book today for a memorable adventure!",
+  "highlights": [
+   "The Merry Ploughboy Pub",
+   "Blarney Castle",
+   "Cliffs of Moher",
+   "Kilkenny",
+   "Ring of Kerry Highlights",
+   "The Guinness Storehouse",
+   "Bunratty Castle Banquet"
+  ],
+  "overnights": [
+   {
+    "place": "The Merry Ploughboy Pub",
+    "nights": null
+   },
+   {
+    "place": "Blarney Castle",
+    "nights": null
+   },
+   {
+    "place": "Cliffs of Moher",
+    "nights": null
+   },
+   {
+    "place": "Kilkenny",
+    "nights": null
+   },
+   {
+    "place": "Ring of Kerry Highlights",
+    "nights": null
+   },
+   {
+    "place": "The Guinness Storehouse",
+    "nights": null
+   },
+   {
+    "place": "Bunratty Castle Banquet",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://storage.googleapis.com/goeurotours/10/16977645832339.png",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-26.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-26.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-22T160946.738.jpg",
+  "appears_on": [
+   "new-coach-tours"
+  ],
+  "wp_date": "2024-10-22T08:11:41"
+ },
+ {
+  "wp_id": 62924,
+  "slug": "irish-heritage-and-dromoland-castle",
+  "title": "Irish Heritage and Dromoland Castle",
+  "tour_types": [
+   "large-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 2999,
+  "price": 2120,
+  "discount_label": "29% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Irish Heritage and Dromoland Castle",
+  "highlights": [
+   "Cliffs of Moher",
+   "Sheepdog Demonstration",
+   "Glasnevin Cemetery Museum",
+   "House of Waterford Crystal",
+   "King John’s Castle",
+   "Ring of Kerry",
+   "Blarney Castle"
+  ],
+  "overnights": [
+   {
+    "place": "Limerick: 1 night",
+    "nights": null
+   },
+   {
+    "place": "Killarney: 2 night",
+    "nights": null
+   },
+   {
+    "place": "Waterford: 1 night",
+    "nights": null
+   },
+   {
+    "place": "Dublin: 3 nights",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://storage.googleapis.com/goeurotours/10/her-map.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-18.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-18.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Untitled-design-2024-10-22T231937.397.jpg",
+  "appears_on": [
+   "coach-tours-large-group",
+   "home"
+  ],
+  "wp_date": "2024-10-22T15:24:47"
+ },
+ {
+  "wp_id": 62932,
+  "slug": "irish-legends-tour",
+  "title": "Irish Legends Tour",
+  "tour_types": [
+   "large-coach-tours",
+   "small-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 1899,
+  "price": 1805,
+  "discount_label": "5% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Join a magical nine-day journey through Ireland's storied past, blending myth and history. Travel from Dublin to iconic spots like Kerry, Cork, and the Aran Islands, exploring ancient castles and monasteries. Uncover timeless tales and Ireland's enchanting landscapes.",
+  "highlights": [
+   "Cliffs of Moher",
+   "Cobh Heritage Centre",
+   "Clonmacnoise Monastic Site",
+   "Sean’s Bar, the Oldest Pub in Europe",
+   "Dun Aengus Fort",
+   "Dunbrody Famine Ship",
+   "Irish National Stud & Gardens"
+  ],
+  "overnights": [
+   {
+    "place": "Dublin",
+    "nights": "1"
+   },
+   {
+    "place": "Kilkenny",
+    "nights": "1"
+   },
+   {
+    "place": "Waterford",
+    "nights": "1"
+   },
+   {
+    "place": "Killarney",
+    "nights": "2"
+   },
+   {
+    "place": "Galway",
+    "nights": "2"
+   },
+   {
+    "place": "Athlone",
+    "nights": "1"
+   }
+  ],
+  "nights": 8,
+  "map_image": "https://storage.googleapis.com/goeurotours/10/map-1-2.jpg",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-20.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-20.jpg",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Dunbrody-Famine-Ship.jpg",
+  "appears_on": [
+   "coach-tours-large-group",
+   "coach-tours-small-group",
+   "home"
+  ],
+  "wp_date": "2024-10-22T15:38:36"
+ },
+ {
+  "wp_id": 64358,
+  "slug": "best-of-ireland-south-2",
+  "title": "Best of Ireland South",
+  "tour_types": [
+   "large-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 2000,
+  "price": 1434,
+  "discount_label": "28% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Dedicated Local Driver",
+   "Boutique Accommodations",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [],
+  "short_description": null,
+  "highlights": [],
+  "overnights": [],
+  "nights": null,
+  "map_image": null,
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-1-1.jpg",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2024/10/Loughcrew-Cairns-1-1.jpg",
+  "itinerary_image": null,
+  "appears_on": [
+   "coach-tours-large-group",
+   "home"
+  ],
+  "wp_date": "2024-11-05T13:18:31"
+ },
+ {
+  "wp_id": 114049,
+  "slug": "southern-ireland",
+  "title": "Southern Ireland",
+  "tour_types": [
+   "small-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 4298,
+  "price": 3799,
+  "discount_label": "12% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Coach transport & luggage service",
+   "Curated sightseeing & free time",
+   "7 Days a Week Support",
+   "Irish Owned",
+   "Local Experts"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Experience the magic of Southern Ireland on this expertly curated 7-day journey. Stay in hand‐picked hotels, travel in comfort, and explore colorful towns, iconic landscapes, and authentic cultural heritage with your dedicated driver‐guide in this small group.",
+  "highlights": [
+   "Panoramic Dublin city tour",
+   "Celtic Nights Dinner & Show",
+   "Rock of Cashel",
+   "Blarney Castle",
+   "Guinness Storehouse",
+   "Ring of Kerry scenic drive",
+   "Traditional jaunting car ride to Muckross House",
+   "Bunratty Castle & Folk Park",
+   "Cliffs of Moher",
+   "Grafton Street & St Stephen’s Green"
+  ],
+  "overnights": [
+   {
+    "place": "2 nights at Ashling Hotel, Dublin",
+    "nights": null
+   },
+   {
+    "place": "2 nights at Killarney Plaza Hotel, Killarney",
+    "nights": null
+   },
+   {
+    "place": "1 night at Fiddle & Bow Hotel, Doolin",
+    "nights": null
+   },
+   {
+    "place": "1 night at The Galmont Hotel & Spa, Galway",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://dreamtripsireland.com/wp-content/uploads/2026/01/Map.png",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2026/01/day-2.webp",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2026/01/day-2.webp",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2026/01/day-21.webp",
+  "appears_on": [
+   "coach-tours-small-group",
+   "home"
+  ],
+  "wp_date": "2026-01-15T12:47:29"
+ },
+ {
+  "wp_id": 123762,
+  "slug": "southern-loop-ireland",
+  "title": "Southern Loop Ireland",
+  "tour_types": [
+   "new-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 4248,
+  "price": 3791,
+  "discount_label": "11% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Coach transport & luggage service",
+   "Curated sightseeing & free time",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Discover the very best of Ireland on this thoughtful 7-day journey. Enjoy hand-picked hotels, travel in comfort, and explore vibrant towns, breathtaking landscapes, and dramatic coastlines. With a dedicated driver-guide in a small group setting, you'll experience authentic Irish storytelling every step of the way.",
+  "highlights": [
+   "Dublin City",
+   "Rock of Cashel",
+   "Blarney",
+   "Killarney",
+   "Ring of Kerry",
+   "Bunratty Castle & Folk Park",
+   "Cliffs of Moher",
+   "Doolin",
+   "Burren",
+   "Galway City",
+   "Guinness Storehouse"
+  ],
+  "overnights": [
+   {
+    "place": "2 nights at Ashling Hotel, Dublin",
+    "nights": null
+   },
+   {
+    "place": "2 nights at Earls Court Hotel, Killarney",
+    "nights": null
+   },
+   {
+    "place": "1 night at Fiddle & Bow Hotel, Doolin",
+    "nights": null
+   },
+   {
+    "place": "2 nights at The Galmont Hotel & Spa, Galway",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://dreamtripsireland.com/wp-content/uploads/2026/04/Screenshot-2026-04-13-at-6.28.09-PM.png",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2026/04/hero-image-69dc9b42cb7c4.webp",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2026/04/hero-image-69dc9b42cb7c4.webp",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2026/04/hero-image-69dc9b42cb7c4.webp",
+  "appears_on": [
+   "home",
+   "new-coach-tours"
+  ],
+  "wp_date": "2026-04-13T10:37:51"
+ },
+ {
+  "wp_id": 123781,
+  "slug": "full-loop-ireland",
+  "title": "Full Loop Ireland",
+  "tour_types": [
+   "new-coach-tours"
+  ],
+  "featured": false,
+  "was_price": 5255,
+  "price": 4248,
+  "discount_label": "19% OFF",
+  "inclusions": [
+   "Expert Local Guide",
+   "Coach transport & luggage service",
+   "Curated sightseeing & free time",
+   "7 Days a Week Support"
+  ],
+  "what_to_expect": [
+   "Local Irish Guides",
+   "5 Star Rated on Google",
+   "Guaranteed Departures",
+   "Expertly Designed Itineraries"
+  ],
+  "short_description": "Experience the best of Ireland on this curated 11-day journey. Stay in hand-picked hotels and travel in comfort to explore colourful towns, dramatic coastlines, and authentic culture with a driver-guide. Enjoy three relaxing two-night stays to settle in and experience true Irish hospitality without missing a thing.",
+  "highlights": [
+   "Dublin City",
+   "Rock of Cashel",
+   "Blarney",
+   "Killarney",
+   "Ring of Kerry",
+   "Bunratty Castle & Folk Park",
+   "Cliffs of Moher",
+   "Doolin",
+   "Burren",
+   "Galway City",
+   "Clifden & Kylemore Abbey",
+   "Knock",
+   "Carrowmore Megalithic Centre",
+   "Donegal Town",
+   "Killybegs Port",
+   "Sheepdog demonstration",
+   "Slieve League Cliffs",
+   "Derry City",
+   "Giants Causeway",
+   "Belfast City",
+   "Titanic Experience Museum",
+   "Guinness Storehouse"
+  ],
+  "overnights": [
+   {
+    "place": "1 night at Ashling Hotel, Dublin",
+    "nights": null
+   },
+   {
+    "place": "2 nights at Earls Court Hotel, Killarney",
+    "nights": null
+   },
+   {
+    "place": "1 night at Fiddle & Bow Hotel, Doolin",
+    "nights": null
+   },
+   {
+    "place": "2 nights at The Galmont Hotel & Spa, Galway",
+    "nights": null
+   },
+   {
+    "place": "2 nights at the Central Hotel Donegal",
+    "nights": null
+   },
+   {
+    "place": "1 night at the Clayton Hotel Belfast",
+    "nights": null
+   },
+   {
+    "place": "1 night at Ashling Hotel, Dublin (final night)",
+    "nights": null
+   }
+  ],
+  "nights": null,
+  "map_image": "https://dreamtripsireland.com/wp-content/uploads/2026/04/Screenshot-2026-04-13-at-6.56.10-PM.png",
+  "card_image": "https://dreamtripsireland.com/wp-content/uploads/2026/04/hero-image.webp",
+  "hero_image": "https://dreamtripsireland.com/wp-content/uploads/2026/04/hero-image.webp",
+  "itinerary_image": "https://dreamtripsireland.com/wp-content/uploads/2026/04/hero-image.webp",
+  "appears_on": [
+   "home",
+   "new-coach-tours"
+  ],
+  "wp_date": "2026-04-13T11:05:00"
+ }
+]

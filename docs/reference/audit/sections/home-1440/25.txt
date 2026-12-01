@@ -1,0 +1,15 @@
+# section 25 id=a124748 y=899 h=72 w=1440
+div.sticky-footer-cta.e-con-boxed.e-parent @0,0 1440x72 bg:rgb(245, 245, 245) shadow:rgba(0, 0, 0, 0.14) 0px -5px 10px 0px pad:0px 10px op:0.00914929
+ div.e-con-inner @25,0 1390x72 pad:10px 0px
+  div.e-con-full.elementor-hidden-tablet.elementor-hidden-mobile @25,25 487x22 gap:20px
+     h5.elementor-heading-title @25,25 487x22 "Consult with Our Ireland Experts" font:Inter 22px/22px w400 c:rgb(5, 20, 11)
+  div.e-con-full.elementor-hidden-mobile @512,15 487x42 gap:20px
+      li.elementor-icon-list-item @512,15 487x42 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+       a @512,15 487x42 font:Inter 28px/42px w500 uppercase c:rgb(204, 51, 102) href:tel:+1%20866-217-6803
+        span.elementor-icon-list-text @512,15 214x42 "+1 866-217-6803" font:Inter 28px/42px w500 uppercase c:rgb(84, 89, 95)
+  div.e-con-full @998,10 278x52 gap:20px
+      a.elementor-button.elementor-button-link @1012,10 250x52 font:Inter 20px/20px w300 uppercase c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:15px href:# popup:#instant-quote-popup
+       span.elementor-button-content-wrapper @1027,25 220x22 font:Inter 20px/20px w300 uppercase c:rgb(255, 255, 255) ta:center
+        span.elementor-button-icon @1227,25 20x22 font:Inter 20px/20px w300 uppercase c:rgb(255, 255, 255) ta:center
+         i.icon.icon-arrow-right @1227,25 20x22 icon:icon icon-arrow-right 20px c:rgb(255, 255, 255)
+        span.elementor-button-text @1027,25 190x22 "Request A Quote" font:Inter 20px/20px w300 uppercase c:rgb(255, 255, 255) ta:center

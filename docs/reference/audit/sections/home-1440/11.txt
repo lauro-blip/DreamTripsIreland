@@ -1,0 +1,597 @@
+# section 11 id=2afca70a y=5412 h=1192 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x1192 bg:rgb(236, 232, 223) pad:0px 60px
+ div.e-con-inner @60,0 1320x1192 pad:90px 0px gap:20px
+  div.e-con-full @60,90 1320x1012 pad:10px gap:20px
+   div.e-con-full @70,100 1300x180 gap:20px
+    div.e-con-full @70,100 840x180 gap:15px
+       h2.elementor-heading-title @70,100 319x14 "Guided. Comfortable. Memorable." font:Manrope 14px/14px w700 uppercase ls2px c:rgb(255, 158, 13)
+       h2.elementor-heading-title @70,129 562x50 "Coach Tours Packages" font:Lora 50px/50px w500 ls2px c:rgb(29, 23, 20)
+       p @70,194 600x72 "Discover the best of Ireland on a fully guided coach tour. Travel in c" font:Manrope 16px/24px w400 c:rgb(93, 84, 73)
+    div.e-con-full @950,162 420x56 gap:40px
+        div.elementor-counter-title @950,188 113x30 "Tour Options" font:Manrope 12px/30px w400 c:rgb(84, 89, 95)
+         span.elementor-counter-number-prefix @950,162 35x26 font:Lora 26px/26px w400 c:rgb(255, 158, 13) ta:end
+         span.elementor-counter-number @985,162 30x26 "20" font:Lora 26px/26px w400 c:rgb(255, 158, 13) ta:center
+         span.elementor-counter-number-suffix @1015,162 49x26 "+" font:Lora 26px/26px w400 c:rgb(255, 158, 13)
+        div.elementor-counter-title @1103,188 113x30 "Quality Hotels" font:Manrope 12px/30px w400 c:rgb(84, 89, 95)
+         span.elementor-counter-number-prefix @1103,162 20x26 font:Lora 26px/26px w400 c:rgb(255, 158, 13) ta:end
+         span.elementor-counter-number @1123,162 14x26 "5" font:Lora 26px/26px w400 c:rgb(255, 158, 13) ta:center
+         span.elementor-counter-number-suffix @1137,162 79x26 "-star" font:Lora 26px/26px w400 c:rgb(255, 158, 13)
+        div.elementor-counter-title @1257,188 113x30 "Guest Satisfaction" font:Manrope 12px/30px w400 c:rgb(84, 89, 95)
+         span.elementor-counter-number-prefix @1257,162 31x26 font:Lora 26px/26px w400 c:rgb(255, 158, 13) ta:end
+         span.elementor-counter-number @1287,162 30x26 "98" font:Lora 26px/26px w400 c:rgb(255, 158, 13) ta:center
+         span.elementor-counter-number-suffix @1317,162 53x26 "%" font:Lora 26px/26px w400 c:rgb(255, 158, 13)
+      span.elementor-divider-separator @70,315 1300x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 158, 13, 0.506)/rgb(51, 51, 51)
+        div.e-con-full @-2071,351 423x715
+         div.e-con-full @-2071,383 423x250 bgi:url("~/2024/10/Loughcrew-Cairns-1-1.jpg") cover 50% 50% gap:5px
+           div. @-1787,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @-1777,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1777,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1777,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-1757,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1757,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1757,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-1736,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1736,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1736,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-1716,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1716,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1716,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-1695,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1695,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1695,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @-2071,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @-2051,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @-2051,653 383x31
+              h3.elementor-heading-title @-2051,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @-2051,652 289x33 "Best of Ireland South" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/best-of-ireland-south-2/
+           div.e-con-full @-2051,714 383x30 gap:20px
+              h2.elementor-heading-title @-2051,730 78x14 "From $2000" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @-1953,714 118x30 "$1434" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @-1953,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @-1815,720 81x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @-1803,725 57x14 "28% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @-2051,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @-2051,795 383x188 gap:10px
+              h2.elementor-heading-title @-2051,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-2036,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-2014,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-2036,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-2014,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-2036,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-2014,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-2036,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @-2014,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @-2051,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @-2051,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @-2035,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-2010,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @-1850,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/best-of-ireland-south-2/ popup:#get-quote
+                span.elementor-button-content-wrapper @-1834,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-1800,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @-1633,351 423x715
+         div.e-con-full @-1633,383 423x250 bgi:url("~/2024/10/Loughcrew-Cairns-20.jpg") cover 50% 50% gap:5px
+           div. @-1349,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @-1339,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1339,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1339,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-1319,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1319,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1319,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-1298,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1298,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1298,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-1278,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1278,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1278,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-1257,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-1257,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-1257,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @-1633,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @-1613,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @-1613,653 383x31
+              h3.elementor-heading-title @-1613,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @-1613,652 253x33 "Irish Legends Tour" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/irish-legends-tour/
+           div.e-con-full @-1613,714 383x30 gap:20px
+              h2.elementor-heading-title @-1613,730 75x14 "From $1899" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @-1518,714 121x30 "$1805" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @-1518,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @-1377,720 72x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @-1365,725 48x14 "5% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @-1613,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @-1613,795 383x188 gap:10px
+              h2.elementor-heading-title @-1613,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-1598,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-1576,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-1598,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-1576,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-1598,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-1576,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-1598,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @-1576,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @-1613,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @-1613,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @-1597,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-1572,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @-1411,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/irish-legends-tour/ popup:#get-quote
+                span.elementor-button-content-wrapper @-1395,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-1362,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @-1195,351 423x715
+         div.e-con-full @-1195,351 423x250 bgi:url("~/2024/10/Loughcrew-Cairns-18.jpg") cover 50% 50% gap:5px
+           div. @-911,371 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @-901,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-901,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-901,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-880,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-880,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-880,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-860,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-860,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-860,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-839,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-839,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-839,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-819,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-819,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-819,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @-1195,601 423x465 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @-1175,601 383x465 pad:20px 0px gap:10px
+           div.e-con-full @-1175,621 383x62
+              h3.elementor-heading-title @-1175,621 383x62 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @-1175,620 248x64 "Irish Heritage and Dromoland Castle" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/irish-heritage-and-dromoland-castle/
+           div.e-con-full @-1175,714 383x30 gap:20px
+              h2.elementor-heading-title @-1175,730 78x14 "From $2999" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @-1076,714 119x30 "$2120" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @-1076,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @-937,720 81x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @-925,725 57x14 "29% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @-1175,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @-1175,795 383x188 gap:10px
+              h2.elementor-heading-title @-1175,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-1160,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-1138,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-1160,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-1138,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-1160,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-1138,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-1160,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @-1138,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @-1175,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @-1175,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @-1159,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-1134,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @-973,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/irish-heritage-and-dromoland-castle/ popup:#get-quote
+                span.elementor-button-content-wrapper @-957,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-923,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @-756,351 423x715
+         div.e-con-full @-756,383 423x250 bgi:url("~/2026/04/hero-image.webp") cover 50% 50% gap:5px
+           div. @-472,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @-462,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-462,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-462,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-442,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-442,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-442,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-421,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-421,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-421,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-401,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-401,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-401,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-380,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-380,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-380,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @-756,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @-736,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @-736,653 383x31
+              h3.elementor-heading-title @-736,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @-736,652 228x33 "Full Loop Ireland" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/full-loop-ireland/
+           div.e-con-full @-736,714 383x30 gap:20px
+              h2.elementor-heading-title @-736,730 76x14 "From $5255" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @-640,714 122x30 "$4248" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @-640,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @-498,720 79x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @-486,725 55x14 "19% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @-736,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @-736,795 383x188 gap:10px
+              h2.elementor-heading-title @-736,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-721,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-699,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-721,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-699,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-721,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-699,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-721,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @-699,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @-736,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @-736,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @-720,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-695,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @-535,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/full-loop-ireland/ popup:#get-quote
+                span.elementor-button-content-wrapper @-519,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-485,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @-318,351 423x715
+         div.e-con-full @-318,383 423x250 bgi:url("~/2026/04/hero-image-69dc9b42cb7c4.webp") cover 50% 50% gap:5px
+           div. @-34,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @-24,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-24,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-24,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @-4,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @-4,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @-4,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @17,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @17,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @17,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @37,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @37,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @37,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @58,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @58,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @58,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @-318,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @-298,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @-298,653 383x31
+              h3.elementor-heading-title @-298,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @-298,652 301x33 "Southern Loop Ireland" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/southern-loop-ireland/
+           div.e-con-full @-298,714 383x30 gap:20px
+              h2.elementor-heading-title @-298,730 80x14 "From $4,248" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @-198,714 123x30 "$3,791" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @-198,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @-54,720 76x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @-42,725 52x14 "11% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @-298,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @-298,795 383x188 gap:10px
+              h2.elementor-heading-title @-298,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-283,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-261,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-283,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-261,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-283,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @-261,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @-283,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @-261,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @-298,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @-298,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @-282,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-257,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @-96,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/southern-loop-ireland/ popup:#get-quote
+                span.elementor-button-content-wrapper @-80,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @-47,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @120,351 423x715
+         div.e-con-full @120,383 423x250 bgi:url("~/2026/01/day-2.webp") cover 50% 50% gap:5px
+           div. @404,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @414,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @414,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @414,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @435,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @435,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @435,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @455,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @455,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @455,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @476,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @476,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @476,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @496,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @496,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @496,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @120,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @140,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @140,653 383x31
+              h3.elementor-heading-title @140,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @140,652 229x33 "Southern Ireland" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/southern-ireland/
+           div.e-con-full @140,714 383x30 gap:20px
+              h2.elementor-heading-title @140,730 81x14 "From $4,298" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @241,714 128x30 "$3,799" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @241,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @390,720 78x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @402,725 54x14 "12% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @140,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @140,795 383x188 gap:10px
+              h2.elementor-heading-title @140,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @155,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @177,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @155,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @177,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @155,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @177,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @155,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @177,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @140,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @140,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @156,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @181,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @342,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/southern-ireland/ popup:#get-quote
+                span.elementor-button-content-wrapper @358,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @392,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @559,351 423x715
+         div.e-con-full @559,383 423x250 bgi:url("~/2024/10/Loughcrew-Cairns-1-1.jpg") cover 50% 50% gap:5px
+           div. @843,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @853,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @853,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @853,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @873,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @873,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @873,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @894,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @894,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @894,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @914,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @914,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @914,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @935,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @935,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @935,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @559,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @579,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @579,653 383x31
+              h3.elementor-heading-title @579,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @579,652 289x33 "Best of Ireland South" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/best-of-ireland-south-2/
+           div.e-con-full @579,714 383x30 gap:20px
+              h2.elementor-heading-title @579,730 78x14 "From $2000" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @677,714 118x30 "$1434" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @677,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @815,720 81x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @827,725 57x14 "28% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @579,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @579,795 383x188 gap:10px
+              h2.elementor-heading-title @579,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @594,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @616,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @594,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @616,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @594,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @616,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @594,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @616,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @579,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @579,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @595,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @620,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @780,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/best-of-ireland-south-2/ popup:#get-quote
+                span.elementor-button-content-wrapper @796,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @830,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @997,351 423x715
+         div.e-con-full @997,383 423x250 bgi:url("~/2024/10/Loughcrew-Cairns-20.jpg") cover 50% 50% gap:5px
+           div. @1281,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @1291,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1291,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1291,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @1311,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1311,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1311,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @1332,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1332,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1332,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @1352,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1352,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1352,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @1373,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1373,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1373,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @997,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @1017,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @1017,653 383x31
+              h3.elementor-heading-title @1017,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @1017,652 253x33 "Irish Legends Tour" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/irish-legends-tour/
+           div.e-con-full @1017,714 383x30 gap:20px
+              h2.elementor-heading-title @1017,730 75x14 "From $1899" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @1112,714 121x30 "$1805" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @1112,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @1253,720 72x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @1265,725 48x14 "5% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @1017,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @1017,795 383x188 gap:10px
+              h2.elementor-heading-title @1017,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1032,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1054,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1032,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1054,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1032,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1054,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1032,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @1054,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @1017,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @1017,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @1033,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @1058,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @1219,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/irish-legends-tour/ popup:#get-quote
+                span.elementor-button-content-wrapper @1235,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @1268,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @1435,351 423x715
+         div.e-con-full @1435,351 423x250 bgi:url("~/2024/10/Loughcrew-Cairns-18.jpg") cover 50% 50% gap:5px
+           div. @1719,371 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @1729,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1729,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1729,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @1750,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1750,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1750,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @1770,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1770,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1770,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @1791,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1791,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1791,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @1811,376 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @1811,376 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @1811,376 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @1435,601 423x465 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @1455,601 383x465 pad:20px 0px gap:10px
+           div.e-con-full @1455,621 383x62
+              h3.elementor-heading-title @1455,621 383x62 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @1455,620 248x64 "Irish Heritage and Dromoland Castle" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/irish-heritage-and-dromoland-castle/
+           div.e-con-full @1455,714 383x30 gap:20px
+              h2.elementor-heading-title @1455,730 78x14 "From $2999" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @1554,714 119x30 "$2120" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @1554,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @1693,720 81x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @1705,725 57x14 "29% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @1455,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @1455,795 383x188 gap:10px
+              h2.elementor-heading-title @1455,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1470,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1492,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1470,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1492,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1470,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1492,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1470,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @1492,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @1455,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @1455,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @1471,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @1496,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @1657,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/irish-heritage-and-dromoland-castle/ popup:#get-quote
+                span.elementor-button-content-wrapper @1673,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @1707,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @1874,351 423x715
+         div.e-con-full @1874,383 423x250 bgi:url("~/2026/04/hero-image.webp") cover 50% 50% gap:5px
+           div. @2158,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @2168,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2168,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2168,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @2188,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2188,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2188,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @2209,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2209,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2209,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @2229,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2229,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2229,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @2250,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2250,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2250,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @1874,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @1894,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @1894,653 383x31
+              h3.elementor-heading-title @1894,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @1894,652 228x33 "Full Loop Ireland" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/full-loop-ireland/
+           div.e-con-full @1894,714 383x30 gap:20px
+              h2.elementor-heading-title @1894,730 76x14 "From $5255" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @1990,714 122x30 "$4248" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @1990,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @2132,720 79x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @2144,725 55x14 "19% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @1894,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @1894,795 383x188 gap:10px
+              h2.elementor-heading-title @1894,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1909,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1931,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1909,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1931,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1909,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @1931,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @1909,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @1931,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @1894,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @1894,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @1910,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @1935,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @2095,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/full-loop-ireland/ popup:#get-quote
+                span.elementor-button-content-wrapper @2111,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @2145,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @2312,351 423x715
+         div.e-con-full @2312,383 423x250 bgi:url("~/2026/04/hero-image-69dc9b42cb7c4.webp") cover 50% 50% gap:5px
+           div. @2596,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @2606,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2606,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2606,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @2626,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2626,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2626,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @2647,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2647,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2647,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @2667,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2667,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2667,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @2688,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @2688,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @2688,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @2312,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @2332,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @2332,653 383x31
+              h3.elementor-heading-title @2332,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @2332,652 301x33 "Southern Loop Ireland" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/southern-loop-ireland/
+           div.e-con-full @2332,714 383x30 gap:20px
+              h2.elementor-heading-title @2332,730 80x14 "From $4,248" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @2432,714 123x30 "$3,791" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @2432,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @2576,720 76x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @2588,725 52x14 "11% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @2332,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @2332,795 383x188 gap:10px
+              h2.elementor-heading-title @2332,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @2347,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @2369,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @2347,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @2369,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @2347,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @2369,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @2347,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @2369,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @2332,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @2332,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @2348,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @2373,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @2534,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/southern-loop-ireland/ popup:#get-quote
+                span.elementor-button-content-wrapper @2550,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @2583,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        div.e-con-full @2750,351 423x715
+         div.e-con-full @2750,383 423x250 bgi:url("~/2026/01/day-2.webp") cover 50% 50% gap:5px
+           div. @3034,403 120x25 bg:rgb(255, 158, 13) pad:5px 10px
+             li.elementor-icon-list-item.elementor-inline-item @3044,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @3044,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @3044,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @3065,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @3065,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @3065,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @3085,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @3085,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @3085,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @3106,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @3106,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @3106,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+             li.elementor-icon-list-item.elementor-inline-item @3126,408 18x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+              span.elementor-icon-list-icon @3126,408 13x15 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+               i.icon.icon-star-1 @3126,408 13x15 icon:icon icon-star-1 10px c:rgb(255, 255, 255)
+         div.e-con-boxed @2750,633 423x434 bg:rgb(19, 51, 30) pad:0px 20px
+          div.e-con-inner @2770,633 383x434 pad:20px 0px gap:10px
+           div.e-con-full @2770,653 383x31
+              h3.elementor-heading-title @2770,653 383x31 font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255)
+               a @2770,652 229x33 "Southern Ireland" font:Lora 26px/31.2px w700 capitalize ls1px c:rgb(255, 255, 255) href:/package/southern-ireland/
+           div.e-con-full @2770,714 383x30 gap:20px
+              h2.elementor-heading-title @2770,730 81x14 "From $4,298" font:Manrope 14px/14px w500 c:rgb(245, 245, 245) ta:end
+              h2.elementor-heading-title @2871,714 128x30 "$3,799" font:Lora 30px/30px w700 c:rgb(255, 255, 255) ta:end
+               span @2871,726 39x18 "From" font:Lora 14px/14px w600 c:rgb(255, 255, 255) ta:end
+             div. @3020,720 78x24 bg:rgba(255, 158, 13, 0.3) pad:5px 12px
+              h2.elementor-heading-title @3032,725 54x14 "12% OFF" font:Manrope 14px/14px w600 c:rgb(255, 158, 13)
+              span.elementor-divider-separator @2770,769 383x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 255, 255, 0.38)/rgb(51, 51, 51)
+           div.e-con-full @2770,795 383x188 gap:10px
+              h2.elementor-heading-title @2770,795 383x23 "Package Inclusions:" font:Manrope 15px/22.5px w700 uppercase ls1.2px c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @2785,841 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @2807,841 137x24 "Expert Local Guide" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @2785,880 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @2807,880 254x24 "Coach transport & luggage service" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @2785,919 368x32 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 7.5px 22px
+                span.elementor-icon-list-text @2807,919 234x24 "Curated sightseeing & free time" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+               li.elementor-icon-list-item @2785,958 368x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+                span.elementor-icon-list-text @2807,958 166x24 "7 Days a Week Support" font:Manrope 16px/24px w400 c:rgb(255, 255, 255)
+           div.e-con-full @2770,1006 383x40 gap:20px
+               a.elementor-button.elementor-button-link @2770,1006 182x40 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:12px 15px href:# popup:#popup-coach
+                span.elementor-button-content-wrapper @2786,1019 150x14 font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @2811,1019 100x14 "Get a Quote" font:Manrope 14px/14px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+               a.elementor-button.elementor-button-link @2972,1006 182x40 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:12px 15px href:/package/southern-ireland/ popup:#get-quote
+                span.elementor-button-content-wrapper @2988,1019 150x14 font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+                 span.elementor-button-text @3022,1019 83x14 "More info" font:Manrope 14px/14px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+     div.elementor-swiper-button.elementor-swiper-button-prev @45,709 45x45 bg:rgb(255, 176, 0) r:50px pad:10px
+      svg @55,719 25x25 svg:e-font-icon-svg e-eicon-chevron-left fill:rgba(238, 238, 238, 0.9)
+     div.elementor-swiper-button.elementor-swiper-button-next @1350,709 45x45 bg:rgb(255, 176, 0) r:50px pad:10px
+      svg @1360,719 25x25 svg:e-font-icon-svg e-eicon-chevron-right fill:rgba(238, 238, 238, 0.9)
+      span.swiper-pagination-bullet @540,1096 50x5 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
+      span.swiper-pagination-bullet @602,1096 50x5 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
+      span.swiper-pagination-bullet.swiper-pagination-bullet-active @664,1096 50x5 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0)
+      span.swiper-pagination-bullet @726,1096 50x5 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
+      span.swiper-pagination-bullet @788,1096 50x5 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
+      span.swiper-pagination-bullet @850,1096 50x5 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2

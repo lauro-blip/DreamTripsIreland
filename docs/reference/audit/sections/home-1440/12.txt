@@ -1,0 +1,37 @@
+# section 12 id=6372f5d6 y=6604 h=801 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x801 bg:rgb(255, 255, 255) pad:0px 60px
+ div.e-con-inner @60,0 1320x801 pad:90px 0px gap:20px
+    h2.elementor-heading-title @591,90 258x14 "The Dream Trips Difference" font:Manrope 14px/14px w700 uppercase ls2px c:rgb(255, 158, 13)
+    h3.elementor-heading-title @500,124 440x45 "Why Choose Us" font:Lora 48px/45px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+    p @324,189 792x54 "Enjoy a seamless Irish getaway with expertly planned journeys, handpic" font:Manrope 18px/27px w400 c:rgb(24, 24, 24) ta:center
+       div.e-con-boxed @60,307 315x300
+        div.e-con-inner @60,307 315x300 gap:20px
+         div.e-con-full @60,307 315x300 bg:rgba(246, 244, 238, 0.4) border:1px 1px 1px 1px solid rgba(4, 97, 65, 0.33) r:10px pad:20px gap:20px
+             div.elementor-icon @183,328 70x70 bg:rgb(4, 97, 65) r:50% pad:17.5px
+              svg @200,346 35x35 svg:e-font-icon-svg e-fas-headphones-alt fill:rgb(255, 255, 255)
+            h2.elementor-heading-title @151,424 134x40 "7 Days a Week Support" font:Lora 20px/20px w700 c:rgb(24, 24, 24) ta:center
+            p @81,484 273x72 "Our team is available around the clock, ensuring seamless travel from " font:Manrope 16px/24px w400 c:rgb(26, 26, 26) ta:center
+       div.e-con-boxed @395,307 315x300
+        div.e-con-inner @395,307 315x300 gap:20px
+         div.e-con-full @395,307 315x300 bg:rgba(246, 244, 238, 0.4) border:1px 1px 1px 1px solid rgba(4, 97, 65, 0.33) r:10px pad:20px gap:20px
+             div.elementor-icon @518,328 70x70 bg:rgb(4, 97, 65) r:50% pad:17.5px
+              i.icon.icon-map1 @535,346 35x35 icon:icon icon-map1 35px c:rgb(255, 255, 255)
+            h2.elementor-heading-title @488,424 129x40 "Customizable Itineraries" font:Lora 20px/20px w700 c:rgb(24, 24, 24) ta:center
+            p @416,484 273x72 "Every trip is tailored to your interests, pace, and budget — no cookie" font:Manrope 16px/24px w400 c:rgb(26, 26, 26) ta:center
+       div.e-con-boxed @730,307 315x300
+        div.e-con-inner @730,307 315x300 gap:20px
+         div.e-con-full @730,307 315x300 bg:rgba(246, 244, 238, 0.4) border:1px 1px 1px 1px solid rgba(4, 97, 65, 0.33) r:10px pad:20px gap:20px
+             div.elementor-icon @853,328 70x70 bg:rgb(4, 97, 65) r:50% pad:17.5px
+              i.icon.icon-shield @870,346 35x35 icon:icon icon-shield 35px c:rgb(255, 255, 255)
+            h2.elementor-heading-title @831,424 114x40 "Safety-First Approach" font:Lora 20px/20px w700 c:rgb(24, 24, 24) ta:center
+            p @751,484 273x48 "Your comfort and peace of mind guide every journey." font:Manrope 16px/24px w400 c:rgb(26, 26, 26) ta:center
+       div.e-con-boxed @1065,307 315x300
+        div.e-con-inner @1065,307 315x300 gap:20px
+         div.e-con-full @1065,307 315x300 bg:rgba(246, 244, 238, 0.4) border:1px 1px 1px 1px solid rgba(4, 97, 65, 0.33) r:10px pad:20px gap:20px
+             div.elementor-icon @1188,328 70x70 bg:rgb(4, 97, 65) r:50% pad:17.5px
+              i.icon.icon-users @1205,346 35x35 icon:icon icon-users 35px c:rgb(255, 255, 255)
+            h2.elementor-heading-title @1135,424 175x40 "Experienced Local Guides" font:Lora 20px/20px w700 c:rgb(24, 24, 24) ta:center
+            p @1086,484 273x72 "Our Irish-born guides share insider knowledge you simply won’t find in" font:Manrope 16px/24px w400 c:rgb(26, 26, 26) ta:center
+     a.elementor-button.elementor-button-link @545,663 350x48 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:15px 30px href:# popup:#instant-quote-popup
+      span.elementor-button-content-wrapper @575,678 290x18 font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center
+       span.elementor-button-text @622,678 195x18 "Get Instant Quote" font:Manrope 18px/18px w700 uppercase ls1px c:rgb(255, 255, 255) ta:center

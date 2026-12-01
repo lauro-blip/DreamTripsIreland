@@ -1,0 +1,126 @@
+# section 19 id=85e4a5c y=16351 h=711 w=390
+div.e-con-boxed.e-parent @0,0 390x711 bg:rgb(245, 245, 245) pad:0px 15px
+ div.e-con-inner @15,0 360x711 pad:45px 0px gap:20px
+    h3.elementor-heading-title @15,45 360x60 "Explore Our\nTravel Guide" font:Lora 32px/30px w800 uppercase ls2px c:rgb(0, 28, 37) ta:center
+       div.e-con-boxed.e-parent @15,155 360x495 bg:rgb(255, 255, 255)
+        div.e-con-inner @15,155 360x495 gap:20px
+         div.e-con-full @15,155 360x250 r:8px 8px 0px 0px pad:10px gap:20px
+         div.e-con-full @15,425 360x225 r:0px 0px 8px 8px pad:20px gap:20px
+          div.e-con-full @35,445 320x21 gap:20px
+             h2.elementor-heading-title @35,449 180x14 "," font:Manrope 14px/14px w400 c:rgb(4, 97, 65)
+              a @35,446 100x19 "Tours for Senior" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/tours-for-senior/
+              a @141,446 74x19 "Travel Style" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/
+              li.elementor-icon-list-item.elementor-repeater-item-00ecd40.elementor-inline-item @265,445 90x21 font:Manrope 14px/21px w400 c:rgb(51, 51, 51)
+               a @265,445 90x21 font:Manrope 14px/21px w400 c:rgb(204, 51, 102) href:/2025/05/29/
+                span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @265,445 90x21 font:Manrope 14px/21px w400 c:rgb(4, 97, 65) pad:0px 0px 0px 5px
+                 time @270,446 85x19 "May 29, 2025" font:Manrope 14px/21px w400 c:rgb(4, 97, 65)
+          div.e-con-full @35,486 320x100 gap:20px
+             h2.elementor-heading-title @35,486 320x96 "Self-Drive vs. Private Chauffeur: Which Irish Tour Style is Right for " font:Lora 20px/24px w600 c:rgb(24, 24, 24)
+             a.elementor-button.elementor-button-link @35,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center bg:rgba(97, 206, 112, 0) r:3px href:/self-drive-vs-private-chauffeur-which-irish-tour-style-is-right-for-you-two-ways-to-see-ireland-one-unforgettable-journey/
+              span.elementor-button-content-wrapper @35,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+               span.elementor-button-icon @119,610 16x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+                i.icon.icon-right-arrow2 @119,610 16x17 icon:icon icon-right-arrow2 16px c:rgb(4, 97, 65)
+               span.elementor-button-text @35,610 79x17 "Read More" font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+       div.e-con-boxed.e-parent @395,155 360x495 bg:rgb(255, 255, 255)
+        div.e-con-inner @395,155 360x495 gap:20px
+         div.e-con-full @395,155 360x250 r:8px 8px 0px 0px pad:10px gap:20px
+         div.e-con-full @395,425 360x225 r:0px 0px 8px 8px pad:20px gap:20px
+          div.e-con-full @415,445 320x21 gap:20px
+             h2.elementor-heading-title @415,449 180x14 "," font:Manrope 14px/14px w400 c:rgb(4, 97, 65)
+              a @415,446 100x19 "Tours for Senior" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/tours-for-senior/
+              a @521,446 74x19 "Travel Style" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/
+              li.elementor-icon-list-item.elementor-repeater-item-00ecd40.elementor-inline-item @648,445 88x21 font:Manrope 14px/21px w400 c:rgb(51, 51, 51)
+               a @648,445 88x21 font:Manrope 14px/21px w400 c:rgb(204, 51, 102) href:/2025/05/27/
+                span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @648,445 88x21 font:Manrope 14px/21px w400 c:rgb(4, 97, 65) pad:0px 0px 0px 5px
+                 time @653,446 83x19 "May 27, 2025" font:Manrope 14px/21px w400 c:rgb(4, 97, 65)
+          div.e-con-full @415,486 320x100 gap:20px
+             h2.elementor-heading-title @415,486 320x72 "Gentle Adventures: 7 Senior-Friendly Experiences to Enjoy in Ireland" font:Lora 20px/24px w600 c:rgb(24, 24, 24)
+             a.elementor-button.elementor-button-link @415,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center bg:rgba(97, 206, 112, 0) r:3px href:/gentle-adventures-7-senior-friendly-experiences-to-enjoy-in-ireland/
+              span.elementor-button-content-wrapper @415,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+               span.elementor-button-icon @499,610 16x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+                i.icon.icon-right-arrow2 @499,610 16x17 icon:icon icon-right-arrow2 16px c:rgb(4, 97, 65)
+               span.elementor-button-text @415,610 79x17 "Read More" font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+       div.e-con-boxed.e-parent @775,155 360x495 bg:rgb(255, 255, 255)
+        div.e-con-inner @775,155 360x495 gap:20px
+         div.e-con-full @775,155 360x250 r:8px 8px 0px 0px pad:10px gap:20px
+         div.e-con-full @775,425 360x225 r:0px 0px 8px 8px pad:20px gap:20px
+          div.e-con-full @795,445 320x21 gap:20px
+             h2.elementor-heading-title @795,449 180x14 "," font:Manrope 14px/14px w400 c:rgb(4, 97, 65)
+              a @795,446 100x19 "Tours for Senior" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/tours-for-senior/
+              a @901,446 74x19 "Travel Style" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/
+              li.elementor-icon-list-item.elementor-repeater-item-00ecd40.elementor-inline-item @1028,445 88x21 font:Manrope 14px/21px w400 c:rgb(51, 51, 51)
+               a @1028,445 88x21 font:Manrope 14px/21px w400 c:rgb(204, 51, 102) href:/2025/05/27/
+                span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @1028,445 88x21 font:Manrope 14px/21px w400 c:rgb(4, 97, 65) pad:0px 0px 0px 5px
+                 time @1033,446 83x19 "May 27, 2025" font:Manrope 14px/21px w400 c:rgb(4, 97, 65)
+          div.e-con-full @795,486 320x100 gap:20px
+             h2.elementor-heading-title @795,486 320x48 "Top 10 Tips for Senior Travelers Visiting Ireland" font:Lora 20px/24px w600 c:rgb(24, 24, 24)
+             a.elementor-button.elementor-button-link @795,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center bg:rgba(97, 206, 112, 0) r:3px href:/top-10-tips-for-senior-travelers-visiting-ireland/
+              span.elementor-button-content-wrapper @795,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+               span.elementor-button-icon @879,610 16x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+                i.icon.icon-right-arrow2 @879,610 16x17 icon:icon icon-right-arrow2 16px c:rgb(4, 97, 65)
+               span.elementor-button-text @795,610 79x17 "Read More" font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+       div.e-con-boxed.e-parent @1155,155 360x495 bg:rgb(255, 255, 255)
+        div.e-con-inner @1155,155 360x495 gap:20px
+         div.e-con-full @1155,155 360x250 r:8px 8px 0px 0px pad:10px gap:20px
+         div.e-con-full @1155,425 360x225 r:0px 0px 8px 8px pad:20px gap:20px
+          div.e-con-full @1175,445 320x21 gap:20px
+             h2.elementor-heading-title @1175,449 189x14 "," font:Manrope 14px/14px w400 c:rgb(4, 97, 65)
+              a @1175,446 108x19 "Tours for Women" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/tours-for-women/
+              a @1290,446 74x19 "Travel Style" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/
+              li.elementor-icon-list-item.elementor-repeater-item-00ecd40.elementor-inline-item @1409,445 86x21 font:Manrope 14px/21px w400 c:rgb(51, 51, 51)
+               a @1409,445 86x21 font:Manrope 14px/21px w400 c:rgb(204, 51, 102) href:/2025/05/21/
+                span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @1409,445 86x21 font:Manrope 14px/21px w400 c:rgb(4, 97, 65) pad:0px 0px 0px 5px
+                 time @1414,446 81x19 "May 21, 2025" font:Manrope 14px/21px w400 c:rgb(4, 97, 65)
+          div.e-con-full @1175,486 320x100 gap:20px
+             h2.elementor-heading-title @1175,486 320x72 "Soulful Escapes: Wellness Retreats in Ireland Made for Women’s Travel" font:Lora 20px/24px w600 c:rgb(24, 24, 24)
+             a.elementor-button.elementor-button-link @1175,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center bg:rgba(97, 206, 112, 0) r:3px href:/soulful-escapes-wellness-retreats-in-ireland-made-for-womens-travel/
+              span.elementor-button-content-wrapper @1175,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+               span.elementor-button-icon @1259,610 16x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+                i.icon.icon-right-arrow2 @1259,610 16x17 icon:icon icon-right-arrow2 16px c:rgb(4, 97, 65)
+               span.elementor-button-text @1175,610 79x17 "Read More" font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+       div.e-con-boxed.e-parent @1535,155 360x495 bg:rgb(255, 255, 255)
+        div.e-con-inner @1535,155 360x495 gap:20px
+         div.e-con-full @1535,155 360x250 r:8px 8px 0px 0px pad:10px gap:20px
+         div.e-con-full @1535,425 360x225 r:0px 0px 8px 8px pad:20px gap:20px
+          div.e-con-full @1555,445 320x21 gap:20px
+             h2.elementor-heading-title @1555,449 189x14 "," font:Manrope 14px/14px w400 c:rgb(4, 97, 65)
+              a @1555,446 108x19 "Tours for Women" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/tours-for-women/
+              a @1670,446 74x19 "Travel Style" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/
+              li.elementor-icon-list-item.elementor-repeater-item-00ecd40.elementor-inline-item @1789,445 86x21 font:Manrope 14px/21px w400 c:rgb(51, 51, 51)
+               a @1789,445 86x21 font:Manrope 14px/21px w400 c:rgb(204, 51, 102) href:/2025/05/21/
+                span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @1789,445 86x21 font:Manrope 14px/21px w400 c:rgb(4, 97, 65) pad:0px 0px 0px 5px
+                 time @1794,446 81x19 "May 21, 2025" font:Manrope 14px/21px w400 c:rgb(4, 97, 65)
+          div.e-con-full @1555,486 320x100 gap:20px
+             h2.elementor-heading-title @1555,486 320x72 "The Ultimate Girls’ Getaway: 7 Towns in Ireland Every Women’s Group Wi" font:Lora 20px/24px w600 c:rgb(24, 24, 24)
+             a.elementor-button.elementor-button-link @1555,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center bg:rgba(97, 206, 112, 0) r:3px href:/the-ultimate-girls-getaway-7-towns-in-ireland-every-womens-group-will-love/
+              span.elementor-button-content-wrapper @1555,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+               span.elementor-button-icon @1639,610 16x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+                i.icon.icon-right-arrow2 @1639,610 16x17 icon:icon icon-right-arrow2 16px c:rgb(4, 97, 65)
+               span.elementor-button-text @1555,610 79x17 "Read More" font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+       div.e-con-boxed.e-parent @1915,155 360x495 bg:rgb(255, 255, 255)
+        div.e-con-inner @1915,155 360x495 gap:20px
+         div.e-con-full @1915,155 360x250 r:8px 8px 0px 0px pad:10px gap:20px
+         div.e-con-full @1915,425 360x225 r:0px 0px 8px 8px pad:20px gap:20px
+          div.e-con-full @1935,445 320x21 gap:20px
+             h2.elementor-heading-title @1935,449 180x14 "," font:Manrope 14px/14px w400 c:rgb(4, 97, 65)
+              a @1935,446 100x19 "Tours for Senior" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/tours-for-senior/
+              a @2041,446 74x19 "Travel Style" font:Manrope 14px/14px w400 c:rgb(4, 97, 65) href:/category/travel-style/
+              li.elementor-icon-list-item.elementor-repeater-item-00ecd40.elementor-inline-item @2168,445 87x21 font:Manrope 14px/21px w400 c:rgb(51, 51, 51)
+               a @2168,445 87x21 font:Manrope 14px/21px w400 c:rgb(204, 51, 102) href:/2025/05/19/
+                span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @2168,445 87x21 font:Manrope 14px/21px w400 c:rgb(4, 97, 65) pad:0px 0px 0px 5px
+                 time @2173,446 82x19 "May 19, 2025" font:Manrope 14px/21px w400 c:rgb(4, 97, 65)
+          div.e-con-full @1935,486 320x100 gap:20px
+             h2.elementor-heading-title @1935,486 320x48 "10 Ways Our Senior Tours Help You Travel Better in Ireland" font:Lora 20px/24px w600 c:rgb(24, 24, 24)
+             a.elementor-button.elementor-button-link @1935,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center bg:rgba(97, 206, 112, 0) r:3px href:/10-ways-our-senior-tours-help-you-travel-better-in-ireland/
+              span.elementor-button-content-wrapper @1935,610 100x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+               span.elementor-button-icon @2019,610 16x17 font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+                i.icon.icon-right-arrow2 @2019,610 16x17 icon:icon icon-right-arrow2 16px c:rgb(4, 97, 65)
+               span.elementor-button-text @1935,610 79x17 "Read More" font:Manrope 16px/16px w400 c:rgb(4, 97, 65) ta:center
+     svg @15,366 25x25 svg:e-font-icon-svg e-eicon-chevron-left fill:rgba(238, 238, 238, 0.9)
+     svg @350,366 25x25 svg:e-font-icon-svg e-eicon-chevron-right fill:rgba(238, 238, 238, 0.9)
+     span.swiper-pagination-bullet.swiper-pagination-bullet-active @45,660 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0)
+     span.swiper-pagination-bullet @97,660 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
+     span.swiper-pagination-bullet @149,660 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
+     span.swiper-pagination-bullet @201,660 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
+     span.swiper-pagination-bullet @253,660 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
+     span.swiper-pagination-bullet @305,660 40x4 font:-apple-system 6px/6px w400 c:rgb(51, 51, 51) ta:center bg:rgb(0, 0, 0) op:0.2
