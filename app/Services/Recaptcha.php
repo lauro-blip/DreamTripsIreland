@@ -21,10 +21,23 @@ class Recaptcha
         return (bool) ($this->siteKey() && setting('recaptcha_secret_key'));
     }
 
+    /** Google's public test secret: always "passes", so it must never be trusted in production. */
+    public const TEST_SECRET = '6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe';
+
+    public function usingTestKeys(): bool
+    {
+        return setting('recaptcha_secret_key') === self::TEST_SECRET;
+    }
+
     public function verify(?string $token, ?string $ip = null): bool
     {
         $secret = setting('recaptcha_secret_key');
         if (! $secret || ! $token) {
+            return false;
+        }
+        if ($secret === self::TEST_SECRET && app()->isProduction()) {
+            Log::error('reCAPTCHA test keys are configured in production - rejecting submissions until real keys are set.');
+
             return false;
         }
         try {

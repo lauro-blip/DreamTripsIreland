@@ -127,6 +127,15 @@ class EnquiryFormTest extends TestCase
             ->assertStatus(422)->assertJsonValidationErrors('recaptcha');
     }
 
+    public function test_google_test_keys_are_rejected_in_production(): void
+    {
+        config(['site.defaults.recaptcha_secret_key' => \App\Services\Recaptcha::TEST_SECRET]);
+        $this->app['env'] = 'production';
+        $this->withoutMiddleware(\Illuminate\Foundation\Http\Middleware\ValidateCsrfToken::class)
+            ->postJson('/enquiries', $this->payload())
+            ->assertStatus(422)->assertJsonValidationErrors('recaptcha');
+    }
+
     public function test_honeypot_blocks_bots(): void
     {
         $this->postJson('/enquiries', $this->payload(['website' => 'http://spam.example']))

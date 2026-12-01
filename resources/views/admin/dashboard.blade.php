@@ -3,6 +3,10 @@
 @section('content')
 <div class="a-top"><h1>Dashboard</h1></div>
 
+@if ($recaptchaTestKeys)
+    <div class="a-flash a-flash--error" role="note">reCAPTCHA is using Google's <strong>test keys</strong>, which accept everyone. Fine for local testing; on the live site forms are rejected until real v2 checkbox keys are set in Site settings or <code>.env</code>.</div>
+@endif
+
 @unless ($ghlConfigured)
     <div class="a-flash a-flash--error" role="note">GoHighLevel is not connected yet — enquiries are saved here and emailed, but not sent to the CRM. Add <code>GHL_API_TOKEN</code> and <code>GHL_LOCATION_ID</code> to <code>.env</code>, then run <code>php artisan ghl:setup</code>.</div>
 @endunless

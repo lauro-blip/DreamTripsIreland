@@ -20,6 +20,7 @@ class DashboardController extends Controller
             'recent' => Enquiry::latest()->limit(10)->get(),
             'packages' => Package::count(),
             'ghlConfigured' => GoHighLevel::configured(),
+            'recaptchaTestKeys' => app(\App\Services\Recaptcha::class)->usingTestKeys(),
         ]);
     }
 }
