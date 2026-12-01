@@ -1,0 +1,37 @@
+# section 8 id=2121235 y=4446 h=783 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x783 bg:rgb(255, 255, 255) pad:0px 60px
+ div.e-con-inner @60,0 1320x783 pad:90px 0px gap:20px
+    h2.elementor-heading-title @552,90 336x18 "The Dream Trips Difference" font:Inter 18px/18px w400 uppercase ls2px c:rgb(4, 97, 65)
+    h3.elementor-heading-title @517,128 407x45 "Why Choose Us" font:Inter 48px/45px w800 c:rgb(0, 28, 37) ta:center
+    p @324,193 792x54 "We create exceptional self-drive journeys across Ireland, combining lo" font:Inter Tight 18px/27px w300 c:rgb(24, 24, 24) ta:center
+       div.e-con-boxed @60,281 323x300
+        div.e-con-inner @60,281 323x300 gap:20px
+         div.e-con-full @60,281 323x300 bg:rgba(246, 244, 238, 0.4) border:1px 1px 1px 1px solid rgba(4, 97, 65, 0.33) r:10px pad:20px gap:20px
+             div.elementor-icon @186,302 70x70 bg:rgb(4, 97, 65) r:50% pad:17.5px
+              svg @204,320 35x35 svg:e-font-icon-svg e-fas-headphones-alt fill:rgb(255, 255, 255)
+            h2.elementor-heading-title @124,398 194x20 "Expert Trip Planning" font:Inter 20px/20px w700 c:rgb(24, 24, 24) ta:center
+            p @81,438 281x72 "Every itinerary is carefully crafted to maximize your time and showcas" font:Inter Tight 16px/24px w300 c:rgba(0, 0, 0, 0.77) ta:center
+       div.e-con-boxed @393,281 323x300
+        div.e-con-inner @393,281 323x300 gap:20px
+         div.e-con-full @393,281 323x300 bg:rgba(246, 244, 238, 0.4) border:1px 1px 1px 1px solid rgba(4, 97, 65, 0.33) r:10px pad:20px gap:20px
+             div.elementor-icon @519,302 70x70 bg:rgb(4, 97, 65) r:50% pad:17.5px
+              i.icon.icon-map1 @536,320 35x35 icon:icon icon-map1 35px c:rgb(255, 255, 255)
+            h2.elementor-heading-title @414,398 281x40 "Fully Customizable Itineraries" font:Inter 20px/20px w700 c:rgb(24, 24, 24) ta:center
+            p @414,458 281x72 "Travel at your own pace with a route tailored to your interests, trave" font:Inter Tight 16px/24px w300 c:rgba(0, 0, 0, 0.77) ta:center
+       div.e-con-boxed @725,281 323x300
+        div.e-con-inner @725,281 323x300 gap:20px
+         div.e-con-full @725,281 323x300 bg:rgba(246, 244, 238, 0.4) border:1px 1px 1px 1px solid rgba(4, 97, 65, 0.33) r:10px pad:20px gap:20px
+             div.elementor-icon @851,302 70x70 bg:rgb(4, 97, 65) r:50% pad:17.5px
+              i.icon.icon-shield @869,320 35x35 icon:icon icon-shield 35px c:rgb(255, 255, 255)
+            h2.elementor-heading-title @794,398 185x20 "24/7 Travel Support" font:Inter 20px/20px w700 c:rgb(24, 24, 24) ta:center
+            p @746,438 281x72 "Enjoy peace of mind knowing our team is available throughout your jour" font:Inter Tight 16px/24px w300 c:rgba(0, 0, 0, 0.77) ta:center
+       div.e-con-boxed @1058,281 323x300
+        div.e-con-inner @1058,281 323x300 gap:20px
+         div.e-con-full @1058,281 323x300 bg:rgba(246, 244, 238, 0.4) border:1px 1px 1px 1px solid rgba(4, 97, 65, 0.33) r:10px pad:20px gap:20px
+             div.elementor-icon @1184,302 70x70 bg:rgb(4, 97, 65) r:50% pad:17.5px
+              i.icon.icon-users @1201,320 35x35 icon:icon icon-users 35px c:rgb(255, 255, 255)
+            h2.elementor-heading-title @1079,398 281x40 "Local Knowledge & Hidden Gems" font:Inter 20px/20px w700 c:rgb(24, 24, 24) ta:center
+            p @1079,458 281x72 "Discover scenic routes, experiences, and lesser-known destinations rec" font:Inter Tight 16px/24px w300 c:rgba(0, 0, 0, 0.77) ta:center
+     a.elementor-button.elementor-button-link @545,637 350x56 font:Inter 26px/26px w700 c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:15px 30px href:# popup:#instant-quote-popup
+      span.elementor-button-content-wrapper @575,652 290x26 font:Inter 26px/26px w700 c:rgb(255, 255, 255) ta:center
+       span.elementor-button-text @611,652 218x26 "Get Instant Quote" font:Inter 26px/26px w700 c:rgb(255, 255, 255) ta:center

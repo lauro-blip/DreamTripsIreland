@@ -1,0 +1,27 @@
+# section 2 id=d481cac y=146 h=279 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @-1,0 1440x279
+ div.e-con-inner @149,0 1140x279 shadow:rgba(0, 0, 0, 0.18) 0px 8px 13px 0px
+  div.e-con-full @149,0 570x279 bg:rgb(255, 255, 255) pad:10px
+       a @169,20 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/about-us/
+        img.attachment-full.size-full.wp-image-104481 @169,20 103x103 "" src:~/2025/10/rectangle-120-5-67f9080095cf6-68ecedb303db1-1.jpg fit:fill
+       h4.elementor-image-box-title @287,40 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+        a @287,40 80x20 "About Us" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/about-us/
+       p.elementor-image-box-description @287,69 412x42 "We take pride in crafting unforgettable adventures that bring Ireland’" font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+      span.elementor-divider-separator @173,139 523x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center border:1px 0px 0px 0px solid rgb(218, 218, 218)/rgb(51, 51, 51)
+       a @169,177 103x57 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/travel-agents/
+        img.attachment-full.size-full.wp-image-124359 @169,177 103x57 "" src:~/2025/10/dti-group-1536x857.webp fit:fill
+       h3.elementor-image-box-title @287,164 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+        a @287,164 129x20 "Meet The Team" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/travel-agents/
+       p.elementor-image-box-description @287,193 412x63 "Our passionate travel experts, local guides, and customer care special" font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+  div.e-con-full @719,0 570x279 bg:rgb(255, 255, 255) pad:10px
+       a @739,20 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/testimonial/
+        img.attachment-full.size-full.wp-image-104484 @739,20 103x103 "" src:~/2025/10/Loughcrew-Cairns-16-1-1.jpg fit:fill
+       h4.elementor-image-box-title @857,40 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+        a @857,40 109x20 "Testimonials" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/testimonial/
+       p.elementor-image-box-description @857,69 412x42 "Discover what our clients have to say about their experiences with us." font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+      span.elementor-divider-separator @743,139 523x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center border:1px 0px 0px 0px solid rgb(218, 218, 218)/rgb(51, 51, 51)
+       a @739,156 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/terms-and-conditions/
+        img.attachment-full.size-full.wp-image-104482 @739,156 103x103 "" src:~/2025/10/Rectangle-3089-1-2.png fit:fill
+       h4.elementor-image-box-title @857,166 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+        a @857,166 189x20 "Terms and Conditions" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/terms-and-conditions/
+       p.elementor-image-box-description @857,194 412x63 "You must be aware that on payment of any deposit or fee(s) you are agr" font:Inter 14px/21px w400 c:rgb(84, 89, 95)

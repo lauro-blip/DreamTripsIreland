@@ -1,0 +1,32 @@
+# section 2 id=c8c89e8 y=521 h=820 w=390
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 390x820 bg:rgb(0, 28, 37) pad:0px 20px
+ div.e-con-inner @20,0 350x820 pad:20px 0px gap:20px
+  div.e-con-full @20,-32 350x833 bg:rgb(255, 255, 255) r:15px pad:10px gap:20px
+     h2.elementor-heading-title @30,-22 330x42 "Package Includes" font:Inter 32px/42px w600 c:rgb(0, 0, 0) ta:center
+   div.e-con-full @30,80 330x711 bg:rgb(235, 250, 240) border:3px 3px 3px 3px solid rgb(0, 151, 67) r:15px pad:10px gap:20px
+    div.e-con-full @43,93 304x54 pad:10px gap:10px
+       img.attachment-large.size-large.wp-image-61155 @63,103 26x33 "" src:~/2024/09/Group-1-1.png fit:fill
+       h2.elementor-heading-title @99,108 192x24 "SPECIAL OFFER" font:Inter 24px/24px w700 c:rgb(0, 151, 67) ta:center
+       img.attachment-large.size-large.wp-image-61156 @301,103 26x34 "" src:~/2024/09/Group-140.png fit:fill
+    div.e-con-full @43,167 304x610 pad:10px
+     div.e-con-full @53,177 284x257 pad:10px gap:20px
+      div.e-con-full @63,187 223x67
+         img.attachment-large.size-large.wp-image-61165 @63,187 40x39 "" src:~/2024/09/Group-138.png fit:fill
+         h2.elementor-heading-title @63,226 199x28 "What to expect" font:Inter 28px/28px w700 c:rgb(0, 0, 0) ta:center
+         li.elementor-icon-list-item @63,274 264x35 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 5px
+          span.elementor-icon-list-text @63,274 165x30 "Local Irish Guides" font:Inter 20px/30px w500 c:rgb(0, 0, 0) pad:0px 0px 0px 5px
+         li.elementor-icon-list-item @63,314 264x35 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 5px
+          span.elementor-icon-list-text @63,314 215x30 "5 Star Rated on Google" font:Inter 20px/30px w500 c:rgb(0, 0, 0) pad:0px 0px 0px 5px
+         li.elementor-icon-list-item @63,354 264x35 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 5px
+          span.elementor-icon-list-text @63,354 215x30 "Guaranteed Departures" font:Inter 20px/30px w500 c:rgb(0, 0, 0) pad:0px 0px 0px 5px
+         li.elementor-icon-list-item @63,394 264x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+          span.elementor-icon-list-text @63,394 261x30 "Expertly Designed Itineraries" font:Inter 20px/30px w500 c:rgb(0, 0, 0) pad:0px 0px 0px 5px
+     div.e-con-full @53,434 284x333 pad:10px gap:20px
+      div.e-con-full @63,444 264x270 bgi:url("~/2023/11/Group-125.png") 80% auto 50% 0% pad:10px gap:20px
+         div.elementor-heading-title @178,481 45x27 "$1399" font:Inter 16px/27px w500 c:rgb(255, 255, 255)
+         div.elementor-heading-title @170,502 60x37 "From" font:Inter 24px/37px w700 c:rgb(255, 255, 255)
+         div.elementor-heading-title @162,529 76x37 "$ 1299" font:Inter 25px/37px w700 c:rgb(255, 255, 255)
+         a.elementor-button.elementor-button-link @78,709 234x48 font:Inter 24px/24px w500 c:rgb(255, 255, 255) ta:center bg:rgb(0, 151, 67) r:3px pad:12px 24px href:#
+          span.elementor-button-content-wrapper @102,721 186x24 font:Inter 24px/24px w500 c:rgb(255, 255, 255) ta:center
+           span.elementor-button-text @102,721 186x24 "Check Availability" font:Inter 24px/24px w500 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @30,40 330x20 pad:10px gap:20px

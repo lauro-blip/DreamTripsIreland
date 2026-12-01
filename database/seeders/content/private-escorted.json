@@ -1,0 +1,169 @@
+{
+ "page": {
+  "title": "Chauffeur Driven Tours",
+  "template": "landing",
+  "seo_title": "Escorted Tours in Ireland | Book Now!",
+  "meta_description": "Book a private tour for an authentic Irish experience. Enjoy tailored itineraries, expert local guides, and Ireland’s iconic sights in comfort and style."
+ },
+ "content": {
+  "category": "chauffeur-driven",
+  "blocks": [
+   {
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Discover the Best Chauffeur-Driven",
+    "title_highlight": "Vacation to Ireland",
+    "text": "Experience Ireland in comfort and style with a professionally planned chauffeur-driven journey. Sit back, relax, and enjoy the scenery while your dedicated driver takes care of the roads, allowing you to focus on the unforgettable experiences ahead.",
+    "bullets": [
+     "Private chauffeur throughout your journey",
+     "Tailored itineraries & hidden gems",
+     "24/7 travel support"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "No credit card. No spam. Just expert route planning.",
+    "image": "images/wp/2026/06/chauffeur-scaled-1.webp"
+   },
+   {
+    "type": "lp_stats",
+    "items": [
+     {
+      "icon": "car-2",
+      "value": "15600+",
+      "label": "Satisfied Guests"
+     },
+     {
+      "icon": "map-marker",
+      "value": "2500km",
+      "label": "Wild Atlantic Way"
+     },
+     {
+      "icon": "svg:google",
+      "value": "4.9/5.0",
+      "label": "Google Rating"
+     },
+     {
+      "icon": "support1",
+      "value": "24/7",
+      "label": "On-Trip Support"
+     }
+    ]
+   },
+   {
+    "type": "lp_intro",
+    "title": "Chauffeur-Driven Package Ideas",
+    "paragraphs": [
+     "At Dream Trips Ireland, we offer an array of private escorted tours, each designed to be unique and unforgettable. From the moment you book, a dedicated tour organizer will work closely with you to create the perfect vacation, ensuring your every need is met. Our fully customizable, chauffeur-driven tours of Ireland are tailored to fit your preferences, interests, and budget, giving you complete control of your adventure.",
+     "With one of our expert staff by your side, you’ll experience the best of Ireland without any hassle. Ready to cross another item off your bucket list? Your dream chauffeur-driven vacation awaits—get ready for the trip of a lifetime!"
+    ],
+    "image": "images/wp/2026/06/escorted.webp",
+    "image_side": "left"
+   },
+   {
+    "type": "lp_packages",
+    "title": "Choose Your Irish Experience",
+    "text": "Travel Ireland in comfort and style with a private chauffeur. Sit back, relax, and enjoy the journey while an experienced local driver takes care of every detail along the way.",
+    "packages": [
+     "haunted-ireland-2",
+     "historical-ireland",
+     "honeymoon-2",
+     "irelands-spiritual-tour",
+     "live-in-luxury-2",
+     "short-break-away-2",
+     "southern-loop-2",
+     "the-full-circle-2",
+     "wild-atlantic-way-2"
+    ],
+    "modal": "chauffeur_quote"
+   },
+   {
+    "type": "lp_cta",
+    "title": "Can't Find the Perfect Chauffeur-Driven Tour?",
+    "text": "We create expertly planned Chauffeur-Driven Tours of Ireland tailored to your travel style and interests. From luxury accommodations and iconic landmarks to hidden gems and unforgettable experiences, we craft a seamless journey while your private chauffeur takes care of every mile.",
+    "chips": [
+     "Irish Owned",
+     "Local Experts",
+     "24/7 Support",
+     "Flexible Planning"
+    ],
+    "primary": "Build my custom tour",
+    "secondary": "talk to a travel expert"
+   },
+   {
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "We create exceptional chauffeur-driven journeys across Ireland, combining local expertise, seamless planning, and luxurious private transport for a truly unforgettable travel experience.",
+    "cards": [
+     {
+      "icon": "shield",
+      "title": "Expert Trip Planning",
+      "text": "Carefully crafted itineraries that highlight Ireland’s top sights and best experiences."
+     },
+     {
+      "icon": "map1",
+      "title": "Fully Customized Itineraries",
+      "text": "Private chauffeur-driven travel tailored to your interests, pace, and preferences."
+     },
+     {
+      "icon": "hours-support",
+      "title": "24/7 Travel Support",
+      "text": "Our team is available anytime during your trip for assistance and peace of mind."
+     },
+     {
+      "icon": "diamond11",
+      "title": "Local Gems & Insights",
+      "text": "Discover authentic experiences and scenic spots known only to local experts."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_payments",
+    "title": "Seamless Booking & Easy Payments",
+    "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Easily complete your booking online with a straightforward, stress-free process."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure &\nConvenient",
+      "text": "Fast, safe transactions for complete peace of mind."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Instant Booking Confirmation",
+      "text": "Your booking is confirmed immediately once payment is completed."
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Choose from a range of payment methods that suit you best."
+     }
+    ],
+    "button": "Get Quote Now!"
+   },
+   {
+    "type": "lp_plan",
+    "title": "Start Planning Your",
+    "title_highlight": "Dream Ireland Adventure",
+    "text": "",
+    "button": "Get Free Quote",
+    "micro": [
+     "Free Quote",
+     "100% Free",
+     "24hr Response"
+    ],
+    "image": "images/wp/2026/06/chauffuer-flipped-scaled-1.webp"
+   }
+  ]
+ }
+}

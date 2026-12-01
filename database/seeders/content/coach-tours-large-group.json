@@ -1,0 +1,127 @@
+{
+ "page": {
+  "title": "Large Group Coach Tours",
+  "template": "landing",
+  "seo_title": "Coach Tours for Large Groups | Book Now!",
+  "meta_description": "Plan your large group adventure in Ireland. Enjoy customized itineraries, top destinations, and seamless travel for an unforgettable group experience."
+ },
+ "content": {
+  "category": "large-coach-tours",
+  "blocks": [
+   {
+    "type": "home_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Discover the Best Value",
+    "title_highlight": "Vacation to Ireland",
+    "subtitle": "Explore 100s of Deals Today",
+    "image": "images/wp/2026/06/moher.webp"
+   },
+   {
+    "type": "trustbar"
+   },
+   {
+    "type": "lp_intro",
+    "title": "Large Group Coach Tours of Ireland",
+    "paragraphs": [
+     "Experience the best of Ireland with a large group coach tour designed for comfort, value, and unforgettable shared experiences. Whether you’re travelling with friends, family, a club, or an organized group, our expertly planned tours make exploring Ireland easy and enjoyable.",
+     "Travel aboard comfortable coaches while discovering Ireland’s most iconic landmarks, breathtaking landscapes, and vibrant cities. Our experienced guides handle the details, allowing your group to focus on making memories and enjoying the journey together.",
+     "From accommodation and transportation to sightseeing and local experiences, every aspect of your tour is carefully arranged to ensure a seamless and stress-free adventure. With great company, expert guidance, and exceptional value, our large group coach tours offer an unforgettable way to discover the magic of Ireland."
+    ],
+    "image": "images/wp/2026/06/day-71.webp",
+    "image_side": "right"
+   },
+   {
+    "type": "lp_packages",
+    "title": "Large Group Vacation Packages",
+    "text": "Travel Ireland together with ease and comfort, with everything carefully planned so your group can simply relax and enjoy the experience. From start to finish, every detail is handled for a smooth and stress-free journey.",
+    "packages": [
+     "best-of-ireland-south-2",
+     "irish-adventure",
+     "best-of-ireland-south",
+     "irish-gold",
+     "irish-heritage-and-dromoland-castle",
+     "irish-legends-tour",
+     "irish-odyssey",
+     "jewels-of-ireland"
+    ],
+    "modal": "coach_quote"
+   },
+   {
+    "type": "lp_cta",
+    "title": "Can’t Find the Perfect Large Group Coach Tour?",
+    "text": "We create expertly planned coach tours of Ireland designed for large groups, combining comfort, convenience, and great value. From iconic landmarks and scenic highlights to carefully selected experiences, we deliver a seamless journey while everything is taken care of for you.",
+    "chips": [
+     "Irish Owned",
+     "Local Experts",
+     "24/7 Support",
+     "Flexible Planning"
+    ],
+    "primary": "Build my custom tour",
+    "secondary": "talk to a travel expert"
+   },
+   {
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "We create memorable large group tours across Ireland, combining expert planning, comfortable travel, and exceptional value for groups of all sizes.",
+    "cards": [
+     {
+      "icon": "svg:headphones-alt",
+      "title": "24/7 Customer\nSupport",
+      "text": "Our team is available throughout your journey to provide assistance whenever needed."
+     },
+     {
+      "icon": "map1",
+      "title": "Group-Friendly\nPlanning",
+      "text": "We handle the logistics, accommodations, and scheduling to ensure a seamless experience."
+     },
+     {
+      "icon": "shield",
+      "title": "Safety-First\nApproach",
+      "text": "Travel with confidence knowing we partner with trusted, licensed operators."
+     },
+     {
+      "icon": "users",
+      "title": "Experienced Local\nGuides",
+      "text": "Enjoy fascinating insights, local stories, and expert guidance at every destination."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_payments",
+    "title": "Seamless Booking & Easy Payments",
+    "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Easily complete your booking online with a straightforward, stress-free process."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure &\nConvenient",
+      "text": "Fast, safe transactions for complete peace of mind."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Instant Booking Confirmation",
+      "text": "Your booking is confirmed immediately once payment is completed."
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Choose from a range of payment methods that suit you best."
+     }
+    ],
+    "button": "Get Quote Now!"
+   }
+  ]
+ }
+}

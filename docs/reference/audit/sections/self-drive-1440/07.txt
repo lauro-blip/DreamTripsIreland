@@ -1,0 +1,21 @@
+# section 7 id=cafaa78 y=3953 h=493 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x493 bg:rgb(19, 51, 30) bgi:radial-gradient(circle, rgba(0, 0, 0, 0) 20%, rgb(19, 51, 30) 100%), repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.02) 0px, rgba(255, 255, 255, 0.02) 1 auto, auto, auto 0% 0%, 0% 0%, 0% 0% pad:0px 60px
+ div.e-con-inner @60,0 1320x493 pad:90px 0px gap:20px
+    h3.elementor-heading-title @282,90 876x50 "Can't Find the Perfect Self-Drive Tour?" font:Inter 42px/50.4px w800 c:rgb(255, 158, 13)
+    p @225,160 990x54 "We create expertly planned Escorted Tours of Ireland designed around y" font:Inter Tight 18px/27px w300 c:rgb(255, 255, 255) ta:center
+     li.elementor-icon-list-item.elementor-inline-item @441,249 107x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+      span.elementor-icon-list-text @463,249 85x24 "Irish Owned" font:Inter 16px/24px w400 c:rgb(255, 255, 255)
+     li.elementor-icon-list-item.elementor-inline-item @573,249 119x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+      span.elementor-icon-list-text @595,249 97x24 "Local Experts" font:Inter 16px/24px w400 c:rgb(255, 255, 255)
+     li.elementor-icon-list-item.elementor-inline-item @717,249 114x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+      span.elementor-icon-list-text @739,249 92x24 "24/7 Support" font:Inter 16px/24px w400 c:rgb(255, 255, 255)
+     li.elementor-icon-list-item.elementor-inline-item @856,249 144x24 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 0px 22px
+      span.elementor-icon-list-text @878,249 122x24 "Flexible Planning" font:Inter 16px/24px w400 c:rgb(255, 255, 255)
+     span.elementor-divider-separator @60,308 1320x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(255, 158, 13, 0.38)/rgb(51, 51, 51)
+  div.e-con-full @390,344 660x59 gap:20px
+      a.elementor-button.elementor-button-link @390,344 320x59 font:Inter 14px/16.8px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:20px 30px href:# popup:#instant-quote-popup
+       span.elementor-button-content-wrapper @421,365 258x17 font:Inter 14px/16.8px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        span.elementor-button-text @452,365 195x17 "Build my custom tour" font:Inter 14px/16.8px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+      a.elementor-button.elementor-button-link @730,344 320x59 font:Inter 14px/16.8px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center bg:rgba(255, 158, 13, 0) border:1px 1px 1px 1px solid rgb(255, 255, 255) pad:20px 30px href:# popup:#instant-quote-popup
+       span.elementor-button-content-wrapper @761,365 258x17 font:Inter 14px/16.8px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center
+        span.elementor-button-text @783,365 214x17 "talk to a travel expert" font:Inter 14px/16.8px w600 uppercase ls1px c:rgb(255, 255, 255) ta:center

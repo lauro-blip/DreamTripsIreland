@@ -1,0 +1,3212 @@
+[
+ {
+  "id": "d7a1313",
+  "h": 58,
+  "bg": null,
+  "items": [
+   {
+    "tag": "li",
+    "text": "1866 376 5179",
+    "html": " <a href=\"tel:18663765179\"> <span> <i aria-hidden=\"true\"></i> </span> <span>1866 376 5179</span> </a> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "tel:18663765179",
+    "icon": "icon-phone-handset"
+   },
+   {
+    "tag": "li",
+    "text": "info@dreamtripsireland.com",
+    "html": " <a href=\"mailto:info@dreamtripsireland.com\"> <span> <i aria-hidden=\"true\"></i> </span> <span>info@dreamtripsireland.com</span> </a> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "mailto:info@dreamtripsireland.com",
+    "icon": "icon-envelope2"
+   },
+   {
+    "tag": "a",
+    "text": "ENQUIRE",
+    "href": "#",
+    "popup": "#save-1000-quote"
+   }
+  ]
+ },
+ {
+  "id": "8368610",
+  "h": 79,
+  "bg": null,
+  "items": [
+   {
+    "tag": "img",
+    "text": "",
+    "href": "",
+    "img": "2023/10/dtitransparent-686fbae91b8b3-1.webp"
+   },
+   {
+    "tag": "a",
+    "text": "ENQUIRE",
+    "href": "#",
+    "popup": "#save-1000-quote"
+   }
+  ]
+ },
+ {
+  "id": "8368610",
+  "h": 79,
+  "bg": null,
+  "items": [
+   {
+    "tag": "img",
+    "text": "",
+    "href": "",
+    "img": "2023/10/dtitransparent-686fbae91b8b3-1.webp"
+   }
+  ]
+ },
+ {
+  "id": "fc45373",
+  "h": 914,
+  "bg": "2026/05/small-group-hike-scaled-1.webp",
+  "items": [
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "h2",
+    "text": "Excellent • 213+ Reviews on Google",
+    "html": "Excellent • 213+ Reviews on Google"
+   },
+   {
+    "tag": "h2",
+    "text": "Small Group Ireland Tours — Intimate, Guided Travel",
+    "html": "Small Group Ireland Tours — <span>Intimate, Guided Travel</span>"
+   },
+   {
+    "tag": "p",
+    "text": "Experience the best of Ireland with expert local guides, handpicked stays, and thoughtfully crafted journeys that blend iconic sights with hidden gems—all seamlessly arranged from start to finish.",
+    "html": "Experience the best of Ireland with expert local guides, handpicked stays, and thoughtfully crafted journeys that blend iconic sights with hidden gems—all seamlessly arranged from start to finish."
+   },
+   {
+    "tag": "p",
+    "text": "Travel Ireland your way in a luxury vehicle with a dedicated local driver-guide, staying in handpicked castles and boutique hotels while exploring at your own pace. Irish-owned, Irish-led, and effortless from start to finish.",
+    "html": "Travel Ireland your way in a luxury vehicle with a dedicated local driver-guide, staying in handpicked castles and boutique hotels while exploring at your own pace. Irish-owned, Irish-led, and effortless from start to finish."
+   },
+   {
+    "tag": "li",
+    "text": "No Driving, No Stress",
+    "html": " <span> <svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\"></path></svg> </span> <span>No Driving, No Stress</span> "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "li",
+    "text": "Intimate Small Group Experiences",
+    "html": " <span> <svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\"></path></svg> </span> <span>Intimate Small Group Experiences</span> "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "li",
+    "text": "Travel Support, 7 Days a Week",
+    "html": " <span> <svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\"></path></svg> </span> <span>Travel Support, 7 Days a Week</span> "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "li",
+    "text": "Expertly Optimized Itineraries",
+    "html": " <span> <svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\"></path></svg> </span> <span>Expertly Optimized Itineraries</span> "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "h2",
+    "text": "Explore 100s of Deals Today",
+    "html": "Explore 100s of Deals Today"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "h2",
+    "text": "Excellent • 213+ Reviews on Google",
+    "html": "Excellent • 213+ Reviews on Google"
+   },
+   {
+    "tag": "li",
+    "text": "Zero Obligation",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>Zero Obligation</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-padlock-1"
+   },
+   {
+    "tag": "li",
+    "text": "100% Free",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>100% Free</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-shield"
+   },
+   {
+    "tag": "li",
+    "text": "24hr Response",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>24hr Response</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-hours-support"
+   },
+   {
+    "tag": "h2",
+    "text": "No credit card. No spam. Just expert route planning.",
+    "html": "No credit card. No spam. Just expert route planning."
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   }
+  ]
+ },
+ {
+  "id": "c403c89",
+  "h": 93,
+  "bg": null,
+  "items": [
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fab-google"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fab-google"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fab-google"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-chevron-left"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-chevron-right"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-car-2"
+   },
+   {
+    "tag": "h3",
+    "text": "15000+",
+    "html": " <span> 15000+ </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Small-Group Travelers",
+    "html": " Small-Group Travelers "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-clipboard11"
+   },
+   {
+    "tag": "h3",
+    "text": "100%",
+    "html": " <span> 100% </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Customizable Itineraries",
+    "html": " Customizable Itineraries "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fab-google"
+   },
+   {
+    "tag": "h3",
+    "text": "4.9/5.0",
+    "html": " <span> 4.9/5.0 </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Average Rating",
+    "html": " Average Rating "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-thumbs-up"
+   },
+   {
+    "tag": "h3",
+    "text": "98%",
+    "html": " <span> 98% </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Would Recommend",
+    "html": " Would Recommend "
+   }
+  ]
+ },
+ {
+  "id": "006769e",
+  "h": 820,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h2",
+    "text": "THE DREAM TRIPS IRELAND DIFFERENCE",
+    "html": "THE DREAM TRIPS IRELAND DIFFERENCE"
+   },
+   {
+    "tag": "h3",
+    "text": "Why Choose a Small Group Escorted Tour With Us",
+    "html": "Why Choose a Small Group Escorted Tour With Us"
+   },
+   {
+    "tag": "p",
+    "text": "Our escorted journeys combine the convenience of a professionally planned itinerary with the warmth and personal feel of small group travel.",
+    "html": "Our escorted journeys combine the convenience of a professionally planned itinerary with the warmth and personal feel of small group travel."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-users2"
+   },
+   {
+    "tag": "h2",
+    "text": "Intimate Group Experiences",
+    "html": "Intimate Group Experiences"
+   },
+   {
+    "tag": "p",
+    "text": "Enjoy meaningful conversations, personal attention, and authentic connections with fellow travelers throughout your journey.",
+    "html": "Enjoy meaningful conversations, personal attention, and authentic connections with fellow travelers throughout your journey."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-bus"
+   },
+   {
+    "tag": "h2",
+    "text": "No Driving. No Stress.",
+    "html": "No Driving. No Stress."
+   },
+   {
+    "tag": "p",
+    "text": "Travel in comfort with an expert local driver-guide while enjoying Ireland’s spectacular scenery from your window seat.",
+    "html": "Travel in comfort with an expert local driver-guide while enjoying Ireland’s spectacular scenery from your window seat."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-tag"
+   },
+   {
+    "tag": "h2",
+    "text": "Handpicked Boutique Stays",
+    "html": "Handpicked Boutique Stays"
+   },
+   {
+    "tag": "p",
+    "text": "Stay in carefully selected boutique hotels, manor houses, and charming local accommodations that showcase the character of Ireland.",
+    "html": "Stay in carefully selected boutique hotels, manor houses, and charming local accommodations that showcase the character of Ireland."
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-microphone-alt"
+   },
+   {
+    "tag": "h2",
+    "text": "Your Dedicated Local Expert",
+    "html": "Your Dedicated Local Expert"
+   },
+   {
+    "tag": "p",
+    "text": "Gain insider access to local history, culture, traditions, and hidden gems through the knowledge of your experienced Irish guide.",
+    "html": "Gain insider access to local history, culture, traditions, and hidden gems through the knowledge of your experienced Irish guide."
+   },
+   {
+    "tag": "a",
+    "text": "Get Your Small Group Itinerary",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ]
+ },
+ {
+  "id": "fa2f981",
+  "h": 950,
+  "bg": null,
+  "items": [
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/05/small-group-scaled-2-1024x572.webp"
+   },
+   {
+    "tag": "h2",
+    "text": "Premium Small Group Escapes & Escorted Journeys",
+    "html": "Premium Small Group Escapes <span>&amp; Escorted Journeys</span>"
+   },
+   {
+    "tag": "p",
+    "text": "Dream Trips Ireland specializes in premium small group journeys throughout Ireland. Our local team brings unmatched knowledge of hidden gems, scenic routes, authentic cultural experiences, and unforgettable landscapes.",
+    "html": "Dream Trips Ireland specializes in premium small group journeys throughout Ireland. Our local team brings unmatched knowledge of hidden gems, scenic routes, authentic cultural experiences, and unforgettable landscapes."
+   },
+   {
+    "tag": "p",
+    "text": "From the dramatic Cliffs of Moher and the Wild Atlantic Way to historic castles, vibrant cities, and charming countryside villages, our expertly planned itineraries provide seamless access to Ireland’s most memorable experiences while maintaining a relaxed and personal travel style.",
+    "html": "From the dramatic Cliffs of Moher and the Wild Atlantic Way to historic castles, vibrant cities, and charming countryside villages, our expertly planned itineraries provide seamless access to Ireland’s most memorable experiences while maintaining a relaxed and personal travel style."
+   },
+   {
+    "tag": "h3",
+    "text": "Personal Small Group Experience",
+    "html": " <span> Personal Small Group Experience </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Enjoy a more intimate and relaxed journey with like-minded travelers.",
+    "html": " Enjoy a more intimate and relaxed journey with like-minded travelers. "
+   },
+   {
+    "tag": "h3",
+    "text": "Award-Winning Local Guides",
+    "html": " <span> Award-Winning Local Guides </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Discover Ireland through the knowledge and stories of passionate local experts.",
+    "html": " Discover Ireland through the knowledge and stories of passionate local experts. "
+   },
+   {
+    "tag": "h3",
+    "text": "Expertly Planned Itineraries",
+    "html": " <span> Expertly Planned Itineraries </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Thoughtfully crafted tours that balance iconic sights with hidden gems.",
+    "html": " Thoughtfully crafted tours that balance iconic sights with hidden gems. "
+   },
+   {
+    "tag": "h3",
+    "text": "Exceptional Value Guarantee",
+    "html": " <span> Exceptional Value Guarantee </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Premium experiences and quality accommodations at outstanding value.",
+    "html": " Premium experiences and quality accommodations at outstanding value. "
+   }
+  ]
+ },
+ {
+  "id": "58ada81",
+  "h": 1445,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Our Most-Loved Guided Journeys",
+    "html": "Our Most-Loved Guided Journeys"
+   },
+   {
+    "tag": "p",
+    "text": "Every detail handled. Expertly planned. Experience Ireland alongside fellow travelers at a perfectly relaxed pace.",
+    "html": "Every detail handled. Expertly planned. Experience Ireland alongside fellow travelers at a perfectly relaxed pace."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-car-2"
+   },
+   {
+    "tag": "h3",
+    "text": "Private Escorted Tours",
+    "html": " <span> Private Escorted Tours </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Custom Built Itinerary",
+    "html": " Custom Built Itinerary "
+   },
+   {
+    "tag": "p",
+    "text": "Travel in premium comfort with your own dedicated driver-guide following our expertly optimized routes.",
+    "html": "Travel in premium comfort with your own dedicated driver-guide following our expertly optimized routes.<br><br>"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guides",
+    "html": " <span>Expert Local Guides</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Smooth & Hassle-Free Journey",
+    "html": " <span>Smooth &amp; Hassle-Free Journey</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Flexible Daily Schedule",
+    "html": " <span>Flexible Daily Schedule</span> "
+   },
+   {
+    "tag": "a",
+    "text": "More Info",
+    "href": "/private-escorted/"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "/private-escorted/",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "a",
+    "text": "Get A Quote",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "tag": "a",
+    "text": "Ask Us A Question",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-bus"
+   },
+   {
+    "tag": "h3",
+    "text": "Small Group Escorted",
+    "html": " <span> Small Group Escorted </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Custom Built Itinerary",
+    "html": " Custom Built Itinerary "
+   },
+   {
+    "tag": "p",
+    "text": "Travel with like-minded explorers on professionally guided journeys designed to deliver authentic Irish experiences and lasting memories.",
+    "html": "Travel with like-minded explorers on professionally guided journeys designed to deliver authentic Irish experiences and lasting memories."
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guides",
+    "html": " <span>Expert Local Guides</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Handpicked Boutique Stays",
+    "html": " <span>Handpicked Boutique Stays</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Authentic Local Experiences",
+    "html": " <span>Authentic Local Experiences</span> "
+   },
+   {
+    "tag": "a",
+    "text": "More Info",
+    "href": "/private-escorted/"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "/private-escorted/",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "a",
+    "text": "Get A Quote",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "tag": "a",
+    "text": "Ask Us A Question",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-diamond11"
+   },
+   {
+    "tag": "h3",
+    "text": "Custom Private Tours",
+    "html": " <span> Custom Private Tours </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Custom Built Itinerary",
+    "html": " Custom Built Itinerary "
+   },
+   {
+    "tag": "p",
+    "text": "Your trip, your way. Tailor every detail with a dedicated specialist to create a one-of-a-kind Irish adventure.",
+    "html": "Your trip, your way. Tailor every detail with a dedicated specialist to create a one-of-a-kind Irish adventure."
+   },
+   {
+    "tag": "li",
+    "text": "100% Customizable",
+    "html": " <span>100% Customizable</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Personal Travel Concierge",
+    "html": " <span>Personal Travel Concierge</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Seamless Logistics & Support",
+    "html": " <span>Seamless Logistics &amp; Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "More Info",
+    "href": "/private-escorted/"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "/private-escorted/",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "a",
+    "text": "Get A Quote",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "tag": "a",
+    "text": "Ask Us A Question",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-calendar1"
+   },
+   {
+    "tag": "p",
+    "text": "SUMMER ESCAPES",
+    "html": " SUMMER ESCAPES "
+   },
+   {
+    "tag": "div",
+    "text": "Summer Along the\nWild Atlantic Way"
+   },
+   {
+    "tag": "p",
+    "text": "Experience Ireland at its most vibrant, with long daylight hours, lively coastal towns, and breathtaking landscapes at their peak.",
+    "html": "Experience Ireland at its most vibrant, with long daylight hours, lively coastal towns, and breathtaking landscapes at their peak."
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-map-marker-alt"
+   },
+   {
+    "tag": "h3",
+    "text": "June – August",
+    "html": " <span> June – August </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Summer Adventures",
+    "html": " Summer Adventures "
+   },
+   {
+    "tag": "a",
+    "text": "Start Planning My Tour — It's Free",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ]
+ },
+ {
+  "id": "28be321",
+  "h": 2445,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Our Most-Loved Small-Group Journeys",
+    "html": "Our Most-Loved Small-Group Journeys"
+   },
+   {
+    "tag": "p",
+    "text": "Every detail thoughtfully arranged, every stop carefully selected—so you experience Ireland through authentic local connections, hidden gems, and unforgettable moments beyond the usual tourist trail.",
+    "html": "Every detail thoughtfully arranged, every stop carefully selected—so you experience Ireland through authentic local connections, hidden gems, and unforgettable moments beyond the usual tourist trail."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Haunted Ireland",
+    "html": "<a href=\"https://dreamtripsireland.com/package/haunted-ireland/\">Haunted Ireland</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1089",
+    "html": "From $1089"
+   },
+   {
+    "tag": "h2",
+    "text": "From $850",
+    "html": "<span>From </span>$850"
+   },
+   {
+    "tag": "h2",
+    "text": "22% OFF",
+    "html": "22% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/haunted-ireland/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Historical Ireland",
+    "html": "<a href=\"https://dreamtripsireland.com/package/historical-ireland-2/\">Historical Ireland</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1628",
+    "html": "From $1628"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1389",
+    "html": "<span>From </span>$1389"
+   },
+   {
+    "tag": "h2",
+    "text": "15% OFF",
+    "html": "15% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/historical-ireland-2/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Honeymoon",
+    "html": "<a href=\"https://dreamtripsireland.com/package/honeymoon/\">Honeymoon</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1138",
+    "html": "From $1138"
+   },
+   {
+    "tag": "h2",
+    "text": "From $899",
+    "html": "<span>From </span>$899"
+   },
+   {
+    "tag": "h2",
+    "text": "21% OFF",
+    "html": "21% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/honeymoon/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Live in Luxury",
+    "html": "<a href=\"https://dreamtripsireland.com/package/live-in-luxury/\">Live in Luxury</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $989",
+    "html": "From $989"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1178",
+    "html": "<span>From </span>$1178"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/live-in-luxury/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Relaxed Pace",
+    "html": "<a href=\"https://dreamtripsireland.com/package/relaxed-pace/\">Relaxed Pace</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1199",
+    "html": "From $1199"
+   },
+   {
+    "tag": "h2",
+    "text": "From $999",
+    "html": "<span>From </span>$999"
+   },
+   {
+    "tag": "h2",
+    "text": "17% OFF",
+    "html": "17% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/relaxed-pace/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Short Break Away",
+    "html": "<a href=\"https://dreamtripsireland.com/package/short-break-away/\">Short Break Away</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $311",
+    "html": "From $311"
+   },
+   {
+    "tag": "h2",
+    "text": "From $445",
+    "html": "<span>From </span>$445"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/short-break-away/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Southern Loop",
+    "html": "<a href=\"https://dreamtripsireland.com/package/southern-loop/\">Southern Loop</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $799",
+    "html": "From $799"
+   },
+   {
+    "tag": "h2",
+    "text": "From $699",
+    "html": "<span>From </span>$699"
+   },
+   {
+    "tag": "h2",
+    "text": "13% OFF",
+    "html": "13% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/southern-loop/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "The Full Circle",
+    "html": "<a href=\"https://dreamtripsireland.com/package/the-full-circle/\">The Full Circle</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1699",
+    "html": "From $1699"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1599",
+    "html": "<span>From </span>$1599"
+   },
+   {
+    "tag": "h2",
+    "text": "6% OFF",
+    "html": "6% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/the-full-circle/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Wild Atlantic Way",
+    "html": "<a href=\"https://dreamtripsireland.com/package/wild-atlantic-way/\">Wild Atlantic Way</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1399",
+    "html": "From $1399"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1299",
+    "html": "<span>From </span>$1299"
+   },
+   {
+    "tag": "h2",
+    "text": "7% OFF",
+    "html": "7% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Expert Local Guide",
+    "html": " <span>Expert Local Guide</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Dedicated Local Driver",
+    "html": " <span>Dedicated Local Driver</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/wild-atlantic-way/",
+    "popup": "#get-quote"
+   }
+  ]
+ },
+ {
+  "id": "3d93900",
+  "h": 520,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Can’t Find the Perfect Small Group Tour?",
+    "html": "Can’t Find the Perfect Small Group Tour?"
+   },
+   {
+    "tag": "p",
+    "text": "We create fully customized Ireland experiences tailored to your interests, travel style, dates, and preferences. Whether you’re seeking luxury castle stays, golf experiences, private whiskey tastings, scenic coastal drives, or hidden local gems, our local specialists will create the perfect itinerary for you.",
+    "html": "We create fully customized Ireland experiences tailored to your interests, travel style, dates, and preferences. Whether you’re seeking luxury castle stays, golf experiences, private whiskey tastings, scenic coastal drives, or hidden local gems, our local specialists will create the perfect itinerary for you."
+   },
+   {
+    "tag": "li",
+    "text": "Irish Owned",
+    "html": " <span>Irish Owned</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Local Experts",
+    "html": " <span>Local Experts</span> "
+   },
+   {
+    "tag": "li",
+    "text": "24/7 Support",
+    "html": " <span>24/7 Support</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Flexible Planning",
+    "html": " <span>Flexible Planning</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Build my custom tour",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "talk to a travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ]
+ },
+ {
+  "id": "389ac9b",
+  "h": 716,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h2",
+    "text": "Cliffs of Moher",
+    "html": "<a href=\"https://goeurogolf.com/england/\">Cliffs of Moher </a>"
+   },
+   {
+    "tag": "p",
+    "text": "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd.",
+    "html": "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Ring of Kerry",
+    "html": "<a href=\"https://goeurogolf.com/england/\">Ring of Kerry</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages.",
+    "html": "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Giant's Causeway",
+    "html": "<a href=\"https://goeurogolf.com/england/\">Giant's Causeway </a>"
+   },
+   {
+    "tag": "p",
+    "text": "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life.",
+    "html": "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Dublin",
+    "html": "<a href=\"https://goeurogolf.com/ireland/\">Dublin</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way.",
+    "html": "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Galway",
+    "html": "<a href=\"#\">Galway</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality.",
+    "html": "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Killarney",
+    "html": "<a href=\"#\">Killarney</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Experience breathtaking lakes and national park trails, perfectly paced so your small group can truly take in the views.Solo hikers and nature lovers will love the trails",
+    "html": "Experience breathtaking lakes and national park trails, perfectly paced so your small group can truly take in the views.Solo hikers and nature lovers will love the trails"
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Belfast",
+    "html": "<a href=\"https://goeurogolf.com/england/\">Belfast</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Uncover a city rich in complex history, incredible maritime heritage, and a vibrant, modern culinary scene.",
+    "html": "Uncover a city rich in complex history, incredible maritime heritage, and a vibrant, modern culinary scene."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Cliffs of Moher",
+    "html": "<a href=\"https://goeurogolf.com/england/\">Cliffs of Moher </a>"
+   },
+   {
+    "tag": "p",
+    "text": "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd.",
+    "html": "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Ring of Kerry",
+    "html": "<a href=\"https://goeurogolf.com/england/\">Ring of Kerry</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages.",
+    "html": "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Giant's Causeway",
+    "html": "<a href=\"https://goeurogolf.com/england/\">Giant's Causeway </a>"
+   },
+   {
+    "tag": "p",
+    "text": "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life.",
+    "html": "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Dublin",
+    "html": "<a href=\"https://goeurogolf.com/ireland/\">Dublin</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way.",
+    "html": "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Galway",
+    "html": "<a href=\"#\">Galway</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality.",
+    "html": "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality."
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "h2",
+    "text": "Killarney",
+    "html": "<a href=\"#\">Killarney</a>"
+   },
+   {
+    "tag": "p",
+    "text": "Experience breathtaking lakes and national park trails, perfectly paced so your small group can truly take in the views.Solo hikers and nature lovers will love the trails",
+    "html": "Experience breathtaking lakes and national park trails, perfectly paced so your small group can truly take in the views.Solo hikers and nature lovers will love the trails"
+   },
+   {
+    "tag": "a",
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow2"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-chevron-left"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-chevron-right"
+   }
+  ]
+ },
+ {
+  "id": "e9d8c21",
+  "h": 775,
+  "bg": "2026/02/embark1.jpg",
+  "items": [
+   {
+    "tag": "div",
+    "text": "Exclusive Offer for Group Organizers"
+   },
+   {
+    "tag": "div",
+    "text": "Enjoy 37% Off Your Spot When You Book for 6 or More Guests!"
+   },
+   {
+    "tag": "p",
+    "text": "Planning a family reunion, club getaway, or friends’ adventure? Book an escorted Ireland tour for your group and receive 50% off your individual fare when traveling with six or more guests. Our local team handles all logistics so you can simply enjoy the experience.",
+    "html": "Planning a family reunion, club getaway, or friends’ adventure? Book an escorted Ireland tour for your group and receive 50% off your individual fare when traveling with six or more guests. Our local team handles all logistics so you can simply enjoy the experience."
+   },
+   {
+    "tag": "li",
+    "text": "00\nDays",
+    "html": "<div><span data-days=\"\">00</span><span>Days</span></div>"
+   },
+   {
+    "tag": "li",
+    "text": "00\nHours",
+    "html": "<div><span data-hours=\"\">00</span><span>Hours</span></div>"
+   },
+   {
+    "tag": "li",
+    "text": "00\nMinutes",
+    "html": "<div><span data-minutes=\"\">00</span><span>Minutes</span></div>"
+   },
+   {
+    "tag": "li",
+    "text": "00\nSeconds",
+    "html": "<div><span data-seconds=\"\">00</span><span>Seconds</span></div>"
+   },
+   {
+    "tag": "a",
+    "text": "Get 37% Discount Now!",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ]
+ },
+ {
+  "id": "dcd8be8",
+  "h": 308,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "What Makes Travel With Us So Easy",
+    "html": "What Makes Travel With Us So Easy"
+   },
+   {
+    "tag": "p",
+    "text": "Travel Ireland without the worry. Dream Trips Ireland handles every detail, secures premium experiences, and expertly coordinates transportation and accommodations so you can focus on enjoying the journey.",
+    "html": "Travel Ireland without the worry. Dream Trips Ireland handles every detail, secures premium experiences, and expertly coordinates transportation and accommodations so you can focus on enjoying the journey."
+   }
+  ]
+ },
+ {
+  "id": "57f70ce",
+  "h": 609,
+  "bg": null,
+  "items": [
+   {
+    "tag": "li",
+    "text": "15,000+ Satisfied Small-Group Travelers",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>15,000+ Satisfied Small-Group Travelers</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-tick"
+   },
+   {
+    "tag": "h3",
+    "text": "With Dream Trips Ireland",
+    "html": "With Dream Trips Ireland"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-square"
+   },
+   {
+    "tag": "h3",
+    "text": "Expertly Planned Routes",
+    "html": " <span> Expertly Planned Routes </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Carefully crafted itineraries navigated by local Ireland specialists.",
+    "html": " Carefully crafted itineraries navigated by local Ireland specialists. "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-square"
+   },
+   {
+    "tag": "h3",
+    "text": "Insider Access",
+    "html": " <span> Insider Access </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Local guides, priority entry, and exclusive venue partnerships to skip the crowds.",
+    "html": " Local guides, priority entry, and exclusive venue partnerships to skip the crowds. "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-square"
+   },
+   {
+    "tag": "h3",
+    "text": "Transparent Pricing",
+    "html": " <span> Transparent Pricing </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Fast, upfront quotes with no hidden surprises or extra fees.",
+    "html": " Fast, upfront quotes with no hidden surprises or extra fees. "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-square"
+   },
+   {
+    "tag": "h3",
+    "text": "Authentic Small Group Travel",
+    "html": " <span> Authentic Small Group Travel </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Experience Ireland in a more personal and meaningful way.",
+    "html": " Experience Ireland in a more personal and meaningful way. "
+   },
+   {
+    "tag": "a",
+    "text": "Start Your Journey Now",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-right-arrow"
+   },
+   {
+    "tag": "li",
+    "text": "Common DIY Challenges",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>Common DIY Challenges</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-briefcase1"
+   },
+   {
+    "tag": "h3",
+    "text": "Doing it Yourself",
+    "html": "Doing it <span>Yourself</span>"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-window-close"
+   },
+   {
+    "tag": "h3",
+    "text": "Complex Trip Planning",
+    "html": " <span> Complex Trip Planning </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Hours spent researching routes, stays, and logistics.",
+    "html": " Hours spent researching routes, stays, and logistics. "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-window-close"
+   },
+   {
+    "tag": "h3",
+    "text": "Missing Local Insights",
+    "html": " <span> Missing Local Insights </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Many of Ireland’s best experiences lie beyond the tourist trail.",
+    "html": " Many of Ireland’s best experiences lie beyond the tourist trail. "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-window-close"
+   },
+   {
+    "tag": "h3",
+    "text": "Driving & Navigation Stress",
+    "html": " <span> Driving &amp; Navigation Stress </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Unfamiliar roads and daily logistics can be overwhelming.",
+    "html": " Unfamiliar roads and daily logistics can be overwhelming. "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-window-close"
+   },
+   {
+    "tag": "h3",
+    "text": "Limited Access & Flexibility",
+    "html": " <span> Limited Access &amp; Flexibility </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Miss hidden gems and authentic local experiences without expert guidance.",
+    "html": " Miss hidden gems and authentic local experiences without expert guidance. "
+   },
+   {
+    "tag": "a",
+    "text": "Let Us Handle It Instead",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "href": "#",
+    "popup": "#instant-quote-popup",
+    "icon": "icon-arrow-right"
+   }
+  ]
+ },
+ {
+  "id": "684c3eb",
+  "h": 889,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Frequently Asked Question",
+    "html": "Frequently Asked Question"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-down"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-up"
+   },
+   {
+    "tag": "p",
+    "text": "We’re Irish-founded and Irish-run, with expert local guides who take you beyond the typical routes to discover boutique stays, hidden gems, and authentic experiences you won’t find on large coach tours.",
+    "html": "We’re Irish-founded and Irish-run, with expert local guides who take you beyond the typical routes to discover boutique stays, hidden gems, and authentic experiences you won’t find on large coach tours."
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-down"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-up"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-down"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-up"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-down"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-up"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-down"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-up"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-down"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-chevron-up"
+   }
+  ]
+ },
+ {
+  "id": "118d224",
+  "h": 656,
+  "bg": "2026/05/hero-clifss2.jpg",
+  "items": [
+   {
+    "tag": "h3",
+    "text": "What Our Travelers Say",
+    "html": "What Our Travelers Say"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "h2",
+    "text": "Excellent • 213+ Reviews on Google",
+    "html": "Excellent • 213+ Reviews on Google"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-quote2"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/google-g-logo.png"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "p",
+    "text": "“Everything was taken care of from start to finish. The travel consultant experience was a game changer, and it made the trip completely stress-free. Highly recommend!”",
+    "html": "“Everything was taken care of from start to finish. The travel consultant experience was a game changer, and it made the trip completely stress-free. Highly recommend!”"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/Jen-San-Fillippo.png"
+   },
+   {
+    "tag": "h6",
+    "text": "Michael Johnson",
+    "html": "Michael Johnson"
+   },
+   {
+    "tag": "p",
+    "text": "California, USA",
+    "html": "California, USA"
+   },
+   {
+    "tag": "p",
+    "text": "March 2024",
+    "html": "March 2024"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-quote2"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/google-g-logo.png"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/Cindy-Rigoli.png"
+   },
+   {
+    "tag": "h6",
+    "text": "Emily Davis",
+    "html": "Emily Davis"
+   },
+   {
+    "tag": "p",
+    "text": "Toronto, Canada",
+    "html": "Toronto, Canada"
+   },
+   {
+    "tag": "p",
+    "text": "August 2024",
+    "html": "August 2024"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-quote2"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/google-g-logo.png"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/Brendan-Tolley.png"
+   },
+   {
+    "tag": "h6",
+    "text": "John Smith",
+    "html": "John Smith"
+   },
+   {
+    "tag": "p",
+    "text": "London, UK",
+    "html": "London, UK"
+   },
+   {
+    "tag": "p",
+    "text": "April 2024",
+    "html": "April 2024"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   }
+  ]
+ },
+ {
+  "id": "8c7b6ec",
+  "h": 1573,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Discover the Best of Ireland",
+    "html": "Discover the Best of Ireland"
+   },
+   {
+    "tag": "p",
+    "text": "An inside look at the landscapes, culture, and unforgettable experiences that await you on our expertly guided small-group journeys.",
+    "html": "An inside look at the landscapes, culture, and unforgettable experiences that await you on our expertly guided small-group journeys."
+   },
+   {
+    "tag": "h2",
+    "text": "CO. Clare",
+    "html": "CO. Clare"
+   },
+   {
+    "tag": "h2",
+    "text": "Cliffs of Moher",
+    "html": "Cliffs of Moher"
+   },
+   {
+    "tag": "h2",
+    "text": "West Coast",
+    "html": "West Coast"
+   },
+   {
+    "tag": "h2",
+    "text": "Wild Atlantic Way",
+    "html": "Wild Atlantic Way"
+   },
+   {
+    "tag": "h2",
+    "text": "N. Ireland",
+    "html": "N. Ireland"
+   },
+   {
+    "tag": "h2",
+    "text": "Giant's Causeway",
+    "html": "Giant's Causeway"
+   },
+   {
+    "tag": "h2",
+    "text": "CO. Kerry",
+    "html": "CO. Kerry"
+   },
+   {
+    "tag": "h2",
+    "text": "Dingle Peninsula",
+    "html": "Dingle Peninsula"
+   },
+   {
+    "tag": "h2",
+    "text": "CO. GALWAY",
+    "html": "CO. GALWAY"
+   },
+   {
+    "tag": "h2",
+    "text": "Kylemore Abbey",
+    "html": "Kylemore Abbey"
+   },
+   {
+    "tag": "h2",
+    "text": "IRELAND'S ANCIENT EAST",
+    "html": "IRELAND'S ANCIENT EAST"
+   },
+   {
+    "tag": "h2",
+    "text": "Rock of Cashel",
+    "html": "Rock of Cashel"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-chevron-left"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-chevron-right"
+   }
+  ]
+ },
+ {
+  "id": "5eb98d5",
+  "h": 739,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Easy Group Payments No More Headaches",
+    "html": "Easy Group Payments No More Headaches"
+   },
+   {
+    "tag": "p",
+    "text": "Planning a group trip shouldn’t mean chasing everyone for payments. Our easy-to-use online payment system removes the hassle of collecting money from your group.",
+    "html": "Planning a group trip shouldn’t mean chasing everyone for payments. Our easy-to-use online payment system removes the hassle of collecting money from your group."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-save-money"
+   },
+   {
+    "tag": "h3",
+    "text": "No More Payment Headaches",
+    "html": " <span> No More Payment Headaches </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Let each traveler pay securely online—no more chasing or managing group payments.",
+    "html": " Let each traveler pay securely online—no more chasing or managing group payments. "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-padlock-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Secure &\nConvenient",
+    "html": " <span> Secure &amp; <br> Convenient </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Fast, safe, and hassle-free transactions.",
+    "html": " Fast, safe, and hassle-free transactions. "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-stopwatch"
+   },
+   {
+    "tag": "h3",
+    "text": "Instant Booking Confirmation",
+    "html": " <span> Instant Booking Confirmation </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Once your group is set, bookings are confirmed immediately.",
+    "html": " Once your group is set, bookings are confirmed immediately. "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-wallet"
+   },
+   {
+    "tag": "h3",
+    "text": "Flexible Payment Options",
+    "html": " <span> Flexible Payment Options </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Choose the payment method that works best, making it easier for everyone.",
+    "html": " Choose the payment method that works best, making it easier for everyone. "
+   },
+   {
+    "tag": "a",
+    "text": "Get Quote Now!",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ]
+ },
+ {
+  "id": "17e10b0",
+  "h": 79,
+  "bg": null,
+  "items": [
+   {
+    "tag": "img",
+    "text": "",
+    "href": "",
+    "img": "2023/10/dtitransparent-686fbae91b8b3-1.webp"
+   },
+   {
+    "tag": "p",
+    "text": "© Copyright 2026 by DreamTripsIreland | Terms and Conditions | Privacy Policy",
+    "html": "© Copyright 2026 by DreamTripsIreland |<span style=\"color: #ffb000;\"> <a style=\"color: #ffb000;\" href=\"https://dreamtripsireland.com/terms-and-conditions/\">Terms and Conditions </a></span>|<span style=\"color: #ffb000;\"> <a style=\"color: #ffb000;\" href=\"https://dreamtripsireland.com/privacy-policy/\">Privacy Policy</a></span>"
+   }
+  ]
+ }
+]

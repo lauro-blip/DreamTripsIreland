@@ -1,0 +1,69 @@
+# section 10 id=b94a35e y=4747 h=684 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x684 pad:0px 10px
+ div.e-con-inner @150,0 1140x684 pad:10px 0px
+  div.e-con-full @150,10 1140x43 pad:10px gap:20px
+     div.elementor-heading-title @160,20 1120x23 "Your Insider’s Guide to Ireland" font:Inter 15.59px/23.38px w400 uppercase c:rgb(0, 28, 37) ta:center
+  div.e-con-full @150,53 1140x151 pad:10px gap:20px
+     div.elementor-heading-title @160,63 1120x131 "Explore Our" font:Inter 60px/65.4px w600 c:rgb(0, 28, 37) ta:center
+      div @160,129 1120x65 "Travel Guide" font:Inter 60px/65.4px w600 c:rgb(36, 167, 82) ta:center
+  div.e-con-full @150,204 1140x470 pad:10px gap:20px
+       div.e-con-full.e-parent.e-lazyloaded @160,214 353x450
+        div.e-con-full @160,214 353x199
+           img.attachment-large.size-large.wp-image-62608 @160,214 353x199 "" src:~/2024/10/The-Wild-Atlantic-Way-1024x576.jpg fit:fill
+        div.e-con-full @160,413 353x44 pad:10px
+            li.elementor-icon-list-item.elementor-repeater-item-a67cbc6.elementor-inline-item @170,427 48x16 font:Poppins 15.59px/15.59px w500 c:rgb(51, 51, 51) ta:center
+             span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-terms @170,427 48x16 font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center pad:0px 0px 0px 5px
+              span.elementor-post-info__terms-list @175,426 43x17 font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center
+               span.elementor-post-info__terms-list-item @175,426 43x17 "BLOG" font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center
+             svg @253,431 10x10 svg: fill:rgb(110, 193, 228)
+            li.elementor-icon-list-item.elementor-repeater-item-c58fbc3.elementor-inline-item @263,427 177x16 font:Poppins 15.59px/15.59px w500 uppercase c:rgb(51, 51, 51)
+             span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @263,427 177x16 font:Poppins 15.59px/15.59px w500 uppercase c:rgb(119, 117, 117) pad:0px 0px 0px 35px
+              time @298,426 142x17 "October 22, 2024" font:Poppins 15.59px/15.59px w500 uppercase c:rgb(119, 117, 117)
+        div.e-con-full @160,457 353x151 pad:0px 30px 0px 10px
+           div.elementor-heading-title @170,457 269x151 "Breathtaking Road Trip Routes to Explore Across Ireland" font:Poppins 26.72px/37.85px w600 c:rgb(0, 28, 37)
+           span.elementor-divider-separator @160,623 283x2 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:2px 0px 0px 0px solid rgb(189, 189, 189)/rgb(51, 51, 51)
+        div.e-con-boxed @160,640 353x24 pad:0px 0px 0px 10px
+         div.e-con-inner @170,640 343x24
+             a.elementor-button.elementor-button-link @170,645 82x16 font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center bg:rgb(255, 255, 255) r:3px href:/breathtaking-road-trip-routes-to-explore-across-ireland/
+              span.elementor-button-content-wrapper @170,645 82x16 font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center
+               span.elementor-button-text @170,645 77x16 "Read More" font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center
+       div.e-con-full.e-parent.e-lazyloaded @543,214 353x449
+        div.e-con-full @543,214 353x199
+           img.attachment-large.size-large.wp-image-62603 @543,214 353x199 "" src:~/2024/10/Slieve-League-Cliffs-1024x576.jpg fit:fill
+        div.e-con-full @543,413 353x44 pad:10px
+            li.elementor-icon-list-item.elementor-repeater-item-a67cbc6.elementor-inline-item @553,427 48x16 font:Poppins 15.59px/15.59px w500 c:rgb(51, 51, 51) ta:center
+             span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-terms @553,427 48x16 font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center pad:0px 0px 0px 5px
+              span.elementor-post-info__terms-list @558,426 43x17 font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center
+               span.elementor-post-info__terms-list-item @558,426 43x17 "BLOG" font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center
+             svg @637,431 10x10 svg: fill:rgb(110, 193, 228)
+            li.elementor-icon-list-item.elementor-repeater-item-c58fbc3.elementor-inline-item @647,427 177x16 font:Poppins 15.59px/15.59px w500 uppercase c:rgb(51, 51, 51)
+             span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @647,427 177x16 font:Poppins 15.59px/15.59px w500 uppercase c:rgb(119, 117, 117) pad:0px 0px 0px 35px
+              time @682,426 142x17 "October 22, 2024" font:Poppins 15.59px/15.59px w500 uppercase c:rgb(119, 117, 117)
+        div.e-con-full @543,457 353x150 pad:0px 30px 0px 10px
+           div.elementor-heading-title @553,457 269x114 "Discover Ireland’s Hidden Gems You Can’t Miss" font:Poppins 26.72px/37.85px w600 c:rgb(0, 28, 37)
+           span.elementor-divider-separator @543,622 283x2 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:2px 0px 0px 0px solid rgb(189, 189, 189)/rgb(51, 51, 51)
+        div.e-con-boxed @543,639 353x24 pad:0px 0px 0px 10px
+         div.e-con-inner @553,639 343x24
+             a.elementor-button.elementor-button-link @553,644 82x16 font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center bg:rgb(255, 255, 255) r:3px href:/discover-irelands-hidden-gems-you-cant-miss/
+              span.elementor-button-content-wrapper @553,644 82x16 font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center
+               span.elementor-button-text @553,644 77x16 "Read More" font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center
+       div.e-con-full.e-parent.e-lazyloaded @927,214 353x449
+        div.e-con-full @927,214 353x199
+           img.attachment-large.size-large.wp-image-62599 @927,214 353x199 "" src:~/2024/10/Coastal-Villages-1024x576.jpg fit:fill
+        div.e-con-full @927,413 353x44 pad:10px
+            li.elementor-icon-list-item.elementor-repeater-item-a67cbc6.elementor-inline-item @937,427 48x16 font:Poppins 15.59px/15.59px w500 c:rgb(51, 51, 51) ta:center
+             span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-terms @937,427 48x16 font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center pad:0px 0px 0px 5px
+              span.elementor-post-info__terms-list @942,426 43x17 font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center
+               span.elementor-post-info__terms-list-item @942,426 43x17 "BLOG" font:Poppins 15.59px/15.59px w500 c:rgb(119, 117, 117) ta:center
+             svg @1020,431 10x10 svg: fill:rgb(110, 193, 228)
+            li.elementor-icon-list-item.elementor-repeater-item-c58fbc3.elementor-inline-item @1030,427 177x16 font:Poppins 15.59px/15.59px w500 uppercase c:rgb(51, 51, 51)
+             span.elementor-icon-list-text.elementor-post-info__item.elementor-post-info__item--type-date @1030,427 177x16 font:Poppins 15.59px/15.59px w500 uppercase c:rgb(119, 117, 117) pad:0px 0px 0px 35px
+              time @1065,426 142x17 "October 22, 2024" font:Poppins 15.59px/15.59px w500 uppercase c:rgb(119, 117, 117)
+        div.e-con-full @927,457 353x150 pad:0px 30px 0px 10px
+           div.elementor-heading-title @937,457 269x114 "The 10 Best Ways to Explore Ireland Like a Local" font:Poppins 26.72px/37.85px w600 c:rgb(0, 28, 37)
+           span.elementor-divider-separator @927,622 283x2 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:2px 0px 0px 0px solid rgb(189, 189, 189)/rgb(51, 51, 51)
+        div.e-con-boxed @927,639 353x24 pad:0px 0px 0px 10px
+         div.e-con-inner @937,639 343x24
+             a.elementor-button.elementor-button-link @937,644 82x16 font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center bg:rgb(255, 255, 255) r:3px href:/the-10-best-ways-to-explore-ireland-like-a-local/
+              span.elementor-button-content-wrapper @937,644 82x16 font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center
+               span.elementor-button-text @937,644 77x16 "Read More" font:Poppins 15.59px/15.59px w500 c:rgb(0, 28, 37) ta:center

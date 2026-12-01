@@ -1,0 +1,898 @@
+[
+ {
+  "id": "9b914db",
+  "h": 650,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h2",
+    "text": "Discover the Best Value\nVacation to Ireland",
+    "html": "Discover the Best Value <br> <span style=\"color: #FF9E0D\">Vacation to Ireland</span> "
+   },
+   {
+    "tag": "h2",
+    "text": "Explore 100s of Deals Today",
+    "html": "Explore 100s of Deals Today"
+   }
+  ]
+ },
+ {
+  "id": "5c97f33",
+  "h": 894,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h2",
+    "text": "Contact Information",
+    "html": "Contact Information"
+   },
+   {
+    "tag": "p",
+    "text": "Sometimes it’s nice to put in text just to get an idea of how text will fill in a space on your website.",
+    "html": "Sometimes it’s nice to put in text just to get an idea of how text will fill in a space on your website."
+   },
+   {
+    "tag": "li",
+    "text": "Email:\ninfo@dreamtripsireland.com",
+    "html": " <a href=\"mailto:info@dreamtripsireland.com\"> <span> <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"49\" height=\"48\" viewBox=\"0 0 49 48\" fill=\"none\"><path d=\"M24.4996 0.929077L15.5144 6.55381H7.8161V11.3205L2.97788 14.3951C1.59553 15.2293 0.666016 16.7308 0.666016 18.4706V42.3043C0.666016 43.5685 1.16822 44.7809 2.06216 45.6748C2.95609 46.5688 4.16853 47.071 5.43274 47.071H43.5665C46.2121 47.071 48.3333 44.9498 48.3333 42.3043V18.4706C48.3333 16.7308 47.4038 15.2293 46.0214 14.3951L41.1832 11.3205V6.55381H33.4849M12.5828 11.3205H36.4165V22.9513L24.4996 30.3874L12.5828 22.9513M14.9662 13.7039V17.2789H34.0331V13.7039M7.8161 16.9929V19.9721L5.43274 18.4706M41.1832 16.9929L43.5665 18.4706L41.1832 19.9721M14.9662 19.6623V23.2374H34.0331V19.6623H14.9662Z\" fill=\"#E65C00\"></path></svg> </span> <span>Email: <br> info@dreamtripsireland.com</span> </a> "
+   },
+   {
+    "tag": "li",
+    "text": "Telephone:\n+1 866-217-6803",
+    "html": " <a href=\"tel:%20+1%20866-217-6803\"> <span> <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"49\" height=\"48\" viewBox=\"0 0 49 48\" fill=\"none\"><path d=\"M46.5168 35.2855L41.7241 30.5928C40.8567 29.7439 39.7703 29.1415 38.5807 28.8498C37.3911 28.558 36.1429 28.5879 34.9693 28.9362C33.7957 29.2846 32.7407 29.9383 31.9167 30.8276C31.0927 31.717 30.5308 32.8086 30.2907 33.9861C22.3874 32.5391 14.7007 25.0436 14.2222 18.3441C15.5658 18.1021 16.8024 17.4654 17.7674 16.5186C19.038 15.2743 19.7519 13.5868 19.7519 11.8272C19.7519 10.0676 19.038 8.38009 17.7674 7.13579L12.9761 2.44306C11.7053 1.19893 9.98181 0.5 8.18475 0.5C6.38768 0.5 4.66421 1.19893 3.39341 2.44306C-10.982 16.5186 32.1414 58.7425 46.5168 44.6669C47.7867 43.4225 48.5 41.7354 48.5 39.9762C48.5 38.2171 47.7867 36.5299 46.5168 35.2855Z\" fill=\"#E65C00\"></path></svg> </span> <span>Telephone: <br> +1 866-217-6803</span> </a> "
+   },
+   {
+    "tag": "li",
+    "text": "Location:\nKilroys House , Patrick Street , Mullingar ,Co. Westmeath, N91 N6CW",
+    "html": " <span> <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"49\" height=\"56\" viewBox=\"0 0 49 56\" fill=\"none\"><path d=\"M29.1296 54.2346C36.1091 48.092 48.5265 35.5424 48.5265 24.026C48.5265 17.6539 45.9952 11.5428 41.4895 7.03704C36.9838 2.5313 30.8727 0 24.5006 0C18.1285 0 12.0174 2.5313 7.51165 7.03704C3.00591 11.5428 0.474609 17.6539 0.474609 24.026C0.474609 35.5424 12.888 48.092 19.8716 54.2346C21.1454 55.3716 22.7931 56 24.5006 56C26.208 56 27.8557 55.3716 29.1296 54.2346ZM16.4919 24.026C16.4919 21.9019 17.3357 19.8649 18.8376 18.363C20.3395 16.8611 22.3765 16.0173 24.5006 16.0173C26.6246 16.0173 28.6616 16.8611 30.1635 18.363C31.6655 19.8649 32.5092 21.9019 32.5092 24.026C32.5092 26.15 31.6655 28.187 30.1635 29.6889C28.6616 31.1909 26.6246 32.0346 24.5006 32.0346C22.3765 32.0346 20.3395 31.1909 18.8376 29.6889C17.3357 28.187 16.4919 26.15 16.4919 24.026Z\" fill=\"#E65C00\"></path></svg> </span> <span>Location: <br> Kilroys House , Patrick Street , Mullingar ,Co. Westmeath, N91 N6CW</span> "
+   }
+  ]
+ },
+ {
+  "id": "e54b1e3",
+  "h": 633,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h2",
+    "text": "Find Us on Google Maps",
+    "html": "Find Us on <span>Google Maps</span>"
+   }
+  ]
+ },
+ {
+  "id": "c70c3bb",
+  "h": 290,
+  "bg": null,
+  "items": [
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2024/09/Frame-289413.png"
+   },
+   {
+    "tag": "div",
+    "text": "24/7 Customer Support"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2024/09/Frame-289413-1.png"
+   },
+   {
+    "tag": "div",
+    "text": "Customizable Itineraries"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2024/09/Frame-289413-2.png"
+   },
+   {
+    "tag": "div",
+    "text": "Safety First Approaches"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2024/09/Frame-289413-3.png"
+   },
+   {
+    "tag": "div",
+    "text": "Experienced Local Guides"
+   }
+  ]
+ },
+ {
+  "id": "dd4656c",
+  "h": 378,
+  "bg": null,
+  "items": [
+   {
+    "tag": "div",
+    "text": "Excellent"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-star"
+   },
+   {
+    "tag": "h2",
+    "text": "Based on 456 reviews",
+    "html": "Based on <span style=\"text-decoration: underline\">456 reviews</span>"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "March 2021"
+   },
+   {
+    "tag": "div",
+    "text": "From Start to Finish: An Unforgettable Tour Experience"
+   },
+   {
+    "tag": "div",
+    "text": "\"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free.\""
+   },
+   {
+    "tag": "div",
+    "text": "Michael Johnson"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "August 2021"
+   },
+   {
+    "tag": "div",
+    "text": "Epic Journeys: Our Remarkable Tour Adventure"
+   },
+   {
+    "tag": "div",
+    "text": "\"The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it.\""
+   },
+   {
+    "tag": "div",
+    "text": "Emily Davis"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "April 2022"
+   },
+   {
+    "tag": "div",
+    "text": "Breathtaking Views and Exceptional Service: A Dream Tour"
+   },
+   {
+    "tag": "div",
+    "text": "\"Dream Trips Ireland gave us an experience we’ll never forget! The local guides really made the difference. If you want an authentic trip, this is it.\""
+   },
+   {
+    "tag": "div",
+    "text": "John Smith"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "Febuary 2023"
+   },
+   {
+    "tag": "div",
+    "text": "Epic Journeys: Our Remarkable Tour Adventure"
+   },
+   {
+    "tag": "div",
+    "text": "\"This trip exceeded all my expectations! Ireland is breathtaking, and Dream Trips Ireland gave us a truly unique and memorable adventure.\""
+   },
+   {
+    "tag": "div",
+    "text": "David Miller"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "September 2023"
+   },
+   {
+    "tag": "div",
+    "text": "A Perfect Blend of Culture and Beauty: Amazing Tour"
+   },
+   {
+    "tag": "div",
+    "text": "\"I was blown away by the attention to detail. They knew all the best places, and the personalized itinerary made the trip so special.\""
+   },
+   {
+    "tag": "div",
+    "text": "Jessica Williams"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "March 2021"
+   },
+   {
+    "tag": "div",
+    "text": "From Start to Finish: An Unforgettable Tour Experience"
+   },
+   {
+    "tag": "div",
+    "text": "\"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free.\""
+   },
+   {
+    "tag": "div",
+    "text": "Michael Johnson"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "August 2021"
+   },
+   {
+    "tag": "div",
+    "text": "Epic Journeys: Our Remarkable Tour Adventure"
+   },
+   {
+    "tag": "div",
+    "text": "\"The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it.\""
+   },
+   {
+    "tag": "div",
+    "text": "Emily Davis"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "April 2022"
+   },
+   {
+    "tag": "div",
+    "text": "Breathtaking Views and Exceptional Service: A Dream Tour"
+   },
+   {
+    "tag": "div",
+    "text": "\"Dream Trips Ireland gave us an experience we’ll never forget! The local guides really made the difference. If you want an authentic trip, this is it.\""
+   },
+   {
+    "tag": "div",
+    "text": "John Smith"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "Febuary 2023"
+   },
+   {
+    "tag": "div",
+    "text": "Epic Journeys: Our Remarkable Tour Adventure"
+   },
+   {
+    "tag": "div",
+    "text": "\"This trip exceeded all my expectations! Ireland is breathtaking, and Dream Trips Ireland gave us a truly unique and memorable adventure.\""
+   },
+   {
+    "tag": "div",
+    "text": "David Miller"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "September 2023"
+   },
+   {
+    "tag": "div",
+    "text": "A Perfect Blend of Culture and Beauty: Amazing Tour"
+   },
+   {
+    "tag": "div",
+    "text": "\"I was blown away by the attention to detail. They knew all the best places, and the personalized itinerary made the trip so special.\""
+   },
+   {
+    "tag": "div",
+    "text": "Jessica Williams"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "div",
+    "text": "March 2021"
+   },
+   {
+    "tag": "div",
+    "text": "From Start to Finish: An Unforgettable Tour Experience"
+   },
+   {
+    "tag": "div",
+    "text": "\"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free.\""
+   },
+   {
+    "tag": "div",
+    "text": "Michael Johnson"
+   }
+  ]
+ }
+]

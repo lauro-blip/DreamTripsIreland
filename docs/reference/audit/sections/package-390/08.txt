@@ -1,0 +1,24 @@
+# section 8 id=790bd85 y=6741 h=490 w=390
+div.e-con-boxed.e-parent @0,0 390x490 bg:rgb(0, 28, 37)
+ div.e-con-inner @0,0 390x490 pad:30px 0px 40px gap:30px
+  div.e-con-full @0,30 390x420 bg:rgb(0, 28, 37) pad:10px
+   div.e-con-full @10,43 185x195 pad:20px
+    div.e-con-full @30,73 145x110 pad:10px gap:20px
+       img.attachment-large.size-large.wp-image-60838 @57,83 91x90 "" src:~/2024/09/Frame-289413.png fit:fill
+    div.e-con-full @30,183 145x25
+       div.elementor-heading-title @30,183 145x25 "Customer Support" font:Inter 16px/25px w600 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @195,40 185x200 pad:20px
+    div.e-con-full @215,60 145x110 pad:10px gap:20px
+       img.attachment-large.size-large.wp-image-60839 @242,70 91x90 "" src:~/2024/09/Frame-289413-1.png fit:fill
+    div.e-con-full @215,170 145x50
+       div.elementor-heading-title @215,170 145x50 "Customizable Itineraries" font:Inter 19px/25px w600 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @10,240 185x200 pad:20px
+    div.e-con-full @30,260 145x110 pad:10px gap:20px
+       img.attachment-large.size-large.wp-image-60840 @57,270 91x90 "" src:~/2024/09/Frame-289413-2.png fit:fill
+    div.e-con-full @30,370 145x50
+       div.elementor-heading-title @30,370 145x50 "Safety First Approaches" font:Inter 16px/25px w600 c:rgb(255, 255, 255) ta:center
+   div.e-con-full @195,240 185x200 pad:20px
+    div.e-con-full @215,260 145x110 pad:10px gap:20px
+       img.attachment-large.size-large.wp-image-60841 @242,270 91x90 "" src:~/2024/09/Frame-289413-3.png fit:fill
+    div.e-con-full @215,370 145x50
+       div.elementor-heading-title @215,370 145x50 "Experienced Local Guides" font:Inter 16px/25px w600 c:rgb(255, 255, 255) ta:center

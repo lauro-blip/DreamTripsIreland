@@ -1,0 +1,123 @@
+{
+ "page": {
+  "title": "Small Group Coach Tours",
+  "template": "landing",
+  "seo_title": "Coach Tours for Small Groups | Book Now!",
+  "meta_description": "Book a small group tour for an immersive Irish experience. Expertly planned itineraries, authentic sights, and personal connections along the way."
+ },
+ "content": {
+  "category": "small-coach-tours",
+  "blocks": [
+   {
+    "type": "home_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Discover the Best Value",
+    "title_highlight": "Vacation to Ireland",
+    "subtitle": "Explore 100s of Deals Today",
+    "image": "images/wp/2026/06/moher.webp"
+   },
+   {
+    "type": "trustbar"
+   },
+   {
+    "type": "lp_intro",
+    "title": "Small Group Coach Tours of Ireland",
+    "paragraphs": [
+     "Experience the best of Ireland with a small group coach tour designed for comfort, flexibility, and unforgettable shared experiences. Travel with like-minded explorers as you discover the country in a more personal and relaxed way.",
+     "Enjoy comfortable coach travel while exploring Ireland’s most iconic landmarks, stunning landscapes, and charming towns. Our experienced guides take care of all the details, so you can focus on enjoying every moment of the journey.",
+     "From accommodation and transport to sightseeing and local experiences, everything is carefully arranged to ensure a smooth and stress-free adventure. With expert guidance and a more intimate group setting, our small group coach tours offer a truly memorable way to experience Ireland."
+    ],
+    "image": "images/wp/2026/06/day-71.webp",
+    "image_side": "right"
+   },
+   {
+    "type": "lp_packages",
+    "title": "Small Group Vacation Packages",
+    "text": "Travel Ireland together with ease and comfort, with everything carefully planned so your group can simply relax and enjoy the experience. From start to finish, every detail is handled for a smooth and stress-free journey.",
+    "packages": [
+     "irish-adventure",
+     "best-of-ireland-south",
+     "irish-legends-tour",
+     "southern-ireland"
+    ],
+    "modal": "coach_quote"
+   },
+   {
+    "type": "lp_cta",
+    "title": "Can’t Find the Perfect Small Group Coach Tour?",
+    "text": "We create expertly planned small group coach tours of Ireland tailored to your travel style and interests. From iconic landmarks and scenic highlights to hidden gems and memorable experiences, we deliver a seamless journey while everything is taken care of for you from start to finish.",
+    "chips": [
+     "Irish Owned",
+     "Local Experts",
+     "24/7 Support",
+     "Flexible Planning"
+    ],
+    "primary": "Build my custom tour",
+    "secondary": "talk to a travel expert"
+   },
+   {
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "We create memorable small group tours across Ireland, combining expert planning, comfortable travel, and exceptional value for groups of all sizes.",
+    "cards": [
+     {
+      "icon": "svg:headphones-alt",
+      "title": "24/7 Customer\nSupport",
+      "text": "Our team is available throughout your journey to provide assistance whenever needed."
+     },
+     {
+      "icon": "map1",
+      "title": "Group-Friendly\nPlanning",
+      "text": "We handle the logistics, accommodations, and scheduling to ensure a seamless experience."
+     },
+     {
+      "icon": "shield",
+      "title": "Safety-First\nApproach",
+      "text": "Travel with confidence knowing we partner with trusted, licensed operators."
+     },
+     {
+      "icon": "users",
+      "title": "Experienced Local\nGuides",
+      "text": "Enjoy fascinating insights, local stories, and expert guidance at every destination."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_payments",
+    "title": "Seamless Booking & Easy Payments",
+    "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Easily complete your booking online with a straightforward, stress-free process."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure &\nConvenient",
+      "text": "Fast, safe transactions for complete peace of mind."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Instant Booking Confirmation",
+      "text": "Your booking is confirmed immediately once payment is completed."
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Choose from a range of payment methods that suit you best."
+     }
+    ],
+    "button": "Get Quote Now!"
+   }
+  ]
+ }
+}

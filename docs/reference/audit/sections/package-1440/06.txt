@@ -1,0 +1,13 @@
+# section 6 id=c9196d0 y=1154 h=1077 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x1077 bg:rgb(0, 28, 37) pad:0px 10px
+ div.e-con-inner @150,0 1140x1077 pad:10px 0px gap:20px
+  div.e-con-full @150,10 1140x1057 bg:rgb(255, 255, 255) r:15px pad:60px gap:20px
+      li.elementor-icon-list-item @210,70 1020x60 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+       span.elementor-icon-list-text @558,70 325x60 "Detailed Itinerary" font:Inter 40px/60px w600 c:rgb(0, 0, 0) ta:center
+     div.elementor-heading-title @210,150 1020x64 "Experience the Wild Atlantic Way on a 13-day \"Malin to Mizen\" tour fro" font:Inter 20px/32px w500 c:rgb(5, 20, 11)
+     img.attachment-full.size-full.wp-image-65108 @210,234 1020x574 "" r:24px src:~/2024/10/Loughcrew-Cairns-11-1536x864.jpg fit:fill
+   div.e-con-full @210,808 1020x88 pad:10px gap:20px
+    div.e-con-full @270,818 1000x68 pad:10px
+       div.elementor-heading-title @280,828 60x24 "From" font:Inter 24px/24px w700 c:rgb(119, 117, 117)
+       div.elementor-heading-title @280,852 73x24 "$ 1299" font:Inter 24px/24px w700 c:rgb(5, 20, 11)
+      span.elementor-divider-separator @210,971 1020x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgb(119, 117, 117)/rgb(51, 51, 51)

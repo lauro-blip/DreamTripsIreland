@@ -1,0 +1,34 @@
+# section 0 id=9fa89e2 y=141 h=484 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @-1,0 1440x484 bg:rgb(234, 248, 241) pad:0px 60px
+ div.e-con-inner @69,0 1300x484 gap:20px
+  div.e-con-full @69,0 1300x484
+   div.e-con-full @69,0 650x484 pad:20px 10px 30px 20px gap:15px
+    div.e-con-full @89,29 620x425 bgi:url("~/2026/06/coach1-scaled-1.webp") cover 0% 50% pad:45px gap:20px
+     div.e-con-full @134,74 530x176 gap:20px
+        h5.elementor-heading-title @134,74 530x40 font:Inter 40px/40px w600 c:rgb(255, 255, 255)
+         a @134,72 242x44 "Coach Tours" font:Inter 40px/40px w600 c:rgb(255, 255, 255) href:https://goirishtours.com/coach-tours/
+         span.elementor-divider-separator @134,139 100x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:left border:1px 0px 0px 0px solid rgb(255, 158, 13)/rgb(51, 51, 51)
+        p.elementor-heading-title @134,165 530x75 "Discover Ireland’s beauty and culture with Dream Trips Ireland’s luxur" font:Inter Tight 18px/25px w300 c:rgb(255, 255, 255)
+     div.e-con-full @134,355 530x54 gap:20px
+         a.elementor-button.elementor-button-link @134,365 220x44 font:Inter 18px/18px w400 uppercase c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:13px 20px href:/coach-tours/ popup:#instant-quote
+          span.elementor-button-content-wrapper @154,378 180x18 font:Inter 18px/18px w400 uppercase c:rgb(255, 255, 255) ta:center
+           span.elementor-button-text @178,378 132x18 "Coach Tours" font:Inter 18px/18px w400 uppercase c:rgb(255, 255, 255) ta:center
+   div.e-con-full @719,9 650x466 pad:20px 20px 20px 10px gap:15px
+     div. @729,29 620x132 border:1px 1px 1px 1px solid rgb(215, 228, 220)
+      a.elementor-cta @730,30 618x130 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/coach-tours-small-group/
+        div.elementor-cta__bg.elementor-bg @730,30 190x130 bgi:url("~/2026/06/Small-Group-Escorted-300x278.webp") cover 50% 50%
+       div.elementor-cta__content @920,30 428x130 bg:rgb(249, 250, 250) pad:15px
+        h4.elementor-cta__title.elementor-cta__content-item.elementor-content-item @935,62 398x24 "Small Group" font:Inter 20px/24px w600 c:rgb(21, 68, 38)
+        div.elementor-cta__description.elementor-cta__content-item.elementor-content-item @935,96 398x31 "Enjoy a more personal way to explore Ireland with smaller groups, expe" font:Inter Tight 13px/15.6px w300 c:rgb(5, 20, 11)
+     div. @729,176 620x132 border:1px 1px 1px 1px solid rgb(215, 228, 220)
+      a.elementor-cta @730,177 618x130 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/coach-tours-large-group/
+        div.elementor-cta__bg.elementor-bg @730,177 190x130 bgi:url("~/2026/06/coach-300x169.png") cover 50% 50%
+       div.elementor-cta__content @920,177 428x130 bg:rgb(249, 250, 250) pad:15px
+        h4.elementor-cta__title.elementor-cta__content-item.elementor-content-item @935,209 398x24 "Large Group" font:Inter 20px/24px w600 c:rgb(21, 68, 38)
+        div.elementor-cta__description.elementor-cta__content-item.elementor-content-item @935,243 398x31 "Explore Ireland together with family, friends, or larger groups, enjoy" font:Inter Tight 13px/15.6px w300 c:rgb(5, 20, 11)
+     div. @729,323 620x132 border:1px 1px 1px 1px solid rgb(215, 228, 220)
+      a.elementor-cta @730,324 618x130 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/new-coach-tours/
+        div.elementor-cta__bg.elementor-bg @730,324 190x130 bgi:url("~/2026/05/Rectangle-3069-3-300x296.png") cover 50% 50%
+       div.elementor-cta__content @920,324 428x130 bg:rgb(249, 250, 250) pad:15px
+        h4.elementor-cta__title.elementor-cta__content-item.elementor-content-item @935,356 398x24 "New Coach Tours" font:Inter 20px/24px w600 c:rgb(21, 68, 38)
+        div.elementor-cta__description.elementor-cta__content-item.elementor-content-item @935,390 398x31 "Discover our latest coach tour packages, featuring exciting itinerarie" font:Inter Tight 13px/15.6px w300 c:rgb(5, 20, 11)

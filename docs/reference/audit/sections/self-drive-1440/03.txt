@@ -1,0 +1,64 @@
+# section 3 id=e520a93 y=146 h=720 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x720 bgi:url("~/2026/05/hero-clifss2.jpg") auto 0% 0%
+ div.e-con-inner @25,0 1390x720 gap:30px
+  div.e-con-full @25,148 675x424 gap:20px
+    div. @25,148 273x31 bg:rgba(0, 0, 0, 0.18) border:1px 1px 1px 1px solid rgba(255, 176, 0, 0.22) r:100px pad:4px 15px
+      li.elementor-icon-list-item @41,153 241x21 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+       span.elementor-icon-list-icon @41,153 18x21 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+        i.icon.icon-star-1 @41,153 18x21 icon:icon icon-star-1 14px c:rgb(238, 183, 43)
+       span.elementor-icon-list-text @59,153 223x21 "Ireland’s Top-Rated Tour Experts" font:Inter 14px/21px w600 c:rgb(255, 255, 255) pad:0px 0px 0px 5px
+     h2.elementor-heading-title @25,199 675x114 "Discover the Best" font:Inter 44px/57.2px w800 uppercase c:rgb(255, 255, 255)
+      span @25,196 663x119 "Self-Drive Tours of Ireland" font:Inter 44px/57.2px w800 uppercase c:rgb(255, 158, 13)
+     p @25,334 675x72 "Explore Ireland at your own pace with a perfectly planned self-drive a" font:Inter Tight 16px/24px w400 c:rgb(245, 245, 245)
+   div.e-con-full.elementor-hidden-mobile @25,440 675x132 bg:rgba(0, 0, 0, 0.18) border:1px 1px 1px 1px solid rgba(255, 176, 0, 0.22) r:10px pad:15px gap:20px
+       li.elementor-icon-list-item @41,456 643x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 10px
+        span.elementor-icon-list-icon @41,456 25x20 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+         svg @44,456 20x20 svg:e-font-icon-svg e-fas-check-circle fill:rgb(255, 158, 13)
+        span.elementor-icon-list-text @66,457 267x17 "Drive & explore — we handle the planning" font:Inter 14px/16.8px w400 c:rgb(245, 245, 245) pad:0px 0px 0px 5px
+       li.elementor-icon-list-item @41,496 643x30 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) pad:0px 0px 10px
+        span.elementor-icon-list-icon @41,496 25x20 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+         svg @44,496 20x20 svg:e-font-icon-svg e-fas-check-circle fill:rgb(255, 158, 13)
+        span.elementor-icon-list-text @66,497 313x17 "Scenic routes, hidden gems & photo-worthy stops" font:Inter 14px/16.8px w400 c:rgb(245, 245, 245) pad:0px 0px 0px 5px
+       li.elementor-icon-list-item @41,536 643x20 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51)
+        span.elementor-icon-list-icon @41,536 25x20 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+         svg @44,536 20x20 svg:e-font-icon-svg e-fas-check-circle fill:rgb(255, 158, 13)
+        span.elementor-icon-list-text @66,537 199x17 "Travel Support, 7 Days a Week" font:Inter 14px/16.8px w400 c:rgb(245, 245, 245) pad:0px 0px 0px 5px
+  div.e-con-full @730,94 685x532 pad:10px gap:20px
+   div.e-con-full @740,104 665x512 bg:rgb(255, 255, 255) r:10px
+    div.e-con-full @740,104 665x103 bg:rgb(19, 51, 30) r:10px 10px 0px 0px pad:20px 10px gap:10px
+       h2.elementor-heading-title @896,123 353x32 "Explore 100s of Deals Today" font:Inter 24px/30px w700 capitalize c:rgb(255, 255, 255) ta:center
+     div.e-con-full @872,154 400x33 r:90px pad:10px gap:10px
+            svg @932,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+            svg @932,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            svg @944,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+            svg @944,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            svg @956,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+            svg @956,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            svg @968,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+            svg @968,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+            svg @980,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+            svg @980,165 12x12 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+        h2.elementor-heading-title @1002,164 210x13 "Excellent • 213+ Reviews on Google" font:Inter 13px/13px w400 c:rgb(255, 255, 255)
+                          span.nf-label-span. @891,253 364x24 "Would you like to visit Scotland or Ireland?" font:-apple-system 18px/27px w700 c:rgb(51, 51, 51) ta:center
+                           li @926,289 141x122 font:-apple-system 16px/0px w400 c:rgb(51, 51, 51) ta:center border:1px 1px 1px 1px solid rgba(0, 0, 0, 0.2)
+                            label @927,290 139x120 font:-apple-system 18px/20px w400 c:rgb(51, 51, 51) ta:center
+                              img @972,305 50x50 "" src:~/2023/12/ireland.png fit:fill
+                             span @969,356 55x24 "Ireland" font:-apple-system 18px/20px w400 c:rgb(51, 51, 51) ta:center
+                           li @1077,289 141x122 font:-apple-system 16px/0px w400 c:rgb(51, 51, 51) ta:center border:1px 1px 1px 1px solid rgba(0, 0, 0, 0.2)
+                            label @1078,290 139x120 font:-apple-system 18px/20px w400 c:rgb(51, 51, 51) ta:center
+                              img @1123,305 50x50 "" src:~/2023/12/Scotland.png fit:fill
+                             span @1114,356 69x24 "Scotland" font:-apple-system 18px/20px w400 c:rgb(51, 51, 51) ta:center
+    div.e-con-full @740,537 665x79 bg:rgb(19, 51, 30) r:0px 0px 10px 10px pad:20px 10px gap:10px
+        li.elementor-icon-list-item.elementor-inline-item @915,557 102x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+         span.elementor-icon-list-icon @915,557 15x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+          i.icon.icon-padlock-1 @915,557 15x18 icon:icon icon-padlock-1 12px c:rgb(255, 158, 13)
+         span.elementor-icon-list-text @930,557 87x18 "Zero Obligation" font:Inter 12px/18px w400 c:rgb(245, 245, 245) ta:center pad:0px 0px 0px 5px
+        li.elementor-icon-list-item.elementor-inline-item @1033,557 79x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+         span.elementor-icon-list-icon @1033,557 15x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+          i.icon.icon-shield @1033,557 15x18 icon:icon icon-shield 12px c:rgb(255, 158, 13)
+         span.elementor-icon-list-text @1048,557 64x18 "100% Free" font:Inter 12px/18px w400 c:rgb(245, 245, 245) ta:center pad:0px 0px 0px 5px
+        li.elementor-icon-list-item.elementor-inline-item @1128,557 101x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+         span.elementor-icon-list-icon @1128,557 15x18 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+          i.icon.icon-hours-support @1128,557 15x18 icon:icon icon-hours-support 12px c:rgb(255, 158, 13)
+         span.elementor-icon-list-text @1143,557 86x18 "24hr Response" font:Inter 12px/18px w400 c:rgb(245, 245, 245) ta:center pad:0px 0px 0px 5px
+       h2.elementor-heading-title @750,585 645x11 "No credit card. No spam. Just expert route planning." font:Roboto 11px/11px w400 c:rgb(245, 245, 245) ta:center

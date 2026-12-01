@@ -1,0 +1,2128 @@
+[
+ {
+  "id": "e520a93",
+  "h": 720,
+  "bg": "2026/05/hero-clifss2.jpg",
+  "items": [
+   {
+    "tag": "li",
+    "text": "Ireland’s Top-Rated Tour Experts",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>Ireland’s Top-Rated Tour Experts</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h2",
+    "text": "Discover the Best Self-Drive Tours of Ireland",
+    "html": "Discover the Best <span>Self-Drive Tours of Ireland</span>"
+   },
+   {
+    "tag": "p",
+    "text": "Explore Ireland at your own pace with a perfectly planned self-drive adventure. We handle the route planning, accommodation booking, and local recommendations — all you have to do is turn the key and enjoy the journey.",
+    "html": "Explore Ireland at your own pace with a perfectly planned self-drive adventure. We handle the route planning, accommodation booking, and local recommendations — all you have to do is turn the key and enjoy the journey."
+   },
+   {
+    "tag": "li",
+    "text": "Drive & explore — we handle the planning",
+    "html": " <span> <svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\"></path></svg> </span> <span>Drive &amp; explore — we handle the planning</span> "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "li",
+    "text": "Scenic routes, hidden gems & photo-worthy stops",
+    "html": " <span> <svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\"></path></svg> </span> <span>Scenic routes, hidden gems &amp; photo-worthy stops</span> "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "li",
+    "text": "Travel Support, 7 Days a Week",
+    "html": " <span> <svg aria-hidden=\"true\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\"></path></svg> </span> <span>Travel Support, 7 Days a Week</span> "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "h2",
+    "text": "Explore 100s of Deals Today",
+    "html": "Explore 100s of Deals Today"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "h2",
+    "text": "Excellent • 213+ Reviews on Google",
+    "html": "Excellent • 213+ Reviews on Google"
+   },
+   {
+    "tag": "li",
+    "text": "Zero Obligation",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>Zero Obligation</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-padlock-1"
+   },
+   {
+    "tag": "li",
+    "text": "100% Free",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>100% Free</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-shield"
+   },
+   {
+    "tag": "li",
+    "text": "24hr Response",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>24hr Response</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-hours-support"
+   },
+   {
+    "tag": "h2",
+    "text": "No credit card. No spam. Just expert route planning.",
+    "html": "No credit card. No spam. Just expert route planning."
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-check-circle"
+   }
+  ]
+ },
+ {
+  "id": "b7e0df8",
+  "h": 93,
+  "bg": null,
+  "items": [
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fab-google"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fab-google"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fab-google"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-chevron-left"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-chevron-right"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-car-2"
+   },
+   {
+    "tag": "h3",
+    "text": "12401+",
+    "html": " <span> 12401+ </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Self-Drive Travelers",
+    "html": " Self-Drive Travelers "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-map-marker"
+   },
+   {
+    "tag": "h3",
+    "text": "2500km",
+    "html": " <span> 2500km </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Wild Atlantic Way",
+    "html": " Wild Atlantic Way "
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fab-google"
+   },
+   {
+    "tag": "h3",
+    "text": "4.9/5.0",
+    "html": " <span> 4.9/5.0 </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Google Rating",
+    "html": " Google Rating "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-support1"
+   },
+   {
+    "tag": "h3",
+    "text": "24/7",
+    "html": " <span> 24/7 </span> "
+   },
+   {
+    "tag": "p",
+    "text": "On-Trip Support",
+    "html": " On-Trip Support "
+   }
+  ]
+ },
+ {
+  "id": "2cd9e3f",
+  "h": 550,
+  "bg": null,
+  "items": [
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/SD-box2.jpg"
+   },
+   {
+    "tag": "h2",
+    "text": "Self Drive Package Ideas",
+    "html": "Self Drive Package Ideas"
+   },
+   {
+    "tag": "p",
+    "text": "The beauty of our self-drive tours lies in the freedom to explore Ireland at your own pace. Whether you’re uncovering haunted landmarks, visiting historical treasures, or seeking romance, you’ll have the flexibility to make unplanned stops and craft an adventure that’s uniquely yours.",
+    "html": "The beauty of our self-drive tours lies in the freedom to explore Ireland at your own pace. Whether you’re uncovering haunted landmarks, visiting historical treasures, or seeking romance, you’ll have the flexibility to make unplanned stops and craft an adventure that’s uniquely yours."
+   },
+   {
+    "tag": "p",
+    "text": "Our self-drive tours are fully customizable. Whether you’re diving into the eerie tales of our Haunted Ireland Tour, tracing Ireland’s rich past with the Historical Ireland Tour, or celebrating love on the Honeymoon Tour, we design each experience to fit your budget and desires. From quick escapes to luxurious getaways, your perfect Ireland adventure is waiting.",
+    "html": "Our self-drive tours are fully customizable. Whether you’re diving into the eerie tales of our&nbsp;<strong>Haunted Ireland Tour</strong>, tracing Ireland’s rich past with the&nbsp;<strong>Historical Ireland Tour</strong>, or celebrating love on the&nbsp;<strong>Honeymoon Tour</strong>, we design each experience to fit your budget and desires. From quick escapes to luxurious getaways, your perfect Ireland adventure is waiting."
+   }
+  ]
+ },
+ {
+  "id": "d99b454",
+  "h": 2445,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Choose Your Irish Experience",
+    "html": "Choose Your Irish Experience"
+   },
+   {
+    "tag": "p",
+    "text": "Whether you crave independence or prefer the comfort of a guide, we have the perfect way for you to discover Ireland.",
+    "html": "Whether you crave independence or prefer the comfort of a guide, we have the perfect way for you to discover Ireland."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Haunted Ireland",
+    "html": "<a href=\"https://dreamtripsireland.com/package/haunted-ireland/\">Haunted Ireland</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1089",
+    "html": "From $1089"
+   },
+   {
+    "tag": "h2",
+    "text": "From $850",
+    "html": "<span>From </span>$850"
+   },
+   {
+    "tag": "h2",
+    "text": "22% OFF",
+    "html": "22% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/haunted-ireland/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Historical Ireland",
+    "html": "<a href=\"https://dreamtripsireland.com/package/historical-ireland-2/\">Historical Ireland</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1628",
+    "html": "From $1628"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1389",
+    "html": "<span>From </span>$1389"
+   },
+   {
+    "tag": "h2",
+    "text": "15% OFF",
+    "html": "15% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/historical-ireland-2/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Honeymoon",
+    "html": "<a href=\"https://dreamtripsireland.com/package/honeymoon/\">Honeymoon</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1138",
+    "html": "From $1138"
+   },
+   {
+    "tag": "h2",
+    "text": "From $899",
+    "html": "<span>From </span>$899"
+   },
+   {
+    "tag": "h2",
+    "text": "21% OFF",
+    "html": "21% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/honeymoon/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Live in Luxury",
+    "html": "<a href=\"https://dreamtripsireland.com/package/live-in-luxury/\">Live in Luxury</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $989",
+    "html": "From $989"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1178",
+    "html": "<span>From </span>$1178"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/live-in-luxury/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Relaxed Pace",
+    "html": "<a href=\"https://dreamtripsireland.com/package/relaxed-pace/\">Relaxed Pace</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1199",
+    "html": "From $1199"
+   },
+   {
+    "tag": "h2",
+    "text": "From $999",
+    "html": "<span>From </span>$999"
+   },
+   {
+    "tag": "h2",
+    "text": "17% OFF",
+    "html": "17% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/relaxed-pace/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Short Break Away",
+    "html": "<a href=\"https://dreamtripsireland.com/package/short-break-away/\">Short Break Away</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $311",
+    "html": "From $311"
+   },
+   {
+    "tag": "h2",
+    "text": "From $445",
+    "html": "<span>From </span>$445"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/short-break-away/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Southern Loop",
+    "html": "<a href=\"https://dreamtripsireland.com/package/southern-loop/\">Southern Loop</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $799",
+    "html": "From $799"
+   },
+   {
+    "tag": "h2",
+    "text": "From $699",
+    "html": "<span>From </span>$699"
+   },
+   {
+    "tag": "h2",
+    "text": "13% OFF",
+    "html": "13% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/southern-loop/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "The Full Circle",
+    "html": "<a href=\"https://dreamtripsireland.com/package/the-full-circle/\">The Full Circle</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1699",
+    "html": "From $1699"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1599",
+    "html": "<span>From </span>$1599"
+   },
+   {
+    "tag": "h2",
+    "text": "6% OFF",
+    "html": "6% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/the-full-circle/",
+    "popup": "#get-quote"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-star-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Wild Atlantic Way",
+    "html": "<a href=\"https://dreamtripsireland.com/package/wild-atlantic-way/\">Wild Atlantic Way</a>"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1399",
+    "html": "From $1399"
+   },
+   {
+    "tag": "h2",
+    "text": "From $1299",
+    "html": "<span>From </span>$1299"
+   },
+   {
+    "tag": "h2",
+    "text": "7% OFF",
+    "html": "7% OFF"
+   },
+   {
+    "tag": "h2",
+    "text": "Package Inclusions:",
+    "html": "Package Inclusions:"
+   },
+   {
+    "tag": "li",
+    "text": "Rental Car With Insurance",
+    "html": " <span>Rental Car With Insurance</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Explore at Your Pace",
+    "html": " <span>Explore at Your Pace</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Boutique Accommodations",
+    "html": " <span>Boutique Accommodations</span> "
+   },
+   {
+    "tag": "li",
+    "text": "7 Days a Week Support",
+    "html": " <span>7 Days a Week Support</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#self-drive-popup"
+   },
+   {
+    "tag": "a",
+    "text": "More info",
+    "href": "/package/wild-atlantic-way/",
+    "popup": "#get-quote"
+   }
+  ]
+ },
+ {
+  "id": "cafaa78",
+  "h": 493,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Can't Find the Perfect Self-Drive Tour?",
+    "html": "Can't Find the Perfect Self-Drive Tour?"
+   },
+   {
+    "tag": "p",
+    "text": "We create expertly planned Escorted Tours of Ireland designed around your travel style and interests. From scenic routes and luxury escapes to cultural highlights and hidden gems, we craft a seamless itinerary for an unforgettable journey.",
+    "html": "We create expertly planned Escorted Tours of Ireland designed around your travel style and interests. From scenic routes and luxury escapes to cultural highlights and hidden gems, we craft a seamless itinerary for an unforgettable journey."
+   },
+   {
+    "tag": "li",
+    "text": "Irish Owned",
+    "html": " <span>Irish Owned</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Local Experts",
+    "html": " <span>Local Experts</span> "
+   },
+   {
+    "tag": "li",
+    "text": "24/7 Support",
+    "html": " <span>24/7 Support</span> "
+   },
+   {
+    "tag": "li",
+    "text": "Flexible Planning",
+    "html": " <span>Flexible Planning</span> "
+   },
+   {
+    "tag": "a",
+    "text": "Build my custom tour",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "a",
+    "text": "talk to a travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ]
+ },
+ {
+  "id": "2121235",
+  "h": 783,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h2",
+    "text": "The Dream Trips Difference",
+    "html": "The Dream Trips Difference"
+   },
+   {
+    "tag": "h3",
+    "text": "Why Choose Us",
+    "html": "Why Choose Us"
+   },
+   {
+    "tag": "p",
+    "text": "We create exceptional self-drive journeys across Ireland, combining local expertise, thoughtful planning, and complete flexibility for an unforgettable road trip experience.",
+    "html": "We create exceptional self-drive journeys across Ireland, combining local expertise, thoughtful planning, and complete flexibility for an unforgettable road trip experience."
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-fas-headphones-alt"
+   },
+   {
+    "tag": "h2",
+    "text": "Expert Trip Planning",
+    "html": "Expert Trip Planning"
+   },
+   {
+    "tag": "p",
+    "text": "Every itinerary is carefully crafted to maximize your time and showcase Ireland’s best experiences.",
+    "html": "Every itinerary is carefully crafted to maximize your time and showcase Ireland’s best experiences."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-map1"
+   },
+   {
+    "tag": "h2",
+    "text": "Fully Customizable Itineraries",
+    "html": "Fully Customizable Itineraries"
+   },
+   {
+    "tag": "p",
+    "text": "Travel at your own pace with a route tailored to your interests, travel style, and budget.",
+    "html": "Travel at your own pace with a route tailored to your interests, travel style, and budget."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-shield"
+   },
+   {
+    "tag": "h2",
+    "text": "24/7 Travel Support",
+    "html": "24/7 Travel Support"
+   },
+   {
+    "tag": "p",
+    "text": "Enjoy peace of mind knowing our team is available throughout your journey should you need assistance.",
+    "html": "Enjoy peace of mind knowing our team is available throughout your journey should you need assistance."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-users"
+   },
+   {
+    "tag": "h2",
+    "text": "Local Knowledge & Hidden Gems",
+    "html": "Local Knowledge &amp; Hidden Gems"
+   },
+   {
+    "tag": "p",
+    "text": "Discover scenic routes, experiences, and lesser-known destinations recommended by Ireland travel experts.",
+    "html": "Discover scenic routes, experiences, and lesser-known destinations recommended by Ireland travel experts."
+   },
+   {
+    "tag": "a",
+    "text": "Get Instant Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ]
+ },
+ {
+  "id": "90f8001",
+  "h": 701,
+  "bg": "2026/05/hero-clifss2.jpg",
+  "items": [
+   {
+    "tag": "h3",
+    "text": "What Our Travelers Say",
+    "html": "What Our Travelers Say"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "h2",
+    "text": "Excellent • 213+ Reviews on Google",
+    "html": "Excellent • 213+ Reviews on Google"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-quote2"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/google-g-logo.png"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "p",
+    "text": "“Dream Trips Ireland planned the perfect self-drive itinerary for us. Every route, hotel, and recommendation was spot on. We loved having the freedom to explore while knowing everything had been expertly arranged.”",
+    "html": "“Dream Trips Ireland planned the perfect self-drive itinerary for us. Every route, hotel, and recommendation was spot on. We loved having the freedom to explore while knowing everything had been expertly arranged.”"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/Jen-San-Fillippo.png"
+   },
+   {
+    "tag": "h6",
+    "text": "Michael Johnson",
+    "html": "Michael Johnson"
+   },
+   {
+    "tag": "p",
+    "text": "California, USA",
+    "html": "California, USA"
+   },
+   {
+    "tag": "p",
+    "text": "March 2024",
+    "html": "March 2024"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-quote2"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/google-g-logo.png"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "p",
+    "text": "“The self-drive tour exceeded all our expectations. The itinerary balanced iconic sights with hidden gems, and the detailed travel notes made navigating Ireland incredibly easy.”",
+    "html": "“The self-drive tour exceeded all our expectations. The itinerary balanced iconic sights with hidden gems, and the detailed travel notes made navigating Ireland incredibly easy.”"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/Cindy-Rigoli.png"
+   },
+   {
+    "tag": "h6",
+    "text": "Emily Davis",
+    "html": "Emily Davis"
+   },
+   {
+    "tag": "p",
+    "text": "Toronto, Canada",
+    "html": "Toronto, Canada"
+   },
+   {
+    "tag": "p",
+    "text": "August 2024",
+    "html": "August 2024"
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-quote2"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/google-g-logo.png"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "p",
+    "text": "“We wanted the flexibility of an independent road trip without the stress of planning, and Dream Trips Ireland delivered exactly that. The accommodations were excellent, and every day brought a new unforgettable experience.”",
+    "html": "“We wanted the flexibility of an independent road trip without the stress of planning, and Dream Trips Ireland delivered exactly that. The accommodations were excellent, and every day brought a new unforgettable experience.”"
+   },
+   {
+    "tag": "img",
+    "text": "",
+    "img": "2026/06/Brendan-Tolley.png"
+   },
+   {
+    "tag": "h6",
+    "text": "John Smith",
+    "html": "John Smith"
+   },
+   {
+    "tag": "p",
+    "text": "London, UK",
+    "html": "London, UK"
+   },
+   {
+    "tag": "p",
+    "text": "April 2024",
+    "html": "April 2024"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   },
+   {
+    "tag": "svg",
+    "text": "",
+    "icon": "e-eicon-star"
+   }
+  ]
+ },
+ {
+  "id": "90b194d",
+  "h": 739,
+  "bg": null,
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Seamless Booking & Easy Payments",
+    "html": "Seamless Booking &amp; Easy Payments"
+   },
+   {
+    "tag": "p",
+    "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
+    "html": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish."
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-save-money"
+   },
+   {
+    "tag": "h3",
+    "text": "No More Payment Headaches",
+    "html": " <span> No More Payment Headaches </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Easily complete your booking online with a straightforward, stress-free process.",
+    "html": " Easily complete your booking online with a straightforward, stress-free process. "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-padlock-1"
+   },
+   {
+    "tag": "h3",
+    "text": "Secure &\nConvenient",
+    "html": " <span> Secure &amp; <br> Convenient </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Fast, safe transactions for complete peace of mind.",
+    "html": " Fast, safe transactions for complete peace of mind. "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-stopwatch"
+   },
+   {
+    "tag": "h3",
+    "text": "Instant Booking Confirmation",
+    "html": " <span> Instant Booking Confirmation </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Your booking is confirmed immediately once payment is completed.",
+    "html": " Your booking is confirmed immediately once payment is completed. "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-wallet"
+   },
+   {
+    "tag": "h3",
+    "text": "Flexible Payment Options",
+    "html": " <span> Flexible Payment Options </span> "
+   },
+   {
+    "tag": "p",
+    "text": "Choose from a range of payment methods that suit you best.",
+    "html": " Choose from a range of payment methods that suit you best. "
+   },
+   {
+    "tag": "a",
+    "text": "Get Quote Now!",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ]
+ },
+ {
+  "id": "0c60e25",
+  "h": 646,
+  "bg": "2026/06/selfdrive-scaled-1.webp",
+  "items": [
+   {
+    "tag": "h3",
+    "text": "Start Planning Your\nDream Ireland Adventure",
+    "html": " Start Planning Your <br><span>Dream Ireland Adventure</span>"
+   },
+   {
+    "tag": "p",
+    "text": "Secure your Dream Trips Ireland self-drive tour package today before our early-bird offer ends, and enjoy an unforgettable Ireland road trip experience for less.",
+    "html": "Secure your Dream Trips Ireland self-drive tour package today before our early-bird offer ends, and enjoy an unforgettable Ireland road trip experience for less."
+   },
+   {
+    "tag": "a",
+    "text": "Get Free Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "tag": "li",
+    "text": "Free Quote",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>Free Quote</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-padlock-1"
+   },
+   {
+    "tag": "li",
+    "text": "100% Free",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>100% Free</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-shield"
+   },
+   {
+    "tag": "li",
+    "text": "24hr Response",
+    "html": " <span> <i aria-hidden=\"true\"></i> </span> <span>24hr Response</span> "
+   },
+   {
+    "tag": "i",
+    "text": "",
+    "icon": "icon-hours-support"
+   }
+  ]
+ }
+]

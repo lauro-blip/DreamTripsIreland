@@ -1,0 +1,228 @@
+# section 9 id=b26650c y=4148 h=499 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x499 pad:0px 10px
+ div.e-con-inner @150,0 1140x499 pad:10px 0px gap:20px
+  div.e-con-full @150,10 1140x479 pad:10px gap:20px
+     div.elementor-heading-title @349,20 742x48 "What Our Customers Are Saying" font:Inter 48px/48px w700 capitalize c:rgb(0, 28, 37)
+     img.attachment-full.size-full.wp-image-72030 @601,88 239x90 "" src:~/2023/11/Frame-19.png fit:fill
+        div.e-con-boxed.e-parent @-1347,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @-1332,218 337x281 pad:15px 0px
+          div.e-con-full @-1332,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62976 @-1191,243 55x55 "" r:50% src:~/2024/10/Megan-White.jpg fit:fill
+             div.elementor-heading-title @-1322,303 317x18 "Megan White" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @-1332,331 337x11
+                 svg @-1203,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-1203,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-1187,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-1187,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-1171,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-1171,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-1155,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-1155,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-1139,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-1139,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @-1332,342 337x48
+             div.elementor-heading-title @-1208,352 89x18 "September 2022" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @-1332,390 337x54
+            div. @-1332,390 337x54 "“I can’t say enough good things about Dream Trips Ireland. They took c" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent @-970,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @-955,218 337x281 pad:15px 0px
+          div.e-con-full @-955,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62977 @-814,243 55x55 "" r:50% src:~/2024/10/Christopher-Wilson.jpg fit:fill
+             div.elementor-heading-title @-945,303 317x18 "Christopher Wilson" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @-955,331 337x11
+                 svg @-827,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-827,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-811,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-811,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-795,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-795,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-779,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-779,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-763,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-763,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @-955,342 337x48
+             div.elementor-heading-title @-818,352 63x18 "March 2022" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @-955,390 337x54
+            div. @-955,390 337x54 "“What an amazing trip! No hidden fees, just great experiences from sta" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent @-593,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @-578,218 337x281 pad:15px 0px
+          div.e-con-full @-578,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62978 @-438,243 55x55 "" r:50% src:~/2024/10/Sarah-Brown.jpg fit:fill
+             div.elementor-heading-title @-568,303 317x18 "Sarah Brown" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @-578,331 337x11
+                 svg @-450,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-450,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-434,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-434,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-418,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-418,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-402,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-402,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-386,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-386,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @-578,342 337x48
+             div.elementor-heading-title @-444,352 67x18 "August 2022" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @-578,390 337x54
+            div. @-578,390 337x54 "“Such an incredible experience! They made sure we saw the real Ireland" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent @-217,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @-202,218 337x281 pad:15px 0px
+          div.e-con-full @-202,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62972 @-61,243 55x55 "" r:50% src:~/2024/10/Laura-Martinez.jpg fit:fill
+             div.elementor-heading-title @-192,303 317x18 "Laura Martinez" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @-202,331 337x11
+                 svg @-73,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-73,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-57,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-57,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-41,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-41,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-25,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-25,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @-9,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @-9,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @-202,342 337x48
+             div.elementor-heading-title @-59,352 51x18 "July 2023" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @-202,390 337x54
+            div. @-202,390 337x54 "“This was the perfect mix of adventure and relaxation. Dream Trips Ire" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent.e-lazyloaded @160,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @175,218 337x281 pad:15px 0px
+          div.e-con-full @175,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62975 @316,243 55x55 "" r:50% src:~/2024/10/Andrew-Thompson.jpg fit:fill
+             div.elementor-heading-title @185,303 317x18 "Andrew Thompson" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @175,331 337x11
+                 svg @303,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @303,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @319,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @319,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @335,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @335,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @351,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @351,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @367,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @367,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @175,342 337x48
+             div.elementor-heading-title @307,352 73x18 "October 2023" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @175,390 337x54
+            div. @175,390 337x54 "“We had the best time! The guides were so passionate about Ireland, an" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent.e-lazyloaded @537,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @552,218 337x281 pad:15px 0px
+          div.e-con-full @552,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62976 @692,243 55x55 "" r:50% src:~/2024/10/Megan-White.jpg fit:fill
+             div.elementor-heading-title @562,303 317x18 "Megan White" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @552,331 337x11
+                 svg @680,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @680,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @696,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @696,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @712,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @712,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @728,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @728,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @744,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @744,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @552,342 337x48
+             div.elementor-heading-title @676,352 89x18 "September 2022" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @552,390 337x54
+            div. @552,390 337x54 "“I can’t say enough good things about Dream Trips Ireland. They took c" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent.e-lazyloaded @913,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @928,218 337x281 pad:15px 0px
+          div.e-con-full @928,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62977 @1069,243 55x55 "" r:50% src:~/2024/10/Christopher-Wilson.jpg fit:fill
+             div.elementor-heading-title @938,303 317x18 "Christopher Wilson" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @928,331 337x11
+                 svg @1057,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1057,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1073,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1073,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1089,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1089,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1105,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1105,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1121,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1121,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @928,342 337x48
+             div.elementor-heading-title @1065,352 63x18 "March 2022" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @928,390 337x54
+            div. @928,390 337x54 "“What an amazing trip! No hidden fees, just great experiences from sta" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent @1290,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @1305,218 337x281 pad:15px 0px
+          div.e-con-full @1305,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62978 @1446,243 55x55 "" r:50% src:~/2024/10/Sarah-Brown.jpg fit:fill
+             div.elementor-heading-title @1315,303 317x18 "Sarah Brown" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @1305,331 337x11
+                 svg @1433,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1433,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1449,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1449,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1465,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1465,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1481,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1481,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1497,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1497,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @1305,342 337x48
+             div.elementor-heading-title @1440,352 67x18 "August 2022" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @1305,390 337x54
+            div. @1305,390 337x54 "“Such an incredible experience! They made sure we saw the real Ireland" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent @1667,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @1682,218 337x281 pad:15px 0px
+          div.e-con-full @1682,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62972 @1822,243 55x55 "" r:50% src:~/2024/10/Laura-Martinez.jpg fit:fill
+             div.elementor-heading-title @1692,303 317x18 "Laura Martinez" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @1682,331 337x11
+                 svg @1810,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1810,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1826,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1826,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1842,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1842,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1858,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1858,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @1874,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @1874,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @1682,342 337x48
+             div.elementor-heading-title @1824,352 51x18 "July 2023" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @1682,390 337x54
+            div. @1682,390 337x54 "“This was the perfect mix of adventure and relaxation. Dream Trips Ire" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent @2043,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @2058,218 337x281 pad:15px 0px
+          div.e-con-full @2058,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62975 @2199,243 55x55 "" r:50% src:~/2024/10/Andrew-Thompson.jpg fit:fill
+             div.elementor-heading-title @2068,303 317x18 "Andrew Thompson" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @2058,331 337x11
+                 svg @2187,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2187,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @2203,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2203,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @2219,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2219,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @2235,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2235,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @2251,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2251,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @2058,342 337x48
+             div.elementor-heading-title @2190,352 73x18 "October 2023" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @2058,390 337x54
+            div. @2058,390 337x54 "“We had the best time! The guides were so passionate about Ireland, an" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+        div.e-con-boxed.e-parent @2420,218 367x281 bg:rgb(250, 250, 250) pad:0px 15px
+         div.e-con-inner @2435,218 337x281 pad:15px 0px
+          div.e-con-full @2435,233 337x98 pad:10px gap:20px
+             img.attachment-htmega_size_585x295.size-htmega_size_585x295.wp-image-62976 @2576,243 55x55 "" r:50% src:~/2024/10/Megan-White.jpg fit:fill
+             div.elementor-heading-title @2445,303 317x18 "Megan White" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @2435,331 337x11
+                 svg @2563,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2563,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @2579,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2579,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @2595,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2595,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @2611,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2611,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                 svg @2627,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(240, 173, 78)
+                 svg @2627,326 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+          div.e-con-full @2435,342 337x48
+             div.elementor-heading-title @2559,352 89x18 "September 2022" font:Inter 12px/18px w400 c:rgb(119, 117, 117) ta:center
+          div.e-con-full @2435,390 337x54
+            div. @2435,390 337x54 "“I can’t say enough good things about Dream Trips Ireland. They took c" font:Roboto 14px/18px w400 c:rgb(122, 122, 122)
+      svg @160,311 25x25 svg:e-font-icon-svg e-eicon-chevron-left fill:rgba(238, 238, 238, 0.9)
+      svg @1255,311 25x25 svg:e-font-icon-svg e-eicon-chevron-right fill:rgba(238, 238, 238, 0.9)

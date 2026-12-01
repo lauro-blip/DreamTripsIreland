@@ -23,6 +23,9 @@ return [
         'footer_blurb' => 'We create personalized journeys that bring Ireland’s beauty, culture, and hidden gems to life. With expert local knowledge and thoughtfully tailored itineraries, we make every Irish adventure seamless, authentic, and unforgettable.',
         'copyright' => '© {year} Dream Trips Ireland. All rights reserved',
         'review_summary' => 'Excellent • 213+ Reviews on Google',
+        // CONFIRM: the live site shows 213+, 105 and 456 reviews in different places
+        'google_rating' => '4.8',
+        'google_review_count' => '105',
         'notify_emails' => env('ENQUIRY_NOTIFY_EMAILS', ''),
         'gtm_id' => '',
         'recaptcha_site_key' => env('RECAPTCHA_SITE_KEY', ''),

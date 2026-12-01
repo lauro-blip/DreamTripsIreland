@@ -1,0 +1,169 @@
+{
+ "page": {
+  "title": "Self Drive Tours",
+  "template": "landing",
+  "seo_title": "Self-Drive Ireland Tours | Explore at Your Own Pace | Book Now!",
+  "meta_description": "Embark on a self-drive adventure through Ireland’s stunning landscapes. Discover hidden gems and freedom to explore on your own schedule."
+ },
+ "content": {
+  "category": "self-drive",
+  "blocks": [
+   {
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Discover the Best",
+    "title_highlight": "Self-Drive Tours of Ireland",
+    "text": "Explore Ireland at your own pace with a perfectly planned self-drive adventure. We handle the route planning, accommodation booking, and local recommendations — all you have to do is turn the key and enjoy the journey.",
+    "bullets": [
+     "Drive & explore — we handle the planning",
+     "Scenic routes, hidden gems & photo-worthy stops",
+     "Travel Support, 7 Days a Week"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "No credit card. No spam. Just expert route planning.",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_stats",
+    "items": [
+     {
+      "icon": "car-2",
+      "value": "12401+",
+      "label": "Self-Drive Travelers"
+     },
+     {
+      "icon": "map-marker",
+      "value": "2500km",
+      "label": "Wild Atlantic Way"
+     },
+     {
+      "icon": "svg:google",
+      "value": "4.9/5.0",
+      "label": "Google Rating"
+     },
+     {
+      "icon": "support1",
+      "value": "24/7",
+      "label": "On-Trip Support"
+     }
+    ]
+   },
+   {
+    "type": "lp_intro",
+    "title": "Self Drive Package Ideas",
+    "paragraphs": [
+     "The beauty of our self-drive tours lies in the freedom to explore Ireland at your own pace. Whether you’re uncovering haunted landmarks, visiting historical treasures, or seeking romance, you’ll have the flexibility to make unplanned stops and craft an adventure that’s uniquely yours.",
+     "Our self-drive tours are fully customizable. Whether you’re diving into the eerie tales of our&nbsp;<strong>Haunted Ireland Tour</strong>, tracing Ireland’s rich past with the&nbsp;<strong>Historical Ireland Tour</strong>, or celebrating love on the&nbsp;<strong>Honeymoon Tour</strong>, we design each experience to fit your budget and desires. From quick escapes to luxurious getaways, your perfect Ireland adventure is waiting."
+    ],
+    "image": "images/wp/2026/06/SD-box2.webp",
+    "image_side": "left"
+   },
+   {
+    "type": "lp_packages",
+    "title": "Choose Your Irish Experience",
+    "text": "Whether you crave independence or prefer the comfort of a guide, we have the perfect way for you to discover Ireland.",
+    "packages": [
+     "haunted-ireland",
+     "historical-ireland-2",
+     "honeymoon",
+     "live-in-luxury",
+     "relaxed-pace",
+     "short-break-away",
+     "southern-loop",
+     "the-full-circle",
+     "wild-atlantic-way"
+    ],
+    "modal": "self_drive_quote"
+   },
+   {
+    "type": "lp_cta",
+    "title": "Can't Find the Perfect Self-Drive Tour?",
+    "text": "We create expertly planned Escorted Tours of Ireland designed around your travel style and interests. From scenic routes and luxury escapes to cultural highlights and hidden gems, we craft a seamless itinerary for an unforgettable journey.",
+    "chips": [
+     "Irish Owned",
+     "Local Experts",
+     "24/7 Support",
+     "Flexible Planning"
+    ],
+    "primary": "Build my custom tour",
+    "secondary": "talk to a travel expert"
+   },
+   {
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "We create exceptional self-drive journeys across Ireland, combining local expertise, thoughtful planning, and complete flexibility for an unforgettable road trip experience.",
+    "cards": [
+     {
+      "icon": "svg:headphones-alt",
+      "title": "Expert Trip Planning",
+      "text": "Every itinerary is carefully crafted to maximize your time and showcase Ireland’s best experiences."
+     },
+     {
+      "icon": "map1",
+      "title": "Fully Customizable Itineraries",
+      "text": "Travel at your own pace with a route tailored to your interests, travel style, and budget."
+     },
+     {
+      "icon": "shield",
+      "title": "24/7 Travel Support",
+      "text": "Enjoy peace of mind knowing our team is available throughout your journey should you need assistance."
+     },
+     {
+      "icon": "users",
+      "title": "Local Knowledge & Hidden Gems",
+      "text": "Discover scenic routes, experiences, and lesser-known destinations recommended by Ireland travel experts."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_payments",
+    "title": "Seamless Booking & Easy Payments",
+    "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Easily complete your booking online with a straightforward, stress-free process."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure &\nConvenient",
+      "text": "Fast, safe transactions for complete peace of mind."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Instant Booking Confirmation",
+      "text": "Your booking is confirmed immediately once payment is completed."
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Choose from a range of payment methods that suit you best."
+     }
+    ],
+    "button": "Get Quote Now!"
+   },
+   {
+    "type": "lp_plan",
+    "title": "Start Planning Your",
+    "title_highlight": "Dream Ireland Adventure",
+    "text": "Secure your Dream Trips Ireland self-drive tour package today before our early-bird offer ends, and enjoy an unforgettable Ireland road trip experience for less.",
+    "button": "Get Free Quote",
+    "micro": [
+     "Free Quote",
+     "100% Free",
+     "24hr Response"
+    ],
+    "image": "images/wp/2026/06/selfdrive-scaled-1.webp"
+   }
+  ]
+ }
+}

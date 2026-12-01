@@ -1,0 +1,26 @@
+# section 7 id=a3f73fa y=2231 h=612 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x612 bg:rgb(0, 28, 37) pad:0px 10px
+ div.e-con-inner @150,0 1140x612 pad:10px 0px gap:20px
+  div.e-con-full @150,10 1140x592 bg:rgb(255, 255, 255) r:15px pad:60px gap:20px
+       div.elementskit-card.active @210,70 1020x344 border:1px 1px 1px 1px solid rgb(255, 158, 13)
+         a.ekit-accordion--toggler.elementskit-btn-link.collapsed @211,71 1018x54 font:Inter 22px/24px w700 c:rgb(255, 158, 13) bg:rgb(255, 255, 255) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:14px 30px href:#collapse-46b4f946b0e18804a200
+          span.ekit-accordion-title @242,86 171x24 "Tour Highlights" font:Inter 22px/24px w700 c:rgb(255, 158, 13) pad:0px 10px 0px 0px
+            i.icon.icon-up-arrow @1176,86 22x25 icon:icon icon-up-arrow 22px c:rgb(255, 158, 13)
+           li @251,125 978x24 "Newgrange Passage Tomb" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,149 978x24 "Blue Stack Mountain" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,173 978x24 "Croagh Patrick" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,197 978x24 "Connemara" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,221 978x24 "Cliffs of Moher" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,245 978x24 "Limerick City" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,269 978x24 "Ring of Kerry" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,293 978x24 "Dingle Peninsula" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,317 978x24 "Blarney Castle and Blarney Stone" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,341 978x24 "Dublin City" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,365 978x24 "Trinity College and Book of Kells" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+           li @251,389 978x24 "Guinness Storehouse" font:Inter 19px/24px w400 c:rgb(51, 51, 51)
+         a.ekit-accordion--toggler.elementskit-btn-link.collapsed @210,424 1020x54 font:Inter 22px/24px w700 c:rgb(255, 255, 255) bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:14px 30px href:#collapse-222a4246b0e18804a200
+          span.ekit-accordion-title @241,439 126x24 "Overnights" font:Inter 22px/24px w700 c:rgb(255, 255, 255) pad:0px 10px 0px 0px
+            i.icon.icon-down-arrow1 @1177,439 22x25 icon:icon icon-down-arrow1 22px c:rgb(255, 255, 255)
+         a.ekit-accordion--toggler.elementskit-btn-link.collapsed @210,488 1020x54 font:Inter 22px/24px w700 c:rgb(255, 255, 255) bg:rgb(255, 158, 13) border:1px 1px 1px 1px solid rgb(255, 158, 13) pad:14px 30px href:#collapse-40cbf646b0e18804a200
+          span.ekit-accordion-title @241,503 54x24 "Map" font:Inter 22px/24px w700 c:rgb(255, 255, 255) pad:0px 10px 0px 0px
+            i.icon.icon-down-arrow1 @1177,503 22x25 icon:icon icon-down-arrow1 22px c:rgb(255, 255, 255)

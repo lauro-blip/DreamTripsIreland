@@ -1,4 +1,10 @@
-@php $h = $page->c('hero'); $trust = $page->c('trust.items', []); @endphp
+@php
+    // reused by landing pages: pass $hero (array) to override the homepage content
+    $h = $hero ?? $page->c('hero');
+    $h['micro'] = $h['micro'] ?? [['icon' => 'padlock-1', 'text' => 'Zero Obligation'], ['icon' => 'shield', 'text' => '100% Free'], ['icon' => 'hours-support', 'text' => '24hr Response']];
+    $h['review_pill'] = $h['review_pill'] ?? setting('review_summary');
+    $trust = $trust ?? (\App\Models\Page::bySlug('home')->c('trust.items', []));
+@endphp
 <section class="hero" aria-labelledby="hero-title">
     <div class="hero__bg" style="background-image:url('{{ bg_url($h['image'], 1600) }}')"></div>
     <div class="hero__content">

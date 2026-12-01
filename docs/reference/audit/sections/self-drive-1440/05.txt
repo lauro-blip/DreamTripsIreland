@@ -1,0 +1,12 @@
+# section 5 id=2cd9e3f y=959 h=550 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x550 bg:rgb(245, 245, 245) pad:0px 60px
+ div.e-con-inner @60,0 1320x550 pad:90px 0px gap:20px
+  div.e-con-full @60,90 650x370 pad:10px gap:20px
+     img.attachment-large.size-large.wp-image-127621 @70,100 630x350 "" src:~/2026/06/SD-box2.jpg fit:cover
+  div.e-con-full @730,97 650x356 pad:10px gap:20px
+     h2.elementor-heading-title @740,107 630x44 "Self Drive Package Ideas" font:Inter 38px/44px w600 c:rgb(21, 40, 34)
+     p @740,171 630x108 "The beauty of our self-drive tours lies in the freedom to explore Irel" font:Inter Tight 18px/27px w300 c:rgb(24, 24, 24)
+     p @740,294 630x135 "Our self-drive tours are fully customizable. Whether you’re diving int" font:Inter Tight 18px/27px w300 c:rgb(24, 24, 24)
+      strong @832,324 161x21 "Haunted Ireland Tour" font:Inter Tight 18px/27px w400 c:rgb(24, 24, 24)
+      strong @740,324 602x48 "Historical Ireland Tour" font:Inter Tight 18px/27px w400 c:rgb(24, 24, 24)
+      strong @1044,351 134x21 "Honeymoon Tour" font:Inter Tight 18px/27px w400 c:rgb(24, 24, 24)

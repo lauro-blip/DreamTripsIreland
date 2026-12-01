@@ -1,0 +1,184 @@
+{
+ "page": {
+  "title": "Coach Tours",
+  "template": "landing",
+  "seo_title": "Trips to Ireland | Coach tour | Vacations | Places to visit",
+  "meta_description": "Explore these amazing places on your Ireland vacation. Explore the Emerald Isle's stunning scenery, history and culture with Coach tours and vacation packages."
+ },
+ "content": {
+  "category": "coach-tours",
+  "blocks": [
+   {
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Discover the Best Value",
+    "title_highlight": "Coach Tours in Ireland",
+    "text": "Explore Ireland in comfort on a fully guided coach tour, where everything is taken care of so you can simply relax and enjoy the experience.",
+    "bullets": [
+     "Everything arranged — just sit back and enjoy",
+     "Scenic routes with top attractions & highlights",
+     "Expert support, 7 days a week"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "No credit card. No spam. Just expert route planning.",
+    "image": "images/wp/2026/06/coach1-scaled-1.webp"
+   },
+   {
+    "type": "lp_stats",
+    "items": [
+     {
+      "icon": "car-2",
+      "value": "8,500+",
+      "label": "Coach Tour Travelers"
+     },
+     {
+      "icon": "map-marker",
+      "value": "2500km",
+      "label": "Wild Atlantic Way"
+     },
+     {
+      "icon": "svg:google",
+      "value": "4.9/5.0",
+      "label": "Google Rating"
+     },
+     {
+      "icon": "support1",
+      "value": "24/7",
+      "label": "On-Trip Support"
+     }
+    ]
+   },
+   {
+    "type": "lp_intro",
+    "title": "Coach Tour Package Ideas",
+    "paragraphs": [
+     "At Dream Trips Ireland, we offer a range of fully guided coach tours designed to be seamless, enjoyable, and unforgettable. From the moment you book, our team takes care of all the details to ensure a smooth and stress-free travel experience.",
+     "Our carefully planned coach tours are designed to showcase the best of Ireland, combining iconic highlights with comfortable travel and expert guidance throughout your journey.",
+     "With everything organised for you, all you need to do is sit back, relax, and enjoy the experience. Your unforgettable Ireland coach tour is ready when you are."
+    ],
+    "image": "images/wp/2026/06/day-71.webp",
+    "image_side": "left"
+   },
+   {
+    "type": "lp_categories",
+    "title": "Coach Tours",
+    "text": "Sit back, relax, and experience the best of Ireland while we take care of every detail. Our fully escorted coach tours feature expert local guides, thoughtfully planned itineraries, and seamless travel arrangements for a stress-free and unforgettable journey.",
+    "cards": [
+     {
+      "icon": "car-2",
+      "title": "Small Group",
+      "tagline": "Explore at your own pace",
+      "text": "A self drive vacation with 7 days a week back up and peace of mind! A self drive vacation to Ireland allows you the freedom to explore Ireland at your…",
+      "bullets": [
+       "Expert Local Guides",
+       "Smooth & Hassle-Free Journey",
+       "Flexible Schedule"
+      ],
+      "url": "/coach-tours-small-group/",
+      "image": "images/wp/2026/05/Rectangle-3069-2.webp"
+     },
+     {
+      "icon": "bus",
+      "title": "Large Group",
+      "tagline": "Guided Group experiences",
+      "text": "Our coach tours are renowned for the newest line of buses with the best guides Ireland has to offer. Luxury comfort with breathtaking landscapes…",
+      "bullets": [
+       "Expert Local Guides",
+       "Handpicked Boutique Stays",
+       "Authentic Local Experiences"
+      ],
+      "url": "/coach-tours-large-group/",
+      "image": "images/wp/2026/05/Rectangle-3069-3.webp"
+     },
+     {
+      "icon": "car-2",
+      "title": "New Coach Tours",
+      "tagline": "Luxury & Exclusivity",
+      "text": "Sit back and relax. Our escorted tours include a tour guide who will drive you to all of Irelands best tourist attractions. A great way to see Ireland…",
+      "bullets": [
+       "100% Customizable",
+       "Personal Travel Concierge",
+       "Seamless Logistics & Support"
+      ],
+      "url": "/new-coach-tours/",
+      "image": "images/wp/2026/05/Rectangle-3069-4.webp"
+     }
+    ]
+   },
+   {
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "We design exceptional coach tours across Ireland, combining comfort, expert planning, and unforgettable sightseeing experiences.",
+    "cards": [
+     {
+      "icon": "svg:headphones-alt",
+      "title": "24/7 Customer\nSupport",
+      "text": "Our team is available around the clock to ensure a smooth and worry-free journey."
+     },
+     {
+      "icon": "map1",
+      "title": "Customizable\nItineraries",
+      "text": "Relax on modern coaches with carefully planned routes and expert guidance throughout."
+     },
+     {
+      "icon": "shield",
+      "title": "Safety-First\nApproach",
+      "text": "We work only with licensed, trusted operators to ensure a safe and reliable experience."
+     },
+     {
+      "icon": "users",
+      "title": "Experienced Local\nGuides",
+      "text": "Our knowledgeable Irish guides bring each destination to life with stories and insights."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_intro",
+    "title": "Enjoy Our Coach Tours With Round-The-Clock Back Up",
+    "paragraphs": [
+     "If you’re looking for a truly luxurious vacation, our private escorted tours offer the perfect experience. Relax and rejuvenate on our chauffeur-driven tours of Ireland, soaking in the best that the Emerald Isle has to offer. We provide fully customizable private tours tailored to your preferences, schedule, and budget—ideal for those seeking a well-deserved, stress-free break.",
+     "Opting for an escorted tour has many advantages. With Dream Trips Ireland, you’ll enjoy the luxury of a rented car and a personal driver, an Irish native who will share insider knowledge as you travel across the island. No need to worry about navigating unfamiliar roads—you’re in safe hands.",
+     "From Ireland’s dramatic cliffs and mountains to its rolling hills and valleys, the views are unmatched. All you need to do is sit back and enjoy the ride. If you’re dreaming of a private chauffeur-driven tour, Ireland is the ultimate destination to explore in style and comfort."
+    ],
+    "image": "images/wp/2026/06/day-71.webp",
+    "image_side": "right"
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_payments",
+    "title": "Seamless Booking & Easy Payments",
+    "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Easily complete your booking online with a straightforward, stress-free process."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure &\nConvenient",
+      "text": "Fast, safe transactions for complete peace of mind."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Instant Booking Confirmation",
+      "text": "Your booking is confirmed immediately once payment is completed."
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Choose from a range of payment methods that suit you best."
+     }
+    ],
+    "button": "Get Quote Now!"
+   }
+  ]
+ }
+}

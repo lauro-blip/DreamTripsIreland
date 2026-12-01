@@ -1,0 +1,27 @@
+# section 1 id=e9dcada y=146 h=279 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @-6,0 1440x279
+ div.e-con-inner @144,0 1140x279 shadow:rgba(0, 0, 0, 0.18) 0px 8px 13px 0px
+  div.e-con-full @144,0 570x279 bg:rgb(255, 255, 255) pad:10px
+       a @164,20 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/small-group-tours/
+        img.attachment-full.size-full.wp-image-126023 @164,20 103x103 "" src:~/2026/05/1-6a01d3f5e2d56-1-1536x1536.webp fit:fill
+       h4.elementor-image-box-title @282,40 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+        a @282,40 151x20 "Small Group Tour" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/small-group-tours/
+       p.elementor-image-box-description @282,69 412x42 "Discover breathtaking scenery and authentic local culture on expertly " font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+      span.elementor-divider-separator @168,139 523x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center border:1px 0px 0px 0px solid rgb(218, 218, 218)/rgb(51, 51, 51)
+       a @164,156 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/group-tours
+        img.attachment-full.size-full.wp-image-89368 @164,156 103x103 "" src:~/2023/11/group-tour-photo-683996700c667.webp fit:fill
+       h3.elementor-image-box-title @282,176 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+        a @282,176 98x20 "Group Tour" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/group-tours
+       p.elementor-image-box-description @282,205 412x42 "Nothing beats the joy of exploring Ireland with your friends, family, " font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+  div.e-con-full @714,0 570x279 bg:rgb(255, 255, 255) pad:10px
+       a @734,20 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/women-tours/
+        img.attachment-full.size-full.wp-image-129924 @734,20 103x103 "" src:~/2026/07/tours-for-women-photo-2-683996717aefe.webp fit:fill
+       h4.elementor-image-box-title @852,40 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+        a @852,40 147x20 "Tours for Women" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/women-tours/
+       p.elementor-image-box-description @852,69 412x42 "Our women’s group tours are built on what matters most: connection, co" font:Inter 14px/21px w400 c:rgb(84, 89, 95)
+      span.elementor-divider-separator @738,139 523x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center border:1px 0px 0px 0px solid rgb(218, 218, 218)/rgb(51, 51, 51)
+       a @734,156 103x103 font:-apple-system 16px/24px w400 c:rgb(204, 51, 102) href:/senior-tours/
+        img.attachment-full.size-full.wp-image-129935 @734,156 103x103 "" src:~/2026/07/an-old-couple-on-tramore-beach-06-social-media-1-1-6839966fb9bb7.webp fit:fill
+       h4.elementor-image-box-title @852,176 412x22 font:Inter 18px/21.6px w600 c:rgb(0, 28, 37)
+        a @852,176 149x20 "Tours for Seniors" font:Inter 18px/21.6px w600 c:rgb(0, 28, 37) href:/senior-tours/
+       p.elementor-image-box-description @852,205 412x42 "Enjoy the perfect blend of comfort, companionship, and cultural discov" font:Inter 14px/21px w400 c:rgb(84, 89, 95)

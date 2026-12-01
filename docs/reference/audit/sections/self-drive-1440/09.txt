@@ -1,0 +1,92 @@
+# section 9 id=90f8001 y=5229 h=701 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x701 bg:rgb(17, 49, 28) bgi:url("~/2026/05/hero-clifss2.jpg") auto 0% 0% pad:0px 60px
+ div.e-con-inner @60,0 1320x701 pad:90px 0px gap:20px
+    h3.elementor-heading-title @60,90 1320x45 "What Our Travelers Say" font:Inter 48px/45px w800 c:rgb(255, 255, 255) ta:center
+  div.e-con-full @60,155 1320x14 gap:10px
+         svg @567,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @567,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @581,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @581,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @595,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @595,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @609,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @609,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+         svg @623,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 176, 0)
+         svg @623,155 14x14 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+     h2.elementor-heading-title @647,155 226x14 "Excellent • 213+ Reviews on Google" font:Inter 14px/14px w300 c:rgb(255, 255, 255)
+  div.e-grid.e-con-full.elementor-hidden-mobile @60,189 1320x422 pad:10px gap:20px
+   div.e-con-full @70,199 420x402 bg:rgba(238, 252, 242, 0.15) border:1px 1px 1px 1px solid rgba(214, 194, 194, 0.17) r:8px shadow:rgba(0, 0, 0, 0.17) 0px 6px 17px -4px pad:20px
+    div.e-con-full @91,220 378x72 gap:20px
+         i.icon.icon-quote2 @91,220 50x50 icon:icon icon-quote2 50px c:rgb(255, 158, 13)
+       img.attachment-large.size-large.wp-image-126997 @429,220 40x40 "" src:~/2026/06/google-g-logo.png fit:fill
+    div.e-con-full @91,292 378x46 gap:10px
+           svg @91,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @91,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @110,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @110,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @129,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @129,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @148,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @148,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @167,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @167,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+      p @91,353 378x90 "“Dream Trips Ireland planned the perfect self-drive itinerary for us. " font:Inter Tight 15px/22.5px w400 i c:rgb(255, 255, 255)
+       span.elementor-divider-separator @91,472 378x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(214, 194, 194, 0.42)/rgb(51, 51, 51)
+    div.e-con-full @91,488 378x69 r:100px pad:5px
+     div.e-con-full @96,505 37x37 gap:20px
+        img.attachment-large.size-large.wp-image-126998 @96,505 37x37 "" border:3px 3px 3px 3px solid rgb(51, 51, 51) r:50% src:~/2026/06/Jen-San-Fillippo.png fit:fill
+     div.e-con-full @133,493 331x59 pad:5px 15px gap:5px
+        h6.elementor-heading-title @148,498 301x16 "Michael Johnson" font:Inter 16px/16px w500 c:rgb(255, 255, 255)
+      div.e-con-full @148,519 301x28 gap:20px
+         p @148,519 91x14 "California, USA" font:Inter Tight 14px/14px w300 c:rgb(245, 245, 245)
+         p @374,519 75x14 "March 2024" font:Inter Tight 14px/14px w300 c:rgb(245, 245, 245)
+   div.e-con-full @510,199 420x402 bg:rgba(238, 252, 242, 0.15) border:1px 1px 1px 1px solid rgba(214, 194, 194, 0.17) r:8px shadow:rgba(0, 0, 0, 0.17) 0px 6px 17px -4px pad:20px
+    div.e-con-full @531,220 378x72 gap:20px
+         i.icon.icon-quote2 @531,220 50x50 icon:icon icon-quote2 50px c:rgb(255, 158, 13)
+       img.attachment-large.size-large.wp-image-126997 @869,220 40x40 "" src:~/2026/06/google-g-logo.png fit:fill
+    div.e-con-full @531,292 378x46 gap:10px
+           svg @531,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @531,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @550,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @550,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @569,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @569,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @588,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @588,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @607,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @607,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+      p @531,353 378x90 "“The self-drive tour exceeded all our expectations. The itinerary bala" font:Inter Tight 15px/22.5px w400 i c:rgb(255, 255, 255)
+       span.elementor-divider-separator @531,472 378x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(214, 194, 194, 0.42)/rgb(51, 51, 51)
+    div.e-con-full @531,488 378x69 r:100px pad:5px
+     div.e-con-full @536,507 37x33 gap:20px
+        img.attachment-large.size-large.wp-image-126999 @538,507 33x33 "" border:3px 3px 3px 3px solid rgb(51, 51, 51) r:50% src:~/2026/06/Cindy-Rigoli.png fit:fill
+     div.e-con-full @573,493 331x59 pad:5px 15px gap:5px
+        h6.elementor-heading-title @588,498 301x16 "Emily Davis" font:Inter 16px/16px w500 c:rgb(255, 255, 255)
+      div.e-con-full @588,519 301x28 gap:20px
+         p @588,519 102x14 "Toronto, Canada" font:Inter Tight 14px/14px w300 c:rgb(245, 245, 245)
+         p @810,519 79x14 "August 2024" font:Inter Tight 14px/14px w300 c:rgb(245, 245, 245)
+   div.e-con-full @950,199 420x402 bg:rgba(238, 252, 242, 0.15) border:1px 1px 1px 1px solid rgba(214, 194, 194, 0.17) r:8px shadow:rgba(0, 0, 0, 0.17) 0px 6px 17px -4px pad:20px
+    div.e-con-full @971,220 378x72 gap:20px
+         i.icon.icon-quote2 @971,220 50x50 icon:icon icon-quote2 50px c:rgb(255, 158, 13)
+       img.attachment-large.size-large.wp-image-126997 @1309,220 40x40 "" src:~/2026/06/google-g-logo.png fit:fill
+    div.e-con-full @971,292 378x46 gap:10px
+           svg @971,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @971,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @990,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @990,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @1009,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @1009,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @1028,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @1028,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+           svg @1047,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(255, 158, 13)
+           svg @1047,307 16x16 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+      p @971,353 378x113 "“We wanted the flexibility of an independent road trip without the str" font:Inter Tight 15px/22.5px w400 i c:rgb(255, 255, 255)
+       span.elementor-divider-separator @971,495 378x1 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:1px 0px 0px 0px solid rgba(214, 194, 194, 0.42)/rgb(51, 51, 51)
+    div.e-con-full @971,511 378x69 r:100px pad:5px
+     div.e-con-full @976,529 37x33 gap:20px
+        img.attachment-large.size-large.wp-image-127000 @978,529 33x33 "" border:3px 3px 3px 3px solid rgb(51, 51, 51) r:50% src:~/2026/06/Brendan-Tolley.png fit:fill
+     div.e-con-full @1013,516 331x59 pad:5px 15px gap:5px
+        h6.elementor-heading-title @1028,521 301x16 "John Smith" font:Inter 16px/16px w500 c:rgb(255, 255, 255)
+      div.e-con-full @1028,542 301x28 gap:20px
+         p @1028,542 72x14 "London, UK" font:Inter Tight 14px/14px w300 c:rgb(245, 245, 245)
+         p @1266,542 63x14 "April 2024" font:Inter Tight 14px/14px w300 c:rgb(245, 245, 245)

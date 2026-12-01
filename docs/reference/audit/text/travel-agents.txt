@@ -1,0 +1,166 @@
+##### 0 beb2502 h=300
+MEET THE TEAM
+IMG: 
+BG: 2023/12/rectangle-3067-686fbae9e8fd3.webp
+ICONS: 
+LINKS: 
+##### 1 2213424 h=1962
+Jessica Murphy
+Sales Manager
+I love helping people experience the best of Ireland in a way that feels effortless, personal, and genuinely memorable.
+See More
+Saoirse
+Senior Travel Advisor
+I love turning ideas into itineraries that feel effortless but still packed with the best of Ireland.
+See More
+Colin
+Senior Travel Advisor
+I like to keep things simple and genuine, helping you experience Ireland the way locals do.
+See More
+Kyron
+Senior Travel Advisor
+I focus on making every trip feel smooth, well-planned, and tailored exactly to what you’re looking for.
+See More
+Yasmina
+Senior Travel Advisor
+Paris is where my story began, but I moved to Ireland when I was young and grew up here—so this is home, sure! I’m lucky to have family in the US too, and get to see them often.
+See More
+Brian
+Senior Travel Advisor
+I love sharing the stories, scenery and local spots that make Ireland such a special place to explore.
+See More
+Thaila
+Senior Travel Advisor
+I love helping people find the places that make Ireland special, from its beautiful scenery to its welcoming towns.
+See More
+Luke
+Senior Travel Advisor
+I love showing people the wilder side of Ireland, where the scenery does all the talking and there’s always another beautiful spot around the corner.
+See More
+Lisa
+Senior Travel Advisor
+I love helping people get a real feel for Ireland, from its rich history to the warm welcome you’ll find along the way.
+See More
+IMG: 
+BG: 2026/04/jessica.png 2026/04/Saoirse.jpg 2026/04/Colin.png 2026/04/Kyron.png 2026/04/Yasmina.png 2026/04/Brian.png 2026/11/Thaila.png 2026/11/Luke.png 2026/11/Lisa.png
+ICONS: e-fab-facebook e-fab-twitter
+LINKS: See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjQ0MjI0IiwidG9nZ2xlIjpmYWxzZX0%3D | See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEyMzk0OSIsInRvZ2dsZSI6ZmFsc2V9 | See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEyMzk1MCIsInRvZ2dsZSI6ZmFsc2V9 | See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEyMzk1MiIsInRvZ2dsZSI6ZmFsc2V9 | See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEyMzk1MSIsInRvZ2dsZSI6ZmFsc2V9 | See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjEyMzk0OCIsInRvZ2dsZSI6ZmFsc2V9 | See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE0MDY0OSIsInRvZ2dsZSI6ZmFsc2V9 | See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE0MDY0OCIsInRvZ2dsZSI6ZmFsc2V9 | See More=>#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjE0MDY1MCIsInRvZ2dsZSI6ZmFsc2V9
+##### 2 14c2443 h=389
+Our Testimonials
+Megan White
+September 2022
+“I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”
+Christopher Wilson
+March 2022
+“What an amazing trip! No hidden fees, just great experiences from start to finish. I’m already planning my next visit!”
+Sarah Brown
+August 2022
+“Such an incredible experience! They made sure we saw the real Ireland, not just the tourist spots. Everything was perfect.”
+Laura Martinez
+July 2023
+“This was the perfect mix of adventure and relaxation. Dream Trips Ireland handled everything, and we could just enjoy ourselves. I’ll never forget it.”
+Andrew Thompson
+October 2023
+“We had the best time! The guides were so passionate about Ireland, and they showed us places we never would’ve found on our own.”
+Megan White
+September 2022
+“I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”
+Christopher Wilson
+March 2022
+“What an amazing trip! No hidden fees, just great experiences from start to finish. I’m already planning my next visit!”
+Sarah Brown
+August 2022
+“Such an incredible experience! They made sure we saw the real Ireland, not just the tourist spots. Everything was perfect.”
+Laura Martinez
+July 2023
+“This was the perfect mix of adventure and relaxation. Dream Trips Ireland handled everything, and we could just enjoy ourselves. I’ll never forget it.”
+Andrew Thompson
+October 2023
+“We had the best time! The guides were so passionate about Ireland, and they showed us places we never would’ve found on our own.”
+Megan White
+September 2022
+“I can’t say enough good things about Dream Trips Ireland. They took care of every detail, and we got to see so much more than we expected.”
+IMG: 2024/10/Megan-White.jpg 2024/10/Christopher-Wilson.jpg 2024/10/Sarah-Brown.jpg 2024/10/Laura-Martinez.jpg 2024/10/Andrew-Thompson.jpg
+BG: 
+ICONS: e-eicon-star e-eicon-chevron-left e-eicon-chevron-right
+LINKS: 
+##### 3 9865bd6 h=684
+YOUR INSIDER’S GUIDE TO IRELAND
+Explore Our
+Travel Guide
+BLOG
+OCTOBER 22, 2024
+Breathtaking Road Trip Routes to Explore Across Ireland
+Read More
+BLOG
+OCTOBER 22, 2024
+Discover Ireland’s Hidden Gems You Can’t Miss
+Read More
+BLOG
+OCTOBER 22, 2024
+The 10 Best Ways to Explore Ireland Like a Local
+Read More
+IMG: 2024/10/The-Wild-Atlantic-Way-1024x576.jpg 2024/10/Slieve-League-Cliffs-1024x576.jpg 2024/10/Coastal-Villages-1024x576.jpg
+BG: 
+ICONS: 
+LINKS: Read More=>/breathtaking-road-trip-routes-to-explore-across-ireland/ | Read More=>/discover-irelands-hidden-gems-you-cant-miss/ | Read More=>/the-10-best-ways-to-explore-ireland-like-a-local/
+##### 4 75b5b53 h=310
+Customer Support
+Customizable Itineraries
+Safety First Approaches
+Experienced Local Guides
+IMG: 2024/09/Frame-289413.png 2024/09/Frame-289413-1.png 2024/09/Frame-289413-2.png 2024/09/Frame-289413-3.png
+BG: 
+ICONS: 
+LINKS: 
+##### 5 4faaac4 h=503
+Excellent
+Based on 456 reviews
+March 2021
+From Start to Finish: An Unforgettable Tour Experience
+"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free."
+Michael Johnson
+August 2021
+Epic Journeys: Our Remarkable Tour Adventure
+"The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it."
+Emily Davis
+April 2022
+Breathtaking Views and Exceptional Service: A Dream Tour
+"Dream Trips Ireland gave us an experience we’ll never forget! The local guides really made the difference. If you want an authentic trip, this is it."
+John Smith
+Febuary 2023
+Epic Journeys: Our Remarkable Tour Adventure
+"This trip exceeded all my expectations! Ireland is breathtaking, and Dream Trips Ireland gave us a truly unique and memorable adventure."
+David Miller
+September 2023
+A Perfect Blend of Culture and Beauty: Amazing Tour
+"I was blown away by the attention to detail. They knew all the best places, and the personalized itinerary made the trip so special."
+Jessica Williams
+March 2021
+From Start to Finish: An Unforgettable Tour Experience
+"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free."
+Michael Johnson
+August 2021
+Epic Journeys: Our Remarkable Tour Adventure
+"The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it."
+Emily Davis
+April 2022
+Breathtaking Views and Exceptional Service: A Dream Tour
+"Dream Trips Ireland gave us an experience we’ll never forget! The local guides really made the difference. If you want an authentic trip, this is it."
+John Smith
+Febuary 2023
+Epic Journeys: Our Remarkable Tour Adventure
+"This trip exceeded all my expectations! Ireland is breathtaking, and Dream Trips Ireland gave us a truly unique and memorable adventure."
+David Miller
+September 2023
+A Perfect Blend of Culture and Beauty: Amazing Tour
+"I was blown away by the attention to detail. They knew all the best places, and the personalized itinerary made the trip so special."
+Jessica Williams
+March 2021
+From Start to Finish: An Unforgettable Tour Experience
+"Everything was taken care of from start to finish. The Travel consultant experience was a game changer, and it made the trip completely stress-free."
+Michael Johnson
+IMG: 
+BG: 
+ICONS: e-fas-star e-eicon-star
+LINKS: 

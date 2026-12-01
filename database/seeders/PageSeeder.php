@@ -14,9 +14,9 @@ class PageSeeder extends Seeder
 {
     public function run(): void
     {
-        foreach (glob(database_path('seeders/content/*.php')) as $file) {
-            $slug = basename($file, '.php');
-            $data = require $file;
+        foreach (array_merge(glob(database_path('seeders/content/*.php')), glob(database_path('seeders/content/*.json'))) as $file) {
+            $slug = pathinfo($file, PATHINFO_FILENAME);
+            $data = str_ends_with($file, '.json') ? json_decode(file_get_contents($file), true) : require $file;
 
             if ($slug === 'home') {
                 $data = ['page' => ['title' => 'Home', 'template' => 'home'], 'content' => $data];

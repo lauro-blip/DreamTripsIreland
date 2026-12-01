@@ -1,0 +1,169 @@
+# section 9 id=2e9d1a2 y=7231 h=678 w=390
+div.e-con-boxed.e-parent @0,0 390x678
+ div.e-con-inner @0,0 390x678
+  div.e-con-full @0,0 390x678
+   div.e-con-full @0,0 390x678 pad:40px gap:20px
+    div.e-con-full @40,40 310x220
+       div.elementor-heading-title @40,108 310x26 "Excellent" font:Roboto 20px/26px w700 c:rgb(0, 0, 0) ta:center
+       h2.elementor-heading-title @40,171 310x22 "Based on" font:Roboto 14px/22px w700 c:rgb(0, 0, 0) ta:center
+        span @188,173 76x17 "456 reviews" font:Roboto 14px/22px w700 c:rgb(0, 0, 0) ta:center
+           svg @105,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(21, 110, 55)
+           svg @105,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(204, 214, 223)
+           svg @141,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(21, 110, 55)
+           svg @141,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(204, 214, 223)
+           svg @177,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(21, 110, 55)
+           svg @177,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(204, 214, 223)
+           svg @213,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(21, 110, 55)
+           svg @213,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(204, 214, 223)
+           svg @249,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(21, 110, 55)
+           svg @249,134 36x32 svg:e-font-icon-svg e-fas-star fill:rgb(204, 214, 223)
+    div.e-con-full @40,280 310x358
+          div.e-con-full.e-parent @-600,280 310x358 pad:20px
+           div.e-con-full @-580,300 270x29
+                  svg @-580,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-580,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @-562,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-562,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @-544,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-544,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @-526,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-526,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @-508,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-508,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+              div.elementor-heading-title @-373,300 63x29 "April 2022" font:Roboto 13.44px/29.13px w700 c:rgb(0, 0, 0)
+           div.e-con-boxed @-580,340 270x87
+            div.e-con-inner @-580,340 270x87
+               div.elementor-heading-title @-580,340 270x87 "Breathtaking Views and Exceptional Service: A Dream Tour" font:Roboto 20.17px/29.13px w700 c:rgb(0, 0, 0)
+             div.elementor-heading-title @-580,438 270x123 "\"Dream Trips Ireland gave us an experience we’ll never forget! The loc" font:Inter 15.69px/24.65px w700 c:rgb(0, 0, 0)
+              span.elementor-divider-separator @-580,576 68x3 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:3px 0px 0px 0px solid rgb(185, 187, 198)/rgb(51, 51, 51)
+           div.e-con-boxed @-580,594 270x25
+            div.e-con-inner @-580,594 270x25
+               div.elementor-heading-title @-580,594 270x25 "John Smith" font:Roboto 15.69px/24.65px w700 c:rgb(0, 0, 0)
+          div.e-con-full.e-parent @-280,280 310x358 pad:20px
+           div.e-con-full @-260,315 270x29
+                  svg @-260,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-260,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @-242,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-242,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @-224,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-224,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @-206,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-206,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @-188,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @-188,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+              div.elementor-heading-title @-73,315 83x29 "Febuary 2023" font:Roboto 13.44px/29.13px w700 c:rgb(0, 0, 0)
+           div.e-con-boxed @-260,355 270x58
+            div.e-con-inner @-260,355 270x58
+               div.elementor-heading-title @-260,355 270x58 "Epic Journeys: Our Remarkable Tour Adventure" font:Roboto 20.17px/29.13px w700 c:rgb(0, 0, 0)
+             div.elementor-heading-title @-260,423 270x123 "\"This trip exceeded all my expectations! Ireland is breathtaking, and " font:Inter 15.69px/24.65px w700 c:rgb(0, 0, 0)
+              span.elementor-divider-separator @-260,561 68x3 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:3px 0px 0px 0px solid rgb(185, 187, 198)/rgb(51, 51, 51)
+           div.e-con-boxed @-260,579 270x25
+            div.e-con-inner @-260,579 270x25
+               div.elementor-heading-title @-260,579 270x25 "David Miller" font:Roboto 15.69px/24.65px w700 c:rgb(0, 0, 0)
+          div.e-con-full.e-parent @40,280 310x358 pad:20px
+           div.e-con-full @60,327 270x29
+                  svg @60,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @60,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @78,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @78,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @96,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @96,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @114,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @114,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @132,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @132,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+              div.elementor-heading-title @230,327 100x29 "September 2023" font:Roboto 13.44px/29.13px w700 c:rgb(0, 0, 0)
+           div.e-con-boxed @60,367 270x58
+            div.e-con-inner @60,367 270x58
+               div.elementor-heading-title @60,367 270x58 "A Perfect Blend of Culture and Beauty: Amazing Tour" font:Roboto 20.17px/29.13px w700 c:rgb(0, 0, 0)
+             div.elementor-heading-title @60,435 270x99 "\"I was blown away by the attention to detail. They knew all the best p" font:Inter 15.69px/24.65px w700 c:rgb(0, 0, 0)
+              span.elementor-divider-separator @60,549 68x3 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:3px 0px 0px 0px solid rgb(185, 187, 198)/rgb(51, 51, 51)
+           div.e-con-boxed @60,567 270x25
+            div.e-con-inner @60,567 270x25
+               div.elementor-heading-title @60,567 270x25 "Jessica Williams" font:Roboto 15.69px/24.65px w700 c:rgb(0, 0, 0)
+          div.e-con-full.e-parent @360,280 310x358 pad:20px
+           div.e-con-full @380,300 270x29
+                  svg @380,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @380,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @398,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @398,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @416,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @416,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @434,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @434,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @452,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @452,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+              div.elementor-heading-title @578,300 72x29 "March 2021" font:Roboto 13.44px/29.13px w700 c:rgb(0, 0, 0)
+           div.e-con-boxed @380,340 270x87
+            div.e-con-inner @380,340 270x87
+               div.elementor-heading-title @380,340 270x87 "From Start to Finish: An Unforgettable Tour Experience" font:Roboto 20.17px/29.13px w700 c:rgb(0, 0, 0)
+             div.elementor-heading-title @380,438 270x123 "\"Everything was taken care of from start to finish. The Travel consult" font:Inter 15.69px/24.65px w700 c:rgb(0, 0, 0)
+              span.elementor-divider-separator @380,576 68x3 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:3px 0px 0px 0px solid rgb(185, 187, 198)/rgb(51, 51, 51)
+           div.e-con-boxed @380,594 270x25
+            div.e-con-inner @380,594 270x25
+               div.elementor-heading-title @380,594 270x25 "Michael Johnson" font:Roboto 15.69px/24.65px w700 c:rgb(0, 0, 0)
+          div.e-con-full.e-parent @680,280 310x358 pad:20px
+           div.e-con-full @700,327 270x29
+                  svg @700,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @700,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @718,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @718,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @736,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @736,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @754,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @754,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @772,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @772,327 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+              div.elementor-heading-title @893,327 77x29 "August 2021" font:Roboto 13.44px/29.13px w700 c:rgb(0, 0, 0)
+           div.e-con-boxed @700,367 270x58
+            div.e-con-inner @700,367 270x58
+               div.elementor-heading-title @700,367 270x58 "Epic Journeys: Our Remarkable Tour Adventure" font:Roboto 20.17px/29.13px w700 c:rgb(0, 0, 0)
+             div.elementor-heading-title @700,435 270x99 "\"The whole trip was so well-organized! We got to see both the famous s" font:Inter 15.69px/24.65px w700 c:rgb(0, 0, 0)
+              span.elementor-divider-separator @700,549 68x3 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:3px 0px 0px 0px solid rgb(185, 187, 198)/rgb(51, 51, 51)
+           div.e-con-boxed @700,567 270x25
+            div.e-con-inner @700,567 270x25
+               div.elementor-heading-title @700,567 270x25 "Emily Davis" font:Roboto 15.69px/24.65px w700 c:rgb(0, 0, 0)
+          div.e-con-full.e-parent @1000,280 310x358 pad:20px
+           div.e-con-full @1020,300 270x29
+                  svg @1020,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1020,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @1038,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1038,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @1056,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1056,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @1074,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1074,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @1092,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1092,300 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+              div.elementor-heading-title @1227,300 63x29 "April 2022" font:Roboto 13.44px/29.13px w700 c:rgb(0, 0, 0)
+           div.e-con-boxed @1020,340 270x87
+            div.e-con-inner @1020,340 270x87
+               div.elementor-heading-title @1020,340 270x87 "Breathtaking Views and Exceptional Service: A Dream Tour" font:Roboto 20.17px/29.13px w700 c:rgb(0, 0, 0)
+             div.elementor-heading-title @1020,438 270x123 "\"Dream Trips Ireland gave us an experience we’ll never forget! The loc" font:Inter 15.69px/24.65px w700 c:rgb(0, 0, 0)
+              span.elementor-divider-separator @1020,576 68x3 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:3px 0px 0px 0px solid rgb(185, 187, 198)/rgb(51, 51, 51)
+           div.e-con-boxed @1020,594 270x25
+            div.e-con-inner @1020,594 270x25
+               div.elementor-heading-title @1020,594 270x25 "John Smith" font:Roboto 15.69px/24.65px w700 c:rgb(0, 0, 0)
+          div.e-con-full.e-parent @1320,280 310x358 pad:20px
+           div.e-con-full @1340,315 270x29
+                  svg @1340,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1340,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @1358,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1358,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @1376,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1376,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @1394,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1394,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+                  svg @1412,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(21, 110, 55)
+                  svg @1412,315 18x18 svg:e-font-icon-svg e-eicon-star fill:rgb(204, 214, 223)
+              div.elementor-heading-title @1527,315 83x29 "Febuary 2023" font:Roboto 13.44px/29.13px w700 c:rgb(0, 0, 0)
+           div.e-con-boxed @1340,355 270x58
+            div.e-con-inner @1340,355 270x58
+               div.elementor-heading-title @1340,355 270x58 "Epic Journeys: Our Remarkable Tour Adventure" font:Roboto 20.17px/29.13px w700 c:rgb(0, 0, 0)
+             div.elementor-heading-title @1340,423 270x123 "\"This trip exceeded all my expectations! Ireland is breathtaking, and " font:Inter 15.69px/24.65px w700 c:rgb(0, 0, 0)
+              span.elementor-divider-separator @1340,561 68x3 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) border:3px 0px 0px 0px solid rgb(185, 187, 198)/rgb(51, 51, 51)
+           div.e-con-boxed @1340,579 270x25
+            div.e-con-inner @1340,579 270x25
+               div.elementor-heading-title @1340,579 270x25 "David Miller" font:Roboto 15.69px/24.65px w700 c:rgb(0, 0, 0)
+        svg @10,462 25x25 svg: fill:rgba(238, 238, 238, 0.9)
+        svg @355,462 25x25 svg: fill:rgba(238, 238, 238, 0.9)

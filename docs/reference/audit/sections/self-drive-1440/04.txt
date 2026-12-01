@@ -1,0 +1,28 @@
+# section 4 id=b7e0df8 y=866 h=93 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x93 bg:rgb(19, 51, 30) pad:0px 10px
+ div.e-con-inner @150,0 1140x93 pad:10px 0px gap:20px
+  div.e-con-full @150,10 1140x73 pad:10px gap:20px
+   div.e-con-full.elementor-hidden-mobile @160,20 265x53 r:10px gap:20px
+        span.elementor-icon @210,31 32x32 font:-apple-system 32px/32px w400 c:rgb(255, 158, 13) ta:center
+         i.icon.icon-car-2 @210,31 32x32 icon:icon icon-car-2 32px c:rgb(255, 158, 13)
+        h3.elementor-icon-box-title @257,28 117x24 font:Inter 20px/24px w700 c:rgb(255, 158, 13)
+         span @257,29 67x22 "12401+" font:Inter 20px/24px w700 c:rgb(255, 158, 13)
+        p.elementor-icon-box-description @257,52 117x21 "Self-Drive Travelers" font:Inter Tight 14px/21px w400 c:rgba(255, 255, 255, 0.7)
+   div.e-con-full.elementor-hidden-mobile @445,20 265x53 r:10px gap:20px
+        span.elementor-icon @502,31 32x32 font:-apple-system 32px/32px w400 c:rgb(255, 158, 13) ta:center
+         i.icon.icon-map-marker @502,31 32x32 icon:icon icon-map-marker 32px c:rgb(255, 158, 13)
+        h3.elementor-icon-box-title @549,28 103x24 font:Inter 20px/24px w700 c:rgb(255, 158, 13)
+         span @549,29 73x22 "2500km" font:Inter 20px/24px w700 c:rgb(255, 158, 13)
+        p.elementor-icon-box-description @549,52 103x21 "Wild Atlantic Way" font:Inter Tight 14px/21px w400 c:rgba(255, 255, 255, 0.7)
+   div.e-con-full.elementor-hidden-mobile @730,20 265x53 r:10px gap:20px
+        span.elementor-icon @797,31 32x32 font:-apple-system 32px/32px w400 c:rgb(255, 158, 13) ta:center
+         svg @797,31 32x32 svg:e-font-icon-svg e-fab-google fill:rgb(255, 158, 13)
+        h3.elementor-icon-box-title @844,28 85x24 font:Inter 20px/24px w700 c:rgb(255, 158, 13)
+         span @844,29 61x22 "4.9/5.0" font:Inter 20px/24px w700 c:rgb(255, 158, 13)
+        p.elementor-icon-box-description @844,52 85x21 "Google Rating" font:Inter Tight 14px/21px w400 c:rgba(255, 255, 255, 0.7)
+   div.e-con-full.elementor-hidden-mobile @1015,20 265x53 r:10px gap:20px
+        span.elementor-icon @1076,31 32x32 font:-apple-system 32px/32px w400 c:rgb(255, 158, 13) ta:center
+         i.icon.icon-support1 @1076,31 32x32 icon:icon icon-support1 32px c:rgb(255, 158, 13)
+        h3.elementor-icon-box-title @1123,28 97x24 font:Inter 20px/24px w700 c:rgb(255, 158, 13)
+         span @1123,29 39x22 "24/7" font:Inter 20px/24px w700 c:rgb(255, 158, 13)
+        p.elementor-icon-box-description @1123,52 97x21 "On-Trip Support" font:Inter Tight 14px/21px w400 c:rgba(255, 255, 255, 0.7)

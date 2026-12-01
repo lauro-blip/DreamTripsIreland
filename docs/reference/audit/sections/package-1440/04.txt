@@ -1,0 +1,12 @@
+# section 4 id=1202be1 y=146 h=450 w=1440
+div.e-con-full.e-parent.e-lazyloaded @0,0 1440x450 bg:rgb(0, 28, 37) bgi:url("~/2024/10/Loughcrew-Cairns-11.jpg") cover 50% 50% pad:10px gap:20px
+ div.e-con-boxed @10,55 1420x279 pad:0px 10px
+  div.e-con-inner @150,55 1140x279 pad:10px 0px gap:20px
+     h2.elementor-heading-title @529,65 382x46 "Wild Atlantic Way" font:Inter 46px/46px w600 c:rgb(255, 255, 255) ta:center
+      li.elementor-icon-list-item @701,131 38x39 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+       span.elementor-icon-list-icon @701,131 33x39 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+        i.icon.icon-map-marker1 @701,131 33x39 icon:icon icon-map-marker1 26px c:rgb(255, 255, 255)
+   div.e-con-full @549,190 342x134 bg:rgb(255, 255, 255) r:15px pad:10px gap:10px 0px
+      img.attachment-full.size-full.wp-image-72027 @599,200 242x38 "" src:~/2023/11/Frame-5.png fit:fill
+      h2.elementor-heading-title @559,248 322x32 "Google" font:Montserrat 32px/32px w600 c:rgb(0, 0, 0) ta:center
+      h2.elementor-heading-title @559,290 322x24 "Customer Reviews" font:Montserrat 24px/24px w400 c:rgb(66, 133, 244) ta:center

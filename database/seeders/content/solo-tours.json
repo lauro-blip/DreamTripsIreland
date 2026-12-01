@@ -1,0 +1,484 @@
+{
+ "page": {
+  "title": "Solo Tours",
+  "template": "style",
+  "seo_title": "Solo Tours - DreamTripsIreland",
+  "meta_description": null
+ },
+ "content": {
+  "blocks": [
+   {
+    "type": "st_hero",
+    "title": "Solo Tours With Dream Trips Ireland",
+    "subtitle": "Your Journey. Your Way.",
+    "image": "images/wp/2025/05/26392-6819f4ff56611.webp",
+    "quote": {
+     "text": "“Dream Trips Ireland was great in planning my entire itinerary for a once-in-a-lifetime trip to Ireland. They were wonderful in offering suggestions and options, and they stayed in contact throughout the entire planning phase. They took a great deal of time and stress off my shoulders and organized an amazing vacation.”",
+     "name": "Katie Lombardi",
+     "avatar": "images/wp/2025/05/screenshot-2025-05-16-200056-1-6827295006a07.webp"
+    },
+    "countdown": false,
+    "survey_subtitle": "",
+    "survey_title": "Complete the Survey Below"
+   },
+   {
+    "type": "st_features",
+    "title": "Why Solo Travelers Choose Dream Trips Ireland",
+    "text": "Traveling alone is a journey of discovery, courage, and connection—and Dream Trips Ireland is here to make that journey joyful, safe, and unforgettable.",
+    "cards": [
+     {
+      "icon": "Safe-house",
+      "title": "A Welcoming Community",
+      "text": "Solo travelers love how our tours bring together like-minded explorers. You’ll meet new friends, share stories, and create lasting memories—all while enjoying the freedom of your own adventure."
+     },
+     {
+      "icon": "shield11",
+      "title": "Safety & Support Every Step of the Way",
+      "text": "From accessible accommodations to professional guides and local assistance available 7 days a week, we prioritize your safety and peace of mind. You can relax knowing we’re looking out for you."
+     },
+     {
+      "icon": "category-list",
+      "title": "Thoughtful Itineraries Designed for You",
+      "text": "Our trips balance engaging activities with downtime, so you can explore Ireland’s beauty at your own pace. Whether you want to join group experiences or enjoy quiet moments, the choice is yours."
+     },
+     {
+      "icon": "page-list",
+      "title": "Personalized Attention & Connection",
+      "text": "Our friendly guides and chauffeurs make every experience warm and personal. You’re never just a traveler—you’re part of the Dream Trips Ireland family."
+     },
+     {
+      "icon": "social-care",
+      "title": "Personalized Support & Care",
+      "text": "Our local team is available throughout your journey to assist with any needs or questions. We’re dedicated to ensuring your trip runs smoothly, so you can focus on enjoying every moment."
+     }
+    ]
+   },
+   {
+    "type": "st_offer_band",
+    "title": "Inquire Now and Learn How to Save $1000",
+    "right_title": "Let’s Plan Your Personalized Solo Adventure Together",
+    "text": "",
+    "button": "Save Up to $1,000 on Your Solo Tour",
+    "modal": "enquire",
+    "images": [
+     "images/wp/2025/04/group-147-67ff39ae3ccda.webp"
+    ]
+   },
+   {
+    "type": "st_split",
+    "title": "Tailor-Made Solo Tours, Just for You",
+    "text": [
+     "From peaceful nature escapes to vibrant cultural experiences, we customize each itinerary to suit your travel style."
+    ],
+    "button": "Get Your Exclusive Deal Now!",
+    "modal": "enquire",
+    "image": "images/wp/2025/05/tour-2-681c3ec9f22bc.webp",
+    "image_side": "left"
+   },
+   {
+    "type": "st_styles",
+    "title": "Travel Styles — Designed for Solo Travelers of All Ages",
+    "text": "At Dream Trips Ireland, we offer three incredible ways to experience Ireland, making it easy for you and your loved ones to travel your way:",
+    "cards": [
+     {
+      "icon_image": "images/wp/2025/04/Layer_1.webp",
+      "title": "Self Drive",
+      "text": "A self drive vacation with 7 days a week back up and peace of mind! A self drive vacation to Ireland allows you the freedom to explore Ireland at your pace. All our…",
+      "modal": "self_drive_question",
+      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
+      "title": "Coach Tours",
+      "text": "",
+      "modal": "coach_question",
+      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
+      "title": "Chauffeur Driven",
+      "text": "",
+      "modal": "chauffeur_question",
+      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Layer_1.webp",
+      "title": "Self Drive",
+      "text": "A self drive vacation with 7 days a week back up and peace of mind! A self drive vacation to Ireland allows you the freedom to explore Ireland at your pace. All our…",
+      "modal": "self_drive_question",
+      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
+      "title": "Coach Tours",
+      "text": "",
+      "modal": "coach_question",
+      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
+      "title": "Chauffeur Driven",
+      "text": "",
+      "modal": "chauffeur_question",
+      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Layer_1.webp",
+      "title": "Self Drive",
+      "text": "A self drive vacation with 7 days a week back up and peace of mind! A self drive vacation to Ireland allows you the freedom to explore Ireland at your pace. All our…",
+      "modal": "self_drive_question",
+      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
+      "title": "Coach Tours",
+      "text": "",
+      "modal": "coach_question",
+      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
+      "title": "Chauffeur Driven",
+      "text": "",
+      "modal": "chauffeur_question",
+      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
+     }
+    ]
+   },
+   {
+    "type": "st_features_list",
+    "title": "Experience Ireland on Your Terms",
+    "text": "At Dream Trips Ireland, we believe that solo travel is for every age and every stage. Our solo tour experiences are crafted with the values that matter most: freedom, comfort, connection, and care. You deserve a journey that fills your spirit and celebrates your story.",
+    "subtitle": "What Solo Travelers Love About Us",
+    "items": [
+     {
+      "icon": "truck1",
+      "title": "All Logistics Handled:",
+      "text": "Accommodations, transport, and tours — all sorted."
+     },
+     {
+      "icon": "users2",
+      "title": "Solo-Friendly Stays",
+      "text": "Charming B&Bs, boutique hotels, and peaceful countryside inns."
+     },
+     {
+      "icon": "apartment1",
+      "title": "Connection Without Crowds",
+      "text": "Join local experiences, meet other travelers — or savor your solo moments."
+     },
+     {
+      "icon": "paper-plane",
+      "title": "Slow Travel for Soulful Journeys",
+      "text": "Less rushing, more connecting."
+     },
+     {
+      "icon": "phone1",
+      "title": "Local Help, 7 Days a Week",
+      "text": "We’re here in Ireland if you need us — always just a call away."
+     }
+    ],
+    "images": [
+     "images/wp/2025/05/group-148-1-682332559a83d-1.webp"
+    ]
+   },
+   {
+    "type": "st_promo",
+    "title": "Big Adventures, Even Bigger Savings",
+    "right_title": "The Amazing Summer Flash Sale",
+    "text": "Inquire now for your 2025 Solo Tour of Ireland and enjoy exclusive deals worth up to $1,000",
+    "button": "Get Offers Now",
+    "modal": "enquire",
+    "images": [
+     "images/wp/2025/05/Group-136-1.webp",
+     "images/wp/2025/04/70015872-jema-ger-1640-07-1-removebg-preview-67e5516168a21.webp"
+    ]
+   },
+   {
+    "type": "st_packages",
+    "title": "Our Most Popular Solo Travel Packages",
+    "text": "Each of these tours is available as either a Self-Drive or Chauffeur-Driven experience—designed for solo travelers seeking freedom, comfort, and authentic Irish adventures.",
+    "cards": [
+     {
+      "title": "Each of these tours is available as either a Self-Drive or Chauffeur-Driven experience—designed for solo travelers seeking freedom, comfort, and authentic Irish adventures.",
+      "features": [],
+      "package": "irish-adventure"
+     },
+     {
+      "title": "Historical Ireland (11-Day Tour)",
+      "features": [
+       "Free GPS",
+       "Customized Itinerary",
+       "7 Days Customer Support"
+      ],
+      "description": "Step back in time as you journey through Ireland’s rich heritage. Visit ancient castles, historic landmarks, and cultural treasures like Trinity College, Newgrange, and Blarney Castle. A must for history and culture lovers.",
+      "package": "historical-ireland-2"
+     },
+     {
+      "title": "Haunted Ireland (8-Day Tour)",
+      "features": [
+       "Free GPS",
+       "Customised Itinerary",
+       "7 Days Customer Support"
+      ],
+      "description": "Dive into Ireland’s darker side with a tour full of ghost stories, eerie ruins, and haunted castles. Perfect for those who love myths, legends, and a little thrill on the road.",
+      "package": "haunted-ireland"
+     },
+     {
+      "title": "Short Break Away (5-Day Tour)",
+      "features": [
+       "Free GPS",
+       "Customised Itinerary",
+       "7 Days Customer Support"
+      ],
+      "package": "short-break-away"
+     }
+    ],
+    "note": ""
+   },
+   {
+    "type": "st_packages",
+    "title": "These fully guided Coach Tours are perfect for solo travelers looking to experience Ireland in comfort and connection—complete with curated activities, expert guides, and likeminded adventurers.",
+    "text": "Jewels of Ireland",
+    "cards": [
+     {
+      "title": "Jewels of Ireland",
+      "features": [
+       "Local Irish Guides",
+       "5 Star Rated on Google",
+       "Guaranteed Departures"
+      ],
+      "package": "jewels-of-ireland"
+     },
+     {
+      "title": "Irish Adventure",
+      "features": [
+       "Local Irish Guides",
+       "Guaranteed Departures",
+       "Expertly Designed Itineraries"
+      ],
+      "package": "irish-adventure"
+     },
+     {
+      "title": "Irish Gold",
+      "features": [
+       "Local Irish Guides",
+       "5 Star Rated on Google",
+       "Guaranteed Departures"
+      ],
+      "package": "irish-gold"
+     }
+    ],
+    "note": ""
+   },
+   {
+    "type": "st_destinations",
+    "title": "",
+    "text": "",
+    "tiles": [
+     {
+      "title": "Dublin",
+      "image": "images/wp/2025/05/gaia-illuminated-sculpture-of-earth-trinity-college-old-library-dublin-city-social-media-680f65b6a4e91.webp",
+      "text": "Accessible, walkable, full of music, museums, and Irish warmth"
+     },
+     {
+      "title": "Galway",
+      "image": "images/wp/2025/05/lough-nafooey-or-loch-na-fooey-connemara-co-galway-social-media-68122e560956b.webp",
+      "text": "Friendly and artsy, Galway is known for its live music"
+     },
+     {
+      "title": "Killarney",
+      "image": "images/wp/2025/05/killarney-681c49d475d94.webp",
+      "text": "Solo hikers and nature lovers will love the trails"
+     },
+     {
+      "title": "Belfast",
+      "image": "images/wp/2025/05/belfast-2-6820a7d5c075a.webp",
+      "text": "A solo-friendly city with fascinating history"
+     }
+    ],
+    "button": "Ask A Travel Expert"
+   },
+   {
+    "type": "st_countdown",
+    "title": "Special Offers for Solo Travelers",
+    "subtitle": "Group Organizers Get 50% Off When Booking for 6 or More People!",
+    "text": "Book your Solo Tour of Ireland today and get 50% off your spot when you coordinate a group of 6 or more solo travelers. Go solo — but never feel alone.",
+    "button": "Get 50% Discount Now!",
+    "badge": "GET $1,000 OFF",
+    "image": "images/wp/2025/04/b09d9d29739f3dbbc9940fe68aab15f5-67f9103c6f2b2.webp",
+    "deadline": null
+   },
+   {
+    "type": "st_blog_featured",
+    "title": "Forge your own path",
+    "text": "Your journey starts with a single step. Discover where it can lead—and why there's no better time than now to explore solo.",
+    "cards": [
+     {
+      "image": "images/wp/2025/05/Frame-1000008857.webp",
+      "title": "Just You and Ireland",
+      "text": "",
+      "url": "/irelands-most-inspiring-solo-travel-escapes/"
+     },
+     {
+      "image": "images/wp/2025/05/Frame-1000008857-1.webp",
+      "title": "One Ticket, Endless Adventure",
+      "text": "",
+      "url": "/12-unforgettable-reasons-to-travel-solo-through-ireland/"
+     }
+    ]
+   },
+   {
+    "type": "st_posts",
+    "posts": [
+     "self-drive-vs-private-chauffeur-which-irish-tour-style-is-right-for-you-two-ways-to-see-ireland-one-unforgettable-journey",
+     "gentle-adventures-7-senior-friendly-experiences-to-enjoy-in-ireland",
+     "top-10-tips-for-senior-travelers-visiting-ireland"
+    ]
+   },
+   {
+    "type": "st_perks",
+    "title": "Bonus Perks for Solo Group Organizers",
+    "text": "Thinking of bringing a few friends or fellow solo travelers? You could travel for half price!",
+    "cards": [
+     {
+      "title": "Solo Travel Guide",
+      "text": "packed with expert tips just for you"
+     },
+     {
+      "title": "Hidden Gem Stops",
+      "text": "unique extras chosen with solo explorers in mind"
+     },
+     {
+      "title": "Travel Checklist",
+      "text": "everything you need in one place"
+     },
+     {
+      "title": "Early Bird Deals",
+      "text": "exclusive offers for solo adventurers"
+     }
+    ],
+    "button": "Get a Custom Quote Today"
+   },
+   {
+    "type": "st_gallery",
+    "title": "Gallery",
+    "text": "From majestic castles to breathtaking coastal views, vibrant cities to peaceful countryside, Ireland is the perfect place to celebrate special moments with your loved ones. Whether it’s a family getaway, a friend reunion, or a milestone celebration—Ireland is waiting!",
+    "tiles": [
+     {
+      "title": "cliffs of Moher",
+      "image": "images/wp/2025/05/solo-tour-blog-1-681c46cd7aed9-1.webp"
+     },
+     {
+      "title": "Ring of Kerry",
+      "image": "images/wp/2025/05/tour-2-681c3ec9f22bc-1.webp"
+     },
+     {
+      "title": "Giant's Causeway",
+      "image": "images/wp/2025/05/giants-causeway.webp"
+     },
+     {
+      "title": "The Wild Atlantic Way",
+      "image": "images/wp/2025/05/solo-tours-4-large-681d738450498-1.webp"
+     },
+     {
+      "title": "Blarney Castle",
+      "image": "images/wp/2025/05/blarney-castle-680f23405100b-1.webp"
+     },
+     {
+      "title": "Killarney National Park",
+      "image": "images/wp/2025/05/killarney-681c49d475d94-1.webp"
+     },
+     {
+      "title": "The Guinness Storehouse",
+      "image": "images/wp/2025/05/guinness-storehouse-680f233b5e512-1.webp"
+     },
+     {
+      "title": "The Rock of Cashel",
+      "image": "images/wp/2025/04/frame-1000008289-2-67f5110f85203.webp"
+     }
+    ]
+   },
+   {
+    "type": "st_easy",
+    "title": "Solo Travel, Made Easy",
+    "cards": [
+     {
+      "icon_image": "images/wp/2025/04/group-130-67dd3cda40f20.webp",
+      "title": "No Payment Hassles",
+      "text": "Pay how and when it suits you"
+     },
+     {
+      "icon_image": "images/wp/2025/04/group-133-67dd3cdac1693.webp",
+      "title": "Secure Checkout",
+      "text": "Safe, fast booking"
+     },
+     {
+      "icon_image": "images/wp/2025/04/group-134-67dd3cda42a88.webp",
+      "title": "Instant Confirmation",
+      "text": "Lock in your spot in minutes"
+     },
+     {
+      "icon_image": "images/wp/2025/04/group-135-67dd3cdab61d7.webp",
+      "title": "Flexible Plans",
+      "text": "Choose the payment option that fits your timeline"
+     }
+    ]
+   },
+   {
+    "type": "st_testimonials",
+    "title": "See What Our Solo Travelers Say"
+   },
+   {
+    "type": "st_info",
+    "title": "Important Information",
+    "items": [
+     {
+      "icon_image": "images/wp/2025/04/Frame-1000008299.webp",
+      "text": "All packages include accommodation, transportation within Ireland, guided tours, and select meals."
+     },
+     {
+      "icon_image": "images/wp/2025/04/Frame-1000008298.webp",
+      "text": "Booking is easy—secure your spot with a deposit and pay online!"
+     }
+    ],
+    "right_title": "Last Chance to Save - Inquire Your Dream Ireland Vacation Today!",
+    "right_text": ""
+   },
+   {
+    "type": "st_faq",
+    "title": "FAQs: Solo Travel with Dream Trips Ireland",
+    "faqs": [
+     {
+      "q": "How do I book a solo tour?",
+      "a": "Easy — contact us online or by phone and we’ll walk you through everything."
+     },
+     {
+      "q": "What should I pack?",
+      "a": "Comfortable layers, sturdy shoes, and a sense of adventure! We’ll send a detailed packing list once you book."
+     },
+     {
+      "q": "Is Ireland safe for solo travelers?",
+      "a": "Absolutely. Ireland is one of the safest countries in Europe, and our local support team is just a call away."
+     },
+     {
+      "q": "What if I want to cancel?",
+      "a": "We offer flexible terms and optional travel insurance to give you peace of mind."
+     },
+     {
+      "q": "Can I travel solo but join a group sometimes?",
+      "a": "Yes! We offer mix-and-match options: join a day tour or go your own way — the choice is yours."
+     }
+    ]
+   },
+   {
+    "type": "st_download",
+    "title": "Download Our Free Travel Magazines",
+    "text": "",
+    "images": [
+     "images/wp/2025/04/group-142-67fcbcc2f351a.webp"
+    ],
+    "button": "Download Now"
+   }
+  ]
+ }
+}

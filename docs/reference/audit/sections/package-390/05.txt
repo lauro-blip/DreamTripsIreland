@@ -1,0 +1,8 @@
+# section 5 id=b7ca9d3 y=2603 h=1762 w=390
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 390x1762 bg:rgb(0, 28, 37) pad:0px 20px
+ div.e-con-inner @20,0 350x1762 pad:20px 0px gap:20px
+  div.e-con-full @20,20 350x1722 bg:rgb(255, 255, 255) r:15px pad:10px gap:20px
+      li.elementor-icon-list-item @30,30 330x33 font:-apple-system 16px/24px w400 c:rgb(51, 51, 51) ta:center
+       span.elementor-icon-list-text @124,30 142x33 "Enquire Now!" font:Inter 22px/33px w600 c:rgb(0, 0, 0) ta:center
+     p @30,83 330x60 "Check availability and start your booking…" font:Montserrat 20px/30px w400 c:rgb(0, 0, 0) ta:center
+       div.nf-form-cont @30,177 330x1512 bg:rgb(255, 255, 255) border:10px 10px 10px 10px solid rgb(230, 92, 0) r:5px pad:10px

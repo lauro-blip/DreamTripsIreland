@@ -1,0 +1,40 @@
+# section 10 id=90b194d y=5930 h=739 w=1440
+div.e-con-boxed.e-parent.e-lazyloaded @0,0 1440x739 bg:rgb(234, 248, 241) pad:0px 60px
+ div.e-con-inner @60,0 1320x739 pad:75px 0px 90px gap:20px
+    h3.elementor-heading-title @390,75 660x40 "Seamless Booking & Easy Payments" font:Inter 35px/40px w700 c:rgb(0, 28, 37) ta:center
+    p @324,135 792x54 "Booking your trip is simple, secure, and hassle-free, with a smooth pa" font:Inter Tight 18px/27px w300 c:rgb(24, 24, 24) ta:center
+       div.e-con-boxed @60,253 330x291 pad:0px 10px
+        div.e-con-inner @70,253 310x291 pad:10px 0px gap:20px
+         div.e-con-full @70,263 310x271 bg:rgb(17, 49, 28) border:1px 1px 1px 1px solid rgb(255, 255, 255) r:8px shadow:rgba(0, 0, 0, 0.1) 0px 4px 8px 0px gap:20px
+              span.elementor-icon @101,294 50x50 font:-apple-system 50px/50px w400 c:rgb(255, 158, 13) ta:center
+               i.icon.icon-save-money @101,294 50x50 icon:icon icon-save-money 50px c:rgb(255, 158, 13)
+              h3.elementor-icon-box-title @101,367 248x48 font:Inter 20px/24px w700 c:rgb(255, 255, 255)
+               span @101,368 169x46 "No More Payment Headaches" font:Inter 20px/24px w700 c:rgb(255, 255, 255)
+              p.elementor-icon-box-description @101,431 248x72 "Easily complete your booking online with a straightforward, stress-fre" font:Inter Tight 16px/24px w300 c:rgb(255, 255, 255)
+       div.e-con-boxed @390,253 330x291 pad:0px 10px
+        div.e-con-inner @400,253 310x291 pad:10px 0px gap:20px
+         div.e-con-full @400,263 310x270 bg:rgb(255, 255, 255) r:8px shadow:rgba(0, 0, 0, 0.1) 0px 4px 8px 0px gap:20px
+              span.elementor-icon @430,293 50x50 font:-apple-system 50px/50px w400 c:rgb(255, 158, 13) ta:center
+               i.icon.icon-padlock-1 @430,293 50x50 icon:icon icon-padlock-1 50px c:rgb(255, 158, 13)
+              h3.elementor-icon-box-title @430,366 250x48 font:Inter 20px/24px w700 c:rgb(0, 28, 37)
+               span @430,367 109x46 "Secure & Convenient" font:Inter 20px/24px w700 c:rgb(0, 28, 37)
+              p.elementor-icon-box-description @430,430 250x48 "Fast, safe transactions for complete peace of mind." font:Inter Tight 16px/24px w300 c:rgb(0, 28, 37)
+       div.e-con-boxed @720,253 330x291 pad:0px 10px
+        div.e-con-inner @730,253 310x291 pad:10px 0px gap:20px
+         div.e-con-full @730,263 310x270 bg:rgb(255, 255, 255) r:8px shadow:rgba(0, 0, 0, 0.1) 0px 4px 8px 0px gap:20px
+              span.elementor-icon @760,293 50x50 font:-apple-system 50px/50px w400 c:rgb(255, 158, 13) ta:center
+               i.icon.icon-stopwatch @760,293 50x50 icon:icon icon-stopwatch 50px c:rgb(255, 158, 13)
+              h3.elementor-icon-box-title @760,366 250x48 font:Inter 20px/24px w700 c:rgb(0, 28, 37)
+               span @760,367 151x46 "Instant Booking Confirmation" font:Inter 20px/24px w700 c:rgb(0, 28, 37)
+              p.elementor-icon-box-description @760,430 250x72 "Your booking is confirmed immediately once payment is completed." font:Inter Tight 16px/24px w300 c:rgb(0, 28, 37)
+       div.e-con-boxed @1050,253 330x291 pad:0px 10px
+        div.e-con-inner @1060,253 310x291 pad:10px 0px gap:20px
+         div.e-con-full @1060,263 310x270 bg:rgb(255, 255, 255) r:8px shadow:rgba(0, 0, 0, 0.1) 0px 4px 8px 0px gap:20px
+              span.elementor-icon @1090,293 50x50 font:-apple-system 50px/50px w400 c:rgb(255, 158, 13) ta:center
+               i.icon.icon-wallet @1090,293 50x50 icon:icon icon-wallet 50px c:rgb(255, 158, 13)
+              h3.elementor-icon-box-title @1090,366 250x24 font:Inter 20px/24px w700 c:rgb(0, 28, 37)
+               span @1090,367 245x22 "Flexible Payment Options" font:Inter 20px/24px w700 c:rgb(0, 28, 37)
+              p.elementor-icon-box-description @1090,406 250x48 "Choose from a range of payment methods that suit you best." font:Inter Tight 16px/24px w300 c:rgb(0, 28, 37)
+     a.elementor-button.elementor-button-link @544,595 352x56 font:Inter 24px/24px w700 c:rgb(255, 255, 255) ta:center bg:rgb(255, 158, 13) pad:15px 30px href:# popup:#instant-quote-popup
+      span.elementor-button-content-wrapper @575,610 290x25 font:Inter 24px/24px w700 c:rgb(255, 255, 255) ta:center
+       span.elementor-button-text @623,610 194x25 "Get Quote Now!" font:Inter 24px/24px w700 c:rgb(255, 255, 255) ta:center
