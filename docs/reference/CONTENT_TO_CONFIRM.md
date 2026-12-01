@@ -1,0 +1,61 @@
+# Content to confirm before launch
+
+The rebuild copies the live site's content as-is. Anything that looked unverifiable, inconsistent or legally sensitive is either **kept but configurable** or **left out**, as listed below. Each item says where to change it.
+
+Legend: ✅ needs only a yes/no · ✏️ needs the correct value · ⚠️ legal/compliance
+
+## 1. Business identity and compliance
+| # | Item | Current state | Where |
+|---|---|---|---|
+| 1 | ⚠️ **Legal company name** used in the SMS/Terms consent text | Placeholder "Dream Trips Ireland" | Admin → Site settings → Legal company name |
+| 2 | ✏️ Registered address | Live footer is truncated ("…Mullingar, Co."); full address used: *Kilroys House, Patrick Street, Mullingar, Co. Westmeath, N91 N6CW, Ireland* | Site settings → Address |
+| 3 | ⚠️ Privacy Policy and Terms | Copied from the live site (tracking links and an old email address cleaned up). The Privacy Policy still names another website (www.goirishtours.com). Have them reviewed, especially for SMS consent, GoHighLevel and cookie use | Admin → Pages |
+| 4 | ✏️ Social media URLs | The live footer shows Facebook/Instagram icons **with no links**; reproduced the same way (icons shown, not clickable). Entering a URL makes the icon a link | Site settings |
+| 5 | ✏️ Toll-free number on Group Payment | Live shows "Toll Free Number 1-800-686-5645", different from the main number. The site phone (+1 866-217-6803) is shown instead | `blocks/info/group_payment.blade.php`; Site settings → Phone |
+| 6 | ⚠️ reCAPTCHA keys | Google **test** keys locally. Production rejects all submissions until real v2 checkbox keys are set | `.env` or Site settings |
+
+## 2. Numbers and claims (unverified on the live site)
+| # | Claim | Current state |
+|---|---|---|
+| 7 | ✏️ Review counts are inconsistent: "213+ Reviews on Google" (home hero), "105 reviews" (Google rating widget), "410 / 391 reviews" (style pages), "456 reviews" (Trustpilot widget) | Hero pill and testimonials summary keep "213+" as on live; rating widgets use Site settings → Google rating (4.8) / count (105). Set all to the **current Google figure** |
+| 8 | ✏️ Homepage "A Lifetime Experience" counters: 214 Irish Locations, 149 Private Tours, 12 Personal Advisors, 7 Days Support | Kept as on live (Admin → Pages → Home → Lifetime) |
+| 9 | ✏️ Landing-page stats strip (e.g. 20+ Tour Options, 5-star Quality Hotels, 98% Guest Satisfaction), "15+ Years Experience / Since 2010" | Kept as on live (Pages → each landing page) |
+| 10 | ✏️ Offers: "Save up to 37%", "Save $1000", "Get $1,000 off", "50% off for group organisers of 6+", "Only 25 spots left", "Book by December 22nd" | Kept as on live. Confirm they are current and honoured |
+| 11 | ✏️ Countdown timers ("Special offers", "Last chance") | Without a real deadline, live restarts the countdown daily (a fake-urgency risk under consumer law). Ours counts to the end of the current day unless a **deadline** is entered on the block. Enter a real end date or remove |
+| 12 | ✅ Urgency badges "25 people booked today", "Only 12 hours left", "Deal ends today", "Prices go up in 1 day" | **Left out.** They appear to be static text, not live data |
+| 13 | ✅ "We are featured in" logo marquee | Kept as on live, but the logos look like sister/partner brands rather than press coverage. Confirm, or retitle (e.g. "Our partners") |
+
+## 3. Prices
+| # | Item | Current state |
+|---|---|---|
+| 14 | ✏️ Four packages show a "was" price **lower** than the current price on live: Short Break Away self-drive ($311 → $445), Live in Luxury self-drive ($989 → $1178), Short Break Away chauffeur ($549 → $624), Live in Luxury chauffeur ($1399 → $1566) | Current price shown; struck-through price **hidden** (`show_original_price` off) until corrected in Admin → Packages |
+| 15 | ✏️ Page-specific card prices that differ from the package record | Solo page: Short Break Away shown as $699 → $549 (package record: $445). Coach cards on Solo show "was" $3360 / $1409 / $1730 (records: $3299 / $1200 / $1599). Copied from live as **per-card overrides** in the page content. Decide the true price and remove the overrides |
+| 16 | ✏️ Package card inclusions | The extracted inclusions were unreliable; cards use the category's standard list (Admin → Tour categories). Override per package if needed |
+
+## 4. Reviews and testimonials
+| # | Item | Current state |
+|---|---|---|
+| 17 | ⚠️ Generic reviews on live package/landing pages and About Us ("Megan White", "Christopher Wilson", "Sarah Brown", "Michael Johnson", "Emily Davis", "John Smith", …) look like template placeholders | **Not shown.** Only testimonials marked *verified* appear. Seeded: the 3 Google reviews from the homepage plus 8 named reviews from the live Testimonials page, marked verified on the assumption they are real Google reviews. **Confirm against the Google Business Profile** |
+| 18 | ✅ Blogs page reviews (Laura King, Stacy Pettijohn, Trace Nickels, 2022) | Could not be verified; the block shows verified testimonials instead |
+| 19 | ✅ Trustpilot widget ("Excellent, based on 456 reviews"), which renders empty on live | Replaced by the verified Google-review strip |
+| 20 | ✅ Hero quote on style pages (Katie Lombardi etc.) | Kept as on live. Confirm they are real customer quotes |
+
+## 5. Content and structure differences (intentional)
+| # | Item | Note |
+|---|---|---|
+| 21 | `/tours/` | Live 301-redirects to `/tours-for-seniors/` (probably accidental); mirrored. A full package listing exists at `/all-tours/` (not linked) if you want `/tours/` to become a real listing |
+| 22 | `/blogs/` | Rebuilt as the live content page; the complete post archive is at `/blog-archive/` |
+| 23 | Legacy and test pages (about 175 URLs on live, incl. `/test/`, `/self-drive-test/`, `/solo-tours-test/`, Scotland/Britain itineraries, broken shortcode pages, an empty `/get-quote/`) | Not rebuilt (core page set agreed). `/get-quote/` and `/contact/` redirect to Contact. Map any that get traffic (SEO_CHECKLIST) |
+| 24 | Scotland | Kept: the quiz and forms still offer Scotland |
+| 25 | Download "Free Travel Magazines" | The live button has no file; ours opens the enquiry form unless a PDF path is set (Site settings → Magazine PDF) |
+| 26 | Group Payment icons | Two icon circles are empty on live (their icon font fails to load); reproduced empty. Supply icons or approve removal |
+| 27 | Consent wording | Live forms use different wording; all forms now use the single mandated text (FORMS_AND_TRACKING) |
+| 28 | Form fields | Forms keep the live look but use the agreed field set. ✏️ Confirm the wording of the "Are you getting a second quote?" options (`config/forms.php`) |
+| 29 | Link text "More Info" / "Read More" | Copied from live; costs a few Lighthouse SEO points. Consider descriptive labels |
+| 30 | Images | See IMAGE_CREDITS.md (Content Pool, maps, avatars) |
+
+## 6. Visual differences that remain
+The QA measurements are in the final report. Known remaining deltas:
+- **Testimonials page:** +18% height at desktop, because verified Google reviews are shown where live has mostly empty Trustpilot widgets.
+- **Group Payment** (+22%) and **Blogs** (+11%) at 390px: phone layouts stack more content than live.
+- **Lighthouse performance:** below the 90 target on this development machine (see final report). Verify on the production host.

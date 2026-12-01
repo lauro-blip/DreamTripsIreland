@@ -176,33 +176,33 @@ Different, older visual style: `navy-950` page bg; hero photo with title (Arial 
 
 | Area | Status |
 |---|---|
-| Design tokens (colour/type/spacing) | Not started |
-| Header + top bar + sticky state | Not started |
-| Mega menus (Coach Tours, Travel Styles, About Us) | Not started |
-| Mobile off-canvas menu | Not started |
-| Fixed bottom CTA bar | Not started |
-| Cookie banner | Not started |
-| Footer | Not started |
-| Quote / enquiry modals (3 variants) | Not started |
-| Home 1 Hero + quiz | Not started |
-| Home 2 Trust bar | Not started |
-| Home 3 Why book | Not started |
-| Home 4 Choose your Irish experience | Not started |
-| Home 5–8 Featured packages ×3 carousels | Not started |
-| Home 9 Why choose us | Not started |
-| Home 10 Lifetime experience counters | Not started |
-| Home 11 With us vs Doing it yourself | Not started |
-| Home 12 FAQ accordion | Not started |
-| Home 13 Testimonials | Not started |
-| Home 14 3 easy steps | Not started |
-| Home 15 Discover the best of Ireland grid | Not started |
-| Home 16 Easy group payments | Not started |
-| Home 17 Featured-in logo marquee | Not started |
-| Home 18 Travel guide carousel | Not started |
-| Package detail template | Not started |
-| Category landing template ×3 | Not started |
-| Travel-style landing template ×4 | Not started |
-| About / Contact / Legal / Thank-you / 404 / Blog | Not started |
-| Responsive pass 1440/1280/768/390/360 | Not started |
-| Visual QA pass 1 | Not started |
-| Visual QA pass 2 | Not started |
+| Design tokens (colour/type/spacing) | Done |
+| Header + top bar + sticky state | Done |
+| Mega menus (Coach Tours, Travel Styles, About Us) | Done |
+| Mobile off-canvas menu | Done |
+| Fixed bottom CTA bar | Done |
+| Cookie banner | Done |
+| Footer | Done |
+| Quote / enquiry modals (3 variants) | Done |
+| Home 1 Hero + quiz | Done |
+| Home 2 Trust bar | Done |
+| Home 3 Why book | Done |
+| Home 4 Choose your Irish experience | Done |
+| Home 5–8 Featured packages ×3 carousels | Done |
+| Home 9 Why choose us | Done |
+| Home 10 Lifetime experience counters | Done |
+| Home 11 With us vs Doing it yourself | Done |
+| Home 12 FAQ accordion | Done |
+| Home 13 Testimonials | Done |
+| Home 14 3 easy steps | Done |
+| Home 15 Discover the best of Ireland grid | Done |
+| Home 16 Easy group payments | Done |
+| Home 17 Featured-in logo marquee | Done |
+| Home 18 Travel guide carousel | Done |
+| Package detail template | Done |
+| Category landing template ×3 | Done |
+| Travel-style landing template ×4 | Done |
+| About / Contact / Legal / Thank-you / 404 / Blog | Done |
+| Responsive pass 1440/1280/768/390/360 | Done |
+| Visual QA pass 1 | Done |
+| Visual QA pass 2 | Done |

@@ -1,0 +1,49 @@
+# GoHighLevel integration (API v2)
+
+## What happens on each enquiry
+1. The enquiry is saved in the website database first, with `ghl_status = pending`, or `skipped` if GoHighLevel isn't configured.
+2. Job `App\Jobs\SyncEnquiryToGhl` (5 tries, increasing back-off) calls:
+   - `POST /contacts/upsert`: creates or updates the contact **by email** (and phone, depending on the location's duplicate settings) with first and last name, E.164 phone, `source = "Website: <form name>"`, tags (`website enquiry`, the tour type, `quiz`) and the custom fields below.
+   - `POST /contacts/{id}/notes`: a note with the enquiry number, form, package and special requests. A failed note doesn't fail the sync.
+3. On success the enquiry stores `ghl_contact_id` and `ghl_synced_at`. On failure it stores the error, increments `ghl_attempts` and sets the status to `failed`; staff can press **Retry sync** in the admin.
+
+The CRM can **never block or break a form submission**. With `QUEUE_CONNECTION=sync` the call runs right after saving and errors are caught; with a real queue it runs in the background worker.
+
+## Setup
+1. In GoHighLevel: **Settings → Private Integrations → Create**. Allow at least *View/Edit Contacts* and *View/Edit Custom Fields*. Copy the token.
+2. Find the **Location ID** (Settings → Business Profile).
+3. Put both in `.env` on the server only (never in the admin, never in Git):
+   ```
+   GHL_API_TOKEN=pit-xxxxxxxx
+   GHL_LOCATION_ID=xxxxxxxx
+   GHL_API_BASE=https://services.leadconnectorhq.com
+   GHL_API_VERSION=2021-07-28
+   ```
+4. `php artisan config:clear` (or `optimize`), then:
+   ```bash
+   php artisan ghl:test    # checks token/location
+   php artisan ghl:setup   # creates any missing custom fields and stores their IDs (safe to run again)
+   ```
+   `ghl:setup` is **idempotent**: it matches existing fields by name or key and never creates duplicates.
+5. Submit a test enquiry and confirm the contact, fields and note in GoHighLevel.
+
+## Custom contact fields (created by `ghl:setup`)
+| Group | Fields |
+|---|---|
+| Enquiry | DTI Form Name, Tour Type, Package, Package ID, Destination, Preferred Travel Date, Travel Period, Group Size, Nights, Second Quote Preference, Special Requests (large text), Quiz Answers (large text), Enquiry ID |
+| Consent | DTI SMS Consent, Consent Version, Consent Timestamp, Consent IP, Consent Page URL |
+| First touch | FT UTM Source / Medium / Campaign / Term / Content, FT GCLID, FT GBRAID, FT WBRAID, FT Referrer, FT Landing Page |
+| Latest touch | LT … (same ten fields) |
+
+The mapping is in `App\Services\GoHighLevel::FIELDS`. Field IDs are stored in the `ghl_field_map` setting after `ghl:setup`.
+
+## Troubleshooting
+| Symptom | Check |
+|---|---|
+| Admin dashboard says "not connected" | `GHL_API_TOKEN` / `GHL_LOCATION_ID` missing, or config is cached: run `php artisan config:clear` |
+| Status `failed`, error 401/403 | Token revoked or missing scopes |
+| Status `failed`, error 422 | Invalid custom field: run `php artisan ghl:setup` again |
+| Status stuck on `pending` | Queue worker not running (cron / Supervisor). Run `php artisan queue:work --once` to test |
+| Duplicates in GoHighLevel | Location setting *Allow duplicate contacts* is on; upsert matches by email/phone only when it is off |
+
+Logs: `storage/logs/laravel.log` (warnings "GHL sync failed").
