@@ -28,6 +28,8 @@
 
     /* sticky state (after scrolling) */
     .site-header.is-stuck { position: fixed; animation: header-drop .35s ease; }
+    /* the solid (inner-page) header sits in the flow: keep its 146px (67 + 79) reserved so content doesn't jump */
+    body:has(.header--solid.is-stuck) { padding-top: 146px; }
     .site-header.is-stuck .topbar { display: none; }
     .site-header.is-stuck .navrow { background: var(--color-green-950); box-shadow: 0 5.45px 7.79px -2.34px rgba(0, 0, 0, .094); }
     @keyframes header-drop { from { transform: translateY(-100%); } to { transform: none; } }

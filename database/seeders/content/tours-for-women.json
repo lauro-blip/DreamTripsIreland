@@ -82,56 +82,14 @@
      {
       "icon_image": "images/wp/2025/04/Layer_1-1.webp",
       "title": "Coach Tours",
-      "text": "",
+      "text": "Our coach tours are renowned for the newest line of buses with the best guides Ireland has to offer. Luxury comfort with breathtaking landscapes…",
       "modal": "coach_question",
       "image": "images/wp/2025/04/rectangle-120-4-67f90800bbc51.webp"
      },
      {
       "icon_image": "images/wp/2025/04/Layer_1-2.webp",
       "title": "Chauffeur Driven",
-      "text": "",
-      "modal": "chauffeur_question",
-      "image": "images/wp/2025/04/rectangle-120-5-67f9080095cf6.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "title": "Self Drive",
-      "text": "",
-      "modal": "self_drive_question",
-      "image": "images/wp/2025/04/rectangle-120-3-67f908020c67d.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "title": "Coach Tours",
-      "text": "",
-      "modal": "coach_question",
-      "image": "images/wp/2025/04/rectangle-120-4-67f90800bbc51.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "title": "Chauffeur Driven",
-      "text": "",
-      "modal": "chauffeur_question",
-      "image": "images/wp/2025/04/rectangle-120-5-67f9080095cf6.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "title": "Self Drive",
-      "text": "",
-      "modal": "self_drive_question",
-      "image": "images/wp/2025/04/rectangle-120-3-67f908020c67d.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "title": "Coach Tours",
-      "text": "",
-      "modal": "coach_question",
-      "image": "images/wp/2025/04/rectangle-120-4-67f90800bbc51.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "title": "Chauffeur Driven",
-      "text": "",
+      "text": "Sit back and relax. Our escorted tours include a tour guide who will drive you to all of Irelands best tourist attractions. A great way to see Ireland from a…",
       "modal": "chauffeur_question",
       "image": "images/wp/2025/04/rectangle-120-5-67f9080095cf6.webp"
      }
@@ -191,11 +149,6 @@
     "text": "Each of these tours is available as either a Self-Drive or Chauffeur-Driven experience—crafted for women seeking meaningful moments, comfort, and the freedom to explore Ireland at their own pace.",
     "cards": [
      {
-      "title": "Each of these tours is available as either a Self-Drive or Chauffeur-Driven experience—crafted for women seeking meaningful moments, comfort, and the freedom to explore Ireland at their own pace.",
-      "features": [],
-      "package": null
-     },
-     {
       "title": "Historical Ireland (11-Day Tour)",
       "features": [
        "Free GPS",
@@ -229,7 +182,7 @@
    {
     "type": "st_packages",
     "title": "Looking to connect with other women while exploring Ireland? Our fully guided Coach Tours are designed for shared discovery, laughter, and ease—ideal for solo travelers or groups of friends who want connection with comfort.",
-    "text": "Jewels of Ireland",
+    "text": "",
     "cards": [
      {
       "title": "Jewels of Ireland",
@@ -306,16 +259,18 @@
     "text": "Every great journey begins with connection — to place, to purpose, and to the women who inspire you. There’s no better time to explore Ireland together, creating memories that last a lifetime.",
     "cards": [
      {
-      "image": "images/wp/2025/05/Frame-1000008857.webp",
+      "image": "images/wp/2025/05/caherconnell-stone-fort-and-sheepdog-demonstrations-co-clare-social-media-680f65ad061e6.webp",
       "title": "Gather the Girls, Ireland Awaits",
-      "text": "",
-      "url": "/the-ultimate-girls-getaway-7-towns-in-ireland-every-womens-group-will-love/"
+      "text": "Whether it’s a long-overdue girls’ trip, a milestone birthday, or just a reason to get together — Ireland is calling! Reconnect with your besties, explore magical landscapes, and make memories that last a lifetime. Discover the best places in Ireland for a women’s getaway.",
+      "url": "/the-ultimate-girls-getaway-7-towns-in-ireland-every-womens-group-will-love/",
+      "icon_image": "images/wp/2025/05/Frame-1000008857.webp"
      },
      {
-      "image": "images/wp/2025/05/Frame-1000008857-1.webp",
+      "image": "images/wp/2025/05/inisheer-island-co-social-media-1-680f65b12caff.webp",
       "title": "Why Now’s the Time for a Girls’ Trip to Ireland",
-      "text": "",
-      "url": "/12-unforgettable-reasons-to-travel-solo-through-ireland/"
+      "text": "Whether you’re gathering your favorite women to celebrate, reconnect, or just escape for a bit — Ireland is the perfect backdrop for unforgettable moments. Here’s why booking a Women’s Tour to Ireland is exactly what your bestie crew needs.",
+      "url": "/12-unforgettable-reasons-to-travel-solo-through-ireland/",
+      "icon_image": "images/wp/2025/05/Frame-1000008857-1.webp"
      }
     ]
    },

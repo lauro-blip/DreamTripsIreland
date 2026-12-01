@@ -139,56 +139,14 @@
      {
       "icon_image": "images/wp/2025/04/Layer_1-1.webp",
       "title": "Coach Tours",
-      "text": "",
+      "text": "Our coach tours are renowned for the newest line of buses with the best guides Ireland has to offer. Luxury comfort with breathtaking landscapes…",
       "modal": "coach_question",
       "image": "images/wp/2025/04/rectangle-120-4-67f90800bbc51.webp"
      },
      {
       "icon_image": "images/wp/2025/04/Layer_1-2.webp",
       "title": "Chauffeur Driven",
-      "text": "",
-      "modal": "chauffeur_question",
-      "image": "images/wp/2025/04/rectangle-120-5-67f9080095cf6.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "title": "Self Drive",
-      "text": "A self drive vacation with 7 days a week back up and peace of mind! A self drive vacation to Ireland allows you the freedom to explore Ireland at your pace. All our…",
-      "modal": "self_drive_question",
-      "image": "images/wp/2025/04/rectangle-120-3-67f908020c67d.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "title": "Coach Tours",
-      "text": "",
-      "modal": "coach_question",
-      "image": "images/wp/2025/04/rectangle-120-4-67f90800bbc51.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "title": "Chauffeur Driven",
-      "text": "",
-      "modal": "chauffeur_question",
-      "image": "images/wp/2025/04/rectangle-120-5-67f9080095cf6.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "title": "Self Drive",
-      "text": "A self drive vacation with 7 days a week back up and peace of mind! A self drive vacation to Ireland allows you the freedom to explore Ireland at your pace. All our…",
-      "modal": "self_drive_question",
-      "image": "images/wp/2025/04/rectangle-120-3-67f908020c67d.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "title": "Coach Tours",
-      "text": "",
-      "modal": "coach_question",
-      "image": "images/wp/2025/04/rectangle-120-4-67f90800bbc51.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "title": "Chauffeur Driven",
-      "text": "",
+      "text": "Sit back and relax. Our escorted tours include a tour guide who will drive you to all of Irelands best tourist attractions. A great way to see Ireland from a…",
       "modal": "chauffeur_question",
       "image": "images/wp/2025/04/rectangle-120-5-67f9080095cf6.webp"
      }
@@ -197,15 +155,10 @@
    {
     "type": "st_packages",
     "title": "Best Packages for Groups of 6 or More",
-    "text": "Your 50% off organizer discount applies to all group tours",
+    "text": "",
     "cards": [
      {
       "title": "Your 50% off organizer discount applies to all group tours",
-      "features": [],
-      "package": null
-     },
-     {
-      "title": "Explore Ireland with your group and enjoy expertly curated itineraries that take you to the country’s most breathtaking locations. Whether you prefer a relaxing countryside escape, a cultural deep dive, or an adventure-packed tour, we have the perfect package for you",
       "features": [],
       "package": null
      },

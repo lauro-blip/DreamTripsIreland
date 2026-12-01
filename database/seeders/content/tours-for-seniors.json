@@ -93,42 +93,6 @@
       "title": "Chauffeur-Driven Luxury Tours",
       "text": "Sit back, relax, and soak in the scenery while your private driver handles the rest. An ideal choice for travelers who want a leisurely, fully personalized experience with zero worries about driving or planning …",
       "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "title": "Self-Drive Adventures",
-      "text": "For seniors who love the freedom of the open road—explore independently with the confidence of a detailed itinerary, 7 days a week support, and local recommendations. Great for couples or small groups …",
-      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "title": "Guided Coach Tours",
-      "text": "Relax in comfort with expertly guided tours aboard shared or private coaches. Perfect for senior groups seeking structure, cultural insights, and the joy of traveling together—without the stress of logistics …",
-      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "title": "Chauffeur-Driven Luxury Tours",
-      "text": "Sit back, relax, and soak in the scenery while your private driver handles the rest. An ideal choice for travelers who want a leisurely, fully personalized experience with zero worries about driving or planning …",
-      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "title": "Self-Drive Adventures",
-      "text": "For seniors who love the freedom of the open road—explore independently with the confidence of a detailed itinerary, 7 days a week support, and local recommendations. Great for couples or small groups …",
-      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "title": "Guided Coach Tours",
-      "text": "Relax in comfort with expertly guided tours aboard shared or private coaches. Perfect for senior groups seeking structure, cultural insights, and the joy of traveling together—without the stress of logistics …",
-      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "title": "Chauffeur-Driven Luxury Tours",
-      "text": "Sit back, relax, and soak in the scenery while your private driver handles the rest. An ideal choice for travelers who want a leisurely, fully personalized experience with zero worries about driving or planning …",
-      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
      }
     ]
    },
@@ -188,7 +152,7 @@
    {
     "type": "st_packages",
     "title": "Best Packages for Senior Travelers",
-    "text": "Live in Luxury",
+    "text": "",
     "cards": [
      {
       "title": "Live in Luxury",
@@ -224,7 +188,7 @@
    {
     "type": "st_packages",
     "title": "These fully guided Coach Tours are perfect for solo travelers looking to experience Ireland in comfort and connection—complete with curated activities, expert guides, and likeminded adventurers.",
-    "text": "Jewels of Ireland",
+    "text": "",
     "cards": [
      {
       "title": "Jewels of Ireland",
@@ -300,22 +264,25 @@
     "text": "Slow travel, rich stories, and unforgettable Irish moments.",
     "cards": [
      {
-      "image": "images/wp/2025/05/Frame-1000008857-1.webp",
+      "image": "images/wp/2025/05/mulranny-beach-great-western-greenway-co-mayo-social-media-682590da06e25-1.webp",
       "title": "Slow travel, rich stories, and unforgettable Irish moments.",
-      "text": "",
-      "url": "/gentle-adventures-7-senior-friendly-experiences-to-enjoy-in-ireland/"
+      "text": "Looking for relaxed yet meaningful travel ideas? Discover seven senior-friendly experiences that combine culture, comfort, and beauty across Ireland’s most iconic and serene locations.",
+      "url": "/gentle-adventures-7-senior-friendly-experiences-to-enjoy-in-ireland/",
+      "icon_image": "images/wp/2025/05/Frame-1000008857-1.webp"
      },
      {
-      "image": "images/wp/2025/05/Frame-1000008857-1.webp",
+      "image": "images/wp/2025/05/selfdrive-the-vee-drive-the-vee-clogheen-co-tipperary-master-1-6838581bcbadb.webp",
       "title": "Self-Drive vs. Private Chauffeur: Which Irish Tour Style is Right for You?",
       "text": "Planning a trip to Ireland? Discover the pros and cons of self-drive tours versus private chauffeur experiences to find the perfect travel style for your dream Irish adventure.",
-      "url": "/self-drive-vs-private-chauffeur-which-irish-tour-style-is-right-for-you-two-ways-to-see-ireland-one-unforgettable-journey/"
+      "url": "/self-drive-vs-private-chauffeur-which-irish-tour-style-is-right-for-you-two-ways-to-see-ireland-one-unforgettable-journey/",
+      "icon_image": "images/wp/2025/05/Frame-1000008857-1.webp"
      },
      {
-      "image": "images/wp/2025/05/Frame-1000008857.webp",
+      "image": "images/wp/2025/05/limerick-greenway-at-barnagh-tunnel-co-limerick-social-media-680f1a8913cb4.webp",
       "title": "Discover Ireland with confidence, comfort, and a sense of wonder",
-      "text": "",
-      "url": "/top-10-tips-for-senior-travelers-visiting-ireland/"
+      "text": "Planning a trip to Ireland as a senior traveler? Here are 10 expert tips to help you enjoy a smooth, safe, and unforgettable journey through the Emerald Isle.",
+      "url": "/top-10-tips-for-senior-travelers-visiting-ireland/",
+      "icon_image": "images/wp/2025/05/Frame-1000008857.webp"
      }
     ]
    },

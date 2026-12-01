@@ -13,10 +13,15 @@
                 @endforeach
             </ul>
         </div>
-        <div class="stfl__collage">
-            @foreach (array_slice($b['images'] ?? [], 0, 3) as $k => $im)
-                <x-img :src="$im" alt="" sizes="330px" class="stfl__img stfl__img--{{ $k + 1 }}" />
-            @endforeach
-        </div>
+        @if (count($b['images'] ?? []) === 1)
+            {{-- the reference uses one pre-composed collage image --}}
+            <div class="stfl__single"><x-img :src="$b['images'][0]" :alt="$b['image_alt'] ?? 'Travelers exploring Ireland'" sizes="(max-width: 1023px) 90vw, 600px" class="stfl__single-img" /></div>
+        @else
+            <div class="stfl__collage">
+                @foreach (array_slice($b['images'] ?? [], 0, 3) as $k => $im)
+                    <x-img :src="$im" alt="" sizes="330px" class="stfl__img stfl__img--{{ $k + 1 }}" />
+                @endforeach
+            </div>
+        @endif
     </div>
 </section>

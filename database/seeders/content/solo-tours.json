@@ -90,56 +90,14 @@
      {
       "icon_image": "images/wp/2025/04/Layer_1-1.webp",
       "title": "Coach Tours",
-      "text": "",
+      "text": "Our coach tours are renowned for the newest line of buses with the best guides Ireland has to offer. Luxury comfort with breathtaking landscapes…",
       "modal": "coach_question",
       "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
      },
      {
       "icon_image": "images/wp/2025/04/Layer_1-2.webp",
       "title": "Chauffeur Driven",
-      "text": "",
-      "modal": "chauffeur_question",
-      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "title": "Self Drive",
-      "text": "A self drive vacation with 7 days a week back up and peace of mind! A self drive vacation to Ireland allows you the freedom to explore Ireland at your pace. All our…",
-      "modal": "self_drive_question",
-      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "title": "Coach Tours",
-      "text": "",
-      "modal": "coach_question",
-      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "title": "Chauffeur Driven",
-      "text": "",
-      "modal": "chauffeur_question",
-      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "title": "Self Drive",
-      "text": "A self drive vacation with 7 days a week back up and peace of mind! A self drive vacation to Ireland allows you the freedom to explore Ireland at your pace. All our…",
-      "modal": "self_drive_question",
-      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "title": "Coach Tours",
-      "text": "",
-      "modal": "coach_question",
-      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
-     },
-     {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "title": "Chauffeur Driven",
-      "text": "",
+      "text": "Sit back and relax. Our escorted tours include a tour guide who will drive you to all of Irelands best tourist attractions. A great way to see Ireland from a…",
       "modal": "chauffeur_question",
       "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
      }
@@ -199,11 +157,6 @@
     "text": "Each of these tours is available as either a Self-Drive or Chauffeur-Driven experience—designed for solo travelers seeking freedom, comfort, and authentic Irish adventures.",
     "cards": [
      {
-      "title": "Each of these tours is available as either a Self-Drive or Chauffeur-Driven experience—designed for solo travelers seeking freedom, comfort, and authentic Irish adventures.",
-      "features": [],
-      "package": "irish-adventure"
-     },
-     {
       "title": "Historical Ireland (11-Day Tour)",
       "features": [
        "Free GPS",
@@ -211,7 +164,8 @@
        "7 Days Customer Support"
       ],
       "description": "Step back in time as you journey through Ireland’s rich heritage. Visit ancient castles, historic landmarks, and cultural treasures like Trinity College, Newgrange, and Blarney Castle. A must for history and culture lovers.",
-      "package": "historical-ireland-2"
+      "package": "historical-ireland-2",
+      "image": "images/wp/2025/05/Day-1-2.webp"
      },
      {
       "title": "Haunted Ireland (8-Day Tour)",
@@ -221,7 +175,8 @@
        "7 Days Customer Support"
       ],
       "description": "Dive into Ireland’s darker side with a tour full of ghost stories, eerie ruins, and haunted castles. Perfect for those who love myths, legends, and a little thrill on the road.",
-      "package": "haunted-ireland"
+      "package": "haunted-ireland",
+      "image": "images/wp/2025/05/Day-1.webp"
      },
      {
       "title": "Short Break Away (5-Day Tour)",
@@ -230,15 +185,19 @@
        "Customised Itinerary",
        "7 Days Customer Support"
       ],
-      "package": "short-break-away"
+      "package": "short-break-away",
+      "image": "images/wp/2025/05/live-in-luxury-683560f535b88.webp",
+      "description": "Ideal for a quick solo escape, this five-day journey covers the highlights of southern Ireland—from coastal beauty to medieval castles and lively towns. Short on time, big on experience.",
+      "price": 549,
+      "original_price": 699
      }
     ],
-    "note": ""
+    "note": "Please note: Prices will vary depending on whether you choose the Self-Drive or Chauffeur-Driven option."
    },
    {
     "type": "st_packages",
     "title": "These fully guided Coach Tours are perfect for solo travelers looking to experience Ireland in comfort and connection—complete with curated activities, expert guides, and likeminded adventurers.",
-    "text": "Jewels of Ireland",
+    "text": "",
     "cards": [
      {
       "title": "Jewels of Ireland",
@@ -247,7 +206,11 @@
        "5 Star Rated on Google",
        "Guaranteed Departures"
       ],
-      "package": "jewels-of-ireland"
+      "package": "jewels-of-ireland",
+      "image": "images/wp/2025/05/loughcrew-cairns-22-1-68380e8d8f3d8.webp",
+      "price": 3121,
+      "original_price": 3360,
+      "description": "Discover Ireland’s stunning landscapes, from the lively streets of Dublin and Galway to the iconic Cliffs of Moher and Giant’s Causeway. This all-in-one journey includes authentic experiences, daily breakfasts, and a farewell dinner in Dublin."
      },
      {
       "title": "Irish Adventure",
@@ -256,7 +219,11 @@
        "Guaranteed Departures",
        "Expertly Designed Itineraries"
       ],
-      "package": "irish-adventure"
+      "package": "irish-adventure",
+      "image": "images/wp/2025/05/untitled-design-2024-10-22t141003665-1536x864-1-6838120585d5e.webp",
+      "price": 1170,
+      "original_price": 1409,
+      "description": "Step into Ireland’s rustic beauty and powerful history. Watch a working sheepdog demonstration in the countryside, then explore Titanic’s final port of call on a guided tour. An unforgettable blend of rural life and historic insight."
      },
      {
       "title": "Irish Gold",
@@ -265,7 +232,11 @@
        "5 Star Rated on Google",
        "Guaranteed Departures"
       ],
-      "package": "irish-gold"
+      "package": "irish-gold",
+      "image": "images/wp/2025/05/untitled-design-2024-10-22t142831570-1536x864-1-6838133a48c59.webp",
+      "price": 1580,
+      "original_price": 1730,
+      "description": "Savor Irish coffee and traditional music at a cozy bar in Dungarvan, then follow expert guides through Trinity College, Galway’s vibrant center, and the storied streets of Waterford. Ideal for travelers who crave a cultural deep dive with warm local touches."
      }
     ],
     "note": ""
@@ -314,16 +285,18 @@
     "text": "Your journey starts with a single step. Discover where it can lead—and why there's no better time than now to explore solo.",
     "cards": [
      {
-      "image": "images/wp/2025/05/Frame-1000008857.webp",
+      "image": "images/wp/2025/05/solo-tour-blog-1-681c46cd7aed9.webp",
       "title": "Just You and Ireland",
-      "text": "",
-      "url": "/irelands-most-inspiring-solo-travel-escapes/"
+      "text": "Ready to see what happens when you follow your own path? Whether you’re craving culture, nature, or a touch of magic, our solo tours are crafted to give you freedom with support every step of the way. Wondering where to begin your solo journey through Ireland?",
+      "url": "/irelands-most-inspiring-solo-travel-escapes/",
+      "icon_image": "images/wp/2025/05/Frame-1000008857.webp"
      },
      {
-      "image": "images/wp/2025/05/Frame-1000008857-1.webp",
+      "image": "images/wp/2025/05/solo-tours-7-681d73899094c.webp",
       "title": "One Ticket, Endless Adventure",
-      "text": "",
-      "url": "/12-unforgettable-reasons-to-travel-solo-through-ireland/"
+      "text": "Planning solo travel can be overwhelming — we make it seamless. Discover Ireland’s top solo spots, why traveling alone might be the best thing you ever do, and how we support every step of your journey.",
+      "url": "/12-unforgettable-reasons-to-travel-solo-through-ireland/",
+      "icon_image": "images/wp/2025/05/Frame-1000008857-1.webp"
      }
     ]
    },

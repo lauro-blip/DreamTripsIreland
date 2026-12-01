@@ -13,11 +13,17 @@
         @if (! empty($b['text']))<p class="st-lead">{{ $b['text'] }}</p>@endif
         <div class="stpk__grid">
             @foreach ($b['cards'] as $c)
-                @php $p = $pk[$c['package'] ?? ''] ?? null; @endphp
+                @php
+                    $p = $pk[$c['package'] ?? ''] ?? null;
+                    if ($p && isset($c['price'])) {
+                        // page-specific price shown on the reference page (CONTENT_TO_CONFIRM)
+                        $p = (clone $p)->forceFill(['price' => $c['price'], 'original_price' => $c['original_price'] ?? null, 'show_original_price' => isset($c['original_price'])]);
+                    }
+                @endphp
                 @continue(! $p)
                 <article class="spcard">
                     <div class="spcard__media">
-                        <x-img :src="$p->card_image" :alt="$p->title" sizes="(max-width: 767px) 100vw, 400px" class="img-cover" />
+                        <x-img :src="$c['image'] ?? $p->card_image" :alt="$p->title" sizes="(max-width: 767px) 100vw, 400px" class="img-cover" />
                         @if ($p->hasValidDiscount())
                             <span class="spcard__off">{{ $p->formatPrice($p->original_price - $p->price) }}<br>OFF</span>
                         @endif
@@ -43,6 +49,9 @@
                 </article>
             @endforeach
         </div>
-        @if (! empty($b['note']))<p class="stpk__note"><i class="icon icon-bulb" aria-hidden="true"></i> {{ $b['note'] }}</p>@endif
+        @if (! empty($b['note']))
+            @php [$lead, $rest] = str_contains($b['note'], ':') ? explode(':', $b['note'], 2) : ['', $b['note']]; @endphp
+            <p class="stpk__note"><x-icon name="lightbulb" class="stpk__bulb" /> <span>@if ($lead)<strong>{{ $lead }}:</strong>@endif{{ $rest }}</span></p>
+        @endif
     </div>
 </section>
