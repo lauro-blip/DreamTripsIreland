@@ -27,6 +27,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->web(prepend: [TrailingSlash::class], append: [CaptureAttribution::class]);
+        $middleware->alias(['admin.noindex' => \App\Http\Middleware\AdminNoIndex::class]);
         // the cookie-consent cookie is written and read by JavaScript
         $middleware->encryptCookies(except: ['dti_consent']);
         $middleware->redirectGuestsTo(fn () => route('admin.login'));
