@@ -66,3 +66,4 @@ The QA measurements are in the final report. Known remaining deltas:
   - "Zero Obligation", "100% Free" and "24hr Response" sit at the bottom of the quiz box (`hero.quiz_points`). The hero no longer has an icon list under the quiz.
   - The date and dropdown steps have no Next button: they advance when a value is picked, and keyboard users press Enter.
   - The same applies to the coach sub-pages that use the homepage-style hero.
+- **Homepage-style hero spacing (2026-12-01):** the gap between the menu and the review pill is about 68px at desktop and tablet and 59px on phones. On the live site it is about 20px. The hero top padding is 205px at desktop (live 147px), 140px on tablet and 130px on phones.
