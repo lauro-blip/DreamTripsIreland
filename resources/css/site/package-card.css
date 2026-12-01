@@ -22,9 +22,21 @@
     .pcard__inc li::before { content: ''; position: absolute; left: 0; top: 2px; width: 16px; height: 16px; background: url('/images/wp/2026/02/clover-e1770954403600.webp') center / contain no-repeat; }
     .pcard__btns { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     .pcard__btns .btn { height: 40px; padding: 12px 15px; }
+    /* phones: horizontal card, 40% image / 60% details (client reference); inclusions are left for the package page */
     @media (max-width: 767px) {
-        .pcard__title { font-size: 22px; line-height: 26.4px; }
-        .pcard__price { gap: 12px; }
-        .pcard__btns { gap: 10px; }
+        .pcard { flex-direction: row; min-height: 210px; height: auto; }
+        .pcard::before, .pcard__media::before { display: none; }
+        .pcard__media { flex: 0 0 40%; height: auto; min-height: 210px; }
+        .pcard__stars { top: 10px; right: auto; left: 10px; width: auto; height: 20px; gap: 3px; padding: 3px 7px; font-size: 8px; }
+        .pcard__body { flex: 0 0 60%; min-width: 0; padding: 16px 14px; }
+        .pcard__title { font-size: 19px; line-height: 23px; letter-spacing: .5px; }
+        .pcard__price { flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 10px; min-height: 0; }
+        .pcard__was { font-size: 12px; line-height: 14px; }
+        .pcard__now { font-size: 22px; line-height: 24px; }
+        .pcard__now span { font-size: 12px; line-height: 12px; }
+        .pcard__off { padding: 3px 8px; font-size: 12px; line-height: 14px; }
+        .pcard__rule, .pcard__inc-title, .pcard__inc { display: none; }
+        .pcard__btns { grid-template-columns: 1fr; gap: 8px; margin-top: 14px; }
+        .pcard__btns .btn { height: 38px; padding: 8px 10px; font-size: 14px; }
     }
 }

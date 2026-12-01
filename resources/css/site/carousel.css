@@ -16,7 +16,6 @@
     .carousel__dashes button.is-active { opacity: 1; }
     .carousel__dots { display: flex; justify-content: center; gap: 8px; margin-top: 20px; }
     .carousel__dots button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: #000; opacity: .25; }
-    .reviews .carousel__dots button { background: #fff; opacity: .4; }
     .carousel__dots button.is-active { opacity: 1; }
     @media (max-width: 1024px) { .carousel__track { --per: 2; } .carousel__arrow--prev { left: -10px; } .carousel__arrow--next { right: -10px; } }
     @media (max-width: 767px) {
@@ -24,6 +23,17 @@
         .carousel__arrow--prev { left: -12px; }
         .carousel__arrow--next { right: -12px; }
         .carousel__dashes button { width: 30px; }
+    }
+    /* phones: every carousel pagination (dots, dashes, trust bar) is the same row of 28x4 dashes.
+       --pg is the mark colour: dark by default, white on dark sections, green on the "why" sections. */
+    @media (max-width: 767px) {
+        .carousel__dashes, .carousel__dots, .trustbar__dots { --pg: var(--color-navy-950); display: flex; justify-content: center; gap: 8px; margin-top: 18px; padding: 0; }
+        .carousel__dashes button, .carousel__dots button, .trustbar__dots button { width: 28px; height: 4px; border-radius: 2px; border: 0; padding: 0; background: var(--pg); opacity: .25; transition: opacity .2s; }
+        .carousel__dashes button.is-active, .carousel__dots button.is-active, .trustbar__dots button.is-active { opacity: 1; }
+        .reviews .carousel__dots, .trustbar__dots, .lptest .carousel__dots { --pg: #fff; }
+        .carousel__dashes--green { --pg: var(--color-green-700); }
+        .carousel__dashes--green button { width: 28px; height: 4px; }
+        .st-dots button { background: var(--color-orange) !important; }
     }
     @media (prefers-reduced-motion: reduce) { .carousel__track { scroll-behavior: auto; } }
 }

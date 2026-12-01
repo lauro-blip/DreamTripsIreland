@@ -3,7 +3,7 @@
     $promo = \App\Models\Package::published()->where('is_featured', true)->ordered()->first()
         ?? \App\Models\Package::published()->where('slug', 'haunted-ireland')->first();
 @endphp
-<div id="mobile-menu" class="mmenu" x-show="$store.mmenu.open" x-cloak role="dialog" aria-modal="true" aria-label="Menu"
+<div id="mobile-menu" class="mmenu" x-data x-show="$store.mmenu.open" x-cloak role="dialog" aria-modal="true" aria-label="Menu"
      @keydown.escape.window="$store.mmenu.open = false" x-trap.noscroll="$store.mmenu.open">
     <div class="mmenu__backdrop" @click="$store.mmenu.open = false" x-show="$store.mmenu.open" x-transition.opacity></div>
     <div class="mmenu__panel" x-show="$store.mmenu.open" x-transition:enter="transition duration-300" x-transition:enter-start="-translate-x-full" x-transition:enter-end="translate-x-0">

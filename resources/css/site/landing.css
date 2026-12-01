@@ -139,7 +139,7 @@
         .lpcta__btn { width: 100%; }
         .lpw__grid.carousel__track { display: flex; overflow-x: auto; --per: 1; gap: 20px; margin: 30px 0 0; }
         .lpw__grid.carousel__track > * { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; } /* one full-width card per view (live at 390) */
-        .lpw .carousel__dashes { margin: 14px 0 30px; }
+        .lpw .carousel__dashes { margin: 16px 0 30px; }
         .lpplan__box { padding: 0; }
         .lpplan__title { font-size: 34px; line-height: 42px; }
         .lpplan__btn { width: 100%; font-size: 22px; }
