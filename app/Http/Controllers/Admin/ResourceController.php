@@ -151,6 +151,9 @@ class ResourceController extends Controller
                 $value = array_values($value ?? []);
             } elseif ($type === 'html') {
                 $value = $this->sanitizeHtml($value);
+            } elseif ($name === 'sort_order' && $value === null) {
+                // blank order → add to the end of the list
+                $value = $item->exists ? (int) $item->sort_order : ((int) $item->newQuery()->max('sort_order')) + 1;
             }
             $item->{$name} = $value;
         }

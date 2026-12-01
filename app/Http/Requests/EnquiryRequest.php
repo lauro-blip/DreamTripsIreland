@@ -21,6 +21,8 @@ class EnquiryRequest extends FormRequest
         $clean = [];
         foreach ($this->except(['g-recaptcha-response', '_token']) as $k => $v) {
             if (is_string($v)) {
+                // drop script/style blocks together with their contents before stripping the remaining tags
+                $v = preg_replace('#<(script|style)\b[^>]*>.*?</\1\s*>#is', '', $v);
                 $v = trim(preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/u', '', strip_tags($v)));
             }
             $clean[$k] = $v;

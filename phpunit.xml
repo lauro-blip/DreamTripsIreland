@@ -23,10 +23,17 @@
         <env name="BCRYPT_ROUNDS" value="4"/>
         <env name="BROADCAST_CONNECTION" value="null"/>
         <env name="CACHE_STORE" value="array"/>
-        <env name="DB_CONNECTION" value="sqlite"/>
-        <env name="DB_DATABASE" value=":memory:"/>
+        <env name="DB_CONNECTION" value="mysql"/>
+        <env name="DB_DATABASE" value="dreamtrips_test"/>
         <env name="DB_URL" value=""/>
         <env name="MAIL_MAILER" value="array"/>
+        <env name="ADMIN_SEED_EMAIL" value="admin@test.local"/>
+        <env name="ADMIN_SEED_PASSWORD" value="test-password-123456"/>
+        <env name="RECAPTCHA_SITE_KEY" value="test-site-key"/>
+        <env name="RECAPTCHA_SECRET_KEY" value="test-secret-key"/>
+        <env name="GHL_API_TOKEN" value=""/>
+        <env name="GHL_LOCATION_ID" value=""/>
+        <env name="ENQUIRY_NOTIFY_EMAILS" value="team@test.local"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
         <env name="SESSION_DRIVER" value="array"/>
         <env name="PULSE_ENABLED" value="false"/>
