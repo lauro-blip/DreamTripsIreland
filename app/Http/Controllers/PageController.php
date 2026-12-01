@@ -41,6 +41,11 @@ class PageController extends Controller
             'breadcrumbs' => [['Home', '/'], [$page->title, '/'.$page->slug.'/']],
         ];
 
+        if ($page->slug === 'thank-you') {
+            $data['seo']['noindex'] = true;
+            $data['submitted'] = session('enquiry_submitted');
+        }
+
         switch ($page->template) {
             case 'category':
                 $category = TourCategory::where('slug', $page->c('category'))->firstOrFail();

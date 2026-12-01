@@ -1,0 +1,62 @@
+{
+ "page": {
+  "title": "Testimonials",
+  "template": "info",
+  "seo_title": "Testimonials | Go IrishTour",
+  "meta_description": "Read glowing testimonials about Go IrishTour for firsthand accounts of unforgettable journeys. Discover why our clients love their Irish experiences."
+ },
+ "content": {
+  "blocks": [
+   {
+    "type": "hero",
+    "variant": "photo",
+    "title": "Discover the Best Value",
+    "title_highlight": "Vacation to Ireland",
+    "quiz": true,
+    "image": "images/wp/2026/06/moher.webp"
+   },
+   {
+    "type": "icon_row",
+    "items": [
+     {
+      "image": "images/wp/2024/09/9449590-1.webp",
+      "title": "Safety First",
+      "text": "Your safety is our top priority. We ensure that all our tours adhere to the highest safety standards."
+     },
+     {
+      "image": "images/wp/2024/09/9449590-1-1.webp",
+      "title": "Certified Guides",
+      "text": "Our guides are fully trained and certified in first aid and safety protocols"
+     },
+     {
+      "image": "images/wp/2024/09/9449590-1-2.webp",
+      "title": "Best Deals",
+      "text": "Our packages are pocket friendly and fun filled. We ensure that you enjoy every moment"
+     }
+    ]
+   },
+   {
+    "type": "reviews"
+   },
+   {
+    "type": "testimonials",
+    "title": "Our Testimonials",
+    "placement": "testimonials",
+    "layout": "masonry"
+   },
+   {
+    "type": "rich",
+    "title": "Ready to Start?",
+    "html": "<p>As you can see, Dream Trips Ireland provide the very best in self-driving vacations of Ireland. Our experience spans over a decade and our staff are expertly prepared to help you get the best out of our Ireland car tours.</p>",
+    "button": "Get Free Quote",
+    "image": "images/wp/2024/10/Frame-12.webp"
+   },
+   {
+    "type": "band"
+   },
+   {
+    "type": "reviews"
+   }
+  ]
+ }
+}

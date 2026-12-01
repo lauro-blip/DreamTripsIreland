@@ -32,6 +32,25 @@
     "href": "#",
     "popup": "#save-1000-quote"
    }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "1866 376 5179",
+    "href": "tel:18663765179",
+    "popup": null
+   },
+   {
+    "text": "info@dreamtripsireland.com",
+    "href": "mailto:info@dreamtripsireland.com",
+    "popup": null
+   },
+   {
+    "text": "ENQUIRE",
+    "href": "#",
+    "popup": "#save-1000-quote"
+   }
   ]
  },
  {
@@ -51,6 +70,20 @@
     "href": "#",
     "popup": "#save-1000-quote"
    }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "",
+    "href": "",
+    "popup": null
+   },
+   {
+    "text": "ENQUIRE",
+    "href": "#",
+    "popup": "#save-1000-quote"
+   }
   ]
  },
  {
@@ -63,6 +96,20 @@
     "text": "",
     "href": "",
     "img": "2023/10/dtitransparent-686fbae91b8b3-1.webp"
+   }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "",
+    "href": "",
+    "popup": null
+   },
+   {
+    "text": "ENQUIRE",
+    "href": "#",
+    "popup": "#save-1000-quote"
    }
   ]
  },
@@ -296,7 +343,10 @@
     "text": "",
     "icon": "e-fas-check-circle"
    }
-  ]
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": []
  },
  {
   "id": "c403c89",
@@ -388,7 +438,10 @@
     "text": "Would Recommend",
     "html": " Would Recommend "
    }
-  ]
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": []
  },
  {
   "id": "006769e",
@@ -476,6 +529,15 @@
     "href": "#",
     "popup": "#instant-quote-popup"
    }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "Get Your Small Group Itinerary",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
   ]
  },
  {
@@ -543,7 +605,10 @@
     "text": "Premium experiences and quality accommodations at outstanding value.",
     "html": " Premium experiences and quality accommodations at outstanding value. "
    }
-  ]
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": []
  },
  {
   "id": "58ada81",
@@ -770,6 +835,85 @@
    },
    {
     "tag": "a",
+    "text": "Start Planning My Tour — It's Free",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ],
+  "bgs": [
+   {
+    "bg": "2026/05/Rectangle-3069-2.png",
+    "heading": "Private Escorted Tours",
+    "w": 427,
+    "h": 350
+   },
+   {
+    "bg": "2026/05/Rectangle-3069-3.png",
+    "heading": "Small Group Escorted",
+    "w": 427,
+    "h": 350
+   },
+   {
+    "bg": "2026/05/Rectangle-3069-4.png",
+    "heading": "Custom Private Tours",
+    "w": 427,
+    "h": 350
+   },
+   {
+    "bg": "2026/05/embark1.jpg",
+    "heading": "June – August",
+    "w": 1320,
+    "h": 334
+   }
+  ],
+  "acc": [],
+  "links": [
+   {
+    "text": "More Info",
+    "href": "/private-escorted/",
+    "popup": null
+   },
+   {
+    "text": "Get A Quote",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "text": "Ask Us A Question",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "text": "More Info",
+    "href": "/private-escorted/",
+    "popup": null
+   },
+   {
+    "text": "Get A Quote",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "text": "Ask Us A Question",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "text": "More Info",
+    "href": "/private-escorted/",
+    "popup": null
+   },
+   {
+    "text": "Get A Quote",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
+    "text": "Ask Us A Question",
+    "href": "#",
+    "popup": "#popup-chauffeur"
+   },
+   {
     "text": "Start Planning My Tour — It's Free",
     "href": "#",
     "popup": "#instant-quote-popup"
@@ -1519,6 +1663,200 @@
     "href": "/package/wild-atlantic-way/",
     "popup": "#get-quote"
    }
+  ],
+  "bgs": [
+   {
+    "bg": "2024/10/Loughcrew-Cairns-3.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   },
+   {
+    "bg": "2024/10/Loughcrew-Cairns-4.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   },
+   {
+    "bg": "2024/10/Loughcrew-Cairns-4-1.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   },
+   {
+    "bg": "2024/10/Loughcrew-Cairns-6.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   },
+   {
+    "bg": "2024/10/Loughcrew-Cairns-6-1.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   },
+   {
+    "bg": "2024/10/Loughcrew-Cairns-7.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   },
+   {
+    "bg": "2024/10/Loughcrew-Cairns-8.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   },
+   {
+    "bg": "2024/10/Loughcrew-Cairns-9.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   },
+   {
+    "bg": "2024/10/Loughcrew-Cairns-11.jpg",
+    "heading": null,
+    "w": 420,
+    "h": 250
+   }
+  ],
+  "acc": [],
+  "links": [
+   {
+    "text": "Haunted Ireland",
+    "href": "/package/haunted-ireland/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/haunted-ireland/",
+    "popup": "#get-quote"
+   },
+   {
+    "text": "Historical Ireland",
+    "href": "/package/historical-ireland-2/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/historical-ireland-2/",
+    "popup": "#get-quote"
+   },
+   {
+    "text": "Honeymoon",
+    "href": "/package/honeymoon/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/honeymoon/",
+    "popup": "#get-quote"
+   },
+   {
+    "text": "Live in Luxury",
+    "href": "/package/live-in-luxury/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/live-in-luxury/",
+    "popup": "#get-quote"
+   },
+   {
+    "text": "Relaxed Pace",
+    "href": "/package/relaxed-pace/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/relaxed-pace/",
+    "popup": "#get-quote"
+   },
+   {
+    "text": "Short Break Away",
+    "href": "/package/short-break-away/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/short-break-away/",
+    "popup": "#get-quote"
+   },
+   {
+    "text": "Southern Loop",
+    "href": "/package/southern-loop/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/southern-loop/",
+    "popup": "#get-quote"
+   },
+   {
+    "text": "The Full Circle",
+    "href": "/package/the-full-circle/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/the-full-circle/",
+    "popup": "#get-quote"
+   },
+   {
+    "text": "Wild Atlantic Way",
+    "href": "/package/wild-atlantic-way/",
+    "popup": null
+   },
+   {
+    "text": "Get a Quote",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "More info",
+    "href": "/package/wild-atlantic-way/",
+    "popup": "#get-quote"
+   }
   ]
  },
  {
@@ -1564,6 +1902,20 @@
    },
    {
     "tag": "a",
+    "text": "talk to a travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "Build my custom tour",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
     "text": "talk to a travel expert",
     "href": "#",
     "popup": "#instant-quote-popup"
@@ -1884,6 +2236,219 @@
     "text": "",
     "icon": "e-eicon-chevron-right"
    }
+  ],
+  "bgs": [
+   {
+    "bg": "2026/05/1-6a01d3f5e2d56-1.webp",
+    "heading": "Cliffs of Moher",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/2-6a01d3f5dd25d-1.webp",
+    "heading": "Ring of Kerry",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/giants-causeway-6a01d3f727380-1.webp",
+    "heading": "Giant's Causeway",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/day-1-dublin-2-69dca34b2b209.webp",
+    "heading": "Dublin",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/day-5-galway-69dca34ed1aa4.webp",
+    "heading": "Galway",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/killarney-681c49d475d94.webp",
+    "heading": "Killarney",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/belfast-music-walking-tour-creative-tours-belfast-co-web-size-67f7e0018436e.webp",
+    "heading": "Belfast",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/1-6a01d3f5e2d56-1.webp",
+    "heading": "Cliffs of Moher",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/2-6a01d3f5dd25d-1.webp",
+    "heading": "Ring of Kerry",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/giants-causeway-6a01d3f727380-1.webp",
+    "heading": "Giant's Causeway",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/day-1-dublin-2-69dca34b2b209.webp",
+    "heading": "Dublin",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/day-5-galway-69dca34ed1aa4.webp",
+    "heading": "Galway",
+    "w": 473,
+    "h": 500
+   },
+   {
+    "bg": "2026/05/killarney-681c49d475d94.webp",
+    "heading": "Killarney",
+    "w": 473,
+    "h": 500
+   }
+  ],
+  "acc": [],
+  "links": [
+   {
+    "text": "Cliffs of Moher",
+    "href": "https://goeurogolf.com/england/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Ring of Kerry",
+    "href": "https://goeurogolf.com/england/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Giant's Causeway",
+    "href": "https://goeurogolf.com/england/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Dublin",
+    "href": "https://goeurogolf.com/ireland/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Galway",
+    "href": "#",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Killarney",
+    "href": "#",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Belfast",
+    "href": "https://goeurogolf.com/england/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Cliffs of Moher",
+    "href": "https://goeurogolf.com/england/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Ring of Kerry",
+    "href": "https://goeurogolf.com/england/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Giant's Causeway",
+    "href": "https://goeurogolf.com/england/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Dublin",
+    "href": "https://goeurogolf.com/ireland/",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Galway",
+    "href": "#",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Killarney",
+    "href": "#",
+    "popup": null
+   },
+   {
+    "text": "Ask a Travel expert",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
   ]
  },
  {
@@ -1930,6 +2495,15 @@
     "href": "#",
     "popup": "#instant-quote-popup"
    }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "Get 37% Discount Now!",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
   ]
  },
  {
@@ -1947,7 +2521,10 @@
     "text": "Travel Ireland without the worry. Dream Trips Ireland handles every detail, secures premium experiences, and expertly coordinates transportation and accommodations so you can focus on enjoying the journey.",
     "html": "Travel Ireland without the worry. Dream Trips Ireland handles every detail, secures premium experiences, and expertly coordinates transportation and accommodations so you can focus on enjoying the journey."
    }
-  ]
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": []
  },
  {
   "id": "57f70ce",
@@ -2130,6 +2707,20 @@
     "popup": "#instant-quote-popup",
     "icon": "icon-arrow-right"
    }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "Start Your Journey Now",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   },
+   {
+    "text": "Let Us Handle It Instead",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
   ]
  },
  {
@@ -2207,7 +2798,35 @@
     "text": "",
     "icon": "e-fas-chevron-up"
    }
-  ]
+  ],
+  "bgs": [],
+  "acc": [
+   {
+    "q": "What makes Dream Trips Ireland different from other tour companies?",
+    "a": "We’re Irish-founded and Irish-run, with expert local guides who take you beyond the typical routes to discover boutique stays, hidden gems, and authentic experiences you won’t find on large coach tours."
+   },
+   {
+    "q": "Can I customize my tour itinerary?",
+    "a": "Our itineraries and accommodations are carefully planned, but our small group style allows for flexibility along the way—like spontaneous stops, photo opportunities, or extra time in a favorite village. For a fully tailored journey, explore our Custom Private Tours."
+   },
+   {
+    "q": "What's included in the tour packages?",
+    "a": "Your tour includes premium transportation, an expert local driver-guide, handpicked boutique hotels with breakfast, priority access to key attractions, and full on-trip support."
+   },
+   {
+    "q": "How far in advance should I book?",
+    "a": "We recommend booking 12-16 months in advance for peak season (May–September). However, we can often accommodate shorter notice bookings. Contact us and we’ll make it work!"
+   },
+   {
+    "q": "Do you offer group tours or just private tours?",
+    "a": "We offer both. Join one of our expertly guided Small Group Escorted Tours or choose a Private Chauffeur Tour for a fully personalized experience with your family or friends."
+   },
+   {
+    "q": "Is Ireland safe for tourists?",
+    "a": "Yes—Ireland is consistently ranked among the safest and most welcoming countries in the world. With our experienced local guides, you can travel with complete confidence and peace of mind."
+   }
+  ],
+  "links": []
  },
  {
   "id": "118d224",
@@ -3019,7 +3638,10 @@
     "text": "",
     "icon": "e-eicon-star"
    }
-  ]
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": []
  },
  {
   "id": "8c7b6ec",
@@ -3106,7 +3728,119 @@
     "text": "",
     "icon": "e-eicon-chevron-right"
    }
-  ]
+  ],
+  "bgs": [
+   {
+    "bg": "2026/05/cliffs-of-moher-6a01c91f908c6-scaled-2.webp",
+    "heading": "CO. Clare",
+    "w": 650,
+    "h": 820
+   },
+   {
+    "bg": "2026/05/wild-atlantic-way-6a01c922a5e05-scaled-2.webp",
+    "heading": "West Coast",
+    "w": 650,
+    "h": 400
+   },
+   {
+    "bg": "2026/05/giants-causeway-6a01c9211263e-scaled-2.webp",
+    "heading": "N. Ireland",
+    "w": 650,
+    "h": 400
+   },
+   {
+    "bg": "2026/05/dingle-peninsula-6a01c91f90895-scaled-2.webp",
+    "heading": "CO. Kerry",
+    "w": 427,
+    "h": 400
+   },
+   {
+    "bg": "2026/05/kylemore-abbey-6a01c921177f4-scaled-2.webp",
+    "heading": "CO. GALWAY",
+    "w": 427,
+    "h": 400
+   },
+   {
+    "bg": "2026/05/rock-of-cashel-6a01c922a5f09-scaled-2.webp",
+    "heading": "IRELAND'S ANCIENT EAST",
+    "w": 427,
+    "h": 400
+   },
+   {
+    "bg": "2026/05/dingle-peninsula-6a01c91f90895-scaled-2.webp",
+    "heading": "CO. Kerry",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/kylemore-abbey-6a01c921177f4-scaled-2.webp",
+    "heading": "CO. GALWAY",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/rock-of-cashel-6a01c922a5f09-scaled-2.webp",
+    "heading": "IRELAND'S ANCIENT EAST",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/cliffs-of-moher-6a01c91f908c6-scaled-2.webp",
+    "heading": "CO. CLARE",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/wild-atlantic-way-6a01c922a5e05-scaled-2.webp",
+    "heading": "West Coast",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/giants-causeway-6a01c9211263e-scaled-2.webp",
+    "heading": "N. Ireland",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/dingle-peninsula-6a01c91f90895-scaled-2.webp",
+    "heading": "CO. Kerry",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/kylemore-abbey-6a01c921177f4-scaled-2.webp",
+    "heading": "CO. GALWAY",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/rock-of-cashel-6a01c922a5f09-scaled-2.webp",
+    "heading": "IRELAND'S ANCIENT EAST",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/cliffs-of-moher-6a01c91f908c6-scaled-2.webp",
+    "heading": "CO. CLARE",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/wild-atlantic-way-6a01c922a5e05-scaled-2.webp",
+    "heading": "West Coast",
+    "w": 0,
+    "h": 0
+   },
+   {
+    "bg": "2026/05/giants-causeway-6a01c9211263e-scaled-2.webp",
+    "heading": "N. Ireland",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "acc": [],
+  "links": []
  },
  {
   "id": "5eb98d5",
@@ -3189,6 +3923,15 @@
     "href": "#",
     "popup": "#instant-quote-popup"
    }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "Get Quote Now!",
+    "href": "#",
+    "popup": "#instant-quote-popup"
+   }
   ]
  },
  {
@@ -3206,6 +3949,25 @@
     "tag": "p",
     "text": "© Copyright 2026 by DreamTripsIreland | Terms and Conditions | Privacy Policy",
     "html": "© Copyright 2026 by DreamTripsIreland |<span style=\"color: #ffb000;\"> <a style=\"color: #ffb000;\" href=\"https://dreamtripsireland.com/terms-and-conditions/\">Terms and Conditions </a></span>|<span style=\"color: #ffb000;\"> <a style=\"color: #ffb000;\" href=\"https://dreamtripsireland.com/privacy-policy/\">Privacy Policy</a></span>"
+   }
+  ],
+  "bgs": [],
+  "acc": [],
+  "links": [
+   {
+    "text": "",
+    "href": "",
+    "popup": null
+   },
+   {
+    "text": "Terms and Conditions",
+    "href": "/terms-and-conditions/",
+    "popup": null
+   },
+   {
+    "text": "Privacy Policy",
+    "href": "/privacy-policy/",
+    "popup": null
    }
   ]
  }

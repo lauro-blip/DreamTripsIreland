@@ -1,0 +1,91 @@
+{
+ "page": {
+  "title": "About Us",
+  "template": "info",
+  "seo_title": "About us | DreamTripsIreland",
+  "meta_description": "Explore Ireland with DreamTripsIreland, crafting unforgettable journeys with personalized tours, hidden gems, and award-winning experiences. Welcome to your extraordinary Irish adventure!"
+ },
+ "content": {
+  "blocks": [
+   {
+    "type": "hero",
+    "variant": "dark",
+    "title": "About Us",
+    "quiz": true,
+    "icons": [
+     {
+      "image": "images/wp/2024/09/9449590-1.webp",
+      "title": "Prioritizing Your Safety",
+      "text": "Your safety is our top priority. Every tour meets the highest safety standards for your peace of mind."
+     },
+     {
+      "image": "images/wp/2024/09/9449590-1-1.webp",
+      "title": "Expertly Certified Guides",
+      "text": "Our guides are fully trained and certified in first aid and safety protocols for your protection."
+     },
+     {
+      "image": "images/wp/2024/09/9449590-1-2.webp",
+      "title": "Unbeatable Offers",
+      "text": "Our packages are budget-friendly and packed with fun, ensuring you enjoy every moment."
+     }
+    ]
+   },
+   {
+    "type": "reviews"
+   },
+   {
+    "type": "story",
+    "paragraphs": [
+     "At Dream Trip Ireland, we take pride in crafting unforgettable adventures that bring Ireland’s beauty, culture, and history to life. From the rugged charm of the Wild Atlantic Way to the vibrant pulse of Dublin’s streets, we create journeys that connect you to the true essence of the Emerald Isle. Whether you’re a thrill-seeker, a history enthusiast, or a family looking for a magical getaway, we’re here to make it extraordinary.",
+     "The story of Dream Trip Ireland began in the early 2000s, inspired by my own frustrating travel experience. I wanted to offer something different—an experience that truly showcased Ireland’s rich heritage and hidden gems. Starting with small group tours, I set out to give visitors a personal and meaningful connection to this incredible land.",
+     "While we’ve grown over the years, our mission remains unchanged. We focus on providing personalized tours that uncover Ireland’s best-kept secrets while celebrating its well-known landmarks. Our team is dedicated to creating experiences that are as authentic as they are memorable.",
+     "Let us be your trusted guide on this journey of discovery. With Dream Trip Ireland, you’ll not only explore breathtaking landscapes and vibrant cities but also feel the warm embrace of Irish hospitality at every turn."
+    ],
+    "image": "images/wp/2024/09/Rectangle-3089.webp",
+    "welcome_title": "Welcome to the Best Travel Deals in Ireland",
+    "welcome_image": "images/wp/2024/09/Frame-1000008328.webp"
+   },
+   {
+    "type": "why_box",
+    "title": "Why Choose Dream Trip Ireland?",
+    "items": [
+     {
+      "title": "Local Expertise",
+      "text": "Our passionate guides are true locals who know Ireland inside and out. They bring the country’s history, stories, and hidden gems to life."
+     },
+     {
+      "title": "Customizable Itineraries",
+      "text": "We craft personalized tours based on your interests, whether you want to explore ancient castles, take scenic hikes, or dive into Irish folklore."
+     },
+     {
+      "title": "Sustainable Tourism",
+      "text": "We’re dedicated to responsible tourism, preserving Ireland’s natural beauty and supporting local communities along the way."
+     },
+     {
+      "title": "Customer Support",
+      "text": "From the moment you book to the end of your trip, we’re available around the clock to ensure a smooth experience."
+     },
+     {
+      "title": "Safety First",
+      "text": "Your safety is our priority. We uphold the highest safety standards on all tours, including COVID-19 precautions to protect both you and our guides."
+     }
+    ],
+    "image": "images/wp/2024/10/Rectangle-3069-5.webp"
+   },
+   {
+    "type": "testimonials",
+    "title": "Our Testimonials",
+    "placement": "home"
+   },
+   {
+    "type": "guide"
+   },
+   {
+    "type": "band"
+   },
+   {
+    "type": "reviews"
+   }
+  ]
+ }
+}

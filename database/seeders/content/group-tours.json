@@ -1,0 +1,294 @@
+{
+ "page": {
+  "title": "Ireland Group Tours",
+  "template": "landing",
+  "seo_title": "Group Tours - DreamTripsIreland",
+  "meta_description": null
+ },
+ "content": {
+  "category": null,
+  "blocks": [
+   {
+    "type": "lp_hero",
+    "badge": "",
+    "review_badge": true,
+    "title": "Ireland Escorted Group Tours",
+    "title_highlight": "— Travel Made Easy",
+    "text": "Discover the best of Ireland on expertly guided tours featuring thoughtfully crafted itineraries, comfortable travel, and quality accommodations. Explore historic cities, dramatic coastlines, and authentic Irish culture while we take care of every detail.",
+    "bullets": [
+     "No Driving, No Stress",
+     "Expert Local Guides",
+     "Travel Support, 7 Days a Week.",
+     "Carefully Planned Itineraries"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "No credit card. No spam. Just expert route planning.",
+    "image": "images/wp/2026/06/hero-group-tour.webp"
+   },
+   {
+    "type": "lp_stats",
+    "items": [
+     {
+      "icon": "car-2",
+      "value": "15000+",
+      "label": "Group Travelers"
+     },
+     {
+      "icon": "clipboard11",
+      "value": "100%",
+      "label": "Customizable Itineraries"
+     },
+     {
+      "icon": "svg:google",
+      "value": "4.9/5.0",
+      "label": "Average Rating"
+     },
+     {
+      "icon": "thumbs-up",
+      "value": "98%",
+      "label": "Would Recommend"
+     }
+    ]
+   },
+   {
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Ireland Difference",
+    "title": "Why Choose a Group Tour With Us",
+    "text": "Enjoy the convenience of a professionally organized journey while sharing unforgettable experiences with fellow travelers from around the world.",
+    "cards": [
+     {
+      "icon": "users2",
+      "title": "Intimate Group Experiences",
+      "text": "Enjoy meaningful conversations, personal attention, and authentic connections with fellow travelers throughout your journey."
+     },
+     {
+      "icon": "shield",
+      "title": "No Planning Required",
+      "text": "Skip the stress of organizing routes, accommodations, and activities. We take care of the details so you can focus on the experience."
+     },
+     {
+      "icon": "diamond11",
+      "title": "Quality Accommodations",
+      "text": "Stay in carefully selected hotels and local properties chosen for their comfort, character, and welcoming Irish hospitality."
+     },
+     {
+      "icon": "svg:microphone-alt",
+      "title": "Expert Local Guides",
+      "text": "Travel with knowledgeable local guides who bring Ireland’s history, culture, and landscapes to life through stories and insights."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_intro",
+    "title": "Ireland Group Tours Designed By Local Experts",
+    "paragraphs": [
+     "Dream Trips Ireland specializes in escorted group tours that showcase the very best of Ireland. Our local travel experts carefully design every itinerary to combine iconic landmarks, hidden gems, authentic cultural experiences, and seamless travel logistics.",
+     "From the Cliffs of Moher and Ring of Kerry to Dublin’s historic streets and Galway’s vibrant culture, our group tours allow you to experience Ireland’s most memorable destinations with confidence, comfort, and expert guidance every step of the way.",
+     "Thoughtfully designed itineraries featuring Ireland’s highlights and hidden gems.",
+     "Discover Ireland through the knowledge and stories of local experts.",
+     "Relax with comfortable travel and quality accommodations.",
+     "Enjoy premium experiences and seamless travel at an excellent value."
+    ],
+    "image": "images/wp/2026/05/small-group-scaled-2.webp",
+    "image_side": "left"
+   },
+   {
+    "type": "lp_intro",
+    "title": "Our Most Popular Ireland Group Journeys",
+    "paragraphs": [
+     "Professionally planned tours designed to showcase the very best of Ireland.",
+     "Custom Built Itinerary",
+     "Discover Ireland’s most iconic highlights through expertly guided journeys featuring historic landmarks, scenic coastlines, and authentic cultural experiences.",
+     "Custom Built Itinerary",
+     "Enjoy enhanced accommodations, exclusive experiences, and additional inclusions while exploring Ireland in comfort and style.<br><br>",
+     "Custom Built Itinerary",
+     "Travel with family, friends, clubs, or organizations on a customized departure tailored specifically to your group’s interests and schedule.<br><br>",
+     "SUMMER ESCAPES",
+     "Experience Ireland at its most vibrant, with long daylight hours, lively coastal towns, and breathtaking landscapes at their peak.",
+     "Summer Adventures"
+    ],
+    "image": null,
+    "image_side": "right"
+   },
+   {
+    "type": "lp_packages",
+    "title": "Our Most-Loved Group Tours",
+    "text": "Every detail is carefully handled, with thoughtfully planned stops so you can experience Ireland authentically—beyond the crowds and like a local.",
+    "packages": [
+     "haunted-ireland",
+     "historical-ireland-2",
+     "honeymoon",
+     "live-in-luxury",
+     "relaxed-pace",
+     "short-break-away",
+     "southern-loop",
+     "the-full-circle",
+     "wild-atlantic-way"
+    ],
+    "modal": "coach_quote"
+   },
+   {
+    "type": "lp_cta",
+    "title": "Can’t Find the Perfect Group Tour?",
+    "text": "We create fully customized Ireland experiences tailored to your group’s travel style, interests, and schedule. From scenic road trips and luxury escapes to golf tours, family adventures, and hidden gems—we design your ideal itinerary.",
+    "chips": [
+     "Irish Owned",
+     "Local Experts",
+     "24/7 Support",
+     "Flexible Planning"
+    ],
+    "primary": "Build my custom tour",
+    "secondary": "talk to a travel expert"
+   },
+   {
+    "type": "lp_intro",
+    "title": "Cliffs of Moher",
+    "paragraphs": [
+     "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd.",
+     "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages.",
+     "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life.",
+     "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way.",
+     "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality.",
+     "Experience breathtaking lakes and national park trails at a relaxed pace, perfect for taking in the views and enjoying nature.",
+     "Uncover a city rich in complex history, incredible maritime heritage, and a vibrant, modern culinary scene.",
+     "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd.",
+     "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages.",
+     "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life.",
+     "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way.",
+     "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality.",
+     "Experience breathtaking lakes and national park trails at a relaxed pace, perfect for taking in the views and enjoying nature."
+    ],
+    "image": null,
+    "image_side": "right"
+   },
+   {
+    "type": "lp_intro",
+    "title": "What Makes Our Group Tours So Easy",
+    "paragraphs": [
+     "Travel Ireland without the stress. Dream Trips Ireland handles all the planning, secures great rates, and organizes everything from transport to accommodations—so you can focus on enjoying every moment."
+    ],
+    "image": null,
+    "image_side": "right"
+   },
+   {
+    "type": "lp_intro",
+    "title": "With Dream Trips Ireland",
+    "paragraphs": [
+     "Carefully crafted itineraries led by local Ireland specialists.",
+     "Enjoy priority entry and exclusive partnerships for a smoother, crowd-free experience.",
+     "Clear, upfront pricing with no hidden fees or surprises.",
+     "A balanced group experience that feels personal, relaxed, and engaging.",
+     "Hours spent researching routes, accommodations, and transport details.",
+     "Long waits or missed opportunities at popular attractions.",
+     "Driving unfamiliar roads and managing tight schedules adds unnecessary pressure.",
+     "Harder to discover hidden gems and authentic local experiences."
+    ],
+    "image": null,
+    "image_side": "right"
+   },
+   {
+    "type": "st_faq",
+    "title": "Frequently Asked Question",
+    "faqs": [
+     {
+      "q": "What makes Dream Trips Ireland different from other tour companies?",
+      "a": "We’re Irish-founded and Irish-run, with expert local guides who take you beyond the usual routes to boutique stays, hidden gems, and authentic experiences that larger coach tours can’t access."
+     },
+     {
+      "q": "Can I customize my tour itinerary?",
+      "a": "Our routes and hotels are thoughtfully planned, but our group travel style allows for flexibility along the way—such as spontaneous stops, photo opportunities, or extra time in local villages. For a fully tailored experience, explore our Custom Private Tours."
+     },
+     {
+      "q": "What's included in the tour packages?",
+      "a": "Your package includes premium transportation, an expert local driver-guide, handpicked boutique hotels with breakfast, priority access to major attractions, and 24/7 on-trip support."
+     },
+     {
+      "q": "How far in advance should I book?",
+      "a": "We recommend booking 12-16 months in advance for peak season (May–September). However, we can often accommodate shorter notice bookings. Contact us and we’ll make it work!"
+     },
+     {
+      "q": "Do you offer group tours or just private?",
+      "a": "We offer both. Join one of our expertly guided Group Tours or choose a Private Chauffeur Tour for a fully personalized journey with your family or friends."
+     },
+     {
+      "q": "Is Ireland safe for tourists?",
+      "a": "Yes—Ireland is consistently ranked among the safest and most welcoming countries in the world. With our experienced local guides, you can travel with complete confidence and peace of mind."
+     }
+    ]
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_discover",
+    "title": "Experiences Our Group Tour Guests Love",
+    "text": "Discover the unforgettable sights, culture, history, and scenery that make Ireland one of the world’s most rewarding destinations.",
+    "tiles": [
+     {
+      "title": "CO. Clare",
+      "image": "images/wp/2026/05/cliffs-of-moher-6a01c91f908c6-scaled-2.webp",
+      "region": ""
+     },
+     {
+      "title": "West Coast",
+      "image": "images/wp/2026/05/wild-atlantic-way-6a01c922a5e05-scaled-2.webp",
+      "region": ""
+     },
+     {
+      "title": "N. Ireland",
+      "image": "images/wp/2026/05/giants-causeway-6a01c9211263e-scaled-2.webp",
+      "region": ""
+     },
+     {
+      "title": "CO. Kerry",
+      "image": "images/wp/2026/05/dingle-peninsula-6a01c91f90895-scaled-2.webp",
+      "region": ""
+     },
+     {
+      "title": "CO. GALWAY",
+      "image": "images/wp/2026/05/kylemore-abbey-6a01c921177f4-scaled-2.webp",
+      "region": ""
+     },
+     {
+      "title": "IRELAND'S ANCIENT EAST",
+      "image": "images/wp/2026/05/rock-of-cashel-6a01c922a5f09-scaled-2.webp",
+      "region": ""
+     }
+    ]
+   },
+   {
+    "type": "lp_payments",
+    "title": "Easy Group Payments No More Headaches",
+    "text": "Planning a group trip shouldn’t mean chasing everyone for payments. Our easy-to-use online payment system removes the hassle of collecting money from your group.",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Let each traveler pay securely online—no more chasing or managing group payments."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure &\nConvenient",
+      "text": "Fast, safe, and hassle-free transactions."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Instant Booking Confirmation",
+      "text": "Once your group is set, bookings are confirmed immediately."
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Choose the payment method that works best, making it easier for everyone."
+     }
+    ],
+    "button": "Get Quote Now!"
+   }
+  ],
+  "header": "minimal"
+ }
+}

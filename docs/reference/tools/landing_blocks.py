@@ -69,6 +69,8 @@ def popup_modal(p, default='quote'):
 
 def parse(slug, sections):
     blocks = []
+    # standalone ad landing pages embed their own header/footer as page sections: skip them
+    sections = [x for k, x in enumerate(sections) if not (x['h'] <= 80 and (k < 3 or k == len(sections) - 1))]
     for idx, s in enumerate(sections):
         items = s['items']
         heads = [i for i in items if i['tag'] in ('h1', 'h2', 'h3', 'h4')]
@@ -82,10 +84,14 @@ def parse(slug, sections):
                            'subtitle': 'Explore 100s of Deals Today', 'image': img(s['bg'])})
             continue
         if idx == 0:
-            t, hl = split_title(heads[0].get('html'))
-            bullets = [l['text'] for l in lis[1:] if l['text'] not in ('Zero Obligation', '100% Free', '24hr Response')]
+            main = next((h for h in heads if h['tag'] in ('h1', 'h2') and 'Reviews' not in h['text']), heads[0])
+            t, hl = split_title(main.get('html'))
+            badge = lis[0]['text'] if lis else ''
+            if not lis or 'Reviews' in heads[0]['text']:
+                badge = ''
+            bullets = [l['text'] for l in (lis[1:] if badge else lis) if l['text'] not in ('Zero Obligation', '100% Free', '24hr Response')]
             note = next((h['text'] for h in heads if 'No credit card' in h['text']), '')
-            blocks.append({'type': 'lp_hero', 'badge': lis[0]['text'], 'title': t, 'title_highlight': hl, 'text': ps[0]['text'] if ps else '',
+            blocks.append({'type': 'lp_hero', 'badge': badge, 'review_badge': not badge, 'title': t, 'title_highlight': hl, 'text': ps[0]['text'] if ps else '',
                            'bullets': bullets, 'card_title': 'Explore 100s of Deals Today', 'card_note': note, 'image': img(s['bg'])})
             continue
         if first in ('Prioritizing Your Safety',):
@@ -107,7 +113,7 @@ def parse(slug, sections):
             blocks.append({'type': 'lp_cta', 'title': first, 'text': ps[0]['text'] if ps else '', 'chips': [l['text'] for l in lis],
                            'primary': btns[0] if btns else 'Build my custom tour', 'secondary': btns[1] if len(btns) > 1 else 'Talk to a travel expert'})
             continue
-        if first.upper() == 'THE DREAM TRIPS DIFFERENCE':
+        if 'DREAM TRIPS' in first.upper() and 'DIFFERENCE' in first.upper():
             cards, cur_icon = [], None
             for it in items:
                 if it['tag'] in ('i', 'svg') and icon(it):
@@ -116,13 +122,13 @@ def parse(slug, sections):
                     cards.append({'icon': cur_icon, 'title': it['text'], 'text': ''})
                 if it['tag'] == 'p' and cards and not cards[-1]['text']:
                     cards[-1]['text'] = it['text']
-            blocks.append({'type': 'lp_why', 'eyebrow': 'The Dream Trips Difference', 'title': heads[1]['text'],
+            blocks.append({'type': 'lp_why', 'eyebrow': first.title(), 'title': heads[1]['text'],
                            'text': ps[0]['text'] if ps else '', 'cards': cards, 'button': links[-1]['text'] if links else 'Get Instant Quote'})
             continue
         if first == 'What Our Travelers Say':
             blocks.append({'type': 'lp_testimonials', 'title': first, 'summary': 'Excellent • 213+ Reviews on Google', 'image': img(s['bg'])})
             continue
-        if first.startswith('Seamless Booking'):
+        if first.startswith('Seamless Booking') or first.startswith('Easy Group Payments'):
             cards, cur_icon = [], None
             for it in items:
                 if it['tag'] in ('i', 'svg') and icon(it):
@@ -133,6 +139,26 @@ def parse(slug, sections):
                     cards[-1]['text'] = it['text']
             blocks.append({'type': 'lp_payments', 'title': first, 'text': ps[0]['text'] if ps else '', 'cards': cards,
                            'button': (links[-1]['text'] if links else 'Get Quote Now!').strip()})
+            continue
+        if s.get('acc') and any(a.get('q') for a in s['acc']):
+            blocks.append({'type': 'st_faq', 'title': first, 'faqs': [{'q': a['q'].strip(), 'a': re.sub(r'\s+', ' ', a['a'] or '').strip()} for a in s['acc'] if a.get('q')]})
+            continue
+        tiles = [b for b in s.get('bgs', []) if b.get('heading')]
+        if len(tiles) >= 5:
+            uniq = []
+            for b in tiles:
+                if b['heading'] not in [u['title'] for u in uniq]:
+                    uniq.append({'title': b['heading'], 'image': img(b['bg']), 'region': ''})
+            blocks.append({'type': 'lp_discover', 'title': first, 'text': ps[0]['text'] if ps else '', 'tiles': uniq[:6]})
+            continue
+        if any(i['tag'] == 'h5' for i in items) and any(i['tag'] == 'h6' for i in items):
+            cards = []
+            for it in items:
+                if it['tag'] == 'h5':
+                    cards.append({'title': it['text'], 'text': ''})
+                elif it['tag'] == 'h6' and cards and not cards[-1]['text']:
+                    cards[-1]['text'] = it['text']
+            blocks.append({'type': 'st_perks', 'title': first, 'text': ps[0]['text'] if ps else '', 'cards': cards, 'button': (links[-1]['text'] if links else 'Get a Custom Quote Today').strip()})
             continue
         if first.startswith('Start Planning'):
             t = heads[0]['text'].split('\n')

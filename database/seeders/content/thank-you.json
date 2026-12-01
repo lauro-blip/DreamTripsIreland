@@ -1,0 +1,22 @@
+{
+ "page": {
+  "title": "Thank You",
+  "template": "info",
+  "seo_title": "Thank you - DreamTripsIreland",
+  "meta_description": null,
+  "noindex": true
+ },
+ "content": {
+  "blocks": [
+   {
+    "type": "thanks",
+    "kicker": "Go raibh míle maith agat ( Thank You )",
+    "title": "Thank You for Choosing Dream Trips Ireland!",
+    "paragraphs": [
+     "Congratulations on taking the first step towards your unforgettable Irish adventure! Keep an eye on your inbox—we’ll be in touch shortly. Your inquiry has been assigned to one of our travel experts, who will reach out via email to answer any questions and work closely with you to create the perfect trip to Ireland.",
+     "In the meantime, why not explore some of our exciting packages below? Start envisioning the experiences waiting for you, and get ready to immerse yourself in the beauty and magic of Ireland!"
+    ]
+   }
+  ]
+ }
+}

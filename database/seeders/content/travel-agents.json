@@ -1,0 +1,91 @@
+{
+ "page": {
+  "title": "Meet The Team",
+  "template": "info",
+  "seo_title": "Meet The Team | DreamTripsIreland",
+  "meta_description": "Meet the expert team at Go IrishTour, dedicated to crafting the perfect vacation experience in Ireland. Your journey begins with us."
+ },
+ "content": {
+  "blocks": [
+   {
+    "type": "hero",
+    "variant": "photo",
+    "title": "Meet The Team",
+    "image": "images/wp/2025/10/day-1-69035c4de8472.webp"
+   },
+   {
+    "type": "team",
+    "members": [
+     {
+      "name": "Jessica Murphy",
+      "role": "Sales Manager",
+      "image": "images/wp/2026/04/jessica.webp",
+      "bio": "I love helping people experience the best of Ireland in a way that feels effortless, personal, and genuinely memorable."
+     },
+     {
+      "name": "Saoirse",
+      "role": "Senior Travel Advisor",
+      "image": "images/wp/2026/04/Saoirse.webp",
+      "bio": "I love turning ideas into itineraries that feel effortless but still packed with the best of Ireland."
+     },
+     {
+      "name": "Colin",
+      "role": "Senior Travel Advisor",
+      "image": "images/wp/2026/04/Colin.webp",
+      "bio": "I like to keep things simple and genuine, helping you experience Ireland the way locals do."
+     },
+     {
+      "name": "Kyron",
+      "role": "Senior Travel Advisor",
+      "image": "images/wp/2026/04/Kyron.webp",
+      "bio": "I focus on making every trip feel smooth, well-planned, and tailored exactly to what you’re looking for."
+     },
+     {
+      "name": "Yasmina",
+      "role": "Senior Travel Advisor",
+      "image": "images/wp/2026/04/Yasmina.webp",
+      "bio": "Paris is where my story began, but I moved to Ireland when I was young and grew up here—so this is home, sure! I’m lucky to have family in the US too, and get to see them often."
+     },
+     {
+      "name": "Brian",
+      "role": "Senior Travel Advisor",
+      "image": "images/wp/2026/04/Brian.webp",
+      "bio": "I love sharing the stories, scenery and local spots that make Ireland such a special place to explore."
+     },
+     {
+      "name": "Thaila",
+      "role": "Senior Travel Advisor",
+      "image": "images/wp/2026/11/Thaila.webp",
+      "bio": "I love helping people find the places that make Ireland special, from its beautiful scenery to its welcoming towns."
+     },
+     {
+      "name": "Luke",
+      "role": "Senior Travel Advisor",
+      "image": "images/wp/2026/11/Luke.webp",
+      "bio": "I love showing people the wilder side of Ireland, where the scenery does all the talking and there’s always another beautiful spot around the corner."
+     },
+     {
+      "name": "Lisa",
+      "role": "Senior Travel Advisor",
+      "image": "images/wp/2026/11/Lisa.webp",
+      "bio": "I love helping people get a real feel for Ireland, from its rich history to the warm welcome you’ll find along the way."
+     }
+    ]
+   },
+   {
+    "type": "testimonials",
+    "title": "Our Testimonials",
+    "placement": "home"
+   },
+   {
+    "type": "guide"
+   },
+   {
+    "type": "band"
+   },
+   {
+    "type": "reviews"
+   }
+  ]
+ }
+}

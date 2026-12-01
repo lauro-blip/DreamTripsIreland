@@ -6,7 +6,11 @@
     <div class="lph__bg" style="background-image:url('{{ bg_url($b['image'], 1600) }}')"></div>
     <div class="lph__inner">
         <div class="lph__copy">
-            <p class="lph__badge"><i class="icon icon-star-1" aria-hidden="true"></i>{{ $b['badge'] }}</p>
+            @if (! empty($b['review_badge']))
+                <p class="lph__badge lph__badge--reviews"><span class="stars" aria-hidden="true">@for ($s = 0; $s < 5; $s++)<x-icon name="star" />@endfor</span>{{ setting('review_summary') }}</p>
+            @elseif (! empty($b['badge']))
+                <p class="lph__badge"><i class="icon icon-star-1" aria-hidden="true"></i>{{ $b['badge'] }}</p>
+            @endif
             <h1 class="lph__title" id="lph-title-{{ $i }}">{{ $b['title'] }} <span>{{ $b['title_highlight'] }}</span></h1>
             <p class="lph__text">{{ $b['text'] }}</p>
             @if (! empty($b['bullets']))

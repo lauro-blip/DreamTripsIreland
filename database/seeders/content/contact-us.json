@@ -1,0 +1,30 @@
+{
+ "page": {
+  "title": "Contact Us",
+  "template": "info",
+  "seo_title": "Contact Us - DreamTripsIreland",
+  "meta_description": null
+ },
+ "content": {
+  "blocks": [
+   {
+    "type": "hero",
+    "variant": "photo",
+    "title": "Discover the Best Value",
+    "title_highlight": "Vacation to Ireland",
+    "quiz": true,
+    "image": "images/wp/2026/06/moher.webp"
+   },
+   {
+    "type": "contact",
+    "text": ""
+   },
+   {
+    "type": "band"
+   },
+   {
+    "type": "reviews"
+   }
+  ]
+ }
+}

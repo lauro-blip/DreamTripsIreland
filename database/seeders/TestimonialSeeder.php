@@ -26,7 +26,17 @@ class TestimonialSeeder extends Seeder
             Testimonial::updateOrCreate(['name' => $name], [
                 'date_label' => $date, 'avatar' => $avatar, 'body' => $body, 'rating' => 5,
                 'source' => 'google', 'is_verified' => true, 'is_published' => true,
-                'show_on' => ['home', 'landing', 'package'], 'sort_order' => $i + 1,
+                'show_on' => ['home', 'landing', 'package', 'testimonials'], 'sort_order' => $i + 1,
+            ]);
+        }
+
+        // Named reviews from the live /testimonial/ page (Google reviews widget). CONFIRM against Google.
+        $page = json_decode(file_get_contents(database_path('seeders/data/testimonials-page.json')), true);
+        foreach ($page as $i => $r) {
+            Testimonial::updateOrCreate(['name' => $r['name']], [
+                'date_label' => $r['date_label'], 'body' => $r['body'], 'rating' => 5,
+                'source' => 'google', 'is_verified' => true, 'is_published' => true,
+                'show_on' => ['testimonials'], 'sort_order' => 10 + $i,
             ]);
         }
     }
