@@ -63,6 +63,7 @@ class EnquiryService
             'first_touch' => CaptureAttribution::read($request, 'dti_ft'),
             'latest_touch' => CaptureAttribution::read($request, 'dti_lt'),
             'ghl_status' => GoHighLevel::configured() ? 'pending' : 'skipped',
+            'sheet_status' => \App\Services\GoogleSheet::enabled() ? 'pending' : 'skipped',
         ]);
 
         // CRM sync is queued and must never block or break the submission.
@@ -71,6 +72,15 @@ class EnquiryService
                 SyncEnquiryToGhl::dispatch($enquiry->id);
             } catch (\Throwable $e) {
                 Log::error('Could not dispatch GHL sync', ['enquiry' => $enquiry->id, 'error' => $e->getMessage()]);
+            }
+        }
+
+        // Google Sheet log (Admin > Google Sheet): same rule, never blocks the visitor.
+        if (\App\Services\GoogleSheet::enabled()) {
+            try {
+                \App\Jobs\SyncEnquiryToSheet::dispatch($enquiry->id);
+            } catch (\Throwable $e) {
+                Log::error('Could not dispatch Google Sheet sync', ['enquiry' => $enquiry->id, 'error' => $e->getMessage()]);
             }
         }
 

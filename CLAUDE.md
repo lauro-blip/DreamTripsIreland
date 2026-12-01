@@ -22,12 +22,16 @@ Laravel 12 rebuild of dreamtripsireland.com. **The live site is the design spec*
 | Attribution | `App\Http\Middleware\CaptureAttribution` (cookies `dti_ft` / `dti_lt`, 30 days) |
 | CRM | `App\Services\GoHighLevel`, job `App\Jobs\SyncEnquiryToGhl`, commands `ghl:setup`, `ghl:test` |
 | Images | `public/images/wp/...` (original assets, WebP plus `-480w/-960w/-1600w`), uploads in `public/images/uploads/Y/m`; helpers `img_url()`, `bg_url()`, `bg_vars()`, `preload_bg()`, `<x-img>` |
-| Admin | `App\Http\Controllers\Admin\*`, generic CRUD definitions in `config/admin.php`, views in `resources/views/admin` |
+| Admin | `App\Http\Controllers\Admin\*`, generic CRUD definitions in `config/admin.php`, views in `resources/views/admin`, components `x-admin.{button,field,icon}` |
+| Admin roles | `App\Support\Roles` (admin / editor / sales by route-name prefix), middleware `AdminRole` |
+| Page builder | `App\Support\PageSchema` infers each block type's fields from existing content across a template family; JS `resources/js/admin/page-builder.js`; revisions in `page_revisions` |
+| Menus / Design / Quiz | `App\Support\Menus` (setting `menu_nav`), `App\Support\Design` (CSS-variable overrides), `QuizStep` / `QuizOption` models |
+| Google Sheet | `App\Services\GoogleSheet`, job `SyncEnquiryToSheet`, command `sheets:sync` |
 | CSS | `resources/css/app.css` (tokens in `@theme`) plus `resources/css/site/*.css`; admin uses `resources/css/admin.css` |
 | QA tools | `docs/reference/tools/` (visual-compare, section-heights, content converters) |
 
 ## Conventions
-- **Adding a section to a page** means adding a block type: a partial in the matching `blocks/` folder, content in the page JSON. The page editor in `/admin/pages` edits it automatically; the block needs no form code.
+- **Adding a section to a page** means adding a block type: a partial in the matching `blocks/` folder, content in the page JSON. The page builder in `/admin/pages` infers the fields from the example content, so the block needs no form code. Blocks with `hidden: true` are skipped on render. When the builder previews a template, it passes `$editing`, and each block is wrapped in `data-blk`.
 - Block flags: `hide_mobile: true` hides a style-page block on phones (the reference does this per page).
 - Modal forms render only while open (`<template x-if>` in `partials/modals.blade.php`); forms read their package context from `$store.modal` on init.
 - `<main>` is an Alpine root, so `@click="$store.modal.open('quote', {id, name})"` works in any block.

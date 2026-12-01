@@ -26,7 +26,7 @@ class AuthController extends Controller
         $request->session()->regenerate();
         Auth::guard('admin')->user()->forceFill(['last_login_at' => now()])->save();
 
-        return redirect()->intended(route('admin.dashboard'));
+        return redirect()->intended(\App\Support\Roles::home(Auth::guard('admin')->user()));
     }
 
     public function logout(Request $request): RedirectResponse

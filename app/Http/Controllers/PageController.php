@@ -29,7 +29,14 @@ class PageController extends Controller
             abort(404);
         }
 
+        return $this->render($page);
+    }
+
+    /** Renders a page with its template. $editing marks sections for the admin live preview (Admin > Pages). */
+    public function render(Page $page, bool $editing = false): View
+    {
         $data = [
+            'editing' => $editing,
             'page' => $page,
             'seo' => [
                 'title' => $page->seo_title ?: $page->title.' - '.setting('brand_name'),

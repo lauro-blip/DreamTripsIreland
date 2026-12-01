@@ -23,7 +23,7 @@ class PageSeeder extends Seeder
             }
 
             Page::updateOrCreate(['slug' => $slug], array_merge(
-                ['template' => 'text', 'noindex' => false, 'is_published' => true],
+                ['template' => 'text', 'noindex' => false, 'is_published' => true, 'is_system' => true],
                 $data['page'],
                 ['content' => $data['content'] ?? null, 'body' => $data['body'] ?? null],
             ));

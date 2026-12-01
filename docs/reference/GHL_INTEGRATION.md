@@ -27,6 +27,8 @@ The CRM can **never block or break a form submission**. With `QUEUE_CONNECTION=s
    `ghl:setup` is **idempotent**: it matches existing fields by name or key and never creates duplicates.
 5. Submit a test enquiry and confirm the contact, fields and note in GoHighLevel.
 
+**Admin → GoHighLevel** (Admins only) offers the same checks with buttons: it shows the connection status and the masked location ID, has a **Test connection** button (equivalent to `ghl:test`), and a **Create missing fields** button (equivalent to `ghl:setup`). The token is deliberately not editable there.
+
 ## Custom contact fields (created by `ghl:setup`)
 | Group | Fields |
 |---|---|

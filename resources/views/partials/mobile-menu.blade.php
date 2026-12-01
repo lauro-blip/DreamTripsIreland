@@ -1,5 +1,5 @@
 @php
-    $nav = config('navigation');
+    $nav = \App\Support\Menus::get();
     $promo = \App\Models\Package::published()->where('is_featured', true)->ordered()->first()
         ?? \App\Models\Package::published()->where('slug', 'haunted-ireland')->first();
 @endphp
@@ -29,39 +29,32 @@
         </div>
         <p class="mmenu__tagline">{{ $nav['mobile_tagline'] }}</p>
         <div class="mmenu__btns">
-            <button type="button" style="background:var(--color-orange-alt)" @click="$store.mmenu.open = false; $store.modal.open('quote')">Get Instant Quote</button>
-            <button type="button" style="background:var(--color-green-700)" @click="$store.mmenu.open = false; $store.modal.open('question')">Ask Us A Question</button>
+            <button type="button" style="background:var(--color-orange-alt)" @click="$store.mmenu.open = false; $store.modal.open('quote')">{{ $nav['mobile_quote_button'] }}</button>
+            <button type="button" style="background:var(--color-green-700)" @click="$store.mmenu.open = false; $store.modal.open('question')">{{ $nav['mobile_question_button'] }}</button>
         </div>
 
+        {{-- Built from Admin > Menus (same items as the desktop menu; "Show on mobile" per item) --}}
         <ul class="mmenu__links">
-            <li><a href="{{ u('/self-drive/') }}">Self Drive</a></li>
-            <li><a href="{{ u('/private-escorted/') }}">Chauffeur Driven</a></li>
-            <li x-data="{ o: false }">
-                <button type="button" @click="o = !o" :aria-expanded="o">Coach Tours <i class="icon icon-right-arrow1" aria-hidden="true" :style="o && 'transform:rotate(90deg)'"></i></button>
-                <ul class="mmenu__sub" x-show="o" x-collapse>
-                    <li><a href="{{ u('/coach-tours/') }}">All Coach Tours</a></li>
-                    @foreach ($nav['mega']['coach']['items'] as $it)
-                        <li><a href="{{ u($it['url']) }}">{{ $it['title'] }}</a></li>
-                    @endforeach
-                </ul>
-            </li>
-            <li x-data="{ o: false }">
-                <button type="button" @click="o = !o" :aria-expanded="o">Travel Styles <i class="icon icon-right-arrow1" aria-hidden="true" :style="o && 'transform:rotate(90deg)'"></i></button>
-                <ul class="mmenu__sub" x-show="o" x-collapse>
-                    @foreach ($nav['mega']['styles']['items'] as $it)
-                        <li><a href="{{ u($it['url']) }}">{{ $it['title'] }}</a></li>
-                    @endforeach
-                </ul>
-            </li>
-            <li x-data="{ o: false }">
-                <button type="button" @click="o = !o" :aria-expanded="o">About Us <i class="icon icon-right-arrow1" aria-hidden="true" :style="o && 'transform:rotate(90deg)'"></i></button>
-                <ul class="mmenu__sub" x-show="o" x-collapse>
-                    @foreach ($nav['mega']['about']['items'] as $it)
-                        <li><a href="{{ u($it['url']) }}">{{ $it['title'] }}</a></li>
-                    @endforeach
-                    <li><a href="{{ u('/contact-us/') }}">Contact Us</a></li>
-                </ul>
-            </li>
+            @foreach ($nav['main'] as $item)
+                @continue(! empty($item['hidden']) || empty($item['mobile']))
+                @if (! empty($item['mega']))
+                    @php $panel = $nav['mega'][$item['mega']] ?? ['items' => []]; @endphp
+                    <li x-data="{ o: false }">
+                        <button type="button" @click="o = !o" :aria-expanded="o">{{ $item['label'] }} <i class="icon icon-right-arrow1" aria-hidden="true" :style="o && 'transform:rotate(90deg)'"></i></button>
+                        <ul class="mmenu__sub" x-show="o" x-collapse>
+                            @if (! empty($item['all_label']) && $item['url'])<li><a href="{{ u($item['url']) }}">{{ $item['all_label'] }}</a></li>@endif
+                            @foreach ($panel['items'] as $it)
+                                <li><a href="{{ u($it['url']) }}">{{ $it['title'] }}</a></li>
+                            @endforeach
+                            @foreach ($panel['mobile_extra'] ?? [] as $it)
+                                <li><a href="{{ u($it['url']) }}">{{ $it['title'] }}</a></li>
+                            @endforeach
+                        </ul>
+                    </li>
+                @else
+                    <li><a href="{{ u($item['url']) }}">{{ $item['label'] }}</a></li>
+                @endif
+            @endforeach
         </ul>
 
         <div class="mmenu__consultant">

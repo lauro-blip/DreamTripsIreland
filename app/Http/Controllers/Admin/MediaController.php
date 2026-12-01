@@ -21,7 +21,7 @@ class MediaController extends Controller
         return view('admin.media.index', ['media' => $q->paginate(48)->withQueryString()]);
     }
 
-    public function store(Request $request, ImageService $images): RedirectResponse
+    public function store(Request $request, ImageService $images): RedirectResponse|\Illuminate\Http\JsonResponse
     {
         $data = $request->validate([
             'file' => ['required', 'file', 'image', 'mimes:jpg,jpeg,png,webp,gif', 'max:10240'],
@@ -30,7 +30,16 @@ class MediaController extends Controller
         try {
             $media = $images->store($request->file('file'), $data['alt'], $request->user('admin')->id);
         } catch (\RuntimeException $e) {
+            if ($request->expectsJson()) {
+                return response()->json(['message' => $e->getMessage()], 422);
+            }
+
             return back()->withErrors(['file' => $e->getMessage()]);
+        }
+
+        // The page builder's photo picker uploads here and uses the new photo straight away.
+        if ($request->expectsJson()) {
+            return response()->json(['ref' => $media->path, 'label' => $media->alt, 'alt' => $media->alt, 'thumb' => asset(preg_replace('/\.webp$/', '-480w.webp', $media->path))]);
         }
 
         return back()->with('status', 'Uploaded: '.$media->path);

@@ -22,6 +22,12 @@ class EnquiryAdminController extends Controller
             $q->where(fn ($w) => $w->where('first_name', 'like', "%$s%")->orWhere('last_name', 'like', "%$s%")
                 ->orWhere('email', 'like', "%$s%")->orWhere('phone_e164', 'like', "%$s%")->orWhere('package_name', 'like', "%$s%"));
         }
+        if ($request->query('sync') === 'failed') {
+            $q->where(fn ($w) => $w->where('ghl_status', 'failed')->orWhere('sheet_status', 'failed'));
+        }
+        if ($src = trim((string) $request->query('source'))) {
+            $q->where(fn ($w) => $w->where('latest_touch->utm_source', $src)->orWhere('first_touch->utm_source', $src));
+        }
         foreach (['status', 'form_key', 'ghl_status', 'tour_type'] as $f) {
             if ($request->filled($f)) {
                 $q->where($f, $request->query($f));
@@ -81,6 +87,17 @@ class EnquiryAdminController extends Controller
         SyncEnquiryToGhl::dispatch($enquiry->id);
 
         return back()->with('status', 'GoHighLevel sync queued.');
+    }
+
+    public function retrySheet(Enquiry $enquiry): RedirectResponse
+    {
+        if (! \App\Services\GoogleSheet::enabled()) {
+            return back()->with('error', 'The Google Sheet log is not connected (Admin > Google Sheet).');
+        }
+        $enquiry->update(['sheet_status' => 'pending', 'sheet_error' => null]);
+        \App\Jobs\SyncEnquiryToSheet::dispatch($enquiry->id);
+
+        return back()->with('status', 'Sent to the Google Sheet again.');
     }
 
     public function destroy(Enquiry $enquiry): RedirectResponse

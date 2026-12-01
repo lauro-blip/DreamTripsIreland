@@ -67,7 +67,9 @@ class AdminTest extends TestCase
 
         foreach (['/admin', '/admin/enquiries', '/admin/enquiries/'.$e->id, '/admin/pages', '/admin/media', '/admin/settings',
             '/admin/packages', '/admin/packages/create', '/admin/categories', '/admin/destinations', '/admin/faqs', '/admin/testimonials', '/admin/posts',
-            '/admin/packages/'.Package::first()->id.'/edit', '/admin/pages/'.\App\Models\Page::where('slug', 'home')->value('id')] as $url) {
+            '/admin/packages/'.Package::first()->id.'/edit', '/admin/pages/'.\App\Models\Page::where('slug', 'home')->value('id').'/edit',
+            '/admin/pages/'.\App\Models\Page::where('slug', 'solo-tours')->value('id').'/edit', '/admin/pages/'.\App\Models\Page::where('slug', 'privacy-policy')->value('id').'/edit',
+            '/admin/pages/create?template=style', '/admin/menus', '/admin/design', '/admin/quiz', '/admin/trust', '/admin/ghl', '/admin/sheets', '/admin/users', '/admin/users/create'] as $url) {
             $this->get($url)->assertOk();
         }
     }
@@ -163,13 +165,14 @@ class AdminTest extends TestCase
     public function test_settings_update_and_secret_is_kept_when_blank(): void
     {
         $this->actingAs($this->admin(), 'admin');
-        $base = ['brand_name' => 'Dream Trips Ireland', 'legal_company_name' => 'Dream Trips Ireland Ltd', 'phone' => '+1 866-217-6803',
-            'email' => 'info@example.com', 'address' => 'Mullingar', 'gtm_id' => 'GTM-ABC1234', 'recaptcha_secret_key' => 'new-secret'];
-        $this->put('/admin/settings', $base)->assertSessionHasNoErrors();
-        $this->put('/admin/settings', array_merge($base, ['recaptcha_secret_key' => '']))->assertSessionHasNoErrors();
+        $this->put('/admin/settings', ['brand_name' => 'Dream Trips Ireland', 'legal_company_name' => 'Dream Trips Ireland Ltd'])->assertSessionHasNoErrors();
+        $trust = ['phone' => '+1 866-217-6803', 'email' => 'info@example.com', 'address' => 'Mullingar', 'gtm_id' => 'GTM-ABC1234', 'recaptcha_secret_key' => 'new-secret'];
+        $this->put('/admin/trust', $trust)->assertSessionHasNoErrors();
+        $this->put('/admin/trust', array_merge($trust, ['recaptcha_secret_key' => '']))->assertSessionHasNoErrors();
         $this->assertSame('new-secret', setting('recaptcha_secret_key'));
         $this->assertSame('GTM-ABC1234', setting('gtm_id'));
-        $this->put('/admin/settings', array_merge($base, ['gtm_id' => '<script>']))->assertSessionHasErrors('gtm_id');
+        $this->put('/admin/trust', array_merge($trust, ['gtm_id' => '<script>']))->assertSessionHasErrors('gtm_id');
+        $this->put('/admin/trust', array_merge($trust, ['meta_pixel_id' => 'abc']))->assertSessionHasErrors('meta_pixel_id');
 
         // the legal name flows into the consent text shown on forms
         $this->assertStringContainsString('Dream Trips Ireland Ltd', \App\Support\Consent::text());

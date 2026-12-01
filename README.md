@@ -6,7 +6,7 @@ A server-rendered rebuild of **dreamtripsireland.com** in Laravel 12. It reprodu
 |---|---|
 | Stack | Laravel 12 · PHP 8.2+ · MySQL/MariaDB (utf8mb4) · Blade · Tailwind CSS v4 · Vite · Alpine.js |
 | Public site | `/`, landing and travel-style pages, `/package/<slug>/`, info pages, blog (`/<post-slug>/`) |
-| Admin | `/admin` (separate `admin_users` table, login throttling, `noindex`) |
+| Admin | `/admin` (separate `admin_users` table, Admin/Editor/Sales roles, login throttling, `noindex`). Includes a page builder with live preview and history, menus, design, quiz builder, trust & tracking, a Google Sheet log and a GoHighLevel screen |
 | Forms | One shared component + `EnquiryService`; every lead lands in `enquiries` before anything else |
 | CRM | GoHighLevel API v2 (queued, retried, never blocks a submission) |
 

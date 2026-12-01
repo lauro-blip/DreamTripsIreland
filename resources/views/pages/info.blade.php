@@ -3,6 +3,9 @@
 
 @section('content')
     @foreach ($page->c('blocks', []) as $i => $block)
+        @continue(! empty($block['hidden']))
+        @if (! empty($editing))<div data-blk="{{ $i }}" data-blk-type="{{ $block['type'] }}" style="display:contents">@endif
         @includeIf('blocks.info.'.$block['type'], ['b' => $block, 'i' => $i])
+        @if (! empty($editing))</div>@endif
     @endforeach
 @endsection

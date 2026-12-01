@@ -1,5 +1,5 @@
 @php
-    $nav = config('navigation');
+    $nav = \App\Support\Menus::get();
     $logo = setting('logo');
     $headerLogo = 'images/wp/2023/10/dtitransparent-686fbae91b8b3-1.webp';
     $current = '/'.trim(request()->path(), '/');
@@ -15,7 +15,7 @@
                 <span class="topbar__sep" aria-hidden="true"></span>
                 <a href="mailto:{{ setting('email') }}"><i class="icon icon-envelope2" aria-hidden="true"></i><span>{{ setting('email') }}</span></a>
             </div>
-            <button type="button" class="btn btn-enquire" @click="$store.modal.open('enquire')">Enquire</button>
+            <button type="button" class="btn btn-enquire" @click="$store.modal.open('enquire')">{{ $nav['header_button'] }}</button>
         </div>
     </div>
 
@@ -28,6 +28,7 @@
             <nav aria-label="Main">
                 <ul class="mainnav">
                     @foreach ($nav['main'] as $item)
+                        @continue(! empty($item['hidden']))
                         <li @if (! empty($item['mega'])) @mouseenter="openMega('{{ $item['mega'] }}')" @endif>
                             @if (! empty($item['mega']))
                                 @if ($item['url'])

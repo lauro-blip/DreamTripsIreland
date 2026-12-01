@@ -41,7 +41,22 @@ First name, last name, email, country code plus phone (stored as **E.164**, e.g.
 - Both are stored on the enquiry, shown in the admin, exported in the CSV and sent to GoHighLevel (`ft_*` / `lt_*` fields).
 
 ## Google Tag Manager
-Set the container ID in **Admin → Site settings → Tracking** (validated as `GTM-XXXXXXX`). Nothing loads without a valid ID.
+Set the container ID in **Admin → Trust & tracking** (validated as `GTM-XXXXXXX`). Nothing loads without a valid ID.
+
+### Other trackers (Admin → Trust & tracking)
+Rendered by `resources/views/partials/tracking.blade.php`. Each loads only when its ID is set.
+
+| Tracker | ID setting | Consent |
+|---|---|---|
+| Microsoft Clarity | `clarity_id` | Loads after the visitor accepts **analytics** cookies (`window.dtiTrackers.consent`). |
+| Meta Pixel | `meta_pixel_id` | Loads after the visitor accepts **marketing** cookies. Fires `Lead` on the Thank You page. |
+| Google Ads (gtag) | `google_ads_id` + `google_ads_conversion_label` | Uses Consent Mode. Fires the conversion on the Thank You page. Only use it without GTM, or you will count conversions twice. |
+
+## Google Sheet log
+Every enquiry is also appended to a Google Sheet, with one tab per form, through an Apps Script web app (`App\Services\GoogleSheet`, job `SyncEnquiryToSheet`).
+- **Setup:** see [GOOGLE_SHEET.md](GOOGLE_SHEET.md).
+- **Configuration:** the URL and secret come from **Admin → Google Sheet** or from `.env` (`GOOGLE_SHEET_WEBHOOK_URL`, `GOOGLE_SHEET_SECRET`).
+- **Failures:** they are recorded in `enquiries.sheet_status` and never block the enquiry. Retry from the enquiry page, or re-send failed rows with `php artisan sheets:sync`.
 Consent Mode v2 defaults (all denied) are set before GTM loads. The cookie banner updates consent and stores the choice in the `dti_consent` cookie.
 
 ### dataLayer events

@@ -51,9 +51,12 @@
     @if ($gtmValid)
         <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','{{ $gtm }}');</script>
     @endif
+    @include('partials.tracking')
     @stack('datalayer')
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @php $designCss = \App\Support\Design::css(); @endphp
+    @if ($designCss)<style id="design-overrides">{!! $designCss !!}</style>@endif
 
     <script type="application/ld+json">{!! json_encode(\App\Support\Schema::organization(), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
     @isset($breadcrumbs)
@@ -62,6 +65,9 @@
     @stack('schema')
 </head>
 <body class="{{ $bodyClass ?? '' }}">
+    @if (\App\Support\Design::isPreview())
+        <div style="position:fixed;inset:auto 0 0 0;z-index:9999;background:#11311c;color:#fff;padding:10px 16px;font:600 14px/1.4 system-ui;text-align:center">Design preview (only you see this, not saved). <a href="{{ route('admin.design.edit') }}" style="color:#ff9e0d;text-decoration:underline">Back to Design to save or change it</a></div>
+    @endif
     @if ($gtmValid)
         <noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ $gtm }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     @endif

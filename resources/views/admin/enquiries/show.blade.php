@@ -1,129 +1,92 @@
 @extends('admin.layout')
 @section('title', 'Enquiry #'.$e->id)
+@section('heading', 'Enquiry #'.$e->id.': '.$e->fullName())
+@section('actions')<x-admin.button :href="route('admin.enquiries.index')" variant="outline">Back to inbox</x-admin.button>@endsection
+
 @section('content')
 @php
-    $touch = function (?array $t) {
-        return collect($t ?? [])->filter(fn ($v) => filled($v));
-    };
     $tz = config('app.timezone');
+    $row = fn ($k, $v) => '<div class="flex gap-3 border-b border-line py-2 text-sm"><dt class="w-44 shrink-0 font-medium">'.e($k).'</dt><dd class="min-w-0 break-words">'.e(filled($v) ? $v : '-').'</dd></div>';
+    $me = auth('admin')->user();
 @endphp
-<div class="a-top">
-    <h1>{{ $e->fullName() }} <small style="font-weight:400;color:var(--a-muted)">#{{ $e->id }}</small></h1>
-    <a href="{{ route('admin.enquiries.index') }}">← All enquiries</a>
-</div>
+<div class="grid gap-6 lg:grid-cols-2">
+    <section class="rounded-xl border border-line bg-white p-5">
+        <h2 class="mb-2 text-2xl">Contact and trip</h2>
+        <dl>
+            {!! $row('Email', $e->email) !!}
+            {!! $row('Phone (E.164)', $e->phone_e164) !!}
+            {!! $row('Phone as entered', trim($e->phone_country_code.' '.$e->phone_raw)) !!}
+            {!! $row('Form', $e->form_name.' ('.$e->form_key.')') !!}
+            {!! $row('Package', $e->package_name) !!}
+            {!! $row('Tour type', $e->tour_type) !!}
+            {!! $row('Destination', $e->destination_country) !!}
+            {!! $row('Travel date', $e->travel_date?->format('j M Y')) !!}
+            {!! $row('Travel period', $e->travel_period) !!}
+            {!! $row('Group size', $e->group_size) !!}
+            {!! $row('Nights', $e->nights) !!}
+            {!! $row('Second quote', $e->second_quote) !!}
+            {!! $row('Special requests', $e->special_requests) !!}
+            {!! $row('Received', $e->created_at->timezone($tz)->format('d M Y H:i')) !!}
+        </dl>
+        <h3 class="mb-2 mt-5 text-xl">Quiz answers</h3>
+        <dl>@forelse ($e->quiz_answers ?? [] as $k => $v){!! $row(\Illuminate\Support\Str::headline((string) $k), is_array($v) ? implode(', ', $v) : $v) !!}@empty<p class="text-sm text-muted">None.</p>@endforelse</dl>
+    </section>
 
-<div class="a-cols">
-    <div>
-        <section class="a-panel">
-            <h2>Contact &amp; trip details</h2>
-            <dl class="a-dl">
-                <dt>Received</dt><dd>{{ $e->created_at->timezone($tz)->format('l j F Y, H:i') }}</dd>
-                <dt>Form</dt><dd>{{ $e->form_name }} <small>({{ $e->form_key }})</small></dd>
-                <dt>Email</dt><dd><a href="mailto:{{ $e->email }}">{{ $e->email }}</a></dd>
-                <dt>Phone</dt><dd>@if ($e->phone_e164)<a href="tel:{{ $e->phone_e164 }}">{{ $e->phone_e164 }}</a>@endif <small>(entered: {{ $e->phone_country_code }} {{ $e->phone_raw }})</small></dd>
-                @foreach ([
-                    'Package' => $e->package_name, 'Tour type' => $e->tour_type, 'Destination' => $e->destination_country,
-                    'Travel date' => $e->travel_date?->format('j M Y'), 'Travel period' => $e->travel_period, 'Group size' => $e->group_size,
-                    'Nights' => $e->nights, 'Getting a 2nd quote' => $e->second_quote,
-                ] as $label => $val)
-                    @if (filled($val))<dt>{{ $label }}</dt><dd>{{ $val }}</dd>@endif
-                @endforeach
-            </dl>
-            @if ($e->special_requests)
-                <h3 style="font-size:1rem;margin:1rem 0 .4rem">Message / special requests</h3>
-                <div class="a-pre">{{ $e->special_requests }}</div>
-            @endif
-        </section>
-
-        @if ($e->quiz_answers)
-        <section class="a-panel">
-            <h2>Quiz answers</h2>
-            <dl class="a-dl">
-                @foreach ($e->quiz_answers as $q => $a)
-                    <dt>{{ is_string($q) ? \Illuminate\Support\Str::headline($q) : 'Answer '.($q + 1) }}</dt><dd>{{ is_array($a) ? implode(', ', $a) : $a }}</dd>
-                @endforeach
-            </dl>
-        </section>
-        @endif
-
-        <section class="a-panel">
-            <h2>Consent record</h2>
-            <dl class="a-dl">
-                <dt>Consent given</dt><dd><span class="a-badge a-badge--{{ $e->consent_given ? 'yes' : 'no' }}">{{ $e->consent_given ? 'Yes' : 'No' }}</span></dd>
-                <dt>Timestamp</dt><dd>{{ $e->consent_at?->timezone($tz)->format('j M Y, H:i:s T') }} <small>({{ $e->consent_at?->toIso8601String() }})</small></dd>
-                <dt>Version</dt><dd>{{ $e->consent_version }}</dd>
-                <dt>IP address</dt><dd>{{ $e->ip_address }}</dd>
-                <dt>User agent</dt><dd><small>{{ $e->user_agent }}</small></dd>
-                <dt>Page URL</dt><dd><small>{{ $e->page_url }}</small></dd>
-            </dl>
-            <h3 style="font-size:1rem;margin:1rem 0 .4rem">Exact text agreed to</h3>
-            <div class="a-pre">{{ $e->consent_text }}</div>
-        </section>
-
-        <section class="a-panel">
-            <h2>Attribution</h2>
-            <div class="a-two">
-                @foreach (['First touch' => $e->first_touch, 'Latest touch' => $e->latest_touch] as $label => $t)
-                    <div>
-                        <h3 style="font-size:1rem;margin:0 0 .4rem">{{ $label }}</h3>
-                        @if ($touch($t)->isEmpty())
-                            <p style="color:var(--a-muted)">Direct / no tracking data.</p>
-                        @else
-                            <dl class="a-dl">@foreach ($touch($t) as $k => $v)<dt>{{ $k }}</dt><dd><small>{{ is_array($v) ? json_encode($v) : $v }}</small></dd>@endforeach</dl>
-                        @endif
-                    </div>
-                @endforeach
-            </div>
-        </section>
-    </div>
-
-    <div>
-        <section class="a-panel">
-            <h2>Status</h2>
-            <form method="post" action="{{ route('admin.enquiries.update', $e) }}" class="a-actions">
-                @csrf @method('patch')
-                <label for="status" class="sr-only">Status</label>
-                <select id="status" name="status" style="flex:1">
-                    @foreach (\App\Models\Enquiry::STATUSES as $k => $v)<option value="{{ $k }}" @selected($e->status === $k)>{{ $v }}</option>@endforeach
-                </select>
-                <button class="a-btn">Save</button>
-            </form>
-            @if ($e->actioned_at)<p class="a-help">First actioned {{ $e->actioned_at->timezone($tz)->format('j M Y, H:i') }}</p>@endif
-        </section>
-
-        <section class="a-panel">
-            <h2>GoHighLevel</h2>
-            <p><span class="a-badge a-badge--{{ $e->ghl_status }}">{{ ucfirst($e->ghl_status) }}</span>
-               @if ($e->ghl_attempts) <small>{{ $e->ghl_attempts }} attempt(s)</small>@endif</p>
-            @if ($e->ghl_contact_id)<p class="a-help">Contact ID: {{ $e->ghl_contact_id }}</p>@endif
-            @if ($e->ghl_synced_at)<p class="a-help">Synced {{ $e->ghl_synced_at->timezone($tz)->format('j M Y, H:i') }}</p>@endif
-            @if ($e->ghl_error)<div class="a-pre" style="color:var(--a-danger)">{{ $e->ghl_error }}</div>@endif
-            @if ($e->ghl_status !== 'synced')
-                <form method="post" action="{{ route('admin.enquiries.retry', $e) }}" style="margin-top:.75rem">@csrf<button class="a-btn a-btn--ghost a-btn--sm">Retry sync</button></form>
-            @endif
-        </section>
-
-        <section class="a-panel">
-            <h2>Notes</h2>
-            <form method="post" action="{{ route('admin.enquiries.note', $e) }}">
-                @csrf
-                <label for="note" class="sr-only">New note</label>
-                <textarea id="note" name="body" required placeholder="Add an internal note…"></textarea>
-                <button class="a-btn a-btn--sm" style="margin-top:.5rem">Add note</button>
-            </form>
-            <div style="margin-top:1rem">
-                @forelse ($e->notes as $n)
-                    <div class="a-note"><div style="white-space:pre-wrap">{{ $n->body }}</div><small>{{ $n->author?->name ?? 'Deleted user' }} · {{ $n->created_at->timezone($tz)->format('j M Y, H:i') }}</small></div>
-                @empty
-                    <p class="a-help">No notes yet.</p>
-                @endforelse
-            </div>
-        </section>
-
-        <form method="post" action="{{ route('admin.enquiries.destroy', $e) }}" data-confirm="Permanently delete this enquiry and its consent record?">
-            @csrf @method('delete')
-            <button class="a-btn a-btn--danger a-btn--sm">Delete enquiry</button>
+    <section class="rounded-xl border border-line bg-white p-5">
+        <h2 class="mb-2 text-2xl">Status and notes</h2>
+        <form method="POST" action="{{ route('admin.enquiries.update', $e) }}" class="flex gap-2">
+            @csrf @method('PATCH')
+            <label for="status" class="sr-only">Status</label>
+            <select id="status" name="status" class="flex-1 rounded-lg border border-line px-3 py-2">@foreach (\App\Models\Enquiry::STATUSES as $k => $v)<option value="{{ $k }}" @selected($e->status === $k)>{{ $v }}</option>@endforeach</select>
+            <x-admin.button type="submit" variant="secondary" class="!py-2">Save</x-admin.button>
         </form>
-    </div>
+        @if ($e->actioned_at)<p class="mt-1 text-xs text-muted">First actioned {{ $e->actioned_at->timezone($tz)->format('j M Y H:i') }}</p>@endif
+
+        <form method="POST" action="{{ route('admin.enquiries.note', $e) }}" class="mt-5 space-y-2">
+            @csrf
+            <label for="note" class="sr-only">New note</label>
+            <textarea id="note" name="body" rows="3" required placeholder="Add an internal note (not sent to the customer)" class="w-full rounded-lg border border-line px-3 py-2"></textarea>
+            <x-admin.button type="submit" variant="outline" class="!px-4 !py-1.5">Add note</x-admin.button>
+        </form>
+        <ul class="mt-4 space-y-3">
+            @forelse ($e->notes as $n)
+                <li class="border-l-2 border-accent pl-3 text-sm"><p class="whitespace-pre-line">{{ $n->body }}</p><p class="mt-1 text-xs text-muted">{{ $n->author?->name ?? 'Deleted user' }} · {{ $n->created_at->timezone($tz)->format('j M Y H:i') }}</p></li>
+            @empty
+                <li class="text-sm text-muted">No notes yet.</li>
+            @endforelse
+        </ul>
+        @if (\App\Support\Roles::can($me, 'admin.enquiries.destroy'))
+            <form method="POST" action="{{ route('admin.enquiries.destroy', $e) }}" class="mt-6" data-confirm="Delete this enquiry and its consent record permanently?">@csrf @method('DELETE')<button class="text-sm text-red-800 underline">Delete enquiry</button></form>
+        @endif
+    </section>
+
+    <section class="rounded-xl border border-line bg-white p-5">
+        <h2 class="mb-2 text-2xl">Consent evidence</h2>
+        <dl>
+            {!! $row('Consent given', $e->consent_given ? 'Yes' : 'No') !!}
+            {!! $row('Consented at', $e->consent_at?->timezone($tz)->format('d M Y H:i:s T').' ('.$e->consent_at?->toIso8601String().')') !!}
+            {!! $row('Wording version', $e->consent_version) !!}
+            {!! $row('IP address', $e->ip_address) !!}
+            {!! $row('Browser', $e->user_agent) !!}
+            {!! $row('Page URL', $e->page_url) !!}
+        </dl>
+        <p class="mt-3 text-xs font-semibold uppercase tracking-wider text-muted">Exact text agreed to</p>
+        <p class="mt-1 rounded-lg bg-sand/40 p-3 text-sm">{{ $e->consent_text }}</p>
+    </section>
+
+    <section class="rounded-xl border border-line bg-white p-5">
+        <h2 class="mb-2 text-2xl">Tracking</h2>
+        @foreach (['First touch' => $e->first_touch, 'Latest touch' => $e->latest_touch] as $label => $t)
+            <h3 class="mt-3 text-lg">{{ $label }}</h3>
+            @php $t = array_filter((array) $t, fn ($v) => filled($v)); @endphp
+            <dl>@forelse ($t as $k => $v){!! $row($k, is_array($v) ? json_encode($v) : $v) !!}@empty<p class="text-sm text-muted">Direct / no tracking data.</p>@endforelse</dl>
+        @endforeach
+        <h3 class="mt-5 text-xl">GoHighLevel</h3>
+        <dl>{!! $row('Sync status', $e->ghl_status) !!}{!! $row('Contact ID', $e->ghl_contact_id) !!}{!! $row('Attempts', $e->ghl_attempts) !!}{!! $row('Last error', $e->ghl_error) !!}{!! $row('Synced at', $e->ghl_synced_at?->timezone($tz)->format('d M Y H:i')) !!}</dl>
+        @if ($e->ghl_status !== 'synced')<form method="POST" action="{{ route('admin.enquiries.retry', $e) }}" class="mt-3">@csrf<x-admin.button type="submit" variant="outline" class="!px-4 !py-1.5">Retry GoHighLevel sync</x-admin.button></form>@endif
+        <h3 class="mt-5 text-xl">Google Sheet</h3>
+        <dl>{!! $row('Sheet status', $e->sheet_status) !!}{!! $row('Last error', $e->sheet_error) !!}{!! $row('Added at', $e->sheet_synced_at?->timezone($tz)->format('d M Y H:i')) !!}</dl>
+        <form method="POST" action="{{ route('admin.enquiries.sheet-retry', $e) }}" class="mt-3">@csrf<x-admin.button type="submit" variant="outline" class="!px-4 !py-1.5">Send to Google Sheet again</x-admin.button></form>
+    </section>
 </div>
 @endsection

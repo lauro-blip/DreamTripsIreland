@@ -90,6 +90,7 @@ Alpine.data('cookieConsent', () => ({
             });
         }
         window.dataLayer?.push({ event: 'cookie_consent_update', analytics, marketing });
+        window.dtiTrackers?.consent(analytics, marketing); // Clarity / Meta Pixel (Admin > Trust & tracking)
         this.show = false;
         this.customise = false;
     },

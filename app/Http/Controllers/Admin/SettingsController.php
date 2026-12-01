@@ -10,72 +10,134 @@ use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
+/**
+ * Admin > Settings (GoAustriaTours admin structure: grouped fields, one save). TrustController reuses this with
+ * the trust & tracking groups. group => [key => [label, type]]; a group title "Name (hint)" shows the hint below it.
+ */
 class SettingsController extends Controller
 {
-    /** key => [label, type, rules, group] */
-    public const FIELDS = [
-        'brand_name' => ['Brand name', 'text', 'required|string|max:120', 'Brand'],
-        'legal_company_name' => ['Legal company name (used in the SMS/Terms consent text)', 'text', 'required|string|max:190', 'Brand'],
-        'logo' => ['Footer logo', 'image', 'nullable|string|max:255', 'Brand'],
-        'phone' => ['Phone (display)', 'text', 'required|string|max:40', 'Contact'],
-        'email' => ['Email', 'text', 'required|email|max:190', 'Contact'],
-        'address' => ['Address', 'text', 'required|string|max:255', 'Contact'],
-        'facebook_url' => ['Facebook URL', 'text', 'nullable|url|max:255', 'Contact'],
-        'instagram_url' => ['Instagram URL', 'text', 'nullable|url|max:255', 'Contact'],
-        'notify_emails' => ['Send new-enquiry emails to (comma separated)', 'text', 'nullable|string|max:500', 'Enquiries'],
-        'footer_blurb' => ['Footer text', 'textarea', 'nullable|string|max:1000', 'Footer'],
-        'copyright' => ['Copyright line ({year} = current year)', 'text', 'nullable|string|max:190', 'Footer'],
-        'review_summary' => ['Review summary line', 'text', 'nullable|string|max:120', 'Reviews'],
-        'google_rating' => ['Google rating', 'text', 'nullable|string|max:10', 'Reviews'],
-        'google_review_count' => ['Google review count', 'text', 'nullable|string|max:10', 'Reviews'],
-        'gtm_id' => ['Google Tag Manager ID (GTM-XXXXXXX)', 'text', 'nullable|regex:/^GTM-[A-Z0-9]{4,10}$/', 'Tracking'],
-        'recaptcha_site_key' => ['reCAPTCHA v2 site key', 'text', 'nullable|string|max:120', 'Tracking'],
-        'recaptcha_secret_key' => ['reCAPTCHA v2 secret key', 'password', 'nullable|string|max:120', 'Tracking'],
-        'default_seo_title' => ['Default SEO title', 'text', 'nullable|string|max:190', 'SEO'],
-        'default_meta_description' => ['Default meta description', 'textarea', 'nullable|string|max:300', 'SEO'],
-        'default_og_image' => ['Default social sharing image', 'image', 'nullable|string|max:255', 'SEO'],
-        'magazine_pdf' => ['Travel magazine PDF path (Download button)', 'text', 'nullable|string|max:255', 'Downloads'],
+    public const GROUPS = [
+        'Brand (name, legal name and footer)' => [
+            'brand_name' => ['Brand name', 'text'],
+            'legal_company_name' => ['Legal company name (used in the SMS / Terms consent text on every form)', 'text'],
+            'logo' => ['Footer logo', 'image'],
+            'footer_blurb' => ['Footer text', 'textarea'],
+            'copyright' => ['Copyright line ({year} = current year)', 'text'],
+        ],
+        'Enquiries (who is told about new enquiries)' => [
+            'notify_emails' => ['Staff notification emails (comma separated)', 'text'],
+        ],
+        'SEO (used where a page has no own SEO title or description)' => [
+            'default_seo_title' => ['Default SEO title', 'text'],
+            'default_meta_description' => ['Default meta description', 'textarea'],
+            'default_og_image' => ['Default social sharing image', 'image'],
+        ],
+        'Downloads (the "Download our free travel magazines" buttons)' => [
+            'magazine_pdf' => ['Travel magazine PDF path (blank = the buttons open the enquiry form)', 'text'],
+        ],
     ];
+
+    /** Required keys (the site cannot work without them). */
+    protected const REQUIRED = ['brand_name', 'legal_company_name', 'phone', 'email', 'address'];
+
+    protected function groups(): array
+    {
+        return self::GROUPS;
+    }
+
+    protected function page(): array
+    {
+        return ['title' => 'Settings', 'heading' => 'Site settings', 'action' => route('admin.settings.update'), 'ghl' => true];
+    }
 
     public function edit(): View
     {
-        return view('admin.settings', ['fields' => self::FIELDS, 'ghl' => GoHighLevel::configured()]);
+        $keys = collect($this->groups())->flatMap(fn ($g) => array_keys($g));
+
+        return view('admin.settings', [
+            'groups' => $this->groups(),
+            'values' => $keys->mapWithKeys(fn ($k) => [$k => setting($k)])->all(),
+            'ghlOn' => GoHighLevel::configured(),
+            'page' => $this->page(),
+        ]);
     }
 
     public function update(Request $request, ImageService $images): RedirectResponse
     {
-        $rules = collect(self::FIELDS)->map(fn ($f) => $f[2])->all();
-        foreach (self::FIELDS as $key => $f) {
-            if ($f[1] === 'image') {
-                $rules[$key.'_upload'] = 'nullable|file|image|mimes:jpg,jpeg,png,webp|max:10240';
+        $rules = [];
+        foreach ($this->groups() as $keys) {
+            foreach ($keys as $key => [, $type]) {
+                $rules[$key] = $type === 'image'
+                    ? ['nullable', 'file', 'image', 'mimes:jpg,jpeg,png,webp', 'max:10240']
+                    : [in_array($key, self::REQUIRED, true) ? 'required' : 'nullable', 'string', 'max:2000'];
             }
         }
-        $data = $request->validate($rules);
-        foreach (self::FIELDS as $key => $f) {
-            if ($f[1] === 'image' && $request->hasFile($key.'_upload')) {
-                $data[$key] = $images->store($request->file($key.'_upload'), $data['brand_name'].' '.$f[0], $request->user('admin')->id)->path;
-            }
-            // leave secrets untouched when the field is submitted empty
-            if ($f[1] === 'password' && blank($data[$key] ?? null)) {
-                unset($data[$key]);
+        foreach (array_keys($rules) as $key) {
+            if (str_ends_with($key, '_url')) {
+                $rules[$key] = ['nullable', 'url:http,https', 'max:500'];
             }
         }
-        Setting::put(collect($data)->only(array_keys(self::FIELDS))->all());
+        $special = [
+            'gtm_id' => ['nullable', 'regex:/^GTM-[A-Z0-9]{4,10}$/'],
+            'clarity_id' => ['nullable', 'regex:/^[a-z0-9]{6,20}$/'],
+            'google_ads_id' => ['nullable', 'regex:/^AW-[0-9]{6,14}$/'],
+            'google_ads_conversion_label' => ['nullable', 'regex:/^[A-Za-z0-9_-]{6,40}$/'],
+            'meta_pixel_id' => ['nullable', 'regex:/^[0-9]{8,20}$/'],
+            'email' => ['required', 'email', 'max:190'],
+            'google_rating' => ['nullable', 'numeric', 'between:0,5'],
+            'google_review_count' => ['nullable', 'integer', 'min:0'],
+        ];
+        foreach ($special as $key => $r) {
+            if (array_key_exists($key, $rules)) {
+                $rules[$key] = $r;
+            }
+        }
+        if (array_key_exists('notify_emails', $rules)) {
+            $rules['notify_emails'] = ['nullable', 'string', 'max:1000', function ($attr, $value, $fail) {
+                foreach (array_filter(array_map('trim', explode(',', (string) $value))) as $email) {
+                    if (! filter_var($email, FILTER_VALIDATE_EMAIL)) {
+                        $fail("\"$email\" is not a valid email address.");
+                    }
+                }
+            }];
+        }
+        $request->validate($rules, [
+            'gtm_id.regex' => 'GTM IDs look like GTM-ABC1234.',
+            'clarity_id.regex' => 'The Clarity project ID is lowercase letters and numbers only (6 to 20 characters).',
+            'google_ads_id.regex' => 'The Google Ads tag ID looks like AW-123456789.',
+            'google_ads_conversion_label.regex' => 'Paste only the label, for example AbC-D_efG (without the AW id and slash).',
+            'meta_pixel_id.regex' => 'The Meta Pixel ID is digits only.',
+        ]);
 
-        return back()->with('status', 'Settings saved.');
+        $save = [];
+        foreach ($this->groups() as $keys) {
+            foreach ($keys as $key => [, $type]) {
+                if ($type === 'image') {
+                    if ($request->boolean($key.'_remove')) {
+                        $save[$key] = null;
+                    } elseif ($request->hasFile($key)) {
+                        $save[$key] = $images->store($request->file($key), setting('brand_name', 'Dream Trips Ireland').' '.strtolower(strtok($this->label($key), '(')), $request->user('admin')?->id)->path;
+                    }
+                } elseif ($type === 'password' && blank($request->input($key))) {
+                    continue; // keep the stored secret when the field is left blank
+                } else {
+                    $save[$key] = strip_tags((string) $request->input($key)) ?: null;
+                }
+            }
+        }
+        Setting::put($save);
+
+        return back()->with('status', $this->page()['title'].' saved.');
     }
 
-    public function testGhl(GoHighLevel $ghl): RedirectResponse
+    private function label(string $key): string
     {
-        if (! GoHighLevel::configured()) {
-            return back()->with('error', 'Set GHL_API_TOKEN and GHL_LOCATION_ID in .env first.');
+        foreach ($this->groups() as $keys) {
+            if (isset($keys[$key])) {
+                return $keys[$key][0];
+            }
         }
-        try {
-            $loc = $ghl->ping();
 
-            return back()->with('status', 'Connected to GoHighLevel location: '.($loc['name'] ?? 'OK'));
-        } catch (\Throwable $e) {
-            return back()->with('error', 'GoHighLevel connection failed: '.$e->getMessage());
-        }
+        return $key;
     }
 }

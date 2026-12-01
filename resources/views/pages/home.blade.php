@@ -9,18 +9,14 @@
 @endpush
 
 @section('content')
-    @include('home.hero')
-    @include('home.why-book')
-    @include('home.experience')
-    @include('home.featured')
-    @include('home.why-choose')
-    @include('home.lifetime')
-    @include('home.easy')
-    @include('home.faq')
-    @include('home.testimonials')
-    @include('home.steps')
-    @include('home.discover')
-    @include('home.payments')
-    @include('home.featured-in')
-    @include('home.blog')
+    @php
+        // Admin live preview: map each section to its index in the editor (content key order).
+        $blkIndex = array_flip(array_keys($page->content ?? []));
+        $sections = ['hero' => 'hero', 'why-book' => 'why_book', 'experience' => 'experience', 'featured' => 'featured', 'why-choose' => 'why_choose', 'lifetime' => 'lifetime', 'easy' => 'easy', 'faq' => 'faq', 'testimonials' => 'testimonials', 'steps' => 'steps', 'discover' => 'discover', 'payments' => 'payments', 'featured-in' => 'featured_in', 'blog' => 'blog'];
+    @endphp
+    @foreach ($sections as $partial => $key)
+        @if (! empty($editing))<div data-blk="{{ $blkIndex[$key] ?? 0 }}" data-blk-type="{{ $key }}" style="display:contents">@endif
+        @include('home.'.$partial)
+        @if (! empty($editing))</div>@endif
+    @endforeach
 @endsection

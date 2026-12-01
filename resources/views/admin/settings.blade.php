@@ -1,52 +1,43 @@
 @extends('admin.layout')
-@section('title', 'Site settings')
-@section('content')
-<div class="a-top"><h1>Site settings</h1></div>
+@section('title', $page['title'])
+@section('heading', $page['heading'])
 
-<form method="post" action="{{ route('admin.settings.update') }}" enctype="multipart/form-data">
-    @csrf @method('put')
-    @foreach (collect($fields)->groupBy(fn ($f) => $f[3], true) as $group => $groupFields)
-        <section class="a-panel">
-            <h2>{{ $group }}</h2>
-            @if ($group === 'Brand')
-                <p class="a-help" style="margin-top:-.5rem">The legal company name is inserted into the consent text on every form. Changing it changes the consent wording — the consent version is recorded with each enquiry.</p>
-            @endif
-            @if ($group === 'Tracking')
-                <p class="a-help" style="margin-top:-.5rem">Values here override <code>.env</code>. Leave the reCAPTCHA secret blank to keep the current one. Without valid reCAPTCHA keys, forms reject all submissions (fail closed) outside local development.</p>
-            @endif
-            <div class="a-two">
-            @foreach ($groupFields as $key => $f)
-                @php
-                    [$label, $type] = $f;
-                    $val = old($key, $type === 'password' ? '' : setting($key));
-                    $req = str_contains($f[2], 'required');
-                @endphp
-                <div class="a-field" @if ($type === 'textarea' || $type === 'image') style="grid-column:1/-1" @endif>
-                    @if ($type === 'image')
-                        @include('admin.partials.image-field', ['name' => $key, 'label' => $label, 'value' => $val])
+@section('content')
+<form method="POST" action="{{ $page['action'] }}" enctype="multipart/form-data" class="max-w-3xl space-y-8">
+    @csrf @method('PUT')
+    @foreach ($groups as $group => $keys)
+        <fieldset class="rounded-xl border border-line bg-white p-6">
+            @php $gm = preg_match('/^(.*?)\s*\((.+)\)\s*$/', $group, $m) ? [$m[1], $m[2]] : [$group, null]; @endphp
+            <legend class="float-left w-full p-0 font-display text-2xl">{{ $gm[0] }}</legend>
+            <p class="clear-both mb-4 mt-1 text-sm text-muted">{{ $gm[1] ? ucfirst($gm[1]).'.' : '' }}</p>
+            <div class="space-y-4">
+            @foreach ($keys as $key => [$label, $type])
+                <div>
+                    <label for="s-{{ $key }}" class="mb-1 block text-sm font-medium">{{ $label }}</label>
+                    @if ($type === 'textarea')
+                        <textarea id="s-{{ $key }}" name="{{ $key }}" rows="3" class="w-full rounded-lg border border-line px-3 py-2.5">{{ old($key, $values[$key] ?? '') }}</textarea>
+                    @elseif ($type === 'image')
+                        @if (! empty($values[$key]))<div class="mb-2 flex items-center gap-3"><img src="{{ img_url($values[$key]) }}" alt="" class="h-16 rounded border border-line bg-brand-soft p-1"><label class="text-sm"><input type="checkbox" name="{{ $key }}_remove" value="1"> Remove</label></div>@endif
+                        <input id="s-{{ $key }}" type="file" name="{{ $key }}" accept="image/jpeg,image/png,image/webp" class="text-sm">
+                        <p class="mt-1 text-xs text-muted">JPG, PNG or WebP up to 10 MB. Converted to WebP and resized automatically.</p>
+                    @elseif ($type === 'password')
+                        <input id="s-{{ $key }}" type="password" name="{{ $key }}" autocomplete="new-password" placeholder="{{ ! empty($values[$key]) ? 'Saved (leave blank to keep)' : '' }}" class="w-full rounded-lg border border-line px-3 py-2.5">
                     @else
-                        <label for="s_{{ $key }}">{{ $label }}@if ($req) <span aria-hidden="true" style="color:var(--a-danger)">*</span>@endif</label>
-                        @if ($type === 'textarea')
-                            <textarea id="s_{{ $key }}" name="{{ $key }}">{{ $val }}</textarea>
-                        @elseif ($type === 'password')
-                            <input type="password" id="s_{{ $key }}" name="{{ $key }}" value="" autocomplete="new-password" placeholder="{{ setting($key) ? '•••••••• (set — leave blank to keep)' : 'Not set' }}">
-                        @else
-                            <input type="text" id="s_{{ $key }}" name="{{ $key }}" value="{{ $val }}" @required($req)>
-                        @endif
+                        <input id="s-{{ $key }}" type="text" name="{{ $key }}" value="{{ old($key, $values[$key] ?? '') }}" class="w-full rounded-lg border border-line px-3 py-2.5">
                     @endif
-                    @error($key)<p class="a-error">{{ $message }}</p>@enderror
+                    @error($key)<p class="mt-1 text-sm text-red-700">{{ $message }}</p>@enderror
                 </div>
             @endforeach
             </div>
-        </section>
+        </fieldset>
     @endforeach
-    <button class="a-btn">Save settings</button>
-</form>
 
-<section class="a-panel" style="margin-top:1.5rem">
-    <h2>GoHighLevel CRM</h2>
-    <p>Status: <span class="a-badge a-badge--{{ $ghl ? 'yes' : 'no' }}">{{ $ghl ? 'Configured' : 'Not configured' }}</span></p>
-    <p class="a-help">The API token and location ID are stored only in the server's <code>.env</code> file (<code>GHL_API_TOKEN</code>, <code>GHL_LOCATION_ID</code>) and never shown here. After adding them, run <code>php artisan ghl:setup</code> once to create the custom fields.</p>
-    <form method="post" action="{{ route('admin.settings.ghl') }}">@csrf<button class="a-btn a-btn--ghost a-btn--sm">Test connection</button></form>
-</section>
+    @if ($page['ghl'])
+    <fieldset class="rounded-xl border border-line bg-white p-6">
+        <legend class="float-left mb-4 w-full p-0 font-display text-2xl">GoHighLevel</legend>
+        <p class="clear-both text-sm">Sync status: <strong>{{ $ghlOn ? 'ON' : 'OFF' }}</strong>. See <a href="{{ route('admin.ghl.edit') }}" class="underline">Admin &gt; GoHighLevel</a>. Contact details, review figures, reCAPTCHA and tracking are under <a href="{{ route('admin.trust.edit') }}" class="underline">Trust &amp; tracking</a>.</p>
+    </fieldset>
+    @endif
+    <x-admin.button type="submit" variant="secondary">Save {{ strtolower($page['title']) }}</x-admin.button>
+</form>
 @endsection

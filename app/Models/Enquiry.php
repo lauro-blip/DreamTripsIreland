@@ -16,6 +16,7 @@ class Enquiry extends Model
         'special_requests', 'quiz_answers', 'package_id', 'package_name',
         'consent_given', 'consent_text', 'consent_version', 'consent_at', 'ip_address', 'user_agent', 'page_url',
         'first_touch', 'latest_touch', 'ghl_status', 'ghl_contact_id', 'ghl_error', 'ghl_attempts', 'ghl_synced_at', 'actioned_at',
+        'sheet_status', 'sheet_error', 'sheet_synced_at',
     ];
 
     protected function casts(): array
@@ -28,6 +29,7 @@ class Enquiry extends Model
             'consent_given' => 'boolean',
             'consent_at' => 'datetime',
             'ghl_synced_at' => 'datetime',
+            'sheet_synced_at' => 'datetime',
             'actioned_at' => 'datetime',
         ];
     }

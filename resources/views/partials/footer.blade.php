@@ -12,7 +12,7 @@
             <div class="f-h">Quick Links</div>
             <nav aria-label="Quick links">
                 <ul class="f-links">
-                    @foreach (config('navigation.footer_quick_links') as $l)
+                    @foreach (\App\Support\Menus::get()['footer_quick_links'] as $l)
                         <li><a href="{{ u($l['url']) }}">{{ $l['label'] }}</a></li>
                     @endforeach
                 </ul>

@@ -56,3 +56,11 @@ All values were measured on the live site (1440 / 768 / 390) and live in `resour
 
 ## Motion
 Fade-up on scroll (`.reveal`, IntersectionObserver), counters, sticky header drop-in, and the logo marquee. All of it is disabled under `prefers-reduced-motion`.
+
+## Admin panel
+The admin has its own Tailwind bundle, `resources/css/admin.css` (entry in `resources/js/admin.js`), which uses `@import 'tailwindcss' source(none)` and scans only the admin views and JS.
+- It uses the GoAustriaTours admin token names (`brand`, `cta`, `sand`, `line`, `muted`) with Dream Trips values: brand `#11311c`, cta `#ff9e0d`, sand `#ece8df`.
+- Headings use Cormorant Garamond.
+- Shared components: `x-admin.button`, `x-admin.field` and `x-admin.icon`.
+
+The public **Design** screen (`App\Support\Design`) overrides the site's `@theme` colour and font tokens. It does this with an unlayered `:root` block printed in `layouts/site.blade.php`, so the stylesheet is never rebuilt. A few hard-coded hex colours in the site CSS are not affected.

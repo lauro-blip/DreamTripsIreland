@@ -11,11 +11,37 @@ use Illuminate\Support\Arr;
  */
 class Page extends Model
 {
-    protected $fillable = ['slug', 'title', 'template', 'content', 'body', 'seo_title', 'meta_description', 'og_image', 'noindex', 'is_published'];
+    protected $fillable = ['slug', 'title', 'template', 'is_system', 'content', 'body', 'seo_title', 'meta_description', 'og_image', 'noindex', 'is_published'];
+
+    /** Templates new pages can be built from in Admin > Pages (each has its own section blocks). */
+    public const NEW_TEMPLATES = ['info' => 'Info page (About / Contact style)', 'style' => 'Travel-style page (Solo / Women style)', 'landing' => 'Landing page (Self Drive / Coach style)'];
+
+    /** Addresses the site already uses; new pages cannot take them. */
+    public const RESERVED = ['admin', 'all-tours', 'tours', 'package', 'blogs', 'blog-archive', 'category', 'enquiries', 'sitemap', 'robots', 'home', 'build', 'images', 'storage', 'up', 'thank-you'];
+
+    /** Fields stored in each revision (Admin > Pages > History). */
+    public const REVISION_FIELDS = ['title', 'slug', 'content', 'body', 'seo_title', 'meta_description', 'og_image', 'noindex', 'is_published'];
 
     protected function casts(): array
     {
-        return ['content' => 'array', 'noindex' => 'boolean', 'is_published' => 'boolean'];
+        return ['content' => 'array', 'noindex' => 'boolean', 'is_published' => 'boolean', 'is_system' => 'boolean'];
+    }
+
+    public function revisions(): \Illuminate\Database\Eloquent\Relations\HasMany
+    {
+        return $this->hasMany(PageRevision::class)->latest('id');
+    }
+
+    /** Saves the CURRENT (database) version to the history before it is overwritten; keeps the newest PageRevision::KEEP. */
+    public function snapshot(?int $adminId, ?string $note = null): void
+    {
+        if (! $this->exists) {
+            return;
+        }
+        $fresh = static::find($this->id);
+        $this->revisions()->create(['admin_user_id' => $adminId, 'note' => $note, 'snapshot' => collect(self::REVISION_FIELDS)->mapWithKeys(fn ($f) => [$f => $fresh->{$f}])->all()]);
+        $keep = $this->revisions()->limit(PageRevision::KEEP)->pluck('id');
+        $this->revisions()->whereNotIn('id', $keep)->delete();
     }
 
     public function c(string $path, mixed $default = null): mixed

@@ -34,8 +34,14 @@ class EnquiryRequest extends FormRequest
     public function rules(): array
     {
         $o = config('forms.options');
+        // Homepage quiz answers (Admin > Quiz): standard fields accept the form options plus the quiz options;
+        // custom quiz answers must belong to a configured step.
+        $quiz = \App\Models\QuizStep::forQuiz();
+        $quizValues = \App\Models\QuizStep::allowedValues();
+        $core = fn (string $key) => array_values(array_unique(array_merge($o[$key] ?? [], $quizValues[$key] ?? [])));
+        $custom = array_values(array_filter($quiz, fn ($st) => ! array_key_exists($st['key'], \App\Models\QuizStep::CORE_KEYS)));
 
-        return [
+        $rules = [
             'form_key' => ['required', 'string', Rule::in(array_keys(config('forms.forms')))],
             'first_name' => ['required', 'string', 'max:100'],
             'last_name' => ['required', 'string', 'max:100'],
@@ -43,17 +49,22 @@ class EnquiryRequest extends FormRequest
             'phone_country' => ['required', Rule::in(array_keys($o['country_codes']))],
             'phone' => ['required', 'string', 'max:40'],
             'travel_date' => ['nullable', 'date', 'after_or_equal:today', 'before:+5 years'],
-            'group_size' => ['nullable', Rule::in($o['group_size'])],
-            'tour_type' => ['nullable', Rule::in($o['tour_type'])],
-            'travel_period' => ['nullable', Rule::in($o['travel_period'])],
-            'destination_country' => ['nullable', Rule::in($o['destination_country'])],
+            'group_size' => ['nullable', Rule::in($core('group_size'))],
+            'tour_type' => ['nullable', Rule::in($core('tour_type'))],
+            'travel_period' => ['nullable', Rule::in($core('travel_period'))],
+            'destination_country' => ['nullable', Rule::in($core('destination_country'))],
             'nights' => ['nullable', Rule::in($o['nights'])],
             'second_quote' => ['nullable', Rule::in($o['second_quote'])],
             'special_requests' => ['nullable', 'string', 'max:3000'],
-            'quiz' => ['nullable', 'array'],
-            'quiz.flights_booked' => ['nullable', Rule::in($o['flights_booked'])],
-            'quiz.budget' => ['nullable', Rule::in($o['budget'])],
-            'quiz.likelihood' => ['nullable', Rule::in($o['likelihood'])],
+            'quiz' => $custom ? ['nullable', 'array:'.implode(',', array_column($custom, 'key'))] : ['prohibited'],
+        ];
+        foreach ($custom as $st) {
+            $rules['quiz.'.$st['key']] = $st['kind'] === 'date'
+                ? ['nullable', 'date', 'after_or_equal:today', 'before:+5 years']
+                : ['nullable', Rule::in(array_column($st['options'], 'value'))];
+        }
+
+        return $rules + [
             'package_id' => ['nullable', 'integer', 'exists:packages,id'],
             'page_url' => ['nullable', 'string', 'max:1000'],
             'consent' => ['accepted'],

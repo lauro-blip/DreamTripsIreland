@@ -13,14 +13,19 @@ class HomeController extends Controller
 {
     public function __invoke(): View
     {
-        $page = Page::bySlug('home');
+        return $this->render(Page::bySlug('home'));
+    }
 
+    /** $editing marks sections for the admin live preview (Admin > Pages). */
+    public function render(Page $page, bool $editing = false): View
+    {
         $packageRows = collect($page->c('featured.rows', []))->mapWithKeys(fn ($row) => [
             $row['category'] => Package::published()->inCategory($row['category'])
                 ->where('is_featured', true)->with('category')->ordered()->limit(12)->get(),
         ]);
 
         return view('pages.home', [
+            'editing' => $editing,
             'page' => $page,
             'packageRows' => $packageRows,
             'faqs' => Faq::for('home')->get(),
