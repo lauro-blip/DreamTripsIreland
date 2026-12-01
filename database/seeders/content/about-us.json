@@ -78,7 +78,12 @@
     "placement": "home"
    },
    {
-    "type": "guide"
+    "type": "guide",
+    "posts": [
+     "breathtaking-road-trip-routes-to-explore-across-ireland",
+     "discover-irelands-hidden-gems-you-cant-miss",
+     "the-10-best-ways-to-explore-ireland-like-a-local"
+    ]
    },
    {
     "type": "band"

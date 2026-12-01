@@ -27,6 +27,7 @@
     @media (max-width: 1024px) { .sec-pad-x { padding-inline: 30px; } }
     @media (max-width: 767px) { .sec-pad-x { padding-inline: 15px; } }
 
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .sr-only-focusable:not(:focus):not(:active) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .skip-link { position: absolute; left: 1rem; top: -100px; z-index: 1000; background: #fff; color: #000; padding: .5rem 1rem; }
     .skip-link:focus { top: 1rem; }

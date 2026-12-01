@@ -1,4 +1,9 @@
-@php $guide = \App\Models\Post::published()->with('categories')->limit(3)->get(); @endphp
+@php
+    $slugs = $b['posts'] ?? null;
+    $guide = $slugs
+        ? \App\Models\Post::published()->with('categories')->whereIn('slug', $slugs)->get()->sortBy(fn ($p) => array_search($p->slug, $slugs))->values()
+        : \App\Models\Post::published()->with('categories')->limit(3)->get();
+@endphp
 @if ($guide->isNotEmpty())
 <section class="pk-guide" aria-labelledby="guide-{{ $i }}">
     <p class="pk-guide__kicker">Your Insider’s Guide to Ireland</p>

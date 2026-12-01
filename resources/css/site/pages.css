@@ -21,6 +21,15 @@
     .ih__icons img { width: 60px; height: 60px; object-fit: contain; }
     .ih__icons strong { font: 700 20px/26px var(--font-ui); }
     .ih__icons span { font: 400 15px/22px var(--font-ui); }
+    /* dark "About Us" hero measured on the reference at 1440: title at +110, 719px quiz frame, icon band below */
+    .ih--dark { padding: 110px 20px 61px; }
+    .ih--dark .ih__title { font-size: 56px; line-height: 65px; }
+    .ih--dark .ih__sub { margin-top: 60px; font-size: 40px; line-height: 30px; }
+    .ih--dark .ih__quiz { max-width: 719px; margin-top: 40px; padding: 40px 10px 20px; border: 10px solid #cb4c46; background: #fff; }
+    .ih--dark .ih__icons { max-width: 1140px; margin-top: 68px; gap: 30px; }
+    .ih--dark .ih__icons img { width: 87px; height: 86px; }
+    .ih--dark .ih__icons strong { font: 700 25px/30px var(--font-ui); }
+    .ih--dark .ih__icons span { font: 700 17px/28px var(--font-ui); }
 
     .iir { background: #fff; padding: 40px 20px; }
     .iir__grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; text-align: center; }
@@ -30,8 +39,8 @@
 
     /* story */
     .ist { padding: 50px 20px; background: #fff; }
-    .ist__grid { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-    .ist__col p { font: 400 16px/26px var(--font-ui); color: #333; margin-bottom: 18px; }
+    .ist__grid { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .ist__col p { font: 500 20px/32px var(--font-ui); color: #323232; margin-bottom: 14.4px; }
     .ist__img { width: 100%; height: 260px; object-fit: cover; border-radius: 10px; }
     .ist__welcome { margin-bottom: 24px; height: 220px; border-radius: 10px; background-size: cover; background-position: center; display: flex; align-items: center; padding: 30px; }
     .ist__welcome h2 { max-width: 300px; font: 700 28px/38px var(--font-ui); color: #fff; text-transform: uppercase; }
@@ -39,10 +48,10 @@
     .iwb { padding: 40px 20px 60px; background: #fff; }
     .iwb__box { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; background: var(--color-navy-950); border-radius: 15px; overflow: hidden; color: #fff; }
     .iwb__body { padding: 40px; }
-    .iwb__body h2 { font: 700 34px/42px var(--font-ui); }
-    .iwb__body ul { margin-top: 24px; list-style: disc; padding-left: 20px; display: grid; gap: 14px; }
-    .iwb__body strong { display: block; font: 700 17px/24px var(--font-ui); }
-    .iwb__body span { font: 400 15px/23px var(--font-ui); }
+    .iwb__body h2 { font: 700 40px/61.7px var(--font-ui); }
+    .iwb__body ul { margin-top: 20px; list-style: disc; padding-left: 40px; display: grid; gap: 14.4px; }
+    .iwb__body strong { display: block; font: 700 18px/32px var(--font-ui); }
+    .iwb__body span { font: 500 18px/32px var(--font-ui); }
     .iwb__media { background-size: cover; background-position: center; min-height: 420px; }
 
     /* testimonials */
@@ -198,7 +207,11 @@
         .ih--photo .ih__title { font-size: 32px; line-height: 40px; }
         .ih--photo .ih__sub { margin-top: 24px; font-size: 24px; line-height: 30px; }
         .ih--photo .ih__quiz { padding: 4px; border-width: 6px; }
-        .ih__icons, .iir__grid { grid-template-columns: 1fr; gap: 24px; }
+        .ih__icons, .iir__grid, .ih--dark .ih__icons { grid-template-columns: 1fr; gap: 24px; }
+        .ih--dark { padding-top: 50px; }
+        .ih--dark .ih__title { font-size: 36px; line-height: 44px; }
+        .ih--dark .ih__sub { margin-top: 24px; font-size: 24px; line-height: 30px; }
+        .ih--dark .ih__quiz { padding: 10px 4px; border-width: 6px; }
         .itt__track { --per: 1; }
         .irich--split .irich__body h2 { font-size: 36px; line-height: 44px; }
         .irich--split .irich__body p { font-size: 17px; line-height: 27px; }
@@ -208,5 +221,7 @@
         .ithx-hero h1 { font-size: 30px; line-height: 38px; }
         .post__title { font-size: 30px; line-height: 38px; }
         .iwb__body { padding: 30px 20px; }
+        .ist__col p, .iwb__body span { font-size: 17px; line-height: 28px; }
+        .iwb__body h2 { font-size: 30px; line-height: 40px; }
     }
 }
