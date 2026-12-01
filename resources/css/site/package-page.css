@@ -103,7 +103,12 @@
     .pk-scard hr { width: 60px; border: 0; border-top: 3px solid #b9bbc6; margin: 4px 0; }
     .pk-scard__name { font: 700 15.7px/24.65px 'Roboto', var(--font-ui); color: #000; }
     @media (max-width: 1024px) { .pk-summary { grid-template-columns: 1fr; } }
-    @media (max-width: 767px) { .pk-summary__cards { grid-template-columns: 1fr; } }
+    /* phones: one review at a time, swipeable (reference shows a single-slide widget) */
+    @media (max-width: 767px) {
+        .pk-summary { padding: 30px 20px; }
+        .pk-summary__cards { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding-bottom: 8px; }
+        .pk-summary__cards > * { flex: 0 0 100%; scroll-snap-align: start; }
+    }
     @media (max-width: 1024px) {
         .pk-panel { margin-inline: 10px; padding: 40px 30px; }
         .pk-offer__body { grid-template-columns: 1fr; }

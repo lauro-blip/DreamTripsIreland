@@ -212,6 +212,12 @@
         .ih--dark .ih__title { font-size: 36px; line-height: 44px; }
         .ih--dark .ih__sub { margin-top: 24px; font-size: 24px; line-height: 30px; }
         .ih--dark .ih__quiz { padding: 10px 4px; border-width: 6px; }
+        .ih--dark .ih__icons, .ih--dark .ih__sub { display: none; }
+        .ih--dark { padding-bottom: 40px; }
+        .ih--dark .ih__quiz { margin-top: 24px; }
+        .ist__col p { font-size: 16px; line-height: 26px; }
+        .ist__img { height: 220px; }
+        .ist__welcome { height: 160px; }
         .itt__track { --per: 1; }
         .irich--split .irich__body h2 { font-size: 36px; line-height: 44px; }
         .irich--split .irich__body p { font-size: 17px; line-height: 27px; }

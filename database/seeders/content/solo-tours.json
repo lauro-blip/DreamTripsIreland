@@ -137,7 +137,8 @@
     ],
     "images": [
      "images/wp/2025/05/group-148-1-682332559a83d-1.webp"
-    ]
+    ],
+    "hide_mobile": true
    },
    {
     "type": "st_promo",
@@ -298,7 +299,8 @@
       "url": "/12-unforgettable-reasons-to-travel-solo-through-ireland/",
       "icon_image": "images/wp/2025/05/Frame-1000008857-1.webp"
      }
-    ]
+    ],
+    "hide_mobile": true
    },
    {
     "type": "st_posts",
@@ -306,7 +308,8 @@
      "self-drive-vs-private-chauffeur-which-irish-tour-style-is-right-for-you-two-ways-to-see-ireland-one-unforgettable-journey",
      "gentle-adventures-7-senior-friendly-experiences-to-enjoy-in-ireland",
      "top-10-tips-for-senior-travelers-visiting-ireland"
-    ]
+    ],
+    "hide_mobile": true
    },
    {
     "type": "st_perks",

@@ -3,6 +3,11 @@
 
 @section('content')
     @foreach ($page->c('blocks', []) as $i => $block)
-        @includeIf('blocks.style.'.substr($block['type'], 3), ['b' => $block, 'i' => $i])
+        @if (! empty($block['hide_mobile']))
+            {{-- hidden on phones on the reference page --}}
+            <div class="st-hide-mobile">@includeIf('blocks.style.'.substr($block['type'], 3), ['b' => $block, 'i' => $i])</div>
+        @else
+            @includeIf('blocks.style.'.substr($block['type'], 3), ['b' => $block, 'i' => $i])
+        @endif
     @endforeach
 @endsection

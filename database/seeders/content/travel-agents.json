@@ -75,7 +75,8 @@
    {
     "type": "testimonials",
     "title": "Our Testimonials",
-    "placement": "home"
+    "placement": "home",
+    "layout": "carousel"
    },
    {
     "type": "guide"
