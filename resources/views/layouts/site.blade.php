@@ -68,7 +68,8 @@
 
     @include('partials.header', ['variant' => $headerVariant])
 
-    <main id="main">
+    {{-- x-data gives every content block an Alpine scope, so @click="$store.modal.open(...)" works anywhere --}}
+    <main id="main" x-data>
         @yield('content')
     </main>
 
