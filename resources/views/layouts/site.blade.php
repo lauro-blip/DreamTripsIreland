@@ -16,7 +16,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ $title }}</title>
     <meta name="description" content="{{ $description }}">
-    @if (! empty($seo['noindex']))
+    {{-- staging/local copies are never indexable, whatever the host's robots.txt says --}}
+    @if (! empty($seo['noindex']) || ! app()->isProduction())
         <meta name="robots" content="noindex, nofollow">
     @else
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
