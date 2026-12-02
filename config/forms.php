@@ -9,17 +9,15 @@
 return [
 
     'options' => [
-        // ISO region => label. The live site lists AU, CA, VI, US; GB/IE/NZ added for common markets.
+        // ISO region => label. Client request 2026-12-02: Australia, Canada, US Virgin Islands, United States only.
         'country_codes' => [
-            'US' => 'United States +1',
-            'CA' => 'Canada +1',
             'AU' => 'Australia +61',
-            'VI' => 'U.S. Virgin Islands +1-340',
-            'GB' => 'United Kingdom +44',
-            'IE' => 'Ireland +353',
-            'NZ' => 'New Zealand +64',
-            'ZZ' => 'Other (include + country code)',
+            'CA' => 'Canada +1',
+            'VI' => 'US Virgin Islands +1 340',
+            'US' => 'United States +1',
         ],
+        // dial prefix put in the phone field when a country is chosen (see forms.js)
+        'dial_prefix' => ['AU' => '+61 ', 'CA' => '+1 ', 'VI' => '+1 340 ', 'US' => '+1 '],
         'tour_type' => [
             'By coach with other travellers',
             'Driving yourself',

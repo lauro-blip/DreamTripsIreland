@@ -49,7 +49,7 @@
         </x-form.field>
         <div class="span-2 eform__phone">
             <x-form.field name="phone_country" label="Country Code" :uid="$uid" :err="$err" required select>
-                <select id="{{ $uid }}-phone_country" name="phone_country" autocomplete="tel-country-code" required>
+                <select id="{{ $uid }}-phone_country" name="phone_country" autocomplete="tel-country-code" required @change="onCountry($event)">
                     <option value="">- Country Code -</option>
                     @foreach ($o['country_codes'] as $v => $l)
                         <option value="{{ $v }}" @selected($old('phone_country') === $v)>{{ $l }}</option>
@@ -57,10 +57,10 @@
                 </select>
             </x-form.field>
             <x-form.field name="phone" label="Phone" :uid="$uid" :err="$err" required>
-                <input id="{{ $uid }}-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Phone" value="{{ $old('phone') }}" required maxlength="40">
+                <input id="{{ $uid }}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone" @blur="checkPhone()" value="{{ $old('phone') }}" required maxlength="40">
             </x-form.field>
         </div>
-        <p class="eform__hint span-2">US &amp; CANADA PLEASE INPUT PHONE NUMBER IN THIS FORMAT +1 456 456 4564</p>
+        <p class="eform__hint span-2">Choose your country code and it is added to your number for you.</p>
 
         <x-form.field name="tour_type" label="How do you prefer to travel?" :uid="$uid" :err="$err" select>
             <select id="{{ $uid }}-tour_type" name="tour_type">

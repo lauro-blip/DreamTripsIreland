@@ -45,7 +45,7 @@
             <input id="{{ $uid }}-email" name="email" type="email" autocomplete="email" placeholder="Email" value="{{ $old('email') }}" required maxlength="190">
         </x-form.field>
         <x-form.field name="phone_country" label="Country code" :uid="$uid" :err="$err" required select class="qf-cc">
-            <select id="{{ $uid }}-phone_country" name="phone_country" autocomplete="tel-country-code" required>
+            <select id="{{ $uid }}-phone_country" name="phone_country" autocomplete="tel-country-code" required @change="onCountry($event)">
                 <option value="">Country code</option>
                 @foreach ($o['country_codes'] as $v => $l)
                     <option value="{{ $v }}" @selected($old('phone_country') === $v)>{{ $l }}</option>
@@ -53,7 +53,7 @@
             </select>
         </x-form.field>
         <x-form.field name="phone" label="Phone" :uid="$uid" :err="$err" required class="qf-ph">
-            <input id="{{ $uid }}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="Phone" value="{{ $old('phone') }}" required maxlength="40">
+            <input id="{{ $uid }}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone" @blur="checkPhone()" value="{{ $old('phone') }}" required maxlength="40">
         </x-form.field>
         <x-form.field name="travel_date" label="Preferred travel date" :uid="$uid" :err="$err" class="qf-date">
             <input id="{{ $uid }}-travel_date" name="travel_date" type="text" inputmode="none" placeholder="Preferred travel date"

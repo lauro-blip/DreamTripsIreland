@@ -454,3 +454,20 @@
         .whychoose__grid.carousel__track, .payments__grid.carousel__track { grid-template-columns: 1fr 1fr; }
     }
 }
+
+@layer components {
+    /* last quiz step kept short (client request 2026-12-02): names side by side, phone on one row, small request box */
+    .quiz__contact { grid-template-columns: 1fr 1fr; gap: 8px 10px; }
+    .quiz__contact .eform__phone { grid-template-columns: 170px 1fr; gap: 10px; }
+    .quiz__contact input, .quiz__contact select { height: 44px; }
+    .quiz__contact textarea { height: 56px; min-height: 56px; }
+    .quiz__contact + .eform__consent, .quiz__step--contact .eform__consent { margin-top: 10px; }
+    .quiz__step--contact .eform__captcha { margin-top: 12px; min-height: 0; }
+    .quiz__step--contact .eform__submit { height: 52px; margin-top: 12px; font-size: 20px; }
+    @media (max-width: 767px) {
+        .quiz__contact { grid-template-columns: 1fr 1fr; gap: 8px; }
+        .quiz__contact .eform__phone { grid-template-columns: 118px 1fr; gap: 8px; }
+        .quiz__contact .eform__chev { top: 14px; }
+        .quiz__contact .eform__phone select { padding-left: 8px; padding-right: 28px; font-size: 13px; }
+    }
+}

@@ -58,19 +58,19 @@
     {{-- final step: contact details --}}
     <fieldset class="quiz__step quiz__step--contact" data-step="{{ $total }}" x-show="step === {{ $total }}" @if (! $isOld) x-cloak @endif>
         <legend class="eform__label">Your contact details</legend>
-        <div class="eform__grid eform--compact" style="grid-template-columns:1fr">
+        <div class="eform__grid quiz__contact">
             <x-form.field name="first_name" label="First Name" :uid="$uid" :err="$err" required>
                 <input id="{{ $uid }}-first_name" name="first_name" type="text" autocomplete="given-name" placeholder="First Name" value="{{ $isOld ? old('first_name') : '' }}" required maxlength="100">
             </x-form.field>
             <x-form.field name="last_name" label="Last Name" :uid="$uid" :err="$err" required>
                 <input id="{{ $uid }}-last_name" name="last_name" type="text" autocomplete="family-name" placeholder="Last Name" value="{{ $isOld ? old('last_name') : '' }}" required maxlength="100">
             </x-form.field>
-            <x-form.field name="email" label="Email" :uid="$uid" :err="$err" required>
+            <x-form.field name="email" label="Email" :uid="$uid" :err="$err" required class="span-2">
                 <input id="{{ $uid }}-email" name="email" type="email" autocomplete="email" placeholder="Email" value="{{ $isOld ? old('email') : '' }}" required maxlength="190">
             </x-form.field>
-            <div class="eform__phone">
+            <div class="eform__phone span-2">
                 <x-form.field name="phone_country" label="Country Code" :uid="$uid" :err="$err" required select>
-                    <select id="{{ $uid }}-phone_country" name="phone_country" required>
+                    <select id="{{ $uid }}-phone_country" name="phone_country" autocomplete="tel-country-code" required @change="onCountry($event)">
                         <option value="">- Country Code -</option>
                         @foreach (config('forms.options.country_codes') as $v => $l)
                             <option value="{{ $v }}" @selected($isOld && old('phone_country') === $v)>{{ $l }}</option>
@@ -78,12 +78,11 @@
                     </select>
                 </x-form.field>
                 <x-form.field name="phone" label="Phone" :uid="$uid" :err="$err" required>
-                    <input id="{{ $uid }}-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Phone" value="{{ $isOld ? old('phone') : '' }}" required maxlength="40">
+                    <input id="{{ $uid }}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone" @blur="checkPhone()" value="{{ $isOld ? old('phone') : '' }}" required maxlength="40">
                 </x-form.field>
             </div>
-            <p class="eform__hint">US &amp; CANADA PLEASE INPUT PHONE NUMBER IN THIS FORMAT +1 456 456 4564</p>
-            <x-form.field name="special_requests" label="Special Request" :uid="$uid" :err="$err">
-                <textarea id="{{ $uid }}-special_requests" name="special_requests" rows="7" placeholder="Special Request" maxlength="3000">{{ $isOld ? old('special_requests') : '' }}</textarea>
+            <x-form.field name="special_requests" label="Special Request" :uid="$uid" :err="$err" class="span-2">
+                <textarea id="{{ $uid }}-special_requests" name="special_requests" rows="2" placeholder="Special request (optional)" maxlength="3000">{{ $isOld ? old('special_requests') : '' }}</textarea>
             </x-form.field>
         </div>
         @include('components.form.consent-and-submit', ['uid' => $uid, 'err' => $err, 'submitLabel' => 'Submit'])

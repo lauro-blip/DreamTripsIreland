@@ -19,6 +19,29 @@ function loadRecaptcha() {
     return recaptchaPromise;
 }
 
+/* Phone: the chosen country's dial code goes straight into the phone field, then the number is checked
+   (server-side libphonenumber stays authoritative). Longest prefix first so "+1 340" wins over "+1". */
+const DIAL = { AU: '+61 ', CA: '+1 ', VI: '+1 340 ', US: '+1 ' };
+const stripDial = (v, code) => {
+    const t = v.trim().replace(/[\s-]/g, '');
+    const p = (DIAL[code] || '').trim().replace(/\s/g, '');
+    return p && t.startsWith(p) ? t.slice(p.length) : v.trim();
+};
+function phoneProblem(country, value) {
+    const compact = value.replace(/[\s().-]/g, '');
+    if (!compact || compact === DIAL[country]?.trim()) return 'Please enter your phone number.';
+    if (!/^\+?\d+$/.test(compact)) return 'Phone numbers can only contain digits, spaces and +.';
+    const digits = compact.replace(/^\+/, '');
+    if (country === 'AU') {
+        const n = digits.replace(/^610?/, '');
+        return /^[2-578]\d{8}$/.test(n) ? '' : 'Please enter a valid Australian number, e.g. +61 412 345 678.';
+    }
+    const n = digits.replace(/^1/, '');
+    if (!/^[2-9]\d{2}[2-9]\d{6}$/.test(n)) return 'Please enter a valid number with area code, e.g. +1 456 456 4564.';
+    if (country === 'VI' && !n.startsWith('340')) return 'US Virgin Islands numbers start with +1 340.';
+    return '';
+}
+
 const csrf = () => document.querySelector('meta[name="csrf-token"]')?.content;
 
 export function enquiryForm(formKey) {
@@ -29,6 +52,7 @@ export function enquiryForm(formKey) {
         busy: false,
         widgetId: null,
         packageName: '',
+        prevCountry: '',
 
         init() {
             // link inputs to their error messages for screen readers
@@ -66,6 +90,26 @@ export function enquiryForm(formKey) {
             }
         },
 
+        /* country chosen: put its dial code in the phone field (replacing any earlier one), keep what was typed */
+        onCountry(e) {
+            const input = this.$root.querySelector('input[name="phone"]');
+            const code = e.target.value;
+            if (!input || !DIAL[code]) return;
+            input.value = DIAL[code] + stripDial(input.value, this.prevCountry);
+            this.prevCountry = code;
+            input.focus();
+            input.setSelectionRange(input.value.length, input.value.length);
+            this.errors = { ...this.errors, phone: '' };
+        },
+
+        checkPhone() {
+            const input = this.$root.querySelector('input[name="phone"]');
+            const code = this.$root.querySelector('select[name="phone_country"]')?.value;
+            if (!input || !DIAL[code] || !input.value.trim()) return;
+            if (input.value.trim().startsWith('+61 0')) input.value = input.value.replace('+61 0', '+61 ');
+            this.errors = { ...this.errors, phone: phoneProblem(code, input.value) };
+        },
+
         async renderCaptcha() {
             const slot = this.$refs.captcha;
             if (!slot || this.widgetId !== null || !slot.offsetParent) return;
@@ -81,6 +125,16 @@ export function enquiryForm(formKey) {
             const form = event.target;
             this.errors = {};
             this.summary = '';
+
+            const code = form.querySelector('select[name="phone_country"]')?.value;
+            const phone = form.querySelector('input[name="phone"]');
+            if (DIAL[code] && phone && phoneProblem(code, phone.value)) {
+                this.errors = { phone: phoneProblem(code, phone.value) };
+                this.summary = 'Please correct the highlighted fields below.';
+                if (this.step !== undefined && this.total) this.step = this.total;
+                this.$nextTick(() => phone.focus());
+                return;
+            }
 
             const data = new FormData(form);
             if (this.$refs.captcha) {
