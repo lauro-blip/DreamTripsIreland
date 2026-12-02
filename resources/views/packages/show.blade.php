@@ -141,7 +141,7 @@
                     <figure class="pk-rcard">
                         @if ($r->avatar)<x-img :src="$r->avatar" alt="" sizes="55px" class="pk-rcard__avatar" />@endif
                         <figcaption class="pk-rcard__name">{{ $r->name }}</figcaption>
-                        <span class="pk-stars pk-rcard__stars" aria-label="{{ $r->rating }} out of 5 stars">@for ($i = 0; $i < $r->rating; $i++)<x-icon name="star" />@endfor</span>
+                        <span class="pk-stars pk-rcard__stars" role="img" aria-label="{{ $r->rating }} out of 5 stars">@for ($i = 0; $i < $r->rating; $i++)<x-icon name="star" />@endfor</span>
                         <p class="pk-rcard__date">{{ $r->date_label }}</p>
                         <blockquote class="pk-rcard__text">{{ \Illuminate\Support\Str::limit($r->body, 220) }}</blockquote>
                     </figure>
@@ -165,7 +165,7 @@
                 <p class="pk-post__meta"><span>{{ $post->categories->first()?->name }}</span><time datetime="{{ $post->published_at?->toDateString() }}">{{ $post->published_at?->format('F j, Y') }}</time></p>
                 <h3 class="pk-post__title"><a href="{{ $post->url() }}">{{ $post->title }}</a></h3>
                 <hr>
-                <a href="{{ $post->url() }}" class="pk-post__more">Read More</a>
+                <a href="{{ $post->url() }}" class="pk-post__more">Read More<span class="sr-only"> about {{ $post->title }}</span></a>
             </article>
         @endforeach
     </div>

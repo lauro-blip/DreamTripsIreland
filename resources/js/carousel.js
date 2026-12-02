@@ -20,15 +20,23 @@ export function carousel({ autoplay = 0, loop = true } = {}) {
         raf: 0,
         init() {
             this.track = this.$refs.track;
-            // measure after the first paint so start-up doesn't force a synchronous layout per carousel
-            requestAnimationFrame(() => this.measure());
+            // Measure only when the carousel is near the screen: a page has ~10 carousels and measuring each at start-up
+            // forces a layout per carousel. go()/resize measure on demand too.
+            if ('IntersectionObserver' in window) {
+                const io = new IntersectionObserver((entries) => {
+                    if (entries.some((e) => e.isIntersecting)) { io.disconnect(); this.measure(); }
+                }, { rootMargin: '400px' });
+                io.observe(this.$el);
+            } else {
+                requestAnimationFrame(() => this.measure());
+            }
             // scroll -> at most one index sync per frame, using the cached slide width (no forced layout per event)
             this.track.addEventListener('scroll', () => {
                 if (this.raf) return;
                 this.raf = requestAnimationFrame(() => { this.raf = 0; this.sync(); });
             }, { passive: true });
             let rt;
-            window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => this.measure(), 150); }, { passive: true });
+            window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (this.step) this.measure(); }, 150); }, { passive: true });
             if (autoplay && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
                 // autoplay only while the carousel is on screen
                 if ('IntersectionObserver' in window) {
@@ -65,6 +73,7 @@ export function carousel({ autoplay = 0, loop = true } = {}) {
             if (this.index >= this.maxIndex && this.target > this.maxIndex) this.index = this.target;
         },
         go(i) {
+            if (!this.step) this.measure();
             const s = this.slides();
             if (!s.length) return;
             if (loop) i = (i + this.pages) % this.pages;

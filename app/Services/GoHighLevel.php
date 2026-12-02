@@ -29,6 +29,9 @@ class GoHighLevel
         'dti_travel_period' => ['DTI Travel Period', 'TEXT'],
         'dti_group_size' => ['DTI Group Size', 'TEXT'],
         'dti_nights' => ['DTI Nights', 'TEXT'],
+        'dti_budget' => ['DTI Budget', 'TEXT'],
+        'dti_cta_button' => ['DTI Button Clicked', 'TEXT'],
+        'dti_cta_location' => ['DTI Button Location', 'TEXT'],
         'dti_second_quote' => ['DTI Second Quote Preference', 'TEXT'],
         'dti_special_requests' => ['DTI Special Requests', 'LARGE_TEXT'],
         'dti_quiz_answers' => ['DTI Quiz Answers', 'LARGE_TEXT'],
@@ -147,6 +150,9 @@ class GoHighLevel
             'dti_travel_period' => $e->travel_period,
             'dti_group_size' => $e->group_size,
             'dti_nights' => $e->nights,
+            'dti_budget' => $e->budget,
+            'dti_cta_button' => $e->cta_button,
+            'dti_cta_location' => $e->cta_location,
             'dti_second_quote' => $e->second_quote,
             'dti_special_requests' => $e->special_requests,
             'dti_quiz_answers' => $e->quiz_answers ? collect($e->quiz_answers)->map(fn ($v, $k) => Str::headline($k).': '.$v)->implode("\n") : null,
@@ -180,7 +186,7 @@ class GoHighLevel
             'email' => $e->email,
             'phone' => $e->phone_e164,
             'source' => 'Website: '.$e->form_name,
-            'tags' => array_values(array_filter(['website enquiry', $e->tour_type ? Str::lower($e->tour_type) : null, $e->form_key === 'hero_quiz' ? 'quiz' : null])),
+            'tags' => array_values(array_filter(['website enquiry', $e->tour_type ? Str::lower($e->tour_type) : null, $e->form_key === 'hero_quiz' ? 'quiz' : null, $e->ctaTag()])),
             'customFields' => $custom,
         ], fn ($v) => $v !== null);
     }
@@ -207,6 +213,7 @@ class GoHighLevel
         $contactId = $this->upsertContact($this->enquiryPayload($e));
         $note = "Website enquiry #{$e->id} ({$e->form_name})"
             .($e->package_name ? "\nPackage: {$e->package_name}" : '')
+            .($e->cta_button ? "\nButton clicked: {$e->cta_button}".($e->cta_location ? " ({$e->cta_location})" : '') : '')
             .($e->special_requests ? "\nSpecial requests: {$e->special_requests}" : '');
         try {
             $this->addNote($contactId, $note);

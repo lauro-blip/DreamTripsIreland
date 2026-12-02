@@ -54,7 +54,11 @@ class EnquiryRequest extends FormRequest
             'travel_period' => ['nullable', Rule::in($core('travel_period'))],
             'destination_country' => ['nullable', Rule::in($core('destination_country'))],
             'nights' => ['nullable', Rule::in($o['nights'])],
+            'budget' => ['nullable', Rule::in($o['budget'])],
             'second_quote' => ['nullable', Rule::in($o['second_quote'])],
+            // which button opened the popup (set by the page script; free text, shown in the admin and sent to the CRM as a tag)
+            'cta_button' => ['nullable', 'string', 'max:120'],
+            'cta_location' => ['nullable', 'string', 'max:120'],
             'special_requests' => ['nullable', 'string', 'max:3000'],
             'quiz' => $custom ? ['nullable', 'array:'.implode(',', array_column($custom, 'key'))] : ['prohibited'],
         ];

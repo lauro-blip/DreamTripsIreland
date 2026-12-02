@@ -1,18 +1,81 @@
-/* Quote modals — measured from #instant-quote-popup / #save-1000-quote. */
+/*
+ * Popup enquiry forms. Layout copied from the GoAustriaTours popup (cream card, accent top rule, small eyebrow,
+ * serif headline, white bordered fields, one full-width button) in the Dream Trips colours.
+ * Markup: partials/modals.blade.php + components/popup-form.blade.php.
+ */
 @layer components {
-    .qmodal { position: fixed; inset: 0; z-index: 100; display: flex; align-items: flex-start; justify-content: center; padding: 36px 10px; overflow-y: auto; }
-    .qmodal__overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, .65); }
-    .qmodal__box { position: relative; width: 750px; max-width: 100%; background: #fff; border-radius: 18px; padding: 28px 32px; box-shadow: 0 30px 80px rgba(0, 0, 0, .25); font-family: var(--font-system); color: #333; }
-    .qmodal__close { position: absolute; top: 16px; right: 16px; width: 50px; height: 50px; border-radius: 50%; border: 0; background: transparent; color: #5f5f5f; font-size: 22px; line-height: 33px; }
-    .qmodal__close:hover { background: #f2f2f2; }
-    .qmodal__head { text-align: center; margin-bottom: 24px; }
-    .qmodal__pill { display: inline-block; min-width: 280px; padding: 6px 16px; border-radius: 999px; background: #fff3e6; color: #ea9216; font: 600 14px/21px var(--font-ui); letter-spacing: 1.5px; text-transform: uppercase; }
-    .qmodal__title { margin-top: 12px; font: 700 26px/33.8px var(--font-system); text-transform: uppercase; color: #333; }
-    .qmodal__title .hl { color: #ea9216; }
+    .qmodal { position: fixed; inset: 0; z-index: 100; display: flex; align-items: flex-start; justify-content: center; padding: 24px 10px; overflow-y: auto; overscroll-behavior: contain; }
+    .qmodal__overlay { position: fixed; inset: 0; background: rgba(0, 28, 37, .7); backdrop-filter: blur(3px); }
+    .qmodal__box { position: relative; width: 640px; max-width: 100%; margin-block: auto; background: var(--color-cream); border-top: 4px solid var(--color-orange); padding: 26px 32px 28px; box-shadow: 0 30px 80px rgba(0, 0, 0, .3); font-family: var(--font-ui); color: #333; }
+    .qmodal__close { position: absolute; top: 12px; right: 14px; z-index: 2; width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: var(--color-green-950); font-size: 28px; line-height: 38px; transition: background .2s, color .2s; }
+    .qmodal__close:hover { background: var(--color-orange); color: #fff; }
+    .qmodal__close:focus-visible { outline: 2px solid var(--color-orange); outline-offset: 2px; }
+    .qmodal__head { text-align: center; margin-bottom: 16px; padding-inline: 8px; }
+    .qmodal__head:focus { outline: none; }
+    .qmodal__pill { display: block; font: 600 11px/16px var(--font-ui); letter-spacing: .22em; text-transform: uppercase; color: var(--color-orange-deep); }
+    .qmodal__title { margin-top: 8px; font: 700 26px/34px var(--font-serif); color: var(--color-green-950); }
+    .qmodal__title .hl { color: var(--color-orange-deep); }
+
+    /* fields: 12-column grid; classes come from components/popup-form.blade.php */
+    .qmodal .eform--popup .qf-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 10px; }
+    .qmodal .eform--popup .eform__field { min-width: 0; }
+    .qmodal .eform--popup .qf-half { grid-column: span 6; }
+    .qmodal .eform--popup .qf-wide { grid-column: 1 / -1; }
+    .qmodal .eform--popup .qf-cc { grid-column: span 4; }
+    .qmodal .eform--popup .qf-ph { grid-column: span 8; }
+    .qmodal .eform--popup .qf-date, .qmodal .eform--popup .qf-prefer { grid-column: span 6; }
+    .qmodal .eform--popup .qf-third { grid-column: span 4; }
+    .qmodal .eform--popup input[type="text"], .qmodal .eform--popup input[type="email"], .qmodal .eform--popup input[type="tel"], .qmodal .eform--popup input[type="date"], .qmodal .eform--popup select, .qmodal .eform--popup textarea {
+        height: 46px; padding: 10px 14px; background: #fff; border: 1px solid #d6d1c4; font: 400 14.5px/22px var(--font-ui); color: #333;
+    }
+    .qmodal .eform--popup select { padding: 10px 28px 10px 12px; font-size: 14px; text-overflow: ellipsis; }
+    .qmodal .eform--popup textarea { height: 62px; padding-top: 11px; resize: vertical; }
+    .qmodal .eform--popup input:focus, .qmodal .eform--popup select:focus, .qmodal .eform--popup textarea:focus { outline: 0; border-color: var(--color-green-950); box-shadow: 0 0 0 3px rgba(255, 158, 13, .35); }
+    .qmodal .eform--popup .eform__chev { right: 9px; top: 15px; width: 15px; }
+    .qmodal .eform--popup .eform__package { margin: 0 0 10px; text-align: center; font-size: 14px; }
+    .qmodal .eform--popup .eform__consent { grid-template-columns: 18px 1fr; gap: 10px; margin-top: 12px; }
+    .qmodal .eform--popup .eform__consent label { font: 400 11.5px/17px var(--font-ui); color: #666; }
+    .qmodal .eform--popup .eform__consent a { color: inherit; text-decoration: underline; }
+    .qmodal .eform--popup .eform__captcha { display: flex; justify-content: center; margin-top: 12px; min-height: 78px; }
+    .qmodal .eform--popup .eform__submit { height: 50px; margin-top: 12px; border-radius: 0; background: var(--color-orange); color: var(--color-green-950); font: 700 14px/1 var(--font-ui); letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+    .qmodal .eform--popup .eform__submit:hover { background: #e68a00; }
+    .qmodal .eform--popup .eform__submit:disabled { cursor: wait; }
+
     @media (max-width: 767px) {
-        .qmodal__box { padding: 20px 16px; }
-        .qmodal__close { top: 16px; right: 16px; }
-        .qmodal__pill { font-size: 12px; line-height: 18px; padding: 5px 12px; min-width: 0; width: 280px; max-width: 80%; }
-        .qmodal__title { font-size: 20px; line-height: 26px; }
+        .qmodal { padding: 10px 8px; }
+        .qmodal__box { padding: 20px 14px 18px; }
+        .qmodal__close { top: 8px; right: 8px; }
+        .qmodal__head { margin-bottom: 14px; padding-inline: 30px; }
+        .qmodal__title { margin-top: 4px; font-size: 21px; line-height: 27px; }
+        .qmodal .eform--popup .qf-grid { gap: 8px; }
+        .qmodal .eform--popup .eform__package { margin-bottom: 8px; font-size: 13px; }
+        .qmodal .eform--popup .qf-cc { grid-column: span 5; }
+        .qmodal .eform--popup .qf-ph { grid-column: span 7; }
+        /* phones: date + budget share a row, then travel style, then nights + people (saves a row of height) */
+        .qmodal .eform--popup .qf-date, .qmodal .eform--popup .qf-budget, .qmodal .eform--popup .qf-third { grid-column: span 6; }
+        .qmodal .eform--popup .qf-prefer { grid-column: 1 / -1; }
+        .qmodal .eform--popup .qf-date { order: 10; }
+        .qmodal .eform--popup .qf-budget { order: 11; }
+        .qmodal .eform--popup .qf-prefer { order: 12; }
+        .qmodal .eform--popup .qf-third:not(.qf-budget) { order: 13; }
+        .qmodal .eform--popup .qf-wide:last-child { order: 20; }
+        .qmodal .eform--popup input[type="text"], .qmodal .eform--popup input[type="email"], .qmodal .eform--popup input[type="tel"], .qmodal .eform--popup input[type="date"], .qmodal .eform--popup select, .qmodal .eform--popup textarea { height: 42px; padding: 9px 11px; font-size: 14px; }
+        .qmodal .eform--popup select { padding-right: 26px; font-size: 13.5px; }
+        .qmodal .eform--popup .eform__chev { right: 9px; top: 14px; }
+        .qmodal .eform--popup textarea { height: 48px; }
+        .qmodal .eform--popup .eform__consent label { font-size: 11px; line-height: 16px; }
+        .qmodal .eform--popup .eform__captcha { transform: scale(.92); transform-origin: 50% 0; min-height: 72px; }
+    }
+    @media (max-height: 860px) and (max-width: 767px) { .qmodal__pill { display: none; } }
+    /* laptop-height screens: trim the extras so the whole popup stays in view */
+    @media (min-width: 768px) and (max-height: 830px) {
+        .qmodal { padding-block: 10px; }
+        .qmodal__box { padding: 14px 32px 16px; }
+        .qmodal__pill { display: none; }
+        .qmodal__head { margin-bottom: 10px; }
+        .qmodal__title { margin-top: 0; font-size: 22px; line-height: 28px; }
+        .qmodal .eform--popup .qf-grid { gap: 8px; }
+        .qmodal .eform--popup textarea { height: 46px; }
+        .qmodal .eform--popup .eform__consent, .qmodal .eform--popup .eform__captcha, .qmodal .eform--popup .eform__submit { margin-top: 8px; }
     }
 }

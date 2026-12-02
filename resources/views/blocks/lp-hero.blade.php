@@ -11,8 +11,17 @@
             @elseif (! empty($b['badge']))
                 <p class="lph__badge"><i class="icon icon-star-1" aria-hidden="true"></i>{{ $b['badge'] }}</p>
             @endif
-            <h1 class="lph__title" id="lph-title-{{ $i }}">{{ $b['title'] }} <span>{{ $b['title_highlight'] }}</span></h1>
-            <p class="lph__text">{{ $b['text'] }}</p>
+            <h1 class="lph__title" id="lph-title-{{ $i }}">{{ $b['title'] }} <span>{{ $b['title_highlight'] ?? '' }}</span></h1>
+            @if (! empty($b['text']))<p class="lph__text">{{ $b['text'] }}</p>@endif
+            @if (! empty($b['quote']['text']))
+                <figure class="lph__quote">
+                    @if (! empty($b['quote']['avatar']))<x-img :src="$b['quote']['avatar']" alt="" sizes="96px" class="lph__avatar" />@endif
+                    <div>
+                        <blockquote>{{ $b['quote']['text'] }}</blockquote>
+                        <figcaption>- {{ $b['quote']['name'] }}</figcaption>
+                    </div>
+                </figure>
+            @endif
             @if (! empty($b['bullets']))
                 <ul class="lph__bullets">
                     @foreach ($b['bullets'] as $bullet)

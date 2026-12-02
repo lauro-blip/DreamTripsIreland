@@ -215,4 +215,38 @@ class EnquiryFormTest extends TestCase
 
         $this->get('/thank-you/')->assertOk()->assertDontSee('generate_lead', false);
     }
+
+    public function test_popup_fields_and_the_clicked_button_are_stored_and_sent_to_the_crm_as_a_tag(): void
+    {
+        config(['site.ghl.token' => 'test-token', 'site.ghl.location_id' => 'loc123']);
+        Http::fake([
+            'services.leadconnectorhq.com/contacts/upsert' => Http::response(['contact' => ['id' => 'c_1']]),
+            'services.leadconnectorhq.com/*' => Http::response(['ok' => true]),
+        ]);
+
+        $this->postJson('/enquiries', $this->payload([
+            'nights' => '7', 'group_size' => '4', 'budget' => config('forms.options.budget')[1],
+            'cta_button' => 'Get A Quote', 'cta_location' => 'Package card',
+        ]))->assertOk();
+
+        $e = Enquiry::sole();
+        $this->assertSame('7', $e->nights);
+        $this->assertSame(config('forms.options.budget')[1], $e->budget);
+        $this->assertSame('Get A Quote', $e->cta_button);
+        $this->assertSame('Package card', $e->cta_location);
+        $this->assertSame('button: package card - get a quote', $e->ctaTag());
+
+        Http::assertSent(fn ($req) => str_ends_with($req->url(), '/contacts/upsert')
+            && in_array('button: package card - get a quote', $req['tags'], true)
+            && in_array('website enquiry', $req['tags'], true));
+    }
+
+    public function test_enquiry_without_a_button_gets_no_button_tag_and_a_bad_budget_is_rejected(): void
+    {
+        $this->postJson('/enquiries', $this->payload())->assertOk();
+        $this->assertNull(Enquiry::sole()->ctaTag());
+
+        $this->postJson('/enquiries', $this->payload(['email' => 'b@example.com', 'budget' => '1 million']))
+            ->assertStatus(422)->assertJsonValidationErrors(['budget']);
+    }
 }

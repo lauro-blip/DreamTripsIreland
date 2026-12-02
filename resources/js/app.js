@@ -12,11 +12,34 @@ Alpine.plugin([collapse, focus, intersect]);
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- stores ---------- */
+/* Which button opened the popup? Read from the click that triggered open(), so every existing button is tracked
+   without editing it. A button can override with data-cta="...", a section with data-cta-location="...". */
+const ctaClean = (s, n = 60) => (s || '').replace(/[\u2190-\u21FF\u203A\u00BB]+/g, ' ').replace(/[^\w\s&%$'?.,!-]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
+function detectCta() {
+    const t = window.event && window.event.target;
+    const el = t && t.closest ? t.closest('[data-cta], button, a, [role=button]') : null;
+    if (!el) return {};
+    const button = ctaClean(el.dataset.cta || el.getAttribute('aria-label') || el.textContent);
+    let location = el.closest('[data-cta-location]')?.dataset.ctaLocation;
+    if (!location) {
+        if (el.closest('.mmenu')) location = 'Mobile menu';
+        else if (el.closest('.sticky-cta')) location = 'Sticky bar';
+        else if (el.closest('.site-header')) location = 'Header';
+        else if (el.closest('.pcard, .spcard')) location = 'Package card';
+        else if (el.closest('footer')) location = 'Footer';
+        else {
+            const sec = el.closest('section');
+            location = ctaClean(sec?.querySelector('h1, h2, h3')?.textContent, 40) || (sec?.className || '').split(' ')[0] || '';
+        }
+    }
+    return { button, location: ctaClean(location, 50) };
+}
+
 Alpine.store('modal', {
     current: null,
     context: {},
     open(key, context = {}) {
-        this.context = context;
+        this.context = { ...context, cta: context.cta || detectCta() };
         this.current = key;
         window.dispatchEvent(new CustomEvent('modal-opened', { detail: { key, context } }));
     },

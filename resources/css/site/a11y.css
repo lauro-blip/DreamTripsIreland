@@ -1,0 +1,33 @@
+/*
+ * Colour-contrast fixes (WCAG AA, found by Lighthouse). Loaded last so it overrides the measured reference colours
+ * only where they fail: the brand orange #ff9e0d is ~2:1 against white, so
+ *   - text that sits ON orange (buttons, badges) is dark green instead of white (contrast ~7:1), and
+ *   - orange TEXT on a light background uses a darker orange ("ink", ~6:1).
+ * The orange itself is unchanged. Recorded in docs/reference/CONTENT_TO_CONFIRM.md.
+ */
+@layer components {
+    :root { --color-orange-ink: #a34700; --color-ink-dark: var(--color-green-950); }
+
+    /* white text on orange -> dark text */
+    .btn, .sticky-cta__btn, .cookie__btns button.is-primary, .mega-feature__btn, .payments__btn, .lpplan__btn,
+    .irich--split .st-btn-orange, .spcard__off, .pk-acc__item.is-open .pk-acc__btn { color: var(--color-ink-dark); }
+    .btn-dark, .btn-outline-white, .btn-outline-gold, .btn-enquire { color: #fff; }
+    .btn-enquire:hover, .btn-outline-gold:hover { color: var(--color-ink-dark); }
+    .btn-outline-white:hover { color: var(--color-green-900); }
+    .mmenu__btns button:first-child { color: var(--color-ink-dark); }
+
+    /* orange text on white / cream -> darker orange */
+    .eyebrow:not(.whybook__eyebrow), .stat__num, .stcard__tag, .eform__consent a, .st-btn-outline, .cookie__btns button:not(.is-primary),
+    .pk-acc__btn, .pk-acc__item.is-open .pk-acc__btn { color: var(--color-orange-ink); }
+    .pk-acc__item.is-open .pk-acc__btn { color: var(--color-orange-ink); }
+    .pk-acc__item:not(.is-open) .pk-acc__btn { color: var(--color-ink-dark); }
+    .cookie__btns button:not(.is-primary), .st-btn-outline { border-color: var(--color-orange-ink); }
+    .eform--popup .eform__consent a { color: inherit; }
+    .g-badge__score { color: #8a5a00; }
+    .pk-rcard__name, .pk-rcard__date, .pk-rcard__text { color: #595959; }
+    .pk-btn-green { background: #007a36; }
+    .pk-btn-green:hover { background: #006329; }
+    .compare__col--diy .compare__title span, .faq__q.is-open, .faq__item[open] > .faq__q, .icontact__cards strong { color: var(--color-orange-ink); }
+    .itt__date, .itt--carousel .itt__date { color: #666; }
+    .itt__more { color: #666; }
+}

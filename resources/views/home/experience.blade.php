@@ -17,7 +17,7 @@
                     </div>
                     <div class="xcard__body">
                         <p class="xcard__text">{{ $c['text'] }}</p>
-                        <a href="{{ u($c['url']) }}" class="link-arrow">More Info <i class="icon icon-right-arrow2" aria-hidden="true"></i></a>
+                        <a href="{{ u($c['url']) }}" class="link-arrow">More Info<span class="sr-only"> about {{ $c['title'] }}</span> <i class="icon icon-right-arrow2" aria-hidden="true"></i></a>
                         <div class="xcard__btns">
                             <button type="button" class="btn btn-card" @click="$store.modal.open('{{ $c['quote_modal'] }}')">Get A Quote</button>
                             <button type="button" class="btn btn-outline-gold" @click="$store.modal.open('{{ $c['question_modal'] }}')">Ask Us A Question</button>

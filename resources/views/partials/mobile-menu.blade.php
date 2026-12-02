@@ -47,7 +47,7 @@
                 <div class="mmenu__promo-body">
                     <a href="{{ $promo->url() }}" class="mmenu__promo-title">{{ $promo->title }}</a>
                     <span class="mmenu__promo-price">From {{ $promo->formatPrice($promo->price) }}</span>
-                    <a href="{{ $promo->url() }}" class="mmenu__promo-more">More Info...</a>
+                    <a href="{{ $promo->url() }}" class="mmenu__promo-more">More Info<span class="sr-only"> about {{ $promo->title }}</span>...</a>
                 </div>
             </div>
         @endif

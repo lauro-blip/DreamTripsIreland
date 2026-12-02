@@ -54,7 +54,7 @@
     .lpp { background: #fdfefe; padding-block: 90px; }
     .lpp .lp-lead { max-width: 660px; }
     .lpp__grid { margin-top: 34px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-    .lpp__grid .pcard { height: 684px; }
+    .lpp__grid .pcard { min-height: 684px; }
 
     /* coach categories */
     .lpc { background: #fff; padding-block: 90px; }
@@ -71,7 +71,7 @@
     .lpcta { padding-block: 90px; color: #fff; text-align: center; background-color: var(--color-green-950);
         background-image: radial-gradient(circle, rgba(0, 0, 0, 0) 20%, var(--color-green-950) 100%), repeating-linear-gradient(45deg, rgba(255, 255, 255, .02) 0, rgba(255, 255, 255, .02) 2px, transparent 2px, transparent 20px); }
     .lpcta__title { font: 800 42px/50.4px var(--font-ui); color: var(--color-orange); }
-    .lpcta__text { max-width: 990px; margin: 20px auto 0; font: 300 18px/27px var(--font-ui-tight); }
+    .lpcta__text { white-space: pre-line; max-width: 990px; margin: 20px auto 0; font: 300 18px/27px var(--font-ui-tight); }
     .lpcta__chips { margin-top: 35px; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 25px; }
     .lpcta__chips li { position: relative; padding-left: 22px; font: 400 16px/24px var(--font-ui); }
     .lpcta__chips li::before { content: ''; position: absolute; left: 0; top: 4px; width: 16px; height: 16px; background: url('/images/wp/2026/02/clover-e1770954403600.webp') center / contain no-repeat; }
@@ -174,5 +174,120 @@
         .lph__card-title { font-size: 20px; line-height: 26px; }
         .lph__card-review { padding: 6px; }
         .lph__quiz .quiz { min-height: 0; padding: 20px 10px; }
+    }
+}
+
+/*
+ * Blocks added for the rebuilt Tours for Women / Tours for Seniors pages (they now use the landing layout):
+ * hero quote, icon-image "why" cards, tag image in the CTA band, cards / tiles / info rows (lp_cards), checklist (lp_features),
+ * travel-guide teasers (lp_blog) and the magazine download band (lp_download). Same fonts and colours as the rest of the landing pages.
+ */
+@layer components {
+    .lpw .lp-h2, .lpk .lp-h2, .lpb .lp-h2, .lpp .lp-h2 { line-height: 1.14; text-wrap: balance; } /* long, wrapped headings on the Women / Seniors pages */
+    .lp-h2--small { font-size: 28px; line-height: 38px; font-weight: 700; max-width: 960px; margin-inline: auto; }
+
+    /* hero: customer quote under the intro text */
+    .lph__quote { display: grid; grid-template-columns: 84px 1fr; gap: 18px; align-items: center; padding: 16px; border-radius: 10px; background: rgba(0, 0, 0, .22); border: 1px solid rgba(255, 176, 0, .22); }
+    .lph__avatar { width: 84px; height: 84px; border-radius: 50%; border: 3px solid #fff; object-fit: cover; }
+    .lph__quote blockquote { font: italic 400 14px/22px var(--font-ui); color: #f5f5f5; }
+    .lph__quote figcaption { margin-top: 8px; font: 700 14px/18px var(--font-ui); }
+
+    /* why-choose: icon images, three-card rows, no-icon cards */
+    .lpw__img { width: 70px; height: 70px; object-fit: contain; }
+    .lpw__grid--3 { grid-template-columns: repeat(3, 1fr); }
+    .lpcta__tag { display: block; width: 150px; max-width: 40%; height: auto; margin: 0 auto 16px; }
+    .lpi__btn { align-self: flex-start; }
+    .pcard__desc { margin-top: 12px; font: 400 15px/22px var(--font-sans); color: #f5f5f5; }
+
+    /* cards / tiles / info rows */
+    .lpk { background: #fff; padding-block: 90px; }
+    .lpk--tiles, .lpk--info { background: #f5f5f5; }
+    .lpk__grid { margin-top: 40px; display: grid; gap: 24px; }
+    .lpk__grid--cards { grid-template-columns: repeat(3, 1fr); }
+    .lpk__card { display: flex; flex-direction: column; background: #fff; border: 1px solid rgba(4, 97, 65, .3); border-radius: 10px; overflow: hidden; box-shadow: 0 0 10px rgba(0, 0, 0, .08); }
+    .lpk__media { position: relative; height: 230px; }
+    .lpk__icon { position: absolute; left: 20px; bottom: -28px; width: 56px; height: 56px; padding: 10px; border-radius: 50%; background: var(--color-green-700); border: 3px solid #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, .2); object-fit: contain; }
+    .lpk__body { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 34px 22px 22px; }
+    .lpk__title { font: 700 22px/28px var(--font-ui); color: var(--color-navy-950); }
+    .lpk__text { font: 300 16px/24px var(--font-ui-tight); color: rgba(0, 0, 0, .77); }
+    .lpk__btns { margin-top: auto; padding-top: 14px; display: grid; gap: 10px; }
+    .lpk__btns .btn { height: 44px; }
+    .btn-card--outline { background: transparent; color: var(--color-green-700); border: 2px solid var(--color-green-700); }
+    .btn-card--outline:hover { background: var(--color-green-700); color: #fff; border-color: var(--color-green-700); }
+    .lpk__foot { margin-top: 40px; }
+    .lpk__grid--four, .lpk__grid--many { grid-template-columns: repeat(4, 1fr); }
+    .lpk__tile { position: relative; margin: 0; overflow: hidden; border-radius: 8px; background: #0b2213; min-height: 380px; }
+    .lpk__grid--many .lpk__tile { min-height: 260px; }
+    .lpk__tile-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+    .lpk__tile:hover .lpk__tile-img { transform: scale(1.06); }
+    .lpk__tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(0, 0, 0, .05) 40%, rgba(0, 0, 0, .85) 100%); }
+    .lpk__tile-cap { position: absolute; left: 16px; right: 16px; bottom: 16px; z-index: 1; display: flex; flex-direction: column; gap: 8px; color: #fff; }
+    .lpk__tile-title { font: 700 22px/26px var(--font-ui); }
+    .lpk__grid--many .lpk__tile-title { font-size: 18px; line-height: 22px; }
+    .lpk__tile-text { font: 400 15px/22px var(--font-ui-tight); }
+    .lpk__tile-btn { align-self: flex-start; padding: 10px 16px; border: 0; background: var(--color-orange); color: var(--color-ink-dark, #13331e); font: 700 13px/1 var(--font-ui); letter-spacing: .5px; text-transform: uppercase; }
+    .lpk__tile-btn:hover { background: #e68a00; }
+    .lpk__info { max-width: 900px; margin: 40px auto 0; display: grid; gap: 16px; }
+    .lpk__info li { display: flex; gap: 18px; align-items: center; padding: 18px 24px; background: #fff; border: 1px solid rgba(4, 97, 65, .25); border-radius: 10px; font: 400 18px/27px var(--font-ui-tight); color: var(--color-ink); }
+    .lpk__info-img { flex: none; width: 52px; height: 52px; object-fit: contain; }
+    .lpk__note { margin-top: 30px; text-align: center; font: 700 26px/34px var(--font-ui); color: var(--color-navy-950); }
+
+    /* checklist + image */
+    .lpf { background: #fff; padding-block: 90px; }
+    .lpf__inner { max-width: 1320px; margin-inline: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+    .lpf--solo .lpf__inner { grid-template-columns: 1fr; max-width: 900px; }
+    .lpf__title { font: 600 38px/44px var(--font-ui); color: #152822; }
+    .lpf__text { margin-top: 16px; font: 300 18px/27px var(--font-ui-tight); color: var(--color-ink); }
+    .lpf__sub { margin-top: 22px; font: 700 20px/28px var(--font-ui); color: var(--color-green-700); }
+    .lpf__list { margin-top: 24px; display: grid; gap: 18px; }
+    .lpf__list li { display: flex; gap: 16px; align-items: flex-start; }
+    .lpf__icon { flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--color-green-700); color: #fff; display: grid; place-items: center; font-size: 22px; }
+    .lpf__icon .ico-svg { width: 22px; height: 22px; fill: #fff; }
+    .lpf__list strong { font: 700 18px/24px var(--font-ui); color: var(--color-ink); }
+    .lpf__list p { margin-top: 4px; font: 300 16px/24px var(--font-ui-tight); color: rgba(0, 0, 0, .77); }
+    .lpf__img { width: 100%; height: auto; border-radius: 10px; }
+
+    /* travel-guide teasers */
+    .lpb { background: #f5f5f5; padding-block: 90px; }
+    .lpb__feat { margin-top: 40px; display: grid; gap: 24px; grid-template-columns: repeat(2, 1fr); }
+    .lpb__feat--3 { grid-template-columns: repeat(3, 1fr); }
+    .lpb__card { display: flex; flex-direction: column; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 0 10px rgba(0, 0, 0, .1); }
+    .lpb__img { width: 100%; height: 260px; object-fit: cover; }
+    .lpb__body { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 22px; }
+    .lpb__title { font: 700 22px/28px var(--font-ui); color: var(--color-navy-950); }
+    .lpb__text { font: 300 16px/24px var(--font-ui-tight); color: rgba(0, 0, 0, .77); }
+    .lpb .postcard__more { margin-top: auto; }
+    .lpb__posts { margin-top: 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .lpb__posts .postcard { height: 100%; }
+
+    /* magazine download band */
+    .lpdl { background: var(--color-green-950); color: #fff; padding-block: 70px; }
+    .lpdl__inner { max-width: 1100px; margin-inline: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .lpdl__covers { display: flex; justify-content: center; gap: 12px; }
+    .lpdl__covers img { max-width: 100%; height: auto; }
+    .lpdl__title { font: 800 38px/46px var(--font-ui); color: var(--color-orange); }
+    .lpdl__text { margin: 12px 0 0; font: 300 18px/27px var(--font-ui-tight); }
+    .lpdl__body .btn { margin-top: 24px; }
+
+    @media (max-width: 1024px) {
+        .lpw__grid--3 { grid-template-columns: 1fr 1fr; }
+        .lpk__grid--cards, .lpb__feat--3, .lpb__posts { grid-template-columns: 1fr 1fr; }
+        .lpk__grid--four, .lpk__grid--many { grid-template-columns: 1fr 1fr; }
+        .lpf__inner, .lpdl__inner { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 767px) {
+        .lph__quote { display: none; }
+        .lpk, .lpf, .lpb { padding-block: 45px; }
+        .lpdl { padding-block: 45px; }
+        .lpk__grid--cards, .lpb__feat, .lpb__feat--3, .lpb__posts { grid-template-columns: 1fr; }
+        .lpk__grid--four, .lpk__grid--many { grid-template-columns: 1fr 1fr; gap: 10px; }
+        .lpk__tile { min-height: 260px; }
+        .lpk__tile-title { font-size: 18px; line-height: 22px; }
+        .lpk__grid--four .lpk__tile-text { display: none; }
+        .lpk__note { font-size: 22px; line-height: 30px; }
+        .lpf__title, .lpdl__title { font-size: 28px; line-height: 34px; }
+        .lpcta__tag { width: 110px; }
+        .lp-h2--small { font-size: 22px; line-height: 30px; }
+        .lpk__info li { padding: 14px 16px; font-size: 16px; line-height: 24px; }
     }
 }

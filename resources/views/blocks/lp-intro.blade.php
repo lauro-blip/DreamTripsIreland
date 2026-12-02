@@ -5,9 +5,12 @@
         @endif
         <div class="lpi__body">
             <h2 class="lpi__title" id="lpi-{{ $i }}">{{ $b['title'] }}</h2>
-            @foreach ($b['paragraphs'] as $p)
+            @foreach ($b['paragraphs'] ?? [] as $p)
                 <p class="lpi__p">{!! $p !!}</p>
             @endforeach
+            @if (! empty($b['button']))
+                <div><button type="button" class="btn lpi__btn" @click="$store.modal.open('{{ $b['modal'] ?? 'quote' }}')">{{ $b['button'] }}</button></div>
+            @endif
         </div>
     </div>
 </section>

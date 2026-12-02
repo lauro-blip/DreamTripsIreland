@@ -45,6 +45,10 @@ export function enquiryForm(formKey) {
             if (store.current && store.current === this.formKey) {
                 const ctx = store.context || {};
                 if (this.$refs.packageId) this.$refs.packageId.value = ctx.id || '';
+                if (ctx.cta) { // which button opened this popup (saved with the enquiry and sent to the CRM as a tag)
+                    if (this.$refs.ctaButton) this.$refs.ctaButton.value = ctx.cta.button || '';
+                    if (this.$refs.ctaLocation) this.$refs.ctaLocation.value = ctx.cta.location || '';
+                }
                 this.packageName = ctx.name || '';
                 if (ctx.tourType) {
                     const sel = this.$el.querySelector('select[name="tour_type"]');

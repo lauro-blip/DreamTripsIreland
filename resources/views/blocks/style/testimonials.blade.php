@@ -12,7 +12,7 @@
                             <span class="stte__q" aria-hidden="true">”</span>
                             @if ($r->avatar)<x-img :src="$r->avatar" alt="" sizes="48px" class="stte__avatar" />@endif
                             <figcaption class="stte__name">{{ $r->name }}</figcaption>
-                            <span class="stars" aria-label="{{ $r->rating }} out of 5 stars">@for ($s = 0; $s < $r->rating; $s++)<x-icon name="star" />@endfor</span>
+                            <span class="stars" role="img" aria-label="{{ $r->rating }} out of 5 stars">@for ($s = 0; $s < $r->rating; $s++)<x-icon name="star" />@endfor</span>
                             <p class="stte__date">{{ $r->date_label }}</p>
                             <blockquote class="stte__text">{{ \Illuminate\Support\Str::limit($r->body, 200) }}</blockquote>
                         </figure>

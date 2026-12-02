@@ -17,7 +17,9 @@
             <span class="stars" aria-hidden="true">@for ($i = 0; $i < 5; $i++)<x-icon name="star" />@endfor</span>
             <p class="review-pill__text">{{ $h['review_pill'] }}</p>
         </div>
-        <h1 class="hero__title" id="hero-title">{{ $h['title'] }}<br><span>{{ $h['title_highlight'] }}</span></h1>
+        {{-- sub-pages that reuse the generic headline get their own H1 (the page name) and keep the headline as a styled paragraph --}}
+        @if (! empty($pageH1))<h1 class="sr-only">{{ $pageH1 }}</h1>@endif
+        <{{ ! empty($pageH1) ? 'p' : 'h1' }} class="hero__title" id="hero-title">{{ $h['title'] }}<br><span>{{ $h['title_highlight'] }}</span></{{ ! empty($pageH1) ? 'p' : 'h1' }}>
         @include('home.hero-quiz', ['quizHead' => $quizHead, 'quizPoints' => $quizPoints])
 
         @if ($h['micro'])

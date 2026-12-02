@@ -14,6 +14,8 @@
         'Travel period' => $enquiry->travel_period,
         'Group size' => $enquiry->group_size,
         'Nights' => $enquiry->nights,
+        'Budget' => $enquiry->budget,
+        'Button clicked' => $enquiry->cta_button ? $enquiry->cta_button.($enquiry->cta_location ? ' ('.$enquiry->cta_location.')' : '') : null,
         'Second quote' => $enquiry->second_quote,
         'Special requests' => $enquiry->special_requests,
     ] as $label => $value)

@@ -15,6 +15,9 @@
     img { height: auto; }
     a { color: inherit; text-decoration: none; }
     button { cursor: pointer; }
+    /* clickable form controls show the hand, not the arrow (quiz tiles, dropdowns, date picker, checkboxes) */
+    label[for], select, summary, input[type='radio'], input[type='checkbox'], input[type='date'], input[type='submit'], [role='button'] { cursor: pointer; }
+    :disabled { cursor: not-allowed; }
     :focus-visible { outline: 2px solid var(--color-orange); outline-offset: 2px; }
     [x-cloak] { display: none !important; }
 }

@@ -24,6 +24,9 @@
             {!! $row('Travel period', $e->travel_period) !!}
             {!! $row('Group size', $e->group_size) !!}
             {!! $row('Nights', $e->nights) !!}
+            {!! $row('Budget', $e->budget) !!}
+            {!! $row('Button clicked', $e->cta_button) !!}
+            {!! $row('Button location', $e->cta_location) !!}
             {!! $row('Second quote', $e->second_quote) !!}
             {!! $row('Special requests', $e->special_requests) !!}
             {!! $row('Received', $e->created_at->timezone($tz)->format('d M Y H:i')) !!}

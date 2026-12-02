@@ -110,7 +110,7 @@ class EnquiryAdminController extends Controller
     public function export(Request $request): StreamedResponse
     {
         $cols = ['id', 'created_at', 'status', 'form_name', 'first_name', 'last_name', 'email', 'phone_e164', 'tour_type', 'destination_country',
-            'travel_date', 'travel_period', 'group_size', 'nights', 'second_quote', 'package_name', 'special_requests',
+            'travel_date', 'travel_period', 'group_size', 'nights', 'budget', 'cta_button', 'cta_location', 'second_quote', 'package_name', 'special_requests',
             'consent_given', 'consent_version', 'consent_at', 'ip_address', 'page_url', 'ghl_status'];
         $attr = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'referrer', 'landing_page'];
         $query = $this->filtered($request);

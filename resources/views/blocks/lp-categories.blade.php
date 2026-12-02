@@ -17,7 +17,7 @@
                         @if (! empty($c['bullets']))
                             <ul class="lpc__bullets">@foreach ($c['bullets'] as $bl)<li>{{ $bl }}</li>@endforeach</ul>
                         @endif
-                        @if (! empty($c['url']))<a href="{{ u($c['url']) }}" class="link-arrow">More Info <i class="icon icon-right-arrow2" aria-hidden="true"></i></a>@endif
+                        @if (! empty($c['url']))<a href="{{ u($c['url']) }}" class="link-arrow">More Info<span class="sr-only"> about {{ $c['title'] }}</span> <i class="icon icon-right-arrow2" aria-hidden="true"></i></a>@endif
                         <div class="xcard__btns">
                             <button type="button" class="btn btn-card" @click="$store.modal.open('coach_quote')">Get A Quote</button>
                             <button type="button" class="btn btn-outline-gold" @click="$store.modal.open('coach_question')">Ask Us A Question</button>

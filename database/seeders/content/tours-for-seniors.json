@@ -1,103 +1,119 @@
 {
  "page": {
   "title": "Tours for Seniors",
-  "template": "style",
+  "template": "landing",
   "seo_title": "Tours for Seniors - DreamTripsIreland",
   "meta_description": null
  },
  "content": {
   "blocks": [
    {
-    "type": "st_hero",
-    "title": "Experience Ireland in Comfort — Crafted for Seniors",
-    "subtitle": "Relaxed pace, rich culture, and exceptional care—designed with you in mind.",
-    "image": "images/wp/2025/05/tour-for-senior-hero-68257ac23566b.webp",
+    "type": "lp_hero",
+    "badge": "",
+    "review_badge": true,
+    "title": "Experience Ireland in Comfort —",
+    "title_highlight": "Crafted for Seniors",
+    "text": "Relaxed pace, rich culture, and exceptional care—designed with you in mind.",
+    "bullets": [],
     "quote": {
      "text": "Our travel expert was Kyron and he provided exceptional service. He responded quickly, answered all questions, was very polite and likeable. I think what struck me the most was how passionate he was to ensure that your experience in Ireland would truly be your “Dream Vacation”. I highly recommend it!",
      "name": "Sandra Fowlow, USA",
      "avatar": "images/wp/2025/05/Sandra-Fowlow-USA.webp"
     },
-    "countdown": false,
-    "survey_subtitle": "",
-    "survey_title": "Complete the Survey Below"
+    "card_title": "Complete the Survey Below",
+    "card_note": "",
+    "image": "images/wp/2025/05/tour-for-senior-hero-68257ac23566b.webp"
    },
    {
-    "type": "st_features",
+    "type": "lp_why",
+    "eyebrow": "",
     "title": "Why Senior Travelers Feel at Home with Dream Trips Ireland",
     "text": "",
     "cards": [
      {
-      "icon": "music-player",
       "title": "Rich Experiences, Your Way",
-      "text": "Whether you want to enjoy a traditional music session in a quiet pub, visit historic sites, or take a scenic drive with photo stops, we offer enriching experiences at a pace that suits you."
+      "text": "Whether you want to enjoy a traditional music session in a quiet pub, visit historic sites, or take a scenic drive with photo stops, we offer enriching experiences at a pace that suits you.",
+      "icon": "music-player"
      },
      {
-      "icon": "svg:hand-holding-heart",
       "title": "Comfort Comes First",
-      "text": "You’ll stay in handpicked accommodations that combine Irish charm with real comfort—think walk-in showers, easily accessible rooms, and cozy lounges to relax in after a day of gentle exploring."
+      "text": "You’ll stay in handpicked accommodations that combine Irish charm with real comfort—think walk-in showers, easily accessible rooms, and cozy lounges to relax in after a day of gentle exploring.",
+      "icon": "social-care"
      },
      {
-      "icon": "car-1",
       "title": "Relaxed, Easy-going Travel",
-      "text": "Our tours are paced with care—no early-morning scrambles or long, exhausting drives. We believe in slow travel that lets you truly experience each place without feeling rushed."
+      "text": "Our tours are paced with care—no early-morning scrambles or long, exhausting drives. We believe in slow travel that lets you truly experience each place without feeling rushed.",
+      "icon": "car-1"
      },
      {
-      "icon": "clock",
       "title": "Safety, Clarity & Support",
-      "text": "From detailed itineraries to 7-day-a-week local support while you're in Ireland, we’re with you all the way. Need help? You’ll speak to a real person who genuinely cares—never a call center."
+      "text": "From detailed itineraries to 7-day-a-week local support while you're in Ireland, we’re with you all the way. Need help? You’ll speak to a real person who genuinely cares—never a call center.",
+      "icon": "clock"
      }
     ]
    },
    {
-    "type": "st_offer_band",
+    "type": "lp_cta",
     "title": "Inquire Now and Learn How to Save $1000",
-    "right_title": "Let’s Plan Your Dream Senior Tour of Ireland",
-    "text": "",
-    "button": "Save Up to $1,000 Now",
-    "modal": "quote",
-    "images": [
-     "images/wp/2025/04/group-147-67ff39ae3ccda.webp"
-    ]
+    "text": "Let’s Plan Your Dream Senior Tour of Ireland",
+    "chips": [],
+    "primary": "Save Up to $1,000 Now",
+    "primary_modal": "quote",
+    "secondary": "",
+    "image": "images/wp/2025/04/group-147-67ff39ae3ccda.webp"
    },
    {
-    "type": "st_split",
+    "type": "lp_intro",
     "title": "GET OUR EXCLUSIVE SENIOR TRAVEL DEALS",
-    "text": [
+    "paragraphs": [
      "From peaceful spiritual retreats to breathtaking coastal drives and charming village stays, our senior tours are thoughtfully tailored to your pace and passions.",
      "Enjoy the perfect blend of comfort, companionship, and cultural discovery—while we handle every detail for a worry-free Irish experience."
     ],
-    "button": "Get Your Exclusive Deal Now!",
-    "modal": "quote",
     "image": "images/wp/2025/05/couple-walking-canal-sallins-grand-canal-greenway-co-kildare-social-media-3-1-68385bb0ec73c.webp",
-    "image_side": "left"
+    "image_side": "left",
+    "button": "Get Your Exclusive Deal Now!",
+    "modal": "quote"
    },
    {
-    "type": "st_styles",
+    "type": "lp_cards",
+    "variant": "cards",
     "title": "Choose How You Want to Experience Ireland",
     "text": "Every senior traveler is unique—which is why we offer flexible travel styles to match your pace, preferences, and comfort level.",
     "cards": [
      {
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
       "title": "Self-Drive Adventures",
       "text": "For seniors who love the freedom of the open road—explore independently with the confidence of a detailed itinerary, 7 days a week support, and local recommendations. Great for couples or small groups …",
-      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp"
+      "image": "images/wp/2025/05/self-drive-dti-68355d3d29e54.webp",
+      "icon_image": "images/wp/2025/04/Layer_1.webp",
+      "quote_button": "Get a Quote",
+      "quote_modal": "quote",
+      "question_button": "Ask a Travel Expert",
+      "question_modal": "question"
      },
      {
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
       "title": "Guided Coach Tours",
       "text": "Relax in comfort with expertly guided tours aboard shared or private coaches. Perfect for senior groups seeking structure, cultural insights, and the joy of traveling together—without the stress of logistics …",
-      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp"
+      "image": "images/wp/2025/05/coach-tour-dti-68355d39ecead.webp",
+      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
+      "quote_button": "Get a Quote",
+      "quote_modal": "quote",
+      "question_button": "Ask a Travel Expert",
+      "question_modal": "question"
      },
      {
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
       "title": "Chauffeur-Driven Luxury Tours",
       "text": "Sit back, relax, and soak in the scenery while your private driver handles the rest. An ideal choice for travelers who want a leisurely, fully personalized experience with zero worries about driving or planning …",
-      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp"
+      "image": "images/wp/2025/05/chauffer-dti-68355d3a23e89.webp",
+      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
+      "quote_button": "Get a Quote",
+      "quote_modal": "quote",
+      "question_button": "Ask a Travel Expert",
+      "question_modal": "question"
      }
     ]
    },
    {
-    "type": "st_features_list",
+    "type": "lp_features",
     "title": "Why Seniors Love Private Chauffeur Tours",
     "text": "At Dream Trips Ireland, we offer both self-drive and private chauffeur options—but many senior travelers find that having a personal driver makes all the difference. Here’s why:",
     "subtitle": "",
@@ -123,7 +139,7 @@
       "text": "Want to linger at a castle, skip a stop, or enjoy an unplanned coffee with a view? With a private tour, the day is yours. Your driver adapts the schedule to suit your energy and interests."
      },
      {
-      "icon": "hand_shake",
+      "icon": "support1",
       "title": "Care You Can Feel",
       "text": "From handling luggage to opening doors or suggesting accessible options, our chauffeurs are trained to offer respectful, thoughtful assistance—so you feel looked after, not rushed."
      },
@@ -133,133 +149,134 @@
       "text": "Self-drive remains a great option for seniors who enjoy independence and setting their own pace. But for those who prefer comfort, care, and connection, a private chauffeur tour brings Ireland to life in the most relaxed and meaningful way."
      }
     ],
-    "images": [
-     "images/wp/2025/05/group-148-2-682592cb32b06-643x1024-2.webp"
-    ]
+    "image": "images/wp/2025/05/group-148-2-682592cb32b06-643x1024-2.webp"
    },
    {
-    "type": "st_promo",
+    "type": "lp_cta",
     "title": "Big Adventures, Even Bigger Savings",
-    "right_title": "2025 Summer Flash Sale",
-    "text": "Book your Senior Tour of Ireland now and save up to $1,000 on easy, enriching travel made just for you.",
-    "button": "Inquire Today for Your Offer",
-    "modal": "quote",
-    "images": [
-     "images/wp/2025/05/Group-136-1.webp",
-     "images/wp/2025/04/70015872-jema-ger-1640-07-1-removebg-preview-67e5516168a21.webp"
-    ]
+    "text": "2025 Summer Flash Sale\nBook your Senior Tour of Ireland now and save up to $1,000 on easy, enriching travel made just for you.",
+    "chips": [],
+    "primary": "Inquire Today for Your Offer",
+    "primary_modal": "quote",
+    "secondary": "",
+    "image": "images/wp/2025/05/Group-136-1.webp"
    },
    {
-    "type": "st_packages",
+    "type": "lp_packages",
     "title": "Best Packages for Senior Travelers",
     "text": "",
+    "modal": "quote",
     "cards": [
      {
+      "package": "live-in-luxury",
       "title": "Live in Luxury",
       "features": [
        "Free GPS",
        "Customised Itinerary",
        "7 Days Customer Support"
-      ],
-      "package": "live-in-luxury"
+      ]
      },
      {
+      "package": "relaxed-pace",
       "title": "Relaxed Pace",
       "features": [
        "Free GPS",
        "Customised Itinerary",
        "7 Days Customer Support"
       ],
-      "description": "Explore Ireland with this 9-night itinerary, starting at $999. Discover iconic landmarks like Blarney Castle and the Cliffs of Moher, while enjoying a perfect mix of guided tours and free time.",
-      "package": "relaxed-pace"
+      "description": "Explore Ireland with this 9-night itinerary, starting at $999. Discover iconic landmarks like Blarney Castle and the Cliffs of Moher, while enjoying a perfect mix of guided tours and free time."
      },
      {
+      "package": "the-full-circle",
       "title": "The Full Circle",
       "features": [
        "Free GPS",
        "Customised Itinerary",
        "7 Days Customer Support"
-      ],
-      "package": "the-full-circle"
+      ]
      }
-    ],
-    "note": ""
+    ]
    },
    {
-    "type": "st_packages",
+    "type": "lp_packages",
     "title": "These fully guided Coach Tours are perfect for solo travelers looking to experience Ireland in comfort and connection—complete with curated activities, expert guides, and likeminded adventurers.",
     "text": "",
+    "modal": "quote",
     "cards": [
      {
+      "package": "jewels-of-ireland",
       "title": "Jewels of Ireland",
       "features": [
        "Local Irish Guides",
        "5 Star Rated on Google",
        "Guaranteed Departures"
-      ],
-      "package": "jewels-of-ireland"
+      ]
      },
      {
+      "package": "irish-adventure",
       "title": "Irish Adventure",
       "features": [
        "Local Irish Guides",
        "Guaranteed Departures",
        "Expertly Designed Itineraries"
-      ],
-      "package": "irish-adventure"
+      ]
      },
      {
+      "package": "irish-gold",
       "title": "Irish Gold",
       "features": [
        "Local Irish Guides",
        "5 Star Rated on Google",
        "Guaranteed Departures"
-      ],
-      "package": "irish-gold"
+      ]
      }
-    ],
-    "note": ""
+    ]
    },
    {
-    "type": "st_destinations",
+    "type": "lp_cards",
+    "variant": "tiles",
     "title": "",
     "text": "",
-    "tiles": [
+    "label": "Destinations",
+    "tile_button": "Ask A Travel Expert",
+    "tile_modal": "question",
+    "cards": [
      {
       "title": "Dublin",
-      "image": "images/wp/2025/05/gaia-illuminated-sculpture-of-earth-trinity-college-old-library-dublin-city-social-media-680f65b6a4e91.webp",
-      "text": "Accessible, walkable, full of music, museums, and Irish warmth"
+      "text": "Accessible, walkable, full of music, museums, and Irish warmth",
+      "image": "images/wp/2025/05/gaia-illuminated-sculpture-of-earth-trinity-college-old-library-dublin-city-social-media-680f65b6a4e91.webp"
      },
      {
       "title": "Galway",
-      "image": "images/wp/2025/05/lough-nafooey-or-loch-na-fooey-connemara-co-galway-social-media-68122e560956b.webp",
-      "text": "Friendly and artsy, Galway is known for its live music"
+      "text": "Friendly and artsy, Galway is known for its live music",
+      "image": "images/wp/2025/05/lough-nafooey-or-loch-na-fooey-connemara-co-galway-social-media-68122e560956b.webp"
      },
      {
       "title": "Killarney",
-      "image": "images/wp/2025/05/killarney-681c49d475d94.webp",
-      "text": "Gentle walks, jaunting car rides, and stunning lakes"
+      "text": "Gentle walks, jaunting car rides, and stunning lakes",
+      "image": "images/wp/2025/05/killarney-681c49d475d94.webp"
      },
      {
       "title": "Belfast",
-      "image": "images/wp/2025/05/belfast-2-6820a7d5c075a.webp",
-      "text": "A senior friendly city with fascinating history"
+      "text": "A senior friendly city with fascinating history",
+      "image": "images/wp/2025/05/belfast-2-6820a7d5c075a.webp"
      }
-    ],
-    "button": "Ask A Travel Expert"
+    ]
    },
    {
-    "type": "st_countdown",
+    "type": "lp_cta",
     "title": "Special Offers for Senior Travelers",
-    "subtitle": "Senior Group Organizers Save 50% with 6+ Travelers",
-    "text": "",
-    "button": "Get 50% Discount Now!",
-    "badge": "GET $1,000 OFF",
-    "image": null,
-    "deadline": null
+    "text": "Senior Group Organizers Save 50% with 6+ Travelers",
+    "chips": [
+     "GET $1,000 OFF"
+    ],
+    "primary": "Get 50% Discount Now!",
+    "primary_modal": "group",
+    "secondary": "",
+    "image": ""
    },
    {
-    "type": "st_blog_featured",
+    "type": "lp_blog",
     "title": "Forge your own path",
     "text": "Slow travel, rich stories, and unforgettable Irish moments.",
     "cards": [
@@ -267,27 +284,21 @@
       "image": "images/wp/2025/05/mulranny-beach-great-western-greenway-co-mayo-social-media-682590da06e25-1.webp",
       "title": "Slow travel, rich stories, and unforgettable Irish moments.",
       "text": "Looking for relaxed yet meaningful travel ideas? Discover seven senior-friendly experiences that combine culture, comfort, and beauty across Ireland’s most iconic and serene locations.",
-      "url": "/gentle-adventures-7-senior-friendly-experiences-to-enjoy-in-ireland/",
-      "icon_image": "images/wp/2025/05/Frame-1000008857-1.webp"
+      "url": "/gentle-adventures-7-senior-friendly-experiences-to-enjoy-in-ireland/"
      },
      {
       "image": "images/wp/2025/05/selfdrive-the-vee-drive-the-vee-clogheen-co-tipperary-master-1-6838581bcbadb.webp",
       "title": "Self-Drive vs. Private Chauffeur: Which Irish Tour Style is Right for You?",
       "text": "Planning a trip to Ireland? Discover the pros and cons of self-drive tours versus private chauffeur experiences to find the perfect travel style for your dream Irish adventure.",
-      "url": "/self-drive-vs-private-chauffeur-which-irish-tour-style-is-right-for-you-two-ways-to-see-ireland-one-unforgettable-journey/",
-      "icon_image": "images/wp/2025/05/Frame-1000008857-1.webp"
+      "url": "/self-drive-vs-private-chauffeur-which-irish-tour-style-is-right-for-you-two-ways-to-see-ireland-one-unforgettable-journey/"
      },
      {
       "image": "images/wp/2025/05/limerick-greenway-at-barnagh-tunnel-co-limerick-social-media-680f1a8913cb4.webp",
       "title": "Discover Ireland with confidence, comfort, and a sense of wonder",
       "text": "Planning a trip to Ireland as a senior traveler? Here are 10 expert tips to help you enjoy a smooth, safe, and unforgettable journey through the Emerald Isle.",
-      "url": "/top-10-tips-for-senior-travelers-visiting-ireland/",
-      "icon_image": "images/wp/2025/05/Frame-1000008857.webp"
+      "url": "/top-10-tips-for-senior-travelers-visiting-ireland/"
      }
-    ]
-   },
-   {
-    "type": "st_posts",
+    ],
     "posts": [
      "self-drive-vs-private-chauffeur-which-irish-tour-style-is-right-for-you-two-ways-to-see-ireland-one-unforgettable-journey",
      "soulful-escapes-wellness-retreats-in-ireland-made-for-womens-travel",
@@ -295,102 +306,127 @@
     ]
    },
    {
-    "type": "st_perks",
+    "type": "lp_why",
+    "eyebrow": "",
     "title": "Special Organizer Perks",
     "text": "",
     "cards": [
      {
       "title": "Exclusive Personalized Travel Guide",
-      "text": "Custom itinerary with insider tips"
+      "text": "Custom itinerary with insider tips",
+      "icon": ""
      },
      {
       "title": "Handpicked Attractions",
-      "text": "Comprehensive Pre-Travel Checklist"
+      "text": "Comprehensive Pre-Travel Checklist",
+      "icon": ""
      },
      {
       "title": "Travel Checklist",
-      "text": "Packing lists, visa tips, and more"
+      "text": "Packing lists, visa tips, and more",
+      "icon": ""
      },
      {
       "title": "Early Access to Special Offers",
-      "text": "Get first Access to Exclusive Deals"
+      "text": "Get first Access to Exclusive Deals",
+      "icon": ""
      }
     ],
-    "button": "Get a Custom Quote Today"
+    "button": "Get a Custom Quote Today",
+    "modal": "group"
    },
    {
-    "type": "st_gallery",
+    "type": "lp_cards",
+    "variant": "tiles",
     "title": "Gallery",
     "text": "From majestic castles to breathtaking coastal views, vibrant cities to peaceful countryside, Ireland is the perfect place to celebrate special moments with your loved ones. Whether it’s a family getaway, a friend reunion, or a milestone celebration—Ireland is waiting!",
-    "tiles": [
+    "label": "Gallery",
+    "tile_button": "",
+    "tile_modal": "question",
+    "cards": [
      {
       "title": "cliffs of Moher",
+      "text": "",
       "image": "images/wp/2025/05/solo-tour-blog-1-681c46cd7aed9-1.webp"
      },
      {
       "title": "Ring of Kerry",
+      "text": "",
       "image": "images/wp/2025/05/tour-2-681c3ec9f22bc-1.webp"
      },
      {
       "title": "Giant's Causeway",
+      "text": "",
       "image": "images/wp/2025/05/giants-causeway.webp"
      },
      {
       "title": "The Wild Atlantic Way",
+      "text": "",
       "image": "images/wp/2025/05/solo-tours-4-large-681d738450498-1.webp"
      },
      {
       "title": "Blarney Castle",
+      "text": "",
       "image": "images/wp/2025/05/blarney-castle-680f23405100b-1.webp"
      },
      {
       "title": "Killarney National Park",
+      "text": "",
       "image": "images/wp/2025/05/killarney-681c49d475d94-1.webp"
      },
      {
       "title": "The Guinness Storehouse",
+      "text": "",
       "image": "images/wp/2025/05/guinness-storehouse-680f233b5e512-1.webp"
      },
      {
       "title": "The Rock of Cashel",
+      "text": "",
       "image": "images/wp/2025/04/frame-1000008289-2-67f5110f85203.webp"
      }
     ]
    },
    {
-    "type": "st_easy",
+    "type": "lp_why",
+    "eyebrow": "",
     "title": "Stress-Free Payments with Our Easy Online Booking System",
+    "text": "",
     "cards": [
      {
-      "icon_image": "images/wp/2025/04/group-130-67dd3cda40f20.webp",
       "title": "No More Payment Headaches",
-      "text": "Whether you're traveling solo, with a spouse, or in a group of friends—each traveler can pay individually online. No need to collect or manage payments for others."
+      "text": "Whether you're traveling solo, with a spouse, or in a group of friends—each traveler can pay individually online. No need to collect or manage payments for others.",
+      "icon_image": "images/wp/2025/04/group-130-67dd3cda40f20.webp"
      },
      {
-      "icon_image": "images/wp/2025/04/group-133-67dd3cdac1693.webp",
       "title": "Secure & Convenient",
-      "text": "Enjoy fast, reliable transactions with top-level security—so you can book with confidence."
+      "text": "Enjoy fast, reliable transactions with top-level security—so you can book with confidence.",
+      "icon_image": "images/wp/2025/04/group-133-67dd3cdac1693.webp"
      },
      {
-      "icon_image": "images/wp/2025/04/group-134-67dd3cda42a88.webp",
       "title": "Instant Booking Confirmation",
-      "text": "Once your trip details are set, your booking is confirmed right away. No delays, no confusion."
+      "text": "Once your trip details are set, your booking is confirmed right away. No delays, no confusion.",
+      "icon_image": "images/wp/2025/04/group-134-67dd3cda42a88.webp"
      },
      {
-      "icon_image": "images/wp/2025/04/group-135-67dd3cdab61d7.webp",
       "title": "Flexible Payment Options",
-      "text": "Choose from a range of payment methods to suit your preferences—making it simple and stress-free for everyone."
+      "text": "Choose from a range of payment methods to suit your preferences—making it simple and stress-free for everyone.",
+      "icon_image": "images/wp/2025/04/group-135-67dd3cdab61d7.webp"
      }
     ]
    },
    {
-    "type": "st_testimonials",
-    "title": "See What Our Groups Experienced"
+    "type": "lp_testimonials",
+    "title": "See What Our Groups Experienced",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
    },
    {
-    "type": "st_info",
+    "type": "lp_cards",
+    "variant": "info",
     "title": "Important Information",
-    "items": [
+    "text": "",
+    "note": "Last Chance to Save - Inquire Your Dream Ireland Vacation Today!",
+    "cards": [
      {
       "icon_image": "images/wp/2025/04/Frame-1000008299.webp",
       "text": "All packages include accommodation, transportation within Ireland, guided tours, and select meals."
@@ -399,9 +435,7 @@
       "icon_image": "images/wp/2025/04/Frame-1000008298.webp",
       "text": "Booking is easy—secure your spot with a deposit and pay online!"
      }
-    ],
-    "right_title": "Last Chance to Save - Inquire Your Dream Ireland Vacation Today!",
-    "right_text": ""
+    ]
    },
    {
     "type": "st_faq",
@@ -430,7 +464,7 @@
     ]
    },
    {
-    "type": "st_download",
+    "type": "lp_download",
     "title": "Download Our Free Travel Magazines",
     "text": "",
     "images": [

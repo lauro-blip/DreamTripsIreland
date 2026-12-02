@@ -15,7 +15,7 @@
                 <p class="pk-post__meta"><span>{{ $post->categories->first()?->name }}</span><time datetime="{{ $post->published_at?->toDateString() }}">{{ $post->published_at?->format('F j, Y') }}</time></p>
                 <h3 class="pk-post__title"><a href="{{ $post->url() }}">{{ $post->title }}</a></h3>
                 <hr>
-                <a href="{{ $post->url() }}" class="pk-post__more">Read More</a>
+                <a href="{{ $post->url() }}" class="pk-post__more">Read More<span class="sr-only"> about {{ $post->title }}</span></a>
             </article>
         @endforeach
     </div>
