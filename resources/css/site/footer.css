@@ -41,7 +41,16 @@
     .sticky-cta__btn { justify-self: start; margin-left: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 250px; height: 52px; background: var(--color-orange); color: #fff; font: 300 20px/20px var(--font-ui); text-transform: uppercase; border: 0; }
     .sticky-cta__btn:hover { background: #e68a00; }
     @media (max-width: 1024px) { .sticky-cta__inner { grid-template-columns: 1fr auto; } .sticky-cta__title { display: none; } }
-    @media (max-width: 767px) { .sticky-cta__inner { grid-template-columns: 1fr; justify-items: center; height: 64px; } .sticky-cta__phone { display: none; } .sticky-cta__btn { margin: 0; } }
+    .sticky-cta__phone-ico { display: none; }
+    /* phones: square outlined call button + full-width quote button (client reference) */
+    @media (max-width: 767px) {
+        .sticky-cta { padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); }
+        .sticky-cta__inner { grid-template-columns: 52px 1fr; gap: 12px; height: 52px; }
+        .sticky-cta__phone { display: grid; place-items: center; width: 52px; height: 52px; border: 2px solid var(--color-green-950); color: var(--color-green-950); }
+        .sticky-cta__phone-num { display: none; }
+        .sticky-cta__phone-ico { display: block; font-size: 24px; line-height: 1; }
+        .sticky-cta__btn { justify-self: stretch; width: auto; margin: 0; font-weight: 700; font-size: 16px; letter-spacing: 1.6px; }
+    }
     @media (prefers-reduced-motion: reduce) { .sticky-cta { transition: none; } }
 
     /* Cookie consent banner (bottom-right card) */
@@ -55,4 +64,6 @@
     .cookie-revisit { position: fixed; left: 15px; bottom: 15px; z-index: 55; width: 45px; height: 45px; border-radius: 50%; background: #0056a7; display: grid; place-items: center; border: 0; background: var(--color-navy-950); }
     .cookie-revisit svg { width: 28px; height: 28px; fill: #fff; }
     @media (max-width: 767px) { .cookie { right: 16px; bottom: 16px; } }
+    /* phones: the cookie-settings button sits above the sticky bar, not on the call button */
+    @media (max-width: 767px) { .cookie-revisit { bottom: 84px; left: 10px; width: 38px; height: 38px; } }
 }

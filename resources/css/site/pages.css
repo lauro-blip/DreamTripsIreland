@@ -231,3 +231,15 @@
         .iwb__body h2 { font-size: 30px; line-height: 40px; }
     }
 }
+
+/* phones: quiz above the fold on the older-template (info) hero */
+@layer components {
+    @media (max-width: 767px) {
+        .ih--photo { padding: 24px 14px 28px; }
+        .ih--photo .ih__title, .ih--dark .ih__title { font-size: 28px; line-height: 34px; }
+        .ih--photo .ih__sub { margin-top: 12px; font-size: 20px; line-height: 26px; }
+        .ih--photo .ih__quiz { margin-top: 8px; }
+        .ih--dark { padding: 28px 14px 32px; }
+        .ih .quiz { padding-top: 14px; }
+    }
+}

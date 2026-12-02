@@ -23,6 +23,7 @@
         .carousel__arrow--prev { left: -12px; }
         .carousel__arrow--next { right: -12px; }
         .carousel__dashes button { width: 30px; }
+        .pkgrow .carousel__arrow { display: none; } /* package rows swipe on phones; the dashes show position */
     }
     /* phones: every carousel pagination (dots, dashes, trust bar) is the same row of 28x4 dashes.
        --pg is the mark colour: dark by default, white on dark sections, green on the "why" sections. */

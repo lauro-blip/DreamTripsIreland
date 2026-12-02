@@ -157,3 +157,22 @@
     @media (max-width: 1024px) { .is-minimal .lph { padding-top: 71px; min-height: 0; } }
 }
 @layer components { .lph__badge--reviews { gap: 10px; padding: 8px 24px; font: 400 16px/20px var(--font-ui); } .lph__badge--reviews svg { width: 16px; height: 16px; } }
+
+/* phones: the quiz must be above the fold. Badge + headline first, then the quiz card; the intro text and bullets follow it. */
+@layer components {
+    @media (max-width: 767px) {
+        .lph__copy { display: contents; }
+        .lph__inner { display: flex; flex-direction: column; gap: 14px; padding: 20px 15px 24px; }
+        .lph__badge { order: 1; }
+        .lph__title { order: 2; font-size: 28px; line-height: 34px; }
+        .lph__card { order: 3; }
+        .lph__text, .lph__bullets { display: none; } /* the intro text and tick-list are not shown on phones */
+        .lph__inner { align-items: center; text-align: center; }
+        .lph__badge { align-self: center; }
+        .lph__card { align-self: stretch; }
+        .lph__card-head { padding: 14px 10px; }
+        .lph__card-title { font-size: 20px; line-height: 26px; }
+        .lph__card-review { padding: 6px; }
+        .lph__quiz .quiz { min-height: 0; padding: 20px 10px; }
+    }
+}

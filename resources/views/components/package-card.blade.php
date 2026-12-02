@@ -10,7 +10,13 @@
         @endif
     </div>
     <div class="pcard__body">
+        @if ($p->durationLabel())<p class="pcard__eyebrow">{{ $p->durationLabel() }}</p>@endif
         <h3 class="pcard__title"><a href="{{ $p->url() }}">{{ $p->title }}</a></h3>
+        @if ($p->routePlaces())
+            <p class="pcard__route"><span>Route</span> {{ implode(' › ', $p->routePlaces()) }}</p>
+        @elseif ($p->short_description)
+            <p class="pcard__route">{{ $p->short_description }}</p>
+        @endif
         <div class="pcard__price">
             @if ($p->hasValidDiscount())
                 <s class="pcard__was"><span class="sr-only-focusable">Was </span>From {{ $p->formatPrice($p->original_price) }}</s>

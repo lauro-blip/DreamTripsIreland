@@ -113,4 +113,29 @@ class Package extends Model
     {
         return $this->inclusions ?: ($this->category?->default_inclusions ?? []);
     }
+
+    /** "9 days · 8 nights" for the phone card; uses only the stored figures. */
+    public function durationLabel(): ?string
+    {
+        $parts = [];
+        if ($this->duration_days) {
+            $parts[] = $this->duration_days.' '.\Illuminate\Support\Str::plural('day', (int) $this->duration_days);
+        }
+        if ($this->nights) {
+            $parts[] = $this->nights.' '.\Illuminate\Support\Str::plural('night', (int) $this->nights);
+        }
+
+        return $parts ? implode(' · ', $parts) : null;
+    }
+
+    /** Overnight places in order, only when they are stored as plain place names (not hotel descriptions). */
+    public function routePlaces(): array
+    {
+        $o = $this->overnights;
+        if (! is_array($o) || ! $o || collect($o)->contains(fn ($r) => empty($r['nights']))) {
+            return [];
+        }
+
+        return array_values(array_unique(array_column($o, 'place')));
+    }
 }

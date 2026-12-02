@@ -342,3 +342,25 @@
         .stdl__btn { width: 100%; }
     }
 }
+
+/* phones: tighter hero so the survey (quiz) is above the fold */
+@layer components {
+    @media (max-width: 767px) {
+        .sth { padding: 16px 0 36px; }
+        .sth__inner { gap: 14px; padding-inline: 15px; }
+        .sth__titlebox { padding: 18px 20px 20px; }
+        .sth__title { font-size: 26px; line-height: 34px; }
+        .sth__sub { margin-top: 8px; font-size: 18px; line-height: 24px; }
+        .sth__countdown { margin-bottom: 10px; }
+        .sth__right { padding-top: 0; }
+        .sth__survey { padding: 18px 14px 20px; }
+        .sth__survey-title { font-size: 22px; line-height: 28px; }
+        .sth__survey-sub { font-size: 15px; line-height: 20px; }
+        .sth__quiz .quiz { margin-top: 12px; padding: 16px 8px; }
+    }
+}
+@layer components {
+    @media (max-width: 767px) {
+        .sth__countdown .countdown__cell, .sth .countdown__cell { width: 52px; height: 58px; }
+    }
+}

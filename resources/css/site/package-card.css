@@ -22,21 +22,29 @@
     .pcard__inc li::before { content: ''; position: absolute; left: 0; top: 2px; width: 16px; height: 16px; background: url('/images/wp/2026/02/clover-e1770954403600.webp') center / contain no-repeat; }
     .pcard__btns { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     .pcard__btns .btn { height: 40px; padding: 12px 15px; }
-    /* phones: horizontal card, 40% image / 60% details (client reference); inclusions are left for the package page */
+    /* phones: horizontal card, 40% image / 60% details (client reference).
+       Right column: title, then price (left) + "More Info →" link (right), then one full-width button.
+       Inclusions are left for the package page. */
+    .pcard__eyebrow, .pcard__route { display: none; } /* phone-only details */
     @media (max-width: 767px) {
-        .pcard { flex-direction: row; min-height: 210px; height: auto; }
+        .pcard { flex-direction: row; min-height: 230px; height: auto; border: 1px solid rgba(255, 255, 255, .18); }
         .pcard::before, .pcard__media::before { display: none; }
-        .pcard__media { flex: 0 0 40%; height: auto; min-height: 210px; }
+        .pcard__media { flex: 0 0 40%; height: auto; min-height: 230px; }
         .pcard__stars { top: 10px; right: auto; left: 10px; width: auto; height: 20px; gap: 3px; padding: 3px 7px; font-size: 8px; }
-        .pcard__body { flex: 0 0 60%; min-width: 0; padding: 16px 14px; }
-        .pcard__title { font-size: 19px; line-height: 23px; letter-spacing: .5px; }
-        .pcard__price { flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 10px; min-height: 0; }
-        .pcard__was { font-size: 12px; line-height: 14px; }
-        .pcard__now { font-size: 22px; line-height: 24px; }
-        .pcard__now span { font-size: 12px; line-height: 12px; }
-        .pcard__off { padding: 3px 8px; font-size: 12px; line-height: 14px; }
-        .pcard__rule, .pcard__inc-title, .pcard__inc { display: none; }
-        .pcard__btns { grid-template-columns: 1fr; gap: 8px; margin-top: 14px; }
-        .pcard__btns .btn { height: 38px; padding: 8px 10px; font-size: 14px; }
+        .pcard__body { flex: 0 0 60%; min-width: 0; padding: 16px 14px; display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto 1fr auto auto auto; column-gap: 10px; row-gap: 8px; }
+        .pcard__eyebrow { display: block; grid-column: 1 / -1; grid-row: 1; font: 600 11px/14px var(--font-sans); letter-spacing: 1.6px; text-transform: uppercase; color: var(--color-orange); }
+        .pcard__title { grid-column: 1 / -1; grid-row: 2; font-size: 19px; line-height: 23px; letter-spacing: .5px; }
+        .pcard__route { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; grid-column: 1 / -1; grid-row: 3; align-self: start; font: 400 13px/18px var(--font-sans); color: #f5f5f5; }
+        .pcard__route span { font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; opacity: .7; margin-right: 3px; }
+        .pcard__rule { display: block; grid-column: 1 / -1; grid-row: 4; margin: 2px 0 0; }
+        .pcard__price { grid-column: 1; grid-row: 5; align-self: end; flex-direction: column; align-items: flex-start; gap: 2px; margin-top: 0; min-height: 0; }
+        .pcard__was, .pcard__off { display: none; } /* phones show the current price only */
+        .pcard__now { font-size: 24px; line-height: 26px; }
+        .pcard__now span { display: block; font: 500 11px/14px var(--font-sans); letter-spacing: 2px; text-transform: uppercase; opacity: .8; }
+        .pcard__inc-title, .pcard__inc { display: none; }
+        .pcard__btns { display: contents; }
+        .pcard .pcard__btns a.btn { grid-column: 2; grid-row: 5; align-self: end; height: auto; padding: 0 0 3px; border: 0; border-bottom: 3px solid var(--color-orange); border-radius: 0; background: none; color: #fff; font: 700 12px/16px var(--font-sans); letter-spacing: 1.2px; text-transform: uppercase; white-space: nowrap; }
+        .pcard .pcard__btns a.btn::after { content: ' →'; }
+        .pcard .pcard__btns button.btn { grid-column: 1 / -1; grid-row: 6; height: 44px; padding: 10px; font-size: 15px; }
     }
 }
