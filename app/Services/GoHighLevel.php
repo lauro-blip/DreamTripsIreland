@@ -49,6 +49,8 @@ class GoHighLevel
         'ft_gclid' => ['FT GCLID', 'TEXT'],
         'ft_gbraid' => ['FT GBRAID', 'TEXT'],
         'ft_wbraid' => ['FT WBRAID', 'TEXT'],
+        'ft_fbclid' => ['FT FBCLID (Meta)', 'TEXT'],
+        'ft_msclkid' => ['FT MSCLKID (Bing)', 'TEXT'],
         'ft_referrer' => ['FT Referrer', 'TEXT'],
         'ft_landing_page' => ['FT Landing Page', 'TEXT'],
         'lt_utm_source' => ['LT UTM Source', 'TEXT'],
@@ -59,6 +61,8 @@ class GoHighLevel
         'lt_gclid' => ['LT GCLID', 'TEXT'],
         'lt_gbraid' => ['LT GBRAID', 'TEXT'],
         'lt_wbraid' => ['LT WBRAID', 'TEXT'],
+        'lt_fbclid' => ['LT FBCLID (Meta)', 'TEXT'],
+        'lt_msclkid' => ['LT MSCLKID (Bing)', 'TEXT'],
         'lt_referrer' => ['LT Referrer', 'TEXT'],
         'lt_landing_page' => ['LT Landing Page', 'TEXT'],
     ];
@@ -163,7 +167,7 @@ class GoHighLevel
             'dti_consent_ip' => $e->ip_address,
             'dti_consent_page' => $e->page_url,
         ];
-        foreach (['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'referrer', 'landing_page'] as $k) {
+        foreach (['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid', 'referrer', 'landing_page'] as $k) {
             $values['ft_'.$k] = $ft[$k] ?? null;
             $values['lt_'.$k] = $lt[$k] ?? null;
         }
