@@ -6,6 +6,7 @@ use App\Models\Enquiry;
 use App\Models\Setting;
 use Illuminate\Http\Client\PendingRequest;
 use Illuminate\Http\Client\RequestException;
+use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Str;
 
@@ -67,15 +68,43 @@ class GoHighLevel
         'lt_landing_page' => ['LT Landing Page', 'TEXT'],
     ];
 
+    /** Private Integration Token saved in Admin > GoHighLevel (stored encrypted), if any. */
+    public static function savedToken(): ?string
+    {
+        $stored = Setting::get('ghl_token');
+        if (! $stored) {
+            return null;
+        }
+        try {
+            return Crypt::decryptString($stored);
+        } catch (\Throwable) {
+            return null;
+        }
+    }
+
+    /** Token in use: the one saved in the admin, else GHL_API_TOKEN from .env. */
+    public static function token(): ?string
+    {
+        return static::savedToken() ?: (config('site.ghl.token') ?: null);
+    }
+
+    /** Location ID in use: the one saved in the admin, else GHL_LOCATION_ID from .env. */
+    public static function currentLocationId(): ?string
+    {
+        $saved = Setting::get('ghl_location_id');
+
+        return filled($saved) ? (string) $saved : (config('site.ghl.location_id') ?: null);
+    }
+
     public static function configured(): bool
     {
-        return (bool) (config('site.ghl.token') && config('site.ghl.location_id'));
+        return filled(static::token()) && filled(static::currentLocationId());
     }
 
     protected function http(): PendingRequest
     {
         return Http::baseUrl(rtrim(config('site.ghl.base_url'), '/'))
-            ->withToken(config('site.ghl.token'))
+            ->withToken(static::token())
             ->withHeaders(['Version' => config('site.ghl.version'), 'Accept' => 'application/json'])
             ->timeout(15)
             ->throw();
@@ -83,7 +112,7 @@ class GoHighLevel
 
     protected function locationId(): string
     {
-        return (string) config('site.ghl.location_id');
+        return (string) static::currentLocationId();
     }
 
     /** @return array<int, array{id:string,name:string,fieldKey:string}> */

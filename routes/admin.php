@@ -84,6 +84,7 @@ Route::prefix('admin')->name('admin.')->middleware('admin.noindex')->group(funct
         Route::get('/trust', [TrustController::class, 'edit'])->name('trust.edit');
         Route::put('/trust', [TrustController::class, 'update'])->name('trust.update');
         Route::get('/ghl', [GhlController::class, 'edit'])->name('ghl.edit');
+        Route::put('/ghl', [GhlController::class, 'update'])->middleware('throttle:10,1')->name('ghl.update');
         Route::post('/ghl/test', [GhlController::class, 'test'])->middleware('throttle:10,1')->name('ghl.test');
         Route::post('/ghl/setup', [GhlController::class, 'setup'])->middleware('throttle:5,1')->name('ghl.setup');
         Route::get('/sheets', [SheetsController::class, 'edit'])->name('sheets.edit');

@@ -209,4 +209,44 @@ class AdminFeaturesTest extends TestCase
         $this->assertStringContainsString('gtag/js?id=AW-123456789', $html);
         $this->assertStringContainsString('dtiTrackers', $html, 'pixel and clarity wait for cookie consent');
     }
+
+    public function test_gohighlevel_connection_can_be_saved_in_the_admin_and_the_token_is_never_shown_again(): void
+    {
+        $this->actingAs($this->user('admin', 'ghl-admin@test.local'), 'admin');
+        config(['site.ghl.token' => null, 'site.ghl.location_id' => null]);
+        $this->assertFalse(\App\Services\GoHighLevel::configured());
+
+        $this->put('/admin/ghl', ['ghl_location_id' => 'AbCd1234EfGh5678', 'ghl_token' => 'pit-0123456789abcdef0123456789abcdef'])->assertRedirect();
+
+        $this->assertTrue(\App\Services\GoHighLevel::configured());
+        $this->assertSame('AbCd1234EfGh5678', \App\Services\GoHighLevel::currentLocationId());
+        $this->assertSame('pit-0123456789abcdef0123456789abcdef', \App\Services\GoHighLevel::token());
+        $stored = Setting::get('ghl_token');
+        $this->assertStringNotContainsString('0123456789abcdef', (string) $stored, 'token is stored encrypted');
+
+        $page = $this->get('/admin/ghl')->assertOk();
+        $page->assertDontSee('0123456789abcdef', false);
+        $page->assertSee('...cdef', false);
+
+        // leaving the token blank keeps it; the Location ID can change
+        $this->put('/admin/ghl', ['ghl_location_id' => 'ZzZz9999YyYy8888', 'ghl_token' => ''])->assertRedirect();
+        $this->assertSame('pit-0123456789abcdef0123456789abcdef', \App\Services\GoHighLevel::token());
+        $this->assertSame('ZzZz9999YyYy8888', \App\Services\GoHighLevel::currentLocationId());
+
+        $this->put('/admin/ghl', ['ghl_location_id' => 'bad id!', 'ghl_token' => ''])->assertSessionHasErrors('ghl_location_id');
+
+        // saved values override .env; removing them falls back to .env
+        config(['site.ghl.token' => 'env-token-0123456789abcdef', 'site.ghl.location_id' => 'EnvLocation12345']);
+        $this->assertSame('ZzZz9999YyYy8888', \App\Services\GoHighLevel::currentLocationId());
+        $this->put('/admin/ghl', ['clear' => '1'])->assertRedirect();
+        $this->assertSame('EnvLocation12345', \App\Services\GoHighLevel::currentLocationId());
+        $this->assertSame('env-token-0123456789abcdef', \App\Services\GoHighLevel::token());
+    }
+
+    public function test_only_admins_can_change_the_gohighlevel_connection(): void
+    {
+        $this->actingAs($this->user('sales'), 'admin');
+        $this->put('/admin/ghl', ['ghl_location_id' => 'AbCd1234EfGh5678', 'ghl_token' => 'pit-0123456789abcdef0123456789abcdef'])->assertForbidden();
+        $this->assertNull(Setting::get('ghl_token'));
+    }
 }
