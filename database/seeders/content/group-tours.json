@@ -142,25 +142,56 @@
     "secondary": "talk to a travel expert"
    },
    {
-    "type": "lp_intro",
-    "title": "Cliffs of Moher",
-    "paragraphs": [
-     "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd.",
-     "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages.",
-     "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life.",
-     "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way.",
-     "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality.",
-     "Experience breathtaking lakes and national park trails at a relaxed pace, perfect for taking in the views and enjoying nature.",
-     "Uncover a city rich in complex history, incredible maritime heritage, and a vibrant, modern culinary scene.",
-     "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd.",
-     "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages.",
-     "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life.",
-     "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way.",
-     "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality.",
-     "Experience breathtaking lakes and national park trails at a relaxed pace, perfect for taking in the views and enjoying nature."
-    ],
-    "image": null,
-    "image_side": "right"
+    "type": "lp_discover",
+    "title": "",
+    "text": "",
+    "label": "Highlights of Ireland",
+    "tile_button": "",
+    "tile_modal": "question",
+    "tiles": [
+     {
+      "title": "Cliffs of Moher",
+      "image": "images/wp/2026/05/1-6a01d3f5e2d56-1.webp",
+      "region": "",
+      "text": "Stand at the edge of the world and take in sweeping, dramatic coastal views without the rush of a big coach crowd."
+     },
+     {
+      "title": "Ring of Kerry",
+      "image": "images/wp/2026/05/2-6a01d3f5dd25d-1.webp",
+      "region": "",
+      "text": "Travel winding roads forbidden to large buses, revealing spectacular mountains, hidden coastal gems, and quiet villages."
+     },
+     {
+      "title": "Giant's Causeway",
+      "image": "images/wp/2026/05/giants-causeway-6a01d3f727380-1.webp",
+      "region": "",
+      "text": "Marvel at these mythic, interlocking basalt columns alongside a guide who brings the ancient Irish legends to life."
+     },
+     {
+      "title": "Dublin",
+      "image": "images/wp/2026/05/day-1-dublin-2-69dca34b2b209.webp",
+      "region": "",
+      "text": "Dive into the vibrant history, lively pubs, and warm Irish culture with your expert local guide leading the way."
+     },
+     {
+      "title": "Galway",
+      "image": "images/wp/2026/05/day-5-galway-69dca34ed1aa4.webp",
+      "region": "",
+      "text": "Wander the cobblestone streets of this bohemian city, famous for traditional music and legendary, welcoming hospitality."
+     },
+     {
+      "title": "Killarney",
+      "image": "images/wp/2026/05/killarney-681c49d475d94.webp",
+      "region": "",
+      "text": "Experience breathtaking lakes and national park trails at a relaxed pace, perfect for taking in the views and enjoying nature."
+     },
+     {
+      "title": "Belfast",
+      "image": "images/wp/2025/05/belfast-2-6820a7d5c075a.webp",
+      "region": "",
+      "text": "Uncover a city rich in complex history, incredible maritime heritage, and a vibrant, modern culinary scene."
+     }
+    ]
    },
    {
     "type": "lp_intro",

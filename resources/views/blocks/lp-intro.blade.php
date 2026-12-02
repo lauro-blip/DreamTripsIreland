@@ -1,7 +1,7 @@
 <section class="lpi lpi--img-{{ $b['image_side'] ?? 'left' }} sec-pad-x" aria-labelledby="lpi-{{ $i }}">
     <div class="lpi__inner">
         @if (! empty($b['image']))
-            <div class="lpi__media"><x-img :src="$b['image']" :alt="$b['title']" sizes="(max-width: 767px) 100vw, 630px" class="img-cover" /></div>
+            <div class="lpi__media {{ ($b['image_fit'] ?? '') === 'contain' ? 'lpi__media--contain' : '' }}"><x-img :src="$b['image']" :alt="$b['title']" sizes="(max-width: 767px) 100vw, 630px" class="img-cover" /></div>
         @endif
         <div class="lpi__body">
             <h2 class="lpi__title" id="lpi-{{ $i }}">{{ $b['title'] }}</h2>

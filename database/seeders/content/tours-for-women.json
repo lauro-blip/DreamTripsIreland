@@ -14,7 +14,12 @@
     "title": "Women’s Tours of",
     "title_highlight": "Ireland",
     "text": "Travel with Your Tribe. Rediscover Yourself.",
-    "bullets": [],
+    "bullets": [
+     "Zero-Stress Planning",
+     "Comfort & Care First",
+     "Authentic Irish Encounters",
+     "A Pace That Fits You"
+    ],
     "quote": {
      "text": "“Dream Trips Ireland worked with me to plan our trip and they are amazing!! From the suggestions of places to see and things to do, booking all of our hotels and the rental car they went above and beyond. They stayed in touch with me from the time we started talking right up to the day of our arrival making sure that everything was set up and what we wanted! I highly recommend Dream Trips Ireland. We will definitely use them for our next trip back!”",
      "name": "Brenda Duggan",
@@ -25,8 +30,33 @@
     "image": "images/wp/2025/05/women-tour-hero-bg-68242570e6002.webp"
    },
    {
+    "type": "lp_stats",
+    "items": [
+     {
+      "icon": "car-2",
+      "value": "15000+",
+      "label": "Travelers"
+     },
+     {
+      "icon": "clipboard11",
+      "value": "100%",
+      "label": "Customizable Itineraries"
+     },
+     {
+      "icon": "svg:google",
+      "value": "4.9/5.0",
+      "label": "Average Rating"
+     },
+     {
+      "icon": "thumbs-up",
+      "value": "98%",
+      "label": "Would Recommend"
+     }
+    ]
+   },
+   {
     "type": "lp_why",
-    "eyebrow": "",
+    "eyebrow": "The Dream Trips Ireland Difference",
     "title": "Why Women Choose Dream Trips Ireland",
     "text": "",
     "cards": [
@@ -53,16 +83,6 @@
     ]
    },
    {
-    "type": "lp_cta",
-    "title": "Save up to $1,000 on Your Women’s Tour of Ireland",
-    "text": "Let’s Plan Your Dream Journey — Your Way, With Your Tribe",
-    "chips": [],
-    "primary": "Enquire Now to Unlock Exclusive Savings",
-    "primary_modal": "enquire",
-    "secondary": "",
-    "image": "images/wp/2025/04/group-147-67ff39ae3ccda.webp"
-   },
-   {
     "type": "lp_intro",
     "title": "Tailor-Made Tours for Women, by Women",
     "paragraphs": [],
@@ -72,86 +92,20 @@
     "modal": "quote"
    },
    {
-    "type": "lp_cards",
-    "variant": "cards",
-    "title": "Travel Styles — Designed for Women of All Ages",
-    "text": "Self Drive",
-    "cards": [
-     {
-      "title": "Self Drive",
-      "text": "",
-      "image": "images/wp/2025/04/rectangle-120-3-67f908020c67d.webp",
-      "icon_image": "images/wp/2025/04/Layer_1.webp",
-      "quote_button": "Get a Quote",
-      "quote_modal": "self_drive_question",
-      "question_button": "Ask a Travel Expert",
-      "question_modal": "question"
-     },
-     {
-      "title": "Coach Tours",
-      "text": "Our coach tours are renowned for the newest line of buses with the best guides Ireland has to offer. Luxury comfort with breathtaking landscapes…",
-      "image": "images/wp/2025/04/rectangle-120-4-67f90800bbc51.webp",
-      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
-      "quote_button": "Get a Quote",
-      "quote_modal": "coach_question",
-      "question_button": "Ask a Travel Expert",
-      "question_modal": "question"
-     },
-     {
-      "title": "Chauffeur Driven",
-      "text": "Sit back and relax. Our escorted tours include a tour guide who will drive you to all of Irelands best tourist attractions. A great way to see Ireland from a…",
-      "image": "images/wp/2025/04/rectangle-120-5-67f9080095cf6.webp",
-      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
-      "quote_button": "Get a Quote",
-      "quote_modal": "chauffeur_question",
-      "question_button": "Ask a Travel Expert",
-      "question_modal": "question"
-     }
-    ]
-   },
-   {
-    "type": "lp_features",
+    "type": "lp_intro",
     "title": "Experience Ireland — Together, Your Way",
-    "text": "We handle it all — from charming accommodations to trusted local guides — so you can simply relax and enjoy the journey.",
-    "subtitle": "Why Women Love Dream Trips Ireland:",
-    "items": [
-     {
-      "icon": "sticky-note",
-      "title": "Zero-Stress Planning",
-      "text": "We handle it all — from charming accommodations to trusted local guides — so you can simply relax and enjoy the journey."
-     },
-     {
-      "icon": "leaf",
-      "title": "Comfort & Care First",
-      "text": "Stay in handpicked places where comfort, wellness, and peace of mind come standard."
-     },
-     {
-      "icon": "music-note",
-      "title": "Authentic Irish Encounters",
-      "text": "Experience Ireland beyond the guidebooks — think storytelling, artisan visits, music sessions, and meaningful cultural moments."
-     },
-     {
-      "icon": "paper-plane",
-      "title": "A Pace That Fits You",
-      "text": "No rush, no rigid schedules. Our itineraries balance discovery with downtime, tailored to your energy and travel style."
-     },
-     {
-      "icon": "phone1",
-      "title": "Support from Locals, Every Step of the Way",
-      "text": "We’re based right here in Ireland — always close by, always ready to help throughout your trip."
-     }
+    "paragraphs": [
+     "We handle it all — from charming accommodations to trusted local guides — so you can simply relax and enjoy the journey.",
+     "<strong class=\"lpi__lead\">Why Women Love Dream Trips Ireland:</strong>",
+     "<strong class=\"lpi__lead\">Zero-Stress Planning</strong><br>We handle it all — from charming accommodations to trusted local guides — so you can simply relax and enjoy the journey.",
+     "<strong class=\"lpi__lead\">Comfort & Care First</strong><br>Stay in handpicked places where comfort, wellness, and peace of mind come standard.",
+     "<strong class=\"lpi__lead\">Authentic Irish Encounters</strong><br>Experience Ireland beyond the guidebooks — think storytelling, artisan visits, music sessions, and meaningful cultural moments.",
+     "<strong class=\"lpi__lead\">A Pace That Fits You</strong><br>No rush, no rigid schedules. Our itineraries balance discovery with downtime, tailored to your energy and travel style.",
+     "<strong class=\"lpi__lead\">Support from Locals, Every Step of the Way</strong><br>We’re based right here in Ireland — always close by, always ready to help throughout your trip."
     ],
-    "image": "images/wp/2025/05/group-148-3-1-68256e38b8cd0.webp"
-   },
-   {
-    "type": "lp_cta",
-    "title": "Big Adventures, Even Bigger Savings",
-    "text": "The Summer 2025 Flash Sale is ON!\nEnquire now about your 2025 Women’s Tour of Ireland and unlock savings of up to $1,000 on the journey of a lifetime.",
-    "chips": [],
-    "primary": "Get Offers Now",
-    "primary_modal": "enquire",
-    "secondary": "",
-    "image": "images/wp/2025/05/Group-136-1.webp"
+    "image": "images/wp/2025/05/group-148-3-1-68256e38b8cd0.webp",
+    "image_side": "right",
+    "image_fit": "contain"
    },
    {
     "type": "lp_packages",
@@ -223,50 +177,105 @@
        "Guaranteed Departures"
       ]
      }
-    ]
+    ],
+    "title_small": true
    },
    {
-    "type": "lp_cards",
-    "variant": "tiles",
+    "type": "lp_cta",
+    "title": "Save up to $1,000 on Your Women’s Tour of Ireland",
+    "text": "Let’s Plan Your Dream Journey — Your Way, With Your Tribe",
+    "chips": [],
+    "primary": "Enquire Now to Unlock Exclusive Savings",
+    "primary_modal": "enquire",
+    "secondary": "",
+    "image": "images/wp/2025/04/group-147-67ff39ae3ccda.webp"
+   },
+   {
+    "type": "lp_discover",
     "title": "",
     "text": "",
     "label": "Destinations",
     "tile_button": "Ask A Travel Expert",
     "tile_modal": "question",
-    "cards": [
+    "tiles": [
      {
       "title": "Dublin",
+      "image": "images/wp/2025/05/gaia-illuminated-sculpture-of-earth-trinity-college-old-library-dublin-city-social-media-680f65b6a4e91.webp",
       "text": "Ireland’s vibrant capital is perfect for girls’ nights, cultural stops, and lively pub sessions.",
-      "image": "images/wp/2025/05/gaia-illuminated-sculpture-of-earth-trinity-college-old-library-dublin-city-social-media-680f65b6a4e91.webp"
+      "region": ""
      },
      {
       "title": "Galway",
+      "image": "images/wp/2025/05/lough-nafooey-or-loch-na-fooey-connemara-co-galway-social-media-68122e560956b.webp",
       "text": "Bohemian and full of music — Galway offers charm, creativity, and plenty of craic for your crew.",
-      "image": "images/wp/2025/05/lough-nafooey-or-loch-na-fooey-connemara-co-galway-social-media-68122e560956b.webp"
+      "region": ""
      },
      {
       "title": "Killarney",
+      "image": "images/wp/2025/05/killarney-681c49d475d94.webp",
       "text": "Surrounded by lakes and trails, it’s ideal for wellness walks, hikes, and reconnecting with nature.",
-      "image": "images/wp/2025/05/killarney-681c49d475d94.webp"
+      "region": ""
      },
      {
       "title": "Belfast",
+      "image": "images/wp/2025/05/belfast-2-6820a7d5c075a.webp",
       "text": "A city of stories, history, and strong women — explore its rich past and thriving local scene.",
-      "image": "images/wp/2025/05/belfast-2-6820a7d5c075a.webp"
+      "region": ""
+     }
+    ]
+   },
+   {
+    "type": "lp_categories",
+    "title": "Travel Styles — Designed for Women of All Ages",
+    "text": "Self Drive",
+    "cards": [
+     {
+      "icon": "",
+      "icon_image": "images/wp/2025/04/Layer_1.webp",
+      "title": "Self Drive",
+      "tagline": "Custom Built Itinerary",
+      "text": "",
+      "bullets": [],
+      "url": "",
+      "image": "images/wp/2025/04/rectangle-120-3-67f908020c67d.webp",
+      "quote_modal": "self_drive_question",
+      "question_modal": "question"
+     },
+     {
+      "icon": "",
+      "icon_image": "images/wp/2025/04/Layer_1-1.webp",
+      "title": "Coach Tours",
+      "tagline": "Custom Built Itinerary",
+      "text": "Our coach tours are renowned for the newest line of buses with the best guides Ireland has to offer. Luxury comfort with breathtaking landscapes…",
+      "bullets": [],
+      "url": "",
+      "image": "images/wp/2025/04/rectangle-120-4-67f90800bbc51.webp",
+      "quote_modal": "coach_question",
+      "question_modal": "question"
+     },
+     {
+      "icon": "",
+      "icon_image": "images/wp/2025/04/Layer_1-2.webp",
+      "title": "Chauffeur Driven",
+      "tagline": "Custom Built Itinerary",
+      "text": "Sit back and relax. Our escorted tours include a tour guide who will drive you to all of Irelands best tourist attractions. A great way to see Ireland from a…",
+      "bullets": [],
+      "url": "",
+      "image": "images/wp/2025/04/rectangle-120-5-67f9080095cf6.webp",
+      "quote_modal": "chauffeur_question",
+      "question_modal": "question"
      }
     ]
    },
    {
     "type": "lp_cta",
-    "title": "Special Offers for Women’s Groups",
-    "text": "Group Organizer? Travel at 50% Off",
-    "chips": [
-     "GET $1,000 OFF"
-    ],
-    "primary": "Get 50% Discount Now!",
-    "primary_modal": "group",
+    "title": "Big Adventures, Even Bigger Savings",
+    "text": "The Summer 2025 Flash Sale is ON!\nEnquire now about your 2025 Women’s Tour of Ireland and unlock savings of up to $1,000 on the journey of a lifetime.",
+    "chips": [],
+    "primary": "Get Offers Now",
+    "primary_modal": "enquire",
     "secondary": "",
-    "image": ""
+    "image": "images/wp/2025/05/Group-136-1.webp"
    },
    {
     "type": "lp_blog",
@@ -293,110 +302,6 @@
     ]
    },
    {
-    "type": "lp_why",
-    "eyebrow": "",
-    "title": "Travel Made Easy — So You Can Focus on the Fun",
-    "text": "",
-    "cards": [
-     {
-      "title": "Safe & Stress-Free Booking",
-      "text": "Your peace of mind comes first — every trip is protected and confirmed instantly.",
-      "icon": ""
-     },
-     {
-      "title": "Instant Confirmation",
-      "text": "No waiting, no wondering — your group’s adventure is locked in the moment you book.",
-      "icon": ""
-     },
-     {
-      "title": "Flexible Payments That Fit Your Life",
-      "text": "Pay in full or split it into easy installments — we work with your timeline.",
-      "icon": ""
-     },
-     {
-      "title": "Each Woman Pays Separately",
-      "text": "No awkward convos or chasing payments — everyone books their spot, their way.",
-      "icon": ""
-     }
-    ],
-    "button": "Get a Custom Quote Today",
-    "modal": "group"
-   },
-   {
-    "type": "lp_cards",
-    "variant": "tiles",
-    "title": "Ireland Through Women’s Eyes",
-    "text": "cliffs of Moher",
-    "label": "Gallery",
-    "tile_button": "",
-    "tile_modal": "question",
-    "cards": [
-     {
-      "title": "cliffs of Moher",
-      "text": "",
-      "image": "images/wp/2025/05/cliffs-of-moher-680f2336aef0e.webp"
-     },
-     {
-      "title": "Ring of Kerry",
-      "text": "",
-      "image": "images/wp/2025/05/the-ring-of-kerry-680f233d9625e.webp"
-     },
-     {
-      "title": "Giant's Causeway",
-      "text": "",
-      "image": "images/wp/2025/05/giants-causeway.webp"
-     },
-     {
-      "title": "The Wild Atlantic Way",
-      "text": "",
-      "image": "images/wp/2025/05/solo-tours-4-large-681d738450498-1.webp"
-     },
-     {
-      "title": "Blarney Castle",
-      "text": "",
-      "image": "images/wp/2025/05/blarney-castle-680f23405100b-1.webp"
-     },
-     {
-      "title": "Killarney National Park",
-      "text": "",
-      "image": "images/wp/2025/05/killarney-681c49d475d94-1.webp"
-     },
-     {
-      "title": "The Guinness Storehouse",
-      "text": "",
-      "image": "images/wp/2025/05/guinness-storehouse-680f233b5e512-1.webp"
-     },
-     {
-      "title": "The Rock of Cashel",
-      "text": "",
-      "image": "images/wp/2025/04/frame-1000008289-2-67f5110f85203.webp"
-     }
-    ]
-   },
-   {
-    "type": "lp_testimonials",
-    "title": "What Our Women Travelers Say",
-    "summary": "Excellent • 213+ Reviews on Google",
-    "image": "images/wp/2026/05/hero-clifss2.webp"
-   },
-   {
-    "type": "lp_cards",
-    "variant": "info",
-    "title": "Important Information",
-    "text": "",
-    "note": "Last Chance to Save - Inquire Your Dream Ireland Vacation Today!",
-    "cards": [
-     {
-      "icon_image": "images/wp/2025/04/Frame-1000008299.webp",
-      "text": "All packages include accommodation, transportation within Ireland, guided tours, and select meals."
-     },
-     {
-      "icon_image": "images/wp/2025/04/Frame-1000008298.webp",
-      "text": "Booking is easy—secure your spot with a deposit and pay online!"
-     }
-    ]
-   },
-   {
     "type": "st_faq",
     "title": "FAQs: Women’s Tours with Dream Trips Ireland",
     "faqs": [
@@ -419,6 +324,127 @@
      {
       "q": "Can we customize the itinerary for our group?",
       "a": "Absolutely. We’ll tailor your women’s tour to match your interests — from wellness retreats to wine tastings."
+     }
+    ]
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Women Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_discover",
+    "title": "Ireland Through Women’s Eyes",
+    "text": "cliffs of Moher",
+    "label": "Gallery",
+    "tile_button": "",
+    "tile_modal": "question",
+    "tiles": [
+     {
+      "title": "cliffs of Moher",
+      "image": "images/wp/2025/05/cliffs-of-moher-680f2336aef0e.webp",
+      "text": "",
+      "region": ""
+     },
+     {
+      "title": "Ring of Kerry",
+      "image": "images/wp/2025/05/the-ring-of-kerry-680f233d9625e.webp",
+      "text": "",
+      "region": ""
+     },
+     {
+      "title": "Giant's Causeway",
+      "image": "images/wp/2025/05/giants-causeway.webp",
+      "text": "",
+      "region": ""
+     },
+     {
+      "title": "The Wild Atlantic Way",
+      "image": "images/wp/2025/05/solo-tours-4-large-681d738450498-1.webp",
+      "text": "",
+      "region": ""
+     },
+     {
+      "title": "Blarney Castle",
+      "image": "images/wp/2025/05/blarney-castle-680f23405100b-1.webp",
+      "text": "",
+      "region": ""
+     },
+     {
+      "title": "Killarney National Park",
+      "image": "images/wp/2025/05/killarney-681c49d475d94-1.webp",
+      "text": "",
+      "region": ""
+     },
+     {
+      "title": "The Guinness Storehouse",
+      "image": "images/wp/2025/05/guinness-storehouse-680f233b5e512-1.webp",
+      "text": "",
+      "region": ""
+     },
+     {
+      "title": "The Rock of Cashel",
+      "image": "images/wp/2025/04/frame-1000008289-2-67f5110f85203.webp",
+      "text": "",
+      "region": ""
+     }
+    ]
+   },
+   {
+    "type": "lp_cards",
+    "variant": "info",
+    "title": "Important Information",
+    "text": "",
+    "note": "Last Chance to Save - Inquire Your Dream Ireland Vacation Today!",
+    "cards": [
+     {
+      "icon_image": "images/wp/2025/04/Frame-1000008299.webp",
+      "text": "All packages include accommodation, transportation within Ireland, guided tours, and select meals."
+     },
+     {
+      "icon_image": "images/wp/2025/04/Frame-1000008298.webp",
+      "text": "Booking is easy—secure your spot with a deposit and pay online!"
+     }
+    ]
+   },
+   {
+    "type": "lp_cta",
+    "title": "Special Offers for Women’s Groups",
+    "text": "Group Organizer? Travel at 50% Off",
+    "chips": [
+     "GET $1,000 OFF"
+    ],
+    "primary": "Get 50% Discount Now!",
+    "primary_modal": "group",
+    "secondary": "",
+    "image": ""
+   },
+   {
+    "type": "lp_payments",
+    "title": "Travel Made Easy — So You Can Focus on the Fun",
+    "text": "",
+    "button": "Get a Custom Quote Today",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "Safe & Stress-Free Booking",
+      "text": "Your peace of mind comes first — every trip is protected and confirmed instantly."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Instant Confirmation",
+      "text": "No waiting, no wondering — your group’s adventure is locked in the moment you book."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Flexible Payments That Fit Your Life",
+      "text": "Pay in full or split it into easy installments — we work with your timeline."
+     },
+     {
+      "icon": "wallet",
+      "title": "Each Woman Pays Separately",
+      "text": "No awkward convos or chasing payments — everyone books their spot, their way."
      }
     ]
    },

@@ -290,4 +290,25 @@
         .lp-h2--small { font-size: 22px; line-height: 30px; }
         .lpk__info li { padding: 14px 16px; font-size: 16px; line-height: 24px; }
     }
+
+    /* discover tiles: captions with text, 4-tile row, 7 and 8 tile mosaics; icon images in the category cards */
+    .dtile__text { padding: 0 20px 5px; font: 400 14px/20px var(--font-ui-tight); color: #f5f5f5; }
+    .dtile__btn { align-self: flex-start; margin: 6px 20px 5px; padding: 10px 16px; border: 0; background: var(--color-orange); color: var(--color-green-950); font: 700 13px/1 var(--font-ui); letter-spacing: .5px; text-transform: uppercase; }
+    .dtile__btn:hover { background: #e68a00; }
+    .discover__grid--four { grid-template-columns: repeat(4, 1fr); grid-template-rows: 420px; }
+    .discover__grid--four .dtile { grid-column: auto; grid-row: auto; }
+    .discover__grid--n7, .discover__grid--n8 { grid-template-rows: 400px 400px 400px 400px; }
+    .discover__grid--n7 .dtile--7 { grid-column: 1 / 7; grid-row: 4; }
+    .discover__grid--n8 .dtile--7 { grid-column: 1 / 4; grid-row: 4; }
+    .discover__grid--n8 .dtile--8 { grid-column: 4 / 7; grid-row: 4; }
+    .xcard__icon-img { width: 28px; height: 28px; object-fit: contain; }
+    @media (max-width: 1024px) {
+        .discover__grid--four { grid-template-columns: 1fr 1fr; grid-template-rows: 320px 320px; }
+        .discover__grid--n7, .discover__grid--n8 { grid-template-rows: 320px 320px 300px 300px; }
+    }
+    @media (max-width: 767px) { .discover__grid--four .dtile { flex: 0 0 85%; } }
+    /* intro image shown whole (pre-composed collages) instead of cropped to the band */
+    .lpi__media--contain { height: auto; }
+    .lpi__media--contain img { position: static; width: 100%; height: auto; object-fit: contain; }
+    .lpi__p .lpi__lead { font-weight: 600; color: #152822; }
 }

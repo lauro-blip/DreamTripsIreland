@@ -8,7 +8,7 @@
                 <article class="xcard">
                     <div class="xcard__media" style="background-image:url('{{ bg_url($c['image'] ?? null, 480) }}')">
                         <div class="xcard__head">
-                            <span class="xcard__icon"><x-ico :name="$c['icon'] ?: 'svg:bus'" /></span>
+                            <span class="xcard__icon">@if (! empty($c['icon_image']))<x-img :src="$c['icon_image']" alt="" sizes="48px" class="xcard__icon-img" />@else<x-ico :name="$c['icon'] ?: 'svg:bus'" />@endif</span>
                             <div><h3 class="xcard__title">{{ $c['title'] }}</h3><p class="xcard__tag">{{ $c['tagline'] }}</p></div>
                         </div>
                     </div>
@@ -19,8 +19,8 @@
                         @endif
                         @if (! empty($c['url']))<a href="{{ u($c['url']) }}" class="link-arrow">More Info<span class="sr-only"> about {{ $c['title'] }}</span> <i class="icon icon-right-arrow2" aria-hidden="true"></i></a>@endif
                         <div class="xcard__btns">
-                            <button type="button" class="btn btn-card" @click="$store.modal.open('coach_quote')">Get A Quote</button>
-                            <button type="button" class="btn btn-outline-gold" @click="$store.modal.open('coach_question')">Ask Us A Question</button>
+                            <button type="button" class="btn btn-card" @click="$store.modal.open('{{ $c['quote_modal'] ?? 'coach_quote' }}')">Get A Quote</button>
+                            <button type="button" class="btn btn-outline-gold" @click="$store.modal.open('{{ $c['question_modal'] ?? 'coach_question' }}')">Ask Us A Question</button>
                         </div>
                     </div>
                 </article>

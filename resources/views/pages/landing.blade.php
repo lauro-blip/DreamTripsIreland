@@ -1,6 +1,10 @@
 {{-- Category landing pages (Self Drive, Chauffeur Driven, Coach Tours + coach sub-pages, ad landing pages): ordered content blocks. --}}
-@php $minimal = $page->c('header') === 'minimal'; @endphp
-@extends('layouts.site', ['seo' => $seo, 'bodyClass' => 'page-landing'.($minimal ? ' is-minimal' : ''), 'headerVariant' => $minimal ? 'home' : 'solid'])
+@php
+    // header: 'minimal' = logo only over the hero; 'home' = the homepage header (menu, transparent over the hero); default = solid bar above the hero
+    $headerSetting = $page->c('header');
+    $minimal = $headerSetting === 'minimal';
+@endphp
+@extends('layouts.site', ['seo' => $seo, 'bodyClass' => 'page-landing'.($minimal ? ' is-minimal' : ''), 'headerVariant' => in_array($headerSetting, ['minimal', 'home'], true) ? 'home' : 'solid'])
 
 @section('content')
     @foreach ($page->c('blocks', []) as $i => $block)
