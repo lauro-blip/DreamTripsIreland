@@ -41,7 +41,7 @@
     .sticky-cta__btn { justify-self: start; margin-left: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 250px; height: 52px; background: var(--color-orange); color: #fff; font: 300 20px/20px var(--font-ui); text-transform: uppercase; border: 0; }
     .sticky-cta__btn:hover { background: #e68a00; }
     @media (max-width: 1024px) { .sticky-cta__inner { grid-template-columns: 1fr auto; } .sticky-cta__title { display: none; } }
-    .sticky-cta__phone-ico { display: none; }
+    .sticky-cta__phone-ico { display: inline-block; margin-right: 10px; font-size: 26px; vertical-align: -3px; } /* icon first, then the number (client request 2026-12-03) */
     /* phones: square outlined call button + full-width quote button (client reference) */
     @media (max-width: 767px) {
         .sticky-cta { padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); }

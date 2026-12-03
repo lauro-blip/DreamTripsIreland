@@ -147,3 +147,11 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 Alpine.start();
+
+/* Date fields: the calendar opens when the click lands anywhere on the field, not only on the small icon (where the browser supports showPicker). */
+document.addEventListener('click', (e) => {
+    const el = e.target;
+    if (el instanceof HTMLInputElement && el.type === 'date' && !el.readOnly && !el.disabled && 'showPicker' in el) {
+        try { el.showPicker(); } catch (_) { /* already open, or no user gesture: the native control still works */ }
+    }
+});

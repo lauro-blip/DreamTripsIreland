@@ -1,6 +1,10 @@
 {{-- Inline SVG icons copied from the reference (Font Awesome Free 5 — CC BY 4.0 / Elementor eicons — GPL). --}}
 @props(['name'])
 @switch($name)
+    @case('safe-house')
+        {{-- outlined house with a tick: stands in for the "Safe-house" glyph that is not in the site icon font --}}
+        <svg {{ $attributes->merge(['aria-hidden' => 'true']) }} viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M5 22 24 6l19 16M9 19v23h30V19" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 27.5 22 33l10-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        @break
     @case('star')
         <svg {{ $attributes->merge(['aria-hidden' => 'true']) }} viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"/></svg>
         @break
