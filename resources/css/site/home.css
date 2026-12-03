@@ -124,6 +124,7 @@
     .experience__title, .experience__text { text-align: center; }
     .experience__text { max-width: 924px; margin: 20px auto 14px; }
     .experience__grid { margin-top: 61px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 10px; }
+    .experience__dots { display: none; }
     .xcard { background: var(--color-green-850); display: flex; flex-direction: column; gap: 20px; }
     .xcard__media { position: relative; height: 350px; padding: 20px; display: flex; align-items: flex-end; background-size: cover; background-position: 50% 50%; }
     .xcard__media::before { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(4, 97, 65, 0) 28%, var(--color-green-950) 100%); }
@@ -139,7 +140,11 @@
     @media (max-width: 1024px) { .experience__grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 767px) {
         .experience { padding-block: 45px; }
-        .experience__grid { grid-template-columns: 1fr; margin-top: 14px; }
+        /* phones: the three cards are a swipe carousel with space on both sides; the next card peeks in */
+        .experience__grid { display: flex; gap: 14px; margin-top: 14px; padding: 10px 3vw; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 3vw; scrollbar-width: none; overscroll-behavior-x: contain; }
+        .experience__grid::-webkit-scrollbar { display: none; }
+        .experience__grid > .xcard { flex: 0 0 86vw; max-width: 380px; scroll-snap-align: start; opacity: 1; transform: none; }
+        .experience__dots { display: flex; margin-top: 8px; }
         .xcard__media { height: 250px; }
         .xcard__btns { grid-template-columns: 1fr; }
     }

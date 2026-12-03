@@ -25,16 +25,18 @@
         .carousel__dashes button { width: 30px; }
         .pkgrow .carousel__arrow { display: none; } /* package rows swipe on phones; the dashes show position */
     }
-    /* phones: every carousel pagination (dots, dashes, trust bar) is the same row of 28x4 dashes.
-       --pg is the mark colour: dark by default, white on dark sections, green on the "why" sections. */
+    /* phones: every carousel pagination is the same control: arrow, dots with a long orange active mark, arrow.
+       --pg is the colour of the arrows and inactive dots: dark by default, white on dark sections, green on the "why" sections. */
+    button.pg-arrow { display: none; }
     @media (max-width: 767px) {
-        .carousel__dashes, .carousel__dots, .trustbar__dots { --pg: var(--color-navy-950); display: flex; justify-content: center; gap: 8px; margin-top: 18px; padding: 0; }
-        .carousel__dashes button, .carousel__dots button, .trustbar__dots button { width: 28px; height: 4px; border-radius: 2px; border: 0; padding: 0; background: var(--pg); opacity: .25; transition: opacity .2s; }
-        .carousel__dashes button.is-active, .carousel__dots button.is-active, .trustbar__dots button.is-active { opacity: 1; }
-        .reviews .carousel__dots, .trustbar__dots, .lptest .carousel__dots { --pg: #fff; }
+        .carousel__dashes, .carousel__dots, .trustbar__dots { --pg: var(--color-navy-950); display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 18px; padding: 0; }
+        .carousel__dashes button:not(.pg-arrow), .carousel__dots button:not(.pg-arrow), .trustbar__dots button:not(.pg-arrow) { width: 7px; height: 7px; border-radius: 50%; border: 0; padding: 0; background: var(--pg); opacity: .4; transition: width .2s, opacity .2s, background-color .2s; }
+        .carousel__dashes button.is-active:not(.pg-arrow), .carousel__dots button.is-active:not(.pg-arrow), .trustbar__dots button.is-active:not(.pg-arrow) { width: 22px; border-radius: 4px; background: var(--color-orange); opacity: 1; }
+        button.pg-arrow { display: grid; place-items: center; flex: none; width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 1.5px solid var(--pg); background: transparent; color: var(--pg); cursor: pointer; }
+        .reviews .carousel__dots, .trustbar__dots, .lptest .carousel__dots, .experience .carousel__dots { --pg: #fff; }
         .carousel__dashes--green { --pg: var(--color-green-700); }
-        .carousel__dashes--green button { width: 28px; height: 4px; }
-        .st-dots button { background: var(--color-orange) !important; }
+        .st-dots button:not(.pg-arrow) { background: var(--color-orange) !important; }
+        .st-dots button.pg-arrow { background: transparent !important; }
     }
     @media (prefers-reduced-motion: reduce) { .carousel__track { scroll-behavior: auto; } }
 }
