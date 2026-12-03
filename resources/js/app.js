@@ -130,6 +130,33 @@ Alpine.data('cookieConsent', () => ({
     save() { this.store(this.analytics, this.marketing); },
 }));
 
+/* Phone popups: if the whole form (fields, consent, captcha and the submit button) is taller than the screen, shrink it with CSS zoom
+   so everything fits without scrolling. Down to 70%, below that it scrolls rather than become unreadable. Re-fits when the content
+   changes (error messages, the captcha loading) and when the screen resizes or rotates. */
+Alpine.data('popupFit', () => ({
+    busy: false,
+    init() {
+        const box = this.$el;
+        const fit = () => {
+            if (this.busy) return;
+            this.busy = true;
+            box.style.zoom = '';
+            if (window.innerWidth <= 767) {
+                const vh = window.visualViewport?.height || window.innerHeight;
+                const need = box.offsetHeight + 16; // + the page padding around the card
+                if (need > vh) box.style.zoom = Math.max(0.7, vh / need).toFixed(3);
+            }
+            requestAnimationFrame(() => { this.busy = false; });
+        };
+        let t;
+        const later = () => { clearTimeout(t); t = setTimeout(fit, 60); };
+        this.$nextTick(() => { fit(); setTimeout(fit, 400); setTimeout(fit, 1500); });
+        window.addEventListener('resize', later, { passive: true });
+        window.visualViewport?.addEventListener('resize', later, { passive: true });
+        new MutationObserver(later).observe(box, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'hidden'] });
+    },
+}));
+
 Alpine.data('enquiryForm', enquiryForm);
 Alpine.data('heroQuizForm', heroQuizForm);
 Alpine.data('carousel', carousel);

@@ -17,7 +17,7 @@
              role="dialog" aria-modal="true" aria-labelledby="qm-{{ $key }}-title"
              @keydown.escape.window="$store.modal.close()" x-trap.noscroll.inert="$store.modal.current === '{{ $key }}'">
             <div class="qmodal__overlay" @click="$store.modal.close()" x-show="$store.modal.current === '{{ $key }}'" x-transition.opacity></div>
-            <div class="qmodal__box" x-show="$store.modal.current === '{{ $key }}'" x-transition.scale.95.opacity>
+            <div class="qmodal__box" x-data="popupFit" x-show="$store.modal.current === '{{ $key }}'" x-transition.scale.95.opacity>
                 <button type="button" class="qmodal__close" @click="$store.modal.close()" aria-label="Close">&times;</button>
                 <div class="qmodal__head" tabindex="-1" autofocus>
                     <span class="qmodal__pill">{{ $cfg['label'] }}</span>
