@@ -141,7 +141,7 @@
     @media (max-width: 767px) {
         .experience { padding-block: 45px; }
         /* phones: the three cards are a swipe carousel with space on both sides; the next card peeks in */
-        .experience__grid { display: flex; gap: 14px; margin-top: 14px; padding: 10px 3vw; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 3vw; scrollbar-width: none; overscroll-behavior-x: contain; }
+        .experience__grid { position: relative; /* contains the visually-hidden link text, which otherwise sat far to the right and widened the whole page on phones */ display: flex; gap: 14px; margin-top: 14px; padding: 10px 3vw; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 3vw; scrollbar-width: none; overscroll-behavior-x: contain; }
         .experience__grid::-webkit-scrollbar { display: none; }
         .experience__grid > .xcard { flex: 0 0 86vw; max-width: 380px; scroll-snap-align: start; opacity: 1; transform: none; }
         .experience__dots { display: flex; margin-top: 8px; }
@@ -475,4 +475,21 @@
         .quiz__contact .eform__chev { top: 14px; }
         .quiz__contact .eform__phone select { padding-left: 8px; padding-right: 28px; font-size: 13px; }
     }
+}
+
+@layer components {
+    /* hero quiz polish (client request 2026-12-03): rounded card, progress bar, step count, Back link, clearer tiles.
+       Everything new is positioned inside the card's existing padding, so the card keeps its height and its place above the fold. */
+    .quiz { position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 18px 50px rgba(0, 0, 0, .28); }
+    .quiz__bar { position: absolute; top: 0; left: 0; right: 0; height: 5px; background: #e9e4da; }
+    .quiz__bar span { display: block; height: 100%; background: var(--color-orange); border-radius: 0 3px 3px 0; transition: width .35s ease; }
+    .quiz__back, .quiz__count { position: absolute; top: 9px; z-index: 1; font: 600 12px/16px var(--font-system); color: #555; }
+    .quiz__back { left: 8px; min-height: 28px; padding: 4px 8px; background: none; border: 0; border-radius: 4px; cursor: pointer; }
+    .quiz__back:hover, .quiz__back:focus-visible { color: var(--color-orange-ink, #a34700); background: #f4efe6; }
+    .quiz__count { right: 14px; padding-top: 6px; letter-spacing: .4px; }
+    .quiz__tiles label { border-radius: 8px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); }
+    .quiz__tiles label:hover { box-shadow: 0 6px 16px rgba(0, 0, 0, .1); transform: translateY(-1px); }
+    .quiz__tiles input:checked + label { box-shadow: 0 0 0 2px var(--color-orange) inset; }
+    .quiz__input { border-radius: 6px; }
+    .quiz__points { border-top-color: #eee; }
 }

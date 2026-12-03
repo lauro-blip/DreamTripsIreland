@@ -107,20 +107,23 @@ Alpine.data('cookieConsent', () => ({
     },
     close() { if (document.cookie.match(/(?:^|; )dti_consent=/)) { this.show = false; this.customise = false; } },
     store(analytics, marketing) {
-        const value = encodeURIComponent(JSON.stringify({ analytics, marketing, v: 1 }));
-        document.cookie = `dti_consent=${value}; path=/; max-age=${60 * 60 * 24 * 180}; SameSite=Lax`;
-        if (typeof window.gtag === 'function') {
-            window.gtag('consent', 'update', {
-                analytics_storage: analytics ? 'granted' : 'denied',
-                ad_storage: marketing ? 'granted' : 'denied',
-                ad_user_data: marketing ? 'granted' : 'denied',
-                ad_personalization: marketing ? 'granted' : 'denied',
-            });
-        }
-        window.dataLayer?.push({ event: 'cookie_consent_update', analytics, marketing });
-        window.dtiTrackers?.consent(analytics, marketing); // Clarity / Meta Pixel (Admin > Trust & tracking)
+        // close first: a failing tracker script must never leave the dialog stuck on screen
         this.show = false;
         this.customise = false;
+        const value = encodeURIComponent(JSON.stringify({ analytics, marketing, v: 1 }));
+        document.cookie = `dti_consent=${value}; path=/; max-age=${60 * 60 * 24 * 180}; SameSite=Lax`;
+        try {
+            if (typeof window.gtag === 'function') {
+                window.gtag('consent', 'update', {
+                    analytics_storage: analytics ? 'granted' : 'denied',
+                    ad_storage: marketing ? 'granted' : 'denied',
+                    ad_user_data: marketing ? 'granted' : 'denied',
+                    ad_personalization: marketing ? 'granted' : 'denied',
+                });
+            }
+            window.dataLayer?.push({ event: 'cookie_consent_update', analytics, marketing });
+            window.dtiTrackers?.consent(analytics, marketing); // Clarity / Meta Pixel (Admin > Trust & tracking)
+        } catch (e) { /* tracking is best effort */ }
     },
     accept() { this.store(true, true); },
     reject() { this.store(false, false); },

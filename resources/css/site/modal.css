@@ -67,6 +67,23 @@
         .qmodal .eform--popup .eform__captcha { transform: scale(.92); transform-origin: 50% 0; min-height: 72px; }
     }
     @media (max-height: 860px) and (max-width: 767px) { .qmodal__pill { display: none; } }
+    /* short phones (iPhone SE, small Androids, 640 to 740px tall): tighter again so the form fits without scrolling */
+    @media (max-width: 767px) and (max-height: 740px) {
+        .qmodal { padding: 6px; }
+        .qmodal__box { padding: 12px 12px 12px; }
+        .qmodal__head { margin-bottom: 8px; padding-inline: 26px; }
+        .qmodal__title { font-size: 17px; line-height: 21px; }
+        .qmodal .eform--popup .qf-grid { gap: 6px; }
+        .qmodal .eform--popup input[type="text"], .qmodal .eform--popup input[type="email"], .qmodal .eform--popup input[type="tel"], .qmodal .eform--popup input[type="date"], .qmodal .eform--popup select, .qmodal .eform--popup textarea { height: 38px; padding: 7px 10px; }
+        .qmodal .eform--popup .eform__chev { top: 11px; }
+        .qmodal .eform--popup textarea { height: 38px; min-height: 38px; resize: none; }
+        .qmodal .eform--popup .eform__consent { margin-top: 6px; gap: 8px; }
+        .qmodal .eform--popup .eform__consent label { font-size: 10px; line-height: 13px; }
+        .qmodal .eform--popup .eform__consent input { width: 16px; height: 16px; }
+        .qmodal .eform--popup .eform__captcha { margin-top: 6px; transform: scale(.85); min-height: 66px; }
+        .qmodal .eform--popup .eform__submit { height: 46px; margin-top: 4px; font-size: 18px; }
+        .qmodal .eform--popup .eform__error { font-size: 11px; line-height: 14px; margin-top: 1px; }
+    }
     /* laptop-height screens: trim the extras so the whole popup stays in view */
     @media (min-width: 768px) and (max-height: 830px) {
         .qmodal { padding-block: 10px; }
