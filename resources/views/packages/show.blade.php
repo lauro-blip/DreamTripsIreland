@@ -56,6 +56,13 @@
                         <span class="pk-rosette__now">{{ str_replace('$', '$ ', $p->formatPrice($p->price)) }}</span>
                     </div>
                     <a href="#enquire" class="pk-btn-green">Check Availability</a>
+                    @if ($p->people_booked || $p->scarcity || $p->reviews_text)
+                        <ul class="pk-proof">
+                            @if ($p->people_booked)<li>{{ $p->people_booked }}</li>@endif
+                            @if ($p->scarcity)<li>{{ $p->scarcity }}</li>@endif
+                            @if ($p->reviews_text)<li>@if ($p->review_link)<a href="{{ $p->review_link }}" target="_blank" rel="noopener">{{ $p->reviews_text }}</a>@else{{ $p->reviews_text }}@endif</li>@endif
+                        </ul>
+                    @endif
                 </div>
             </div>
         </div>
@@ -73,7 +80,7 @@
         @if ($p->itineraryDays->isNotEmpty())
             <ol class="pk-days">
                 @foreach ($p->itineraryDays as $d)
-                    <li><h3>Day {{ $d->day_number }}: {{ $d->title }}</h3>@if ($d->description)<p>{{ $d->description }}</p>@endif @if ($d->overnight)<p class="pk-days__night">Overnight: {{ $d->overnight }}</p>@endif</li>
+                    <li><h3>Day {{ $d->day_number }}: {{ $d->title }}</h3>@if ($d->content_title)<h4 class="pk-days__sub">{{ $d->content_title }}</h4>@endif @if ($d->description)<div class="pk-days__body">{!! $d->contentHtml() !!}</div>@endif @foreach (array_filter([$d->image_one, $d->image_two]) as $dayImg)<x-img :src="$dayImg" :alt="$d->title" sizes="(max-width: 1100px) 100vw, 500px" class="pk-days__img" />@endforeach @if ($d->overnight)<p class="pk-days__night">Overnight: {{ $d->overnight }}</p>@endif</li>
                 @endforeach
             </ol>
         @endif

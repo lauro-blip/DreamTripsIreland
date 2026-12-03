@@ -23,7 +23,7 @@
             $name = $f['name'];
             $id = 'f_'.$name;
             $isRelation = $f['type'] === 'relation_many' && method_exists($item, $name);
-            $raw = $isRelation ? null : $item->{$name};
+            $raw = ($isRelation || $f['type'] === 'heading' || $f['type'] === 'children') ? null : $item->{$name};
             if ($f['type'] === 'relation_many') {
                 $current = $isRelation
                     ? ($item->exists ? $item->{$name}()->pluck($item->{$name}()->getRelated()->getTable().'.id')->map(fn ($v) => (string) $v)->all() : [])
@@ -58,6 +58,66 @@
                                 <label class="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-line px-3 py-1 text-sm has-[:checked]:border-brand has-[:checked]:bg-brand-soft"><input type="checkbox" name="{{ $name }}[]" value="{{ $k }}" class="accent-brand" @checked(in_array((string) $k, $current, true))> {{ $v }}</label>
                             @endforeach
                         </div>
+                    </fieldset>
+                    @break
+                @case('heading')
+                    <h2 class="-mb-1 mt-3 border-b border-line pb-1 font-serif text-lg font-bold text-brand">{{ $f['label'] }}</h2>
+                    @break
+                @case('rows')
+                    @php $cols = $f['columns']; $rowsInit = array_values((array) old($name, $raw ?? [])); @endphp
+                    <fieldset x-data="{ rows: @js($rowsInit), add() { this.rows.push({ @foreach ($cols as $ck => $cl){{ $ck }}: '', @endforeach }) } }">
+                        <legend class="mb-1 block text-sm font-medium">{{ $f['label'] }}</legend>
+                        @if ($f['help'])<p class="mb-2 text-xs text-muted">{{ $f['help'] }}</p>@endif
+                        <div class="space-y-2">
+                            <template x-for="(row, i) in rows" :key="i">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    @foreach ($cols as $ck => $cl)
+                                        <input type="text" :name="'{{ $name }}[' + i + '][{{ $ck }}]'" x-model="row.{{ $ck }}" placeholder="{{ $cl }}" aria-label="{{ $cl }}" class="{{ $cls }} border-line {{ $loop->first ? 'min-w-48 flex-1' : 'w-28' }}">
+                                    @endforeach
+                                    <button type="button" class="text-sm text-red-800 underline" @click="rows.splice(i, 1)">Remove</button>
+                                </div>
+                            </template>
+                        </div>
+                        <button type="button" class="mt-2 rounded-lg border border-line bg-white px-3 py-1.5 text-sm hover:border-brand" @click="add()">+ Add row</button>
+                    </fieldset>
+                    @break
+                @case('children')
+                    @php
+                        $daysInit = old($name) !== null ? array_values((array) old($name)) : ($item->exists ? $item->{$name}->map(fn ($d) => [
+                            'title' => $d->title, 'content_title' => $d->content_title, 'description' => $d->description, 'overnight' => $d->overnight,
+                            'image_one' => $d->image_one, 'image_two' => $d->image_two, 'is_show_first' => (bool) $d->is_show_first,
+                        ])->all() : []);
+                    @endphp
+                    <fieldset x-data="{ days: @js($daysInit), add() { this.days.push({ title: '', content_title: '', description: '', overnight: '', image_one: '', image_two: '', is_show_first: false }) }, move(i, d) { const j = i + d; if (j < 0 || j >= this.days.length) return; [this.days[i], this.days[j]] = [this.days[j], this.days[i]]; } }">
+                        <legend class="mb-1 block text-sm font-medium">{{ $f['label'] }}</legend>
+                        @if ($f['help'])<p class="mb-2 text-xs text-muted">{{ $f['help'] }} Day numbers follow the order below.</p>@endif
+                        <div class="space-y-3">
+                            <template x-for="(d, i) in days" :key="i">
+                                <div class="rounded-lg border border-line bg-sand/30 p-3">
+                                    <div class="mb-2 flex items-center justify-between gap-2">
+                                        <b class="text-sm" x-text="'Day ' + (i + 1)"></b>
+                                        <span class="flex gap-3 text-sm">
+                                            <button type="button" class="underline" @click="move(i, -1)" :disabled="i === 0">Up</button>
+                                            <button type="button" class="underline" @click="move(i, 1)" :disabled="i === days.length - 1">Down</button>
+                                            <button type="button" class="text-red-800 underline" @click="days.splice(i, 1)">Remove</button>
+                                        </span>
+                                    </div>
+                                    <div class="grid gap-2 sm:grid-cols-2">
+                                        <div><label class="mb-0.5 block text-xs text-muted">Title</label><input type="text" :name="'{{ $name }}[' + i + '][title]'" x-model="d.title" class="{{ $cls }} border-line"></div>
+                                        <div><label class="mb-0.5 block text-xs text-muted">Content title</label><input type="text" :name="'{{ $name }}[' + i + '][content_title]'" x-model="d.content_title" class="{{ $cls }} border-line"></div>
+                                    </div>
+                                    <div class="mt-2"><label class="mb-0.5 block text-xs text-muted">Content (simple HTML allowed)</label><textarea rows="5" :name="'{{ $name }}[' + i + '][description]'" x-model="d.description" class="{{ $cls }} border-line font-mono text-sm"></textarea></div>
+                                    <div class="mt-2 grid gap-2 sm:grid-cols-2">
+                                        <div><label class="mb-0.5 block text-xs text-muted">Overnight</label><input type="text" :name="'{{ $name }}[' + i + '][overnight]'" x-model="d.overnight" class="{{ $cls }} border-line"></div>
+                                        <div class="flex items-end"><input type="hidden" :name="'{{ $name }}[' + i + '][is_show_first]'" :value="d.is_show_first ? 1 : 0"><label class="flex items-center gap-2 text-sm"><input type="checkbox" x-model="d.is_show_first" class="size-5 accent-brand"> Open this day first</label></div>
+                                        <div><label class="mb-0.5 block text-xs text-muted">Image one (path from Media)</label><input type="text" :name="'{{ $name }}[' + i + '][image_one]'" x-model="d.image_one" class="{{ $cls }} border-line font-mono text-sm"></div>
+                                        <div><label class="mb-0.5 block text-xs text-muted">Image two (path from Media)</label><input type="text" :name="'{{ $name }}[' + i + '][image_two]'" x-model="d.image_two" class="{{ $cls }} border-line font-mono text-sm"></div>
+                                    </div>
+                                </div>
+                            </template>
+                        </div>
+                        <button type="button" class="mt-3 rounded-lg border border-line bg-white px-3 py-1.5 text-sm hover:border-brand" @click="add()">+ Add day</button>
+                        <p class="mt-1 text-xs text-muted">Upload images in <a href="{{ route('admin.media.index') }}" class="underline" target="_blank" rel="noopener">Media</a>, then paste the image path here.</p>
                     </fieldset>
                     @break
                 @case('image')
@@ -99,6 +159,7 @@
                             <input type="text" id="{{ $id }}" name="{{ $name }}" value="{{ $value }}" class="{{ $c }}" @required($required)>
                     @endswitch
             @endswitch
+            @if (! empty($f['help']) && ! in_array($f['type'], ['rows', 'children'], true))<p class="mt-1 text-xs text-muted">{{ $f['help'] }}</p>@endif
             @if ($err)<p class="mt-1 text-sm text-red-700" role="alert">{{ $err }}</p>@endif
         </div>
     @endforeach

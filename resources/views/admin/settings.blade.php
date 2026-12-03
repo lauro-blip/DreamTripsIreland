@@ -16,6 +16,12 @@
                     <label for="s-{{ $key }}" class="mb-1 block text-sm font-medium">{{ $label }}</label>
                     @if ($type === 'textarea')
                         <textarea id="s-{{ $key }}" name="{{ $key }}" rows="3" class="w-full rounded-lg border border-line px-3 py-2.5">{{ old($key, $values[$key] ?? '') }}</textarea>
+                    @elseif ($type === 'select')
+                        <select id="s-{{ $key }}" name="{{ $key }}" class="w-full max-w-xs rounded-lg border border-line px-3 py-2.5">
+                            <option value="" @selected(old($key, $values[$key] ?? '') !== 'on')>Off: the site is live</option>
+                            <option value="on" @selected(old($key, $values[$key] ?? '') === 'on')>On: visitors see a "back soon" page</option>
+                        </select>
+                        <p class="mt-1 text-xs text-muted">While on, the admin and anyone signed in to it still see the normal site.</p>
                     @elseif ($type === 'image')
                         @if (! empty($values[$key]))<div class="mb-2 flex items-center gap-3"><img src="{{ img_url($values[$key]) }}" alt="" class="h-16 rounded border border-line bg-brand-soft p-1"><label class="text-sm"><input type="checkbox" name="{{ $key }}_remove" value="1"> Remove</label></div>@endif
                         <input id="s-{{ $key }}" type="file" name="{{ $key }}" accept="image/jpeg,image/png,image/webp" class="text-sm">

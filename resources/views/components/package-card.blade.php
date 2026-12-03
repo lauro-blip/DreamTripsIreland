@@ -8,6 +8,7 @@
 @endphp
 <article class="pcard">
     <div class="pcard__media" style="background-image:url('{{ bg_url($p->card_image, 480) }}')" role="img" aria-label="{{ $p->image_alt ?: $cardTitle }}">
+        @if ($p->badge)<span class="pcard__badge">{{ $p->badge }}</span>@endif
         @if ($p->rating)
             <span class="pcard__stars" role="img" aria-label="{{ $p->rating }} star rated">
                 @for ($i = 0; $i < $p->rating; $i++)<i class="icon icon-star-1" aria-hidden="true"></i>@endfor

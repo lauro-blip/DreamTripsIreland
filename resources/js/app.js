@@ -96,11 +96,16 @@ Alpine.data('counter', (to, duration = 2000) => ({
 Alpine.data('cookieConsent', () => ({
     show: false,
     customise: false,
-    analytics: true,
-    marketing: true,
+    analytics: false, // optional cookies are opt-in: boxes start unticked until the visitor chooses
+    marketing: false,
     init() {
         this.show = !document.cookie.match(/(?:^|; )dti_consent=/);
+        try { // re-opening the settings shows what was chosen before
+            const saved = JSON.parse(decodeURIComponent((document.cookie.match(/(?:^|; )dti_consent=([^;]*)/) || [])[1] || 'null'));
+            if (saved) { this.analytics = !!saved.analytics; this.marketing = !!saved.marketing; }
+        } catch (e) { /* unreadable cookie: keep the defaults */ }
     },
+    close() { if (document.cookie.match(/(?:^|; )dti_consent=/)) { this.show = false; this.customise = false; } },
     store(analytics, marketing) {
         const value = encodeURIComponent(JSON.stringify({ analytics, marketing, v: 1 }));
         document.cookie = `dti_consent=${value}; path=/; max-age=${60 * 60 * 24 * 180}; SameSite=Lax`;

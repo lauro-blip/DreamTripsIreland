@@ -24,6 +24,10 @@ class SettingsController extends Controller
             'footer_blurb' => ['Footer text', 'textarea'],
             'copyright' => ['Copyright line ({year} = current year)', 'text'],
         ],
+        'Maintenance mode (take the public site offline while you work on it)' => [
+            'maintenance_mode' => ['Maintenance mode', 'select'],
+            'maintenance_message' => ['Message shown to visitors (optional)', 'textarea'],
+        ],
         'Enquiries (who is told about new enquiries)' => [
             'notify_emails' => ['Staff notification emails (comma separated)', 'text'],
         ],

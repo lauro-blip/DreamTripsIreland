@@ -133,7 +133,7 @@
         .lpi__body { padding: 10px 0 0; }
         .lpi__title { font-size: 30px; line-height: 36px; }
         .lpp__grid, .lpc__grid { grid-template-columns: 1fr; }
-        .lpp__grid .pcard { height: auto; }
+        .lpp__grid .pcard { height: auto; min-height: 230px; } /* the 684px desktop minimum made phone cards far too long */
         .lpcta__title { font-size: 30px; line-height: 38px; }
         .lpcta__btns { flex-direction: column; align-items: center; }
         .lpcta__btn { width: 100%; }

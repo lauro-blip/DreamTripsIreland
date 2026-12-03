@@ -86,7 +86,7 @@ class ResourceController extends Controller
     protected function form(array $def, Model $item): View
     {
         $fields = collect($def['fields'])->map(fn ($f) => [
-            'name' => $f[0], 'type' => $f[1], 'label' => $f[2], 'rules' => $f[3] ?? '',
+            'name' => $f[0], 'type' => $f[1], 'label' => $f[2], 'rules' => $f[3] ?? '', 'help' => $f['help'] ?? null, 'columns' => $f['columns'] ?? [],
             'options' => isset($f['options']) ? $this->options($f['options']) : [],
         ]);
 
@@ -115,7 +115,22 @@ class ResourceController extends Controller
     {
         $rules = [];
         foreach ($def['fields'] as $f) {
+            if ($f[1] === 'heading') {
+                continue;
+            }
             $rules[$f[0]] = str_replace('{id}', (string) ($item->id ?? 'NULL'), $f[3] ?? 'nullable');
+            if ($f[1] === 'rows') {
+                $rules[$f[0].'.*'] = 'array';
+                foreach (array_keys($f['columns']) as $col) {
+                    $rules[$f[0].'.*.'.$col] = 'nullable|string|max:190';
+                }
+            } elseif ($f[1] === 'children') {
+                $rules[$f[0].'.*'] = 'array';
+                foreach (['title' => 'max:190', 'content_title' => 'max:190', 'description' => 'max:50000', 'overnight' => 'max:190', 'image_one' => 'max:255', 'image_two' => 'max:255'] as $col => $max) {
+                    $rules[$f[0].'.*.'.$col] = 'nullable|string|'.$max;
+                }
+                $rules[$f[0].'.*.is_show_first'] = 'nullable|boolean';
+            }
         }
         // optional direct uploads for image fields: <name>_upload (+ <name>_alt)
         foreach ($def['fields'] as [$name, $type]) {
@@ -133,8 +148,25 @@ class ResourceController extends Controller
         }
 
         $relations = [];
-        foreach ($def['fields'] as [$name, $type]) {
+        $children = [];
+        foreach ($def['fields'] as $fdef) {
+            [$name, $type] = $fdef;
             $value = $data[$name] ?? null;
+            if ($type === 'heading') {
+                continue;
+            }
+            if ($type === 'children') {
+                $children[$name] = array_values(array_filter((array) $value, fn ($r) => filled($r['title'] ?? null) || filled($r['description'] ?? null) || filled($r['content_title'] ?? null)));
+
+                continue;
+            }
+            if ($type === 'rows') {
+                $cols = array_keys($fdef['columns']);
+                $value = array_values(array_filter(array_map(fn ($r) => array_map(fn ($c) => trim((string) ($r[$c] ?? '')), array_combine($cols, $cols)), (array) $value), fn ($r) => filled($r[$cols[0]])));
+                $item->{$name} = $value ?: null;
+
+                continue;
+            }
             if ($type === 'checkbox') {
                 $value = $request->boolean($name);
             } elseif ($type === 'lines') {
@@ -161,8 +193,23 @@ class ResourceController extends Controller
             $item->slug = Str::slug($item->title ?? $item->name ?? Str::random(8));
         }
 
-        DB::transaction(function () use ($item, $relations) {
+        DB::transaction(function () use ($item, $relations, $children) {
             $item->save();
+            foreach ($children as $rel => $rows) {
+                $item->{$rel}()->delete();
+                foreach ($rows as $n => $r) {
+                    $item->{$rel}()->create([
+                        'day_number' => $n + 1,
+                        'title' => trim((string) ($r['title'] ?? '')),
+                        'content_title' => trim((string) ($r['content_title'] ?? '')) ?: null,
+                        'description' => $this->sanitizeHtml(trim((string) ($r['description'] ?? ''))) ?: null,
+                        'overnight' => trim((string) ($r['overnight'] ?? '')) ?: null,
+                        'image_one' => trim((string) ($r['image_one'] ?? '')) ?: null,
+                        'image_two' => trim((string) ($r['image_two'] ?? '')) ?: null,
+                        'is_show_first' => ! empty($r['is_show_first']),
+                    ]);
+                }
+            }
             foreach ($relations as $rel => $ids) {
                 $item->{$rel}()->sync($ids);
             }
@@ -207,6 +254,11 @@ class ResourceController extends Controller
         $copy->slug = $orig->slug.'-copy-'.Str::lower(Str::random(4));
         $copy->is_published = false;
         $copy->save();
+        if (method_exists($orig, 'itineraryDays')) {
+            foreach ($orig->itineraryDays as $d) {
+                $copy->itineraryDays()->create($d->only(['day_number', 'title', 'content_title', 'description', 'overnight', 'image_one', 'image_two', 'is_show_first']));
+            }
+        }
         if (method_exists($orig, 'categories')) {
             $copy->categories()->sync($orig->categories()->pluck('tour_categories.id'));
         }

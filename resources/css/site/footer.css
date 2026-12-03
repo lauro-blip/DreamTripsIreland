@@ -54,16 +54,25 @@
     @media (prefers-reduced-motion: reduce) { .sticky-cta { transition: none; } }
 
     /* Cookie consent banner (bottom-right card) */
-    .cookie { position: fixed; right: 40px; bottom: 40px; z-index: 95; width: 440px; max-width: calc(100vw - 32px); background: #fff; border-radius: 6px; box-shadow: 0 -1px 10px rgba(172, 171, 171, .3); padding: 24px 27px 20px; font-family: var(--font-system); }
+    .cookie { position: fixed; right: 40px; bottom: 96px; /* clear of the sticky quote bar (72px) */ z-index: 95; width: 440px; max-width: calc(100vw - 32px); background: #fff; border-radius: 6px; box-shadow: 0 -1px 10px rgba(172, 171, 171, .3); padding: 24px 27px 20px; font-family: var(--font-system); }
     .cookie__title { font-size: 18px; font-weight: 700; color: #212121; margin-bottom: 12px; }
     .cookie__text { font-size: 14px; line-height: 24px; color: #212121; }
     .cookie__btns { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 18px; }
     .cookie__btns button { height: 44px; border: 2px solid var(--color-orange); color: var(--color-orange); background: #fff; font-size: 14px; font-weight: 500; border-radius: 2px; }
     .cookie__btns button.is-primary { background: var(--color-orange); color: #fff; }
+    .cookie__btns button:focus-visible, .cookie-revisit:focus-visible { outline: 3px solid var(--color-navy-950); outline-offset: 2px; }
     .cookie__prefs { margin-top: 14px; display: grid; gap: 8px; font-size: 14px; color: #212121; }
     .cookie-revisit { position: fixed; left: 15px; bottom: 15px; z-index: 55; width: 45px; height: 45px; border-radius: 50%; background: #0056a7; display: grid; place-items: center; border: 0; background: var(--color-navy-950); }
     .cookie-revisit svg { width: 28px; height: 28px; fill: #fff; }
-    @media (max-width: 767px) { .cookie { right: 16px; bottom: 16px; } }
+    @media (max-width: 767px) {
+        /* phones: a slim card above the sticky bar instead of one that covers half the screen */
+        .cookie { left: 10px; right: 10px; bottom: 82px; width: auto; max-width: none; padding: 14px 16px 12px; }
+        .cookie__title { font-size: 16px; margin-bottom: 6px; }
+        .cookie__text { font-size: 13px; line-height: 19px; }
+        .cookie__btns { margin-top: 12px; gap: 6px; }
+        .cookie__btns button { height: 40px; font-size: 13px; }
+        .cookie__prefs { margin-top: 10px; gap: 6px; font-size: 13px; }
+    }
     /* phones: the cookie-settings button sits above the sticky bar, not on the call button */
     @media (max-width: 767px) { .cookie-revisit { bottom: 84px; left: 10px; width: 38px; height: 38px; } }
 }

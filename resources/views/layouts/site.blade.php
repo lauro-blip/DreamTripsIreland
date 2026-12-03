@@ -65,6 +65,9 @@
     @stack('schema')
 </head>
 <body class="{{ $bodyClass ?? '' }}">
+@if (setting('maintenance_mode') === 'on' && auth('admin')->check())
+    <p style="margin:0;padding:6px 12px;background:#a34700;color:#fff;font:600 14px/20px system-ui,sans-serif;text-align:center">Maintenance mode is ON: visitors see a "back soon" page. You can see the site because you are signed in to the admin. <a href="{{ route('admin.settings.edit') }}" style="color:#fff;text-decoration:underline">Turn it off</a></p>
+@endif
     @if (\App\Support\Design::isPreview())
         <div style="position:fixed;inset:auto 0 0 0;z-index:9999;background:#11311c;color:#fff;padding:10px 16px;font:600 14px/1.4 system-ui;text-align:center">Design preview (only you see this, not saved). <a href="{{ route('admin.design.edit') }}" style="color:#ff9e0d;text-decoration:underline">Back to Design to save or change it</a></div>
     @endif

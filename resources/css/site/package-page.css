@@ -42,6 +42,12 @@
     .pk-days { margin-top: 20px; display: grid; gap: 16px; }
     .pk-days h3 { font: 700 20px/28px var(--font-ui); color: var(--color-navy-950); }
     .pk-days p { font: 400 17px/27px var(--font-ui); color: #333; }
+    .pk-days .pk-days__sub { margin-top: 4px; font: 700 17px/26px var(--font-ui); color: var(--color-navy-950); }
+    .pk-days__body > * + * { margin-top: 10px; }
+    .pk-days__body ul { list-style: disc; padding-left: 22px; }
+    .pk-days__img { margin-top: 12px; max-width: 100%; height: auto; border-radius: 6px; }
+    .pk-proof { margin-top: 14px; display: grid; gap: 4px; font: 500 15px/22px var(--font-ui); color: #333; text-align: center; }
+    .pk-proof a { text-decoration: underline; }
     .pk-days__night { font-style: italic; color: #777 !important; }
 
     .pk-acc { display: grid; gap: 10px; }
