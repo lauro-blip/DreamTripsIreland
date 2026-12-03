@@ -12,10 +12,8 @@
     <input type="hidden" name="form_key" value="hero_quiz">
     <input type="hidden" name="page_url" value="{{ url()->current() }}" x-init="$el.value = location.href">
 
-    {{-- progress bar, step count and Back link sit in the card's top padding, so they add no height --}}
-    <div class="quiz__bar" role="progressbar" aria-label="Quiz progress" aria-valuemin="1" aria-valuemax="{{ $total }}" :aria-valuenow="step"><span :style="`width:${Math.round(step / total * 100)}%`"></span></div>
+    {{-- Back link sits in the card's top padding, so it adds no height --}}
     <button type="button" class="quiz__back" x-show="step > 1" x-cloak @click="back()"><span aria-hidden="true">&lsaquo;</span> Back</button>
-    <span class="quiz__count" x-text="`Step ${step} of ${total}`" aria-live="polite">Step 1 of {{ $total }}</span>
 
     {{-- optional heading and reassurance points inside the quiz box (homepage-style hero passes them) --}}
     @if (! empty($quizHead))<p class="quiz__head">{{ $quizHead }}</p>@endif
