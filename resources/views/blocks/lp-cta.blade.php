@@ -22,7 +22,9 @@
 <section class="lpcta sec-pad-x" aria-labelledby="lpcta-{{ $i }}">
     <div class="wrap-wide lpcta__inner">
         @if (! empty($b['image']))<x-img :src="$b['image']" alt="" sizes="160px" class="lpcta__tag" />@endif
-        <h2 class="lpcta__title" id="lpcta-{{ $i }}">{{ accent($b['title']) }}</h2>
+        {{-- "Can't Find the Perfect / <tour> Tour?": the tour name keeps its own line --}}
+        <h2 class="lpcta__title" id="lpcta-{{ $i }}">{{ accent(str_replace('Find the Perfect ', "Find the Perfect
+", $b['title'])) }}</h2>
         @if (! empty($b['text']))<p class="lpcta__text">{{ $b['text'] }}</p>@endif
         @if (! empty($b['chips']))
             <ul class="lpcta__chips">@foreach ($b['chips'] as $chip)<li>{{ $chip }}</li>@endforeach</ul>

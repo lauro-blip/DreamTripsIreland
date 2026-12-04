@@ -390,3 +390,26 @@
 @media (max-width: 1024px) { .lph--center .hero__content { padding-top: 90px; } .is-minimal .lph.lph--center { padding-top: 0; } }
 @media (max-width: 767px) { .hero__content > .quiz-flag, .lph--center .hero__content > .quiz-flag { margin: 22px 0 4px; } .lph--center .hero__content { padding-top: 85px; } }
 @media (max-width: 767px) and (max-height: 760px) { .lph--center .hero__content { padding-top: 76px; } .lph--center .hero__content > .quiz-flag { margin: 8px 0 0; } .lph--center .hero__content .quiz { margin-top: 12px; } }
+
+/* Phones (client screenshots 2026-12-04) */
+.lpcta__title { color: #fff; text-wrap: balance; }
+@media (max-width: 767px) {
+    /* stat strip: swipe carousel, one figure at a time */
+    .lps { padding: 6px 0 0; }
+    .lps__grid { display: flex; gap: 0; padding: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+    .lps__grid::-webkit-scrollbar { display: none; }
+    .lps__item { flex: 0 0 100%; scroll-snap-align: start; padding: 14px 10px; }
+    .lps__icon, .lps__icon .ico-svg { font-size: 42px; width: 42px; height: 42px; }
+    .lps__value { font-size: 24px; line-height: 30px; }
+    .trustbar__dots.lps__dots { display: flex; margin-top: 0; padding: 0 0 12px; }
+    /* image + text: heading first, then the picture, then the copy */
+    .lpi__inner { display: flex; flex-direction: column; align-items: stretch; gap: 16px; }
+    .lpi__body { display: contents; }
+    .lpi__title { order: -1; text-align: center; }
+    .lpi__btn { align-self: center; }
+    /* call-to-action band */
+    .lpcta__title { font-size: 28px; line-height: 36px; }
+    .lpcta__chips { display: grid; grid-template-columns: repeat(2, max-content); justify-content: center; gap: 12px 24px; margin-top: 24px; text-align: left; }
+    .lpcta__rule { margin: 24px 0; }
+}
+@media (max-width: 359px) { .lpcta__chips { grid-template-columns: max-content; } }
