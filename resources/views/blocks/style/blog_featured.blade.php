@@ -1,6 +1,6 @@
 <section class="stbf" aria-labelledby="stbf-{{ $i }}">
     <div class="st-wrap">
-        <h2 class="st-h2" id="stbf-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="st-h2" id="stbf-{{ $i }}">{{ accent($b['title']) }}</h2>
         @if (! empty($b['text']))<p class="st-lead">{{ $b['text'] }}</p>@endif
         <div class="stbf__grid">
             @foreach ($b['cards'] as $c)

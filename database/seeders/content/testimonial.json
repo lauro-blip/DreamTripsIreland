@@ -8,14 +8,62 @@
  "content": {
   "blocks": [
    {
-    "type": "hero",
-    "variant": "photo",
-    "title": "Discover the Best Value",
-    "title_highlight": "Vacation to Ireland",
-    "quiz": true,
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Real Stories",
+    "title_highlight": "From Our Travelers",
+    "text": "See what travelers say about their trips with us.",
+    "bullets": [
+     "Stories from past travelers",
+     "Self-drive, chauffeur and coach trips",
+     "Start planning your own"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "",
     "image": "images/wp/2023/12/rectangle-3067-686fbae9e8fd3.webp"
    },
    {
+    "type": "home_trust",
+    "items": [
+     {
+      "icon": "map-marker1",
+      "title": "Prioritizing Your Safety",
+      "text": "Highest safety standards",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "badge",
+      "title": "Local Travel Experts",
+      "text": "Expert local knowledge",
+      "mobile": false,
+      "desktop": true
+     },
+     {
+      "icon": "badge",
+      "title": "Certified Guides",
+      "text": "First-aid trained & licensed",
+      "mobile": true,
+      "desktop": false
+     },
+     {
+      "icon": "clock-1",
+      "title": "15+ Years Experience",
+      "text": "Since 2010",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "svg:headset",
+      "title": "24/7 Support",
+      "text": "Always here for you",
+      "mobile": true,
+      "desktop": true
+     }
+    ]
+   },
+   {
+    "hidden": true,
     "type": "icon_row",
     "items": [
      {
@@ -37,9 +85,73 @@
     "variant": "dark"
    },
    {
+    "hidden": true,
     "type": "reviews"
    },
    {
+    "placement": "testimonials",
+    "type": "home_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/02/hero-clifss2.webp"
+   },
+   {
+    "type": "home_why_choose",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "Enjoy a seamless Irish getaway with expertly planned journeys, handpicked stays, and personalized service from start to finish.",
+    "cards": [
+     {
+      "icon": "svg:headphones",
+      "title": "7 Days a Week\nSupport",
+      "text": "Our team is available around the clock, ensuring seamless travel from departure to return."
+     },
+     {
+      "icon": "map1",
+      "title": "Customizable\nItineraries",
+      "text": "Every trip is tailored to your interests, pace, and budget — no cookie-cutter tours here."
+     },
+     {
+      "icon": "shield",
+      "title": "Safety-First\nApproach",
+      "text": "Your comfort and peace of mind guide every journey."
+     },
+     {
+      "icon": "users",
+      "title": "Experienced Local\nGuides",
+      "text": "Our Irish-born guides share insider knowledge you simply won’t find in any guidebook."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "home_steps",
+    "title": "3 Easy Steps to Book\nYour Ireland Tour",
+    "text": "Enjoy a stress-free Irish journey with every detail expertly arranged.",
+    "items": [
+     {
+      "number": "01",
+      "icon": "clipboard11",
+      "title": "Get Your Free Quote",
+      "text": "Share your travel plans and preferences—we’ll craft a quote just for you."
+     },
+     {
+      "number": "02",
+      "icon": "map1",
+      "title": "Review Your Itinerary",
+      "text": "Receive a personalized itinerary with pricing, tailored to your unique journey."
+     },
+     {
+      "number": "03",
+      "icon": "shield",
+      "title": "Travel With Confidence",
+      "text": "We manage your hotels, transport, and experiences—so you can simply arrive and enjoy Ireland."
+     }
+    ],
+    "button": "Start Your Ireland Dream Trip"
+   },
+   {
+    "hidden": true,
     "type": "testimonials",
     "title": "Our Testimonials",
     "placement": "testimonials",
@@ -47,6 +159,14 @@
     "badge": "images/wp/2024/10/Frame-12.webp"
    },
    {
+    "type": "lp_cta",
+    "title": "Ready to Start\nYour Irish Story?",
+    "text": "Tell us your dates, interests and budget, and we will shape a trip around you.",
+    "primary": "Get Free Quote",
+    "secondary": "Ask a Question"
+   },
+   {
+    "hidden": true,
     "type": "rich",
     "title": "Ready to Start?",
     "html": "<p>As you can see, Dream Trips Ireland provide the very best in self-driving vacations of Ireland. Our experience spans over a decade and our staff are expertly prepared to help you get the best out of our Ireland car tours.  Click here to enquire about booking one of our Ireland driving tours today. We can customise any vacation to suit your needs, desires and availability. We want to ensure you take a vacation to remember for all the right reasons.  If you’re interested in Ireland and Scotland self drive tours, please don’t hesitate to get in touch for more information. Your best driving tour of Ireland is just a click away!</p>",
@@ -55,10 +175,16 @@
     "variant": "split-dark"
    },
    {
+    "hidden": true,
     "type": "band"
    },
    {
+    "hidden": true,
     "type": "reviews"
+   },
+   {
+    "type": "home_blog",
+    "title": "Explore Our Travel Guide"
    }
   ]
  }

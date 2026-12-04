@@ -84,11 +84,11 @@
                 @case('children')
                     @php
                         $daysInit = old($name) !== null ? array_values((array) old($name)) : ($item->exists ? $item->{$name}->map(fn ($d) => [
-                            'title' => $d->title, 'content_title' => $d->content_title, 'description' => $d->description, 'overnight' => $d->overnight,
+                            'title' => $d->title, 'day_label' => $d->day_label, 'content_title' => $d->content_title, 'description' => $d->description, 'overnight' => $d->overnight,
                             'image_one' => $d->image_one, 'image_two' => $d->image_two, 'is_show_first' => (bool) $d->is_show_first,
                         ])->all() : []);
                     @endphp
-                    <fieldset x-data="{ days: @js($daysInit), add() { this.days.push({ title: '', content_title: '', description: '', overnight: '', image_one: '', image_two: '', is_show_first: false }) }, move(i, d) { const j = i + d; if (j < 0 || j >= this.days.length) return; [this.days[i], this.days[j]] = [this.days[j], this.days[i]]; } }">
+                    <fieldset x-data="{ days: @js($daysInit), add() { this.days.push({ title: '', day_label: '', content_title: '', description: '', overnight: '', image_one: '', image_two: '', is_show_first: false }) }, move(i, d) { const j = i + d; if (j < 0 || j >= this.days.length) return; [this.days[i], this.days[j]] = [this.days[j], this.days[i]]; } }">
                         <legend class="mb-1 block text-sm font-medium">{{ $f['label'] }}</legend>
                         @if ($f['help'])<p class="mb-2 text-xs text-muted">{{ $f['help'] }} Day numbers follow the order below.</p>@endif
                         <div class="space-y-3">
@@ -105,6 +105,7 @@
                                     <div class="grid gap-2 sm:grid-cols-2">
                                         <div><label class="mb-0.5 block text-xs text-muted">Title</label><input type="text" :name="'{{ $name }}[' + i + '][title]'" x-model="d.title" class="{{ $cls }} border-line"></div>
                                         <div><label class="mb-0.5 block text-xs text-muted">Content title</label><input type="text" :name="'{{ $name }}[' + i + '][content_title]'" x-model="d.content_title" class="{{ $cls }} border-line"></div>
+                                        <div><label class="mb-0.5 block text-xs text-muted">Day label (e.g. 2-3; blank = day number)</label><input type="text" maxlength="20" :name="'{{ $name }}[' + i + '][day_label]'" x-model="d.day_label" class="{{ $cls }} border-line"></div>
                                     </div>
                                     <div class="mt-2"><label class="mb-0.5 block text-xs text-muted">Content (simple HTML allowed)</label><textarea rows="5" :name="'{{ $name }}[' + i + '][description]'" x-model="d.description" class="{{ $cls }} border-line font-mono text-sm"></textarea></div>
                                     <div class="mt-2 grid gap-2 sm:grid-cols-2">

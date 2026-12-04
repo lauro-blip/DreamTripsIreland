@@ -4,7 +4,7 @@
             <div class="lpi__media {{ ($b['image_fit'] ?? '') === 'contain' ? 'lpi__media--contain' : '' }}"><x-img :src="$b['image']" :alt="$b['title']" sizes="(max-width: 767px) 100vw, 630px" class="img-cover" /></div>
         @endif
         <div class="lpi__body">
-            <h2 class="lpi__title" id="lpi-{{ $i }}">{{ $b['title'] }}</h2>
+            <h2 class="lpi__title" id="lpi-{{ $i }}">{{ accent($b['title']) }}</h2>
             @foreach ($b['paragraphs'] ?? [] as $p)
                 <p class="lpi__p">{!! $p !!}</p>
             @endforeach

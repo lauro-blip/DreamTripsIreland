@@ -4,7 +4,7 @@
 @endpush
 <section class="stfq" aria-labelledby="stfq-{{ $i }}">
     <div class="st-wrap">
-        <h2 class="st-h2" id="stfq-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="st-h2" id="stfq-{{ $i }}">{{ accent($b['title']) }}</h2>
         <div class="stfq__list" x-data="{ open: null }">
             @foreach ($faqs as $k => $f)
                 <div class="stfq__item">

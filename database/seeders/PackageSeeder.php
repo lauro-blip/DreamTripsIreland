@@ -66,6 +66,8 @@ class PackageSeeder extends Seeder
 
             $package->categories()->sync(array_values(array_filter(array_map(fn ($t) => $cats[$t] ?? null, $types))));
         }
+
+        \App\Support\PackageDetailsImporter::run();
     }
 
     /** Map images were hosted on Google Cloud Storage; one pointed at a competitor's site and is dropped. */

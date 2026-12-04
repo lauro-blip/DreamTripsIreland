@@ -2,7 +2,7 @@
 <section class="easy-intro" aria-labelledby="easy-title">
     <div class="wrap">
         <p class="eyebrow text-center">{{ $e['eyebrow'] }}</p>
-        <h2 class="h-caps easy-intro__title" id="easy-title">{{ $e['title'] }}</h2>
+        <h2 class="h-caps easy-intro__title" id="easy-title">{{ accent($e['title']) }}</h2>
         <p class="lead easy-intro__text">{{ $e['text'] }}</p>
     </div>
 </section>

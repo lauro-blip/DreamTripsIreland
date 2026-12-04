@@ -8,32 +8,186 @@
  "content": {
   "blocks": [
    {
-    "type": "hero",
-    "variant": "dark",
-    "title": "About Us",
-    "quiz": true,
-    "icons": [
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Get to Know",
+    "title_highlight": "Dream Trips Ireland",
+    "text": "An Irish travel team planning tailor-made trips across Ireland.",
+    "bullets": [
+     "Irish-owned since 2010",
+     "100% customizable itineraries",
+     "Support 7 days a week"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "",
+    "image": "images/wp/2026/06/moher.webp"
+   },
+   {
+    "type": "home_trust",
+    "items": [
      {
-      "image": "images/wp/2024/09/9449590-1.webp",
+      "icon": "map-marker1",
       "title": "Prioritizing Your Safety",
-      "text": "Your safety is our top priority. Every tour meets the highest safety standards for your peace of mind."
+      "text": "Highest safety standards",
+      "mobile": true,
+      "desktop": true
      },
      {
-      "image": "images/wp/2024/09/9449590-1-1.webp",
-      "title": "Expertly Certified Guides",
-      "text": "Our guides are fully trained and certified in first aid and safety protocols for your protection."
+      "icon": "badge",
+      "title": "Local Travel Experts",
+      "text": "Expert local knowledge",
+      "mobile": false,
+      "desktop": true
      },
      {
-      "image": "images/wp/2024/09/9449590-1-2.webp",
-      "title": "Unbeatable Offers",
-      "text": "Our packages are budget-friendly and packed with fun, ensuring you enjoy every moment."
+      "icon": "badge",
+      "title": "Certified Guides",
+      "text": "First-aid trained & licensed",
+      "mobile": true,
+      "desktop": false
+     },
+     {
+      "icon": "clock-1",
+      "title": "15+ Years Experience",
+      "text": "Since 2010",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "svg:headset",
+      "title": "24/7 Support",
+      "text": "Always here for you",
+      "mobile": true,
+      "desktop": true
      }
     ]
    },
    {
-    "type": "reviews"
+    "type": "home_why_book",
+    "eyebrow": "Our Story",
+    "title": "Irish Journeys,",
+    "title_highlight": "Planned by Locals",
+    "paragraphs": [
+     "Dream Trips Ireland began with one frustrating travel experience and a simple idea: visitors deserve to see the real Ireland, with its heritage and hidden gems, not just the postcard stops.",
+     "What started with small group tours is still personal today. From the Wild Atlantic Way to the streets of Dublin, we plan each trip around your interests and pace, pairing well-known landmarks with places you might never find on your own."
+    ],
+    "image": "images/wp/2026/05/giants-causeway-6a01d3f727380-1.webp",
+    "image_alt": "Basalt columns at the Giant's Causeway",
+    "features": [
+     {
+      "icon": "clipboard11",
+      "title": "Irish-Owned Since 2010",
+      "text": "Trusted local experts with years of experience creating unforgettable Irish journeys."
+     },
+     {
+      "icon": "Safe-house",
+      "title": "100% Customizable Itineraries",
+      "text": "Every trip is tailored to your interests, travel style, and budget."
+     },
+     {
+      "icon": "phone-handset",
+      "title": "7 Days a Week Support",
+      "text": "Travel with confidence knowing help is available whenever you need it."
+     }
+    ],
+    "button": "Get a free quote"
    },
    {
+    "type": "home_why_choose",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "Enjoy a seamless Irish getaway with expertly planned journeys, handpicked stays, and personalized service from start to finish.",
+    "cards": [
+     {
+      "icon": "svg:headphones",
+      "title": "7 Days a Week\nSupport",
+      "text": "Our team is available around the clock, ensuring seamless travel from departure to return."
+     },
+     {
+      "icon": "map1",
+      "title": "Customizable\nItineraries",
+      "text": "Every trip is tailored to your interests, pace, and budget — no cookie-cutter tours here."
+     },
+     {
+      "icon": "shield",
+      "title": "Safety-First\nApproach",
+      "text": "Your comfort and peace of mind guide every journey."
+     },
+     {
+      "icon": "users",
+      "title": "Experienced Local\nGuides",
+      "text": "Our Irish-born guides share insider knowledge you simply won’t find in any guidebook."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "home_lifetime",
+    "title": "A Lifetime Experience.",
+    "subtitle": "Fulfill Your Bucket List",
+    "image": "images/wp/2026/02/embark1.webp",
+    "stats": [
+     {
+      "icon": "map-marker1",
+      "value": 214,
+      "label": "Irish Locations"
+     },
+     {
+      "icon": "car11",
+      "value": 149,
+      "label": "Private Tours"
+     },
+     {
+      "icon": "svg:user-tie",
+      "value": 12,
+      "label": "Personal Advisors"
+     },
+     {
+      "icon": "hours-support",
+      "value": 7,
+      "label": "Days Support"
+     }
+    ],
+    "button": "Get Free Quote"
+   },
+   {
+    "type": "home_steps",
+    "title": "3 Easy Steps to Book\nYour Ireland Tour",
+    "text": "Enjoy a stress-free Irish journey with every detail expertly arranged.",
+    "items": [
+     {
+      "number": "01",
+      "icon": "clipboard11",
+      "title": "Get Your Free Quote",
+      "text": "Share your travel plans and preferences—we’ll craft a quote just for you."
+     },
+     {
+      "number": "02",
+      "icon": "map1",
+      "title": "Review Your Itinerary",
+      "text": "Receive a personalized itinerary with pricing, tailored to your unique journey."
+     },
+     {
+      "number": "03",
+      "icon": "shield",
+      "title": "Travel With Confidence",
+      "text": "We manage your hotels, transport, and experiences—so you can simply arrive and enjoy Ireland."
+     }
+    ],
+    "button": "Start Your Ireland Dream Trip"
+   },
+   {
+    "type": "home_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/02/hero-clifss2.webp"
+   },
+   {
+    "type": "home_blog",
+    "title": "Explore Our Travel Guide"
+   },
+   {
+    "hidden": true,
     "type": "story",
     "paragraphs": [
      "At Dream Trip Ireland, we take pride in crafting unforgettable adventures that bring Ireland’s beauty, culture, and history to life. From the rugged charm of the Wild Atlantic Way to the vibrant pulse of Dublin’s streets, we create journeys that connect you to the true essence of the Emerald Isle. Whether you’re a thrill-seeker, a history enthusiast, or a family looking for a magical getaway, we’re here to make it extraordinary.",
@@ -46,6 +200,7 @@
     "welcome_image": "images/wp/2024/09/Frame-1000008328.webp"
    },
    {
+    "hidden": true,
     "type": "why_box",
     "title": "Why Choose Dream Trip Ireland?",
     "items": [
@@ -73,24 +228,15 @@
     "image": "images/wp/2024/10/Rectangle-3069-5.webp"
    },
    {
+    "hidden": true,
     "type": "testimonials",
     "title": "Our Testimonials",
     "placement": "home",
     "layout": "carousel"
    },
    {
-    "type": "guide",
-    "posts": [
-     "breathtaking-road-trip-routes-to-explore-across-ireland",
-     "discover-irelands-hidden-gems-you-cant-miss",
-     "the-10-best-ways-to-explore-ireland-like-a-local"
-    ]
-   },
-   {
+    "hidden": true,
     "type": "band"
-   },
-   {
-    "type": "reviews"
    }
   ]
  }

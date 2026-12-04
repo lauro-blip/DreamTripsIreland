@@ -1,6 +1,6 @@
 @php $f = $page->c('featured_in'); @endphp
 <section class="logos" aria-labelledby="logos-title">
-    <h2 class="logos__title" id="logos-title">{{ $f['title'] }}</h2>
+    <h2 class="logos__title" id="logos-title">{{ accent($f['title']) }}</h2>
     <div class="logos__viewport" x-data="marquee">
         <ul class="logos__track">
             @foreach ([1, 2] as $copy)

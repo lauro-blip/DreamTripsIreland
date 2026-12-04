@@ -88,10 +88,20 @@ class PageSchema
         foreach ($pages as $p) {
             foreach (self::blocksOf($p) as $b) {
                 // landing pages also use the style blocks (st_*); info/style pages only their own
-                if ($family === 'style' && ! str_starts_with($b['type'], 'st_')) {
+                if ($family === 'style' && ! str_starts_with($b['type'], 'st_') && $b['type'] !== 'lp_hero') {
                     continue;
                 }
                 $samples[$b['type']][] = $b['data'];
+            }
+        }
+        // the split hero is shared by landing, style and info pages: offer every field any of them uses
+        if (isset($samples['lp_hero'])) {
+            foreach (Page::whereNotIn('template', ['home'])->whereNotIn('template', $templates)->get() as $p) {
+                foreach (self::blocksOf($p) as $b) {
+                    if ($b['type'] === 'lp_hero') {
+                        $samples['lp_hero'][] = $b['data'];
+                    }
+                }
             }
         }
         $types = [];

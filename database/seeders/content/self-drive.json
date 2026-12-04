@@ -11,8 +11,8 @@
    {
     "type": "lp_hero",
     "badge": "Ireland’s Top-Rated Tour Experts",
-    "title": "Discover the Best",
-    "title_highlight": "Self-Drive Tours of Ireland",
+    "title": "Discover the Best Value",
+    "title_highlight": "Self-Drive Tours in Ireland",
     "text": "Explore Ireland at your own pace with a perfectly planned self-drive adventure. We handle the route planning, accommodation booking, and local recommendations — all you have to do is turn the key and enjoy the journey.",
     "bullets": [
      "Drive & explore — we handle the planning",
@@ -50,7 +50,7 @@
    },
    {
     "type": "lp_intro",
-    "title": "Self Drive Package Ideas",
+    "title": "Self-Drive Ireland\nPackage Ideas",
     "paragraphs": [
      "The beauty of our self-drive tours lies in the freedom to explore Ireland at your own pace. Whether you’re uncovering haunted landmarks, visiting historical treasures, or seeking romance, you’ll have the flexibility to make unplanned stops and craft an adventure that’s uniquely yours.",
      "Our self-drive tours are fully customizable. Whether you’re diving into the eerie tales of our&nbsp;<strong>Haunted Ireland Tour</strong>, tracing Ireland’s rich past with the&nbsp;<strong>Historical Ireland Tour</strong>, or celebrating love on the&nbsp;<strong>Honeymoon Tour</strong>, we design each experience to fit your budget and desires. From quick escapes to luxurious getaways, your perfect Ireland adventure is waiting."
@@ -125,7 +125,7 @@
    },
    {
     "type": "lp_payments",
-    "title": "Seamless Booking & Easy Payments",
+    "title": "Seamless Booking &\nEasy Payments",
     "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
     "cards": [
      {

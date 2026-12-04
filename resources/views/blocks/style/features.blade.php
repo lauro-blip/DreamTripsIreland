@@ -1,6 +1,6 @@
 <section class="stf" aria-labelledby="stf-{{ $i }}">
     <div class="st-wrap">
-        <h2 class="st-h2" id="stf-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="st-h2" id="stf-{{ $i }}">{{ accent($b['title']) }}</h2>
         @if (! empty($b['text']))<p class="st-lead">{{ $b['text'] }}</p>@endif
         <div class="carousel" x-data="carousel({ autoplay: 5000 })">
             <ul class="carousel__track stf__track" x-ref="track">

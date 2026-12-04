@@ -1,16 +1,25 @@
 {
  "page": {
   "title": "Group Tours",
-  "template": "style",
+  "template": "landing",
   "seo_title": "The Ultimate Ireland Group Trip – Limited Spots Available! - DreamTripsIreland",
   "meta_description": null
  },
  "content": {
   "blocks": [
    {
-    "type": "st_hero",
-    "title": "Best Value Ireland Tour – The Group Trip Everyone’s Talking About",
-    "subtitle": "- Sarah Davies",
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Discover the Best Value",
+    "title_highlight": "Group Trips in Ireland",
+    "text": "Explore Ireland with friends, family or your own group.",
+    "bullets": [
+     "Planned for you, start to finish",
+     "Offers for group organizers",
+     "Support 7 days a week"
+    ],
+    "card_title": "Complete the Survey Below",
+    "card_note": "And Access Our Top Package Deals",
     "image": "images/wp/2025/04/rectangle-3067-67ff3c3d21542.webp",
     "quote": {
      "text": "“Dream Trips Ireland made our family vacation truly unforgettable. The itinerary kept everything smooth and stress-free, the accommodations were comfortable for all seven of us, and the Irish hospitality made us feel right at home”",
@@ -18,36 +27,225 @@
      "avatar": "images/wp/2025/04/sale-svgrepo-com-2-1.webp"
     },
     "countdown": true,
-    "survey_subtitle": "And Access Our Top Package Deals",
-    "survey_title": "Complete the Survey Below"
+    "deadline": null
    },
    {
-    "type": "st_easy",
-    "title": "Why Book with Dream Trips Ireland?",
+    "type": "trustbar"
+   },
+   {
+    "type": "lp_intro",
+    "title": "Get Our\nExclusive Group Deals",
+    "paragraphs": [
+     "Planning a group trip? Skip the stress and let Dream Trips handle everything.",
+     "Group organizers get 50% off when booking for 6 or more travelers for a limited time.",
+     "But hurry—only 25 spots remain. Once they’re gone, they’re gone."
+    ],
+    "image": "images/wp/2025/04/frame-1000005118-1-67ff39ae7a3c5.webp",
+    "image_side": "left",
+    "button": "Get Your Exclusive Deal Now!",
+    "modal": "quote"
+   },
+   {
+    "type": "lp_packages",
+    "title": "Best Packages for Groups of 6 or More",
+    "text": "Your 50% off organizer discount applies to all group tours",
     "cards": [
      {
-      "icon_image": "images/wp/2025/04/Frame-1000008837.webp",
-      "title": "50% Off for Group Organizers When Booking for 6 or More",
-      "text": "Organizing a trip? Get rewarded with 50% off your package!"
+      "title": "Historical Ireland (11 Days Tour)",
+      "features": [
+       "Free GPS",
+       "Customised Itinerary",
+       "7 Days Customer Support"
+      ],
+      "description": "This 14-night self drive tour will allow you to travel around Ireland in a full loop. From the Cliffs of Moher to the Guinness…",
+      "package": "historical-ireland-2"
      },
      {
-      "icon_image": "images/wp/2025/04/Frame-1000008838.webp",
-      "title": "No Hidden Fees",
-      "text": "What you see is what you pay no surprises, just great value."
+      "title": "Haunted Ireland (8 Days Tour)",
+      "features": [
+       "Free GPS",
+       "Customised Itinerary",
+       "7 Days Customer Support"
+      ],
+      "description": "From “Malin to Mizen”, The Wild Atlantic Way brings you from the north most point in Donegal to the southmost…",
+      "package": "haunted-ireland"
      },
      {
-      "icon_image": "images/wp/2025/04/Frame-1000008838-1.webp",
-      "title": "Best Price Guaranteed",
-      "text": "The best value at the most competitive rates."
+      "title": "Short Break Away (5 Days Tour)",
+      "features": [
+       "Free GPS",
+       "Customised Itinerary",
+       "7 Days Customer Support"
+      ],
+      "package": "short-break-away"
      },
      {
-      "icon_image": "images/wp/2025/04/Frame-1000008838-2.webp",
-      "title": "Locally Crafted Itineraries",
-      "text": "Designed by experts who know Ireland inside and out"
+      "title": "Ireland’s Spiritual Tour (10 Days Tour)",
+      "features": [
+       "Free GPS",
+       "Customised Itinerary",
+       "7 Days Customer Support"
+      ],
+      "package": "irelands-spiritual-tour"
+     },
+     {
+      "title": "Live in Luxury (10 Days Tour)",
+      "features": [
+       "Free GPS",
+       "Customised Itinerary",
+       "7 Days Customer Support"
+      ],
+      "description": "From “Malin to Mizen”, The Wild Atlantic Way brings you from the north most point in Donegal to the southmost…",
+      "package": "live-in-luxury"
+     },
+     {
+      "title": "The Full Circle (14 Days Tour)",
+      "features": [
+       "Today only",
+       "Free GPS",
+       "Customised Itinerary",
+       "7 Days Customer Support"
+      ],
+      "package": "the-full-circle"
+     }
+    ],
+    "modal": "quote"
+   },
+   {
+    "type": "lp_cta",
+    "title": "Limited-Time Group Deal: Travel With Family & Friends!",
+    "text": "Group Organizers Get 50% Off When Booking for 6 or More People!",
+    "chips": [
+     "GET $1,000 OFF"
+    ],
+    "primary": "Get 50% Discount Now!",
+    "primary_modal": "group",
+    "secondary": "",
+    "voucher": true,
+    "voucher_kicker": "Organizers get",
+    "voucher_value": "50% OFF",
+    "voucher_label": "Groups of 6 or more"
+   },
+   {
+    "type": "home_why_choose",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "Enjoy a seamless Irish getaway with expertly planned journeys, handpicked stays, and personalized service from start to finish.",
+    "cards": [
+     {
+      "icon": "svg:headphones",
+      "title": "7 Days a Week\nSupport",
+      "text": "Our team is available around the clock, ensuring seamless travel from departure to return."
+     },
+     {
+      "icon": "map1",
+      "title": "Customizable\nItineraries",
+      "text": "Every trip is tailored to your interests, pace, and budget — no cookie-cutter tours here."
+     },
+     {
+      "icon": "shield",
+      "title": "Safety-First\nApproach",
+      "text": "Your comfort and peace of mind guide every journey."
+     },
+     {
+      "icon": "users",
+      "title": "Experienced Local\nGuides",
+      "text": "Our Irish-born guides share insider knowledge you simply won’t find in any guidebook."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_payments",
+    "title": "Stress-Free Payments with Our Easy Online Booking System",
+    "text": "",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Each traveler can pay individually online, so you don’t have to collect and manage payments"
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure & Convenient",
+      "text": "Fast, safe, and hassle-free transactions"
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Instant Booking Confirmation",
+      "text": "Once the group is set, bookings are confirmed immediately"
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Choose the best way to pay, making it easier for everyone"
+     }
+    ],
+    "button": "Get Quote Now!"
+   },
+   {
+    "type": "st_faq",
+    "title": "Frequently Asked Questions (FAQs)",
+    "faqs": [
+     {
+      "q": "What is your cancellation policy?",
+      "a": "The deposit is non-refundable. If you cancel within 8 weeks of your arrival, a percentage of the trip cost will be charged."
+     },
+     {
+      "q": "When is the deposit due?",
+      "a": "The deposit is due when you make the reservation to secure your trip."
+     },
+     {
+      "q": "How many days should I spend in Ireland?",
+      "a": "We recommend 14 nights to explore the entire coastal route of Ireland. If you want to visit the islands, add an extra 4 to 5 days."
+     },
+     {
+      "q": "What happens if my chosen accommodation isn’t available?",
+      "a": "If your accommodation isn’t available, we’ll find a similar or better option for you and ask for your approval."
+     },
+     {
+      "q": "What’s the difference between a self-drive and private escorted tour?",
+      "a": "In a self-drive tour, you rent a car and drive yourself. In a private escorted tour, a guide will drive and show you around while sharing stories and local insights."
+     },
+     {
+      "q": "Are flights included in the cost?",
+      "a": "No, we only arrange your accommodation and transportation. We can help you find flight quotes if needed."
+     },
+     {
+      "q": "When is the last day I can change my itinerary?",
+      "a": "You can make changes to your itinerary up to 70 days before your arrival. After that, changes may have an extra cost."
+     },
+     {
+      "q": "Can I bring a service animal?",
+      "a": "Yes, you can bring a service animal with you on your trip."
+     },
+     {
+      "q": "Are the prices guaranteed or can they change after I pay the deposit?",
+      "a": "Prices are guaranteed if confirmed by your agent. However, prices may change after the deposit if there are events or busy dates affecting availability."
      }
     ]
    },
    {
+    "type": "lp_plan",
+    "title": "Start Planning Your",
+    "title_highlight": "Dream Ireland Adventure",
+    "text": "Tell us how you would like to see Ireland and our team will put together your free, no-obligation quote.",
+    "button": "Get Free Quote",
+    "micro": [
+     "Free Quote",
+     "100% Free",
+     "24hr Response"
+    ],
+    "image": "images/wp/2026/06/selfdrive-scaled-1.webp"
+   },
+   {
+    "hidden": true,
     "type": "st_destinations",
     "title": "Travel with The Group",
     "text": "Nothing beats the joy of exploring Ireland with your friends, family, loved ones or groups! Our Travel with group!",
@@ -101,19 +299,7 @@
     "button": "Get in Touch"
    },
    {
-    "type": "st_split",
-    "title": "Get Our Exclusive Group Deals",
-    "text": [
-     "Planning a group trip? Skip the stress and let Dream Trips handle everything.",
-     "Group organizers get 50% off when booking for 6 or more travelers for a limited time.",
-     "But hurry—only 25 spots remain. Once they’re gone, they’re gone."
-    ],
-    "button": "Get Your Exclusive Deal Now!",
-    "modal": "quote",
-    "image": "images/wp/2025/04/frame-1000005118-1-67ff39ae7a3c5.webp",
-    "image_side": "left"
-   },
-   {
+    "hidden": true,
     "type": "st_offer_band",
     "title": "Book by December 22nd",
     "right_title": "Prices Increase Soon",
@@ -125,6 +311,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "st_styles",
     "title": "Choose Your Perfect Way to Explore Ireland",
     "text": "At Dream Trips Ireland, we offer three incredible ways to experience Ireland, making it easy for you and your loved ones to travel your way:",
@@ -153,48 +340,7 @@
     ]
    },
    {
-    "type": "st_packages",
-    "title": "Best Packages for Groups of 6 or More",
-    "text": "",
-    "cards": [
-     {
-      "title": "Your 50% off organizer discount applies to all group tours",
-      "features": [],
-      "package": null
-     },
-     {
-      "title": "Historical Ireland (11 Days Tour)",
-      "features": [
-       "Free GPS",
-       "Customised Itinerary",
-       "7 Days Customer Support"
-      ],
-      "description": "This 14-night self drive tour will allow you to travel around Ireland in a full loop. From the Cliffs of Moher to the Guinness…",
-      "package": "historical-ireland-2"
-     },
-     {
-      "title": "Haunted Ireland (8 Days Tour)",
-      "features": [
-       "Free GPS",
-       "Customised Itinerary",
-       "7 Days Customer Support"
-      ],
-      "description": "From “Malin to Mizen”, The Wild Atlantic Way brings you from the north most point in Donegal to the southmost…",
-      "package": "haunted-ireland"
-     },
-     {
-      "title": "Short Break Away (5 Days Tour)",
-      "features": [
-       "Free GPS",
-       "Customised Itinerary",
-       "7 Days Customer Support"
-      ],
-      "package": "short-break-away"
-     }
-    ],
-    "note": ""
-   },
-   {
+    "hidden": true,
     "type": "st_promo",
     "title": "Save $1,000 Instantly!",
     "right_title": "The Amazing Summer Flash Sale",
@@ -207,53 +353,7 @@
     ]
    },
    {
-    "type": "st_packages",
-    "title": "Ireland’s Spiritual Tour (10 Days Tour)",
-    "text": "",
-    "cards": [
-     {
-      "title": "Ireland’s Spiritual Tour (10 Days Tour)",
-      "features": [
-       "Free GPS",
-       "Customised Itinerary",
-       "7 Days Customer Support"
-      ],
-      "package": "irelands-spiritual-tour"
-     },
-     {
-      "title": "Live in Luxury (10 Days Tour)",
-      "features": [
-       "Free GPS",
-       "Customised Itinerary",
-       "7 Days Customer Support"
-      ],
-      "description": "From “Malin to Mizen”, The Wild Atlantic Way brings you from the north most point in Donegal to the southmost…",
-      "package": "live-in-luxury"
-     },
-     {
-      "title": "The Full Circle (14 Days Tour)",
-      "features": [
-       "Today only",
-       "Free GPS",
-       "Customised Itinerary",
-       "7 Days Customer Support"
-      ],
-      "package": "the-full-circle"
-     }
-    ],
-    "note": ""
-   },
-   {
-    "type": "st_countdown",
-    "title": "Limited-Time Group Deal: Travel With Family & Friends!",
-    "subtitle": "Group Organizers Get 50% Off When Booking for 6 or More People!",
-    "text": "",
-    "button": "Get 50% Discount Now!",
-    "badge": "GET $1,000 OFF",
-    "image": "images/wp/2025/04/b09d9d29739f3dbbc9940fe68aab15f5-67f9103c6f2b2.webp",
-    "deadline": null
-   },
-   {
+    "hidden": true,
     "type": "st_perks",
     "title": "How It Works – Your Effortless Group Adventure",
     "text": "",
@@ -278,6 +378,7 @@
     "button": "Get a Custom Quote Today"
    },
    {
+    "hidden": true,
     "type": "st_offer_band",
     "title": "Only 25 spots left",
     "right_title": "Secure yours before December 22nd",
@@ -289,12 +390,14 @@
     ]
    },
    {
+    "hidden": true,
     "type": "st_gallery",
     "title": "Gallery",
     "text": "From majestic castles to breathtaking coastal views, vibrant cities to peaceful countryside, Ireland is the perfect place to celebrate special moments with your loved ones. Whether it’s a family getaway, a friend reunion, or a milestone celebration—Ireland is waiting!",
     "tiles": []
    },
    {
+    "hidden": true,
     "type": "st_perks",
     "title": "Booking with Us is as Easy as It Gets Plus, Exclusive Perks!",
     "text": "",
@@ -319,36 +422,12 @@
     "button": "Get a Custom Quote Today"
    },
    {
-    "type": "st_easy",
-    "title": "Stress-Free Payments with Our Easy Online Booking System",
-    "cards": [
-     {
-      "icon_image": "images/wp/2025/04/group-130-67dd3cda40f20.webp",
-      "title": "No More Payment Headaches",
-      "text": "Each traveler can pay individually online, so you don’t have to collect and manage payments"
-     },
-     {
-      "icon_image": "images/wp/2025/04/group-133-67dd3cdac1693.webp",
-      "title": "Secure & Convenient",
-      "text": "Fast, safe, and hassle-free transactions"
-     },
-     {
-      "icon_image": "images/wp/2025/04/group-134-67dd3cda42a88.webp",
-      "title": "Instant Booking Confirmation",
-      "text": "Once the group is set, bookings are confirmed immediately"
-     },
-     {
-      "icon_image": "images/wp/2025/04/group-135-67dd3cdab61d7.webp",
-      "title": "Flexible Payment Options",
-      "text": "Choose the best way to pay, making it easier for everyone"
-     }
-    ]
-   },
-   {
+    "hidden": true,
     "type": "st_testimonials",
     "title": "See What Other People are Saying About Our Tours"
    },
    {
+    "hidden": true,
     "type": "st_info",
     "title": "Important Information",
     "items": [
@@ -365,48 +444,7 @@
     "right_text": "Don’t miss out on the best all-inclusive travel deals in Ireland. Take our quick survey to unlock exclusive discounts and plan your perfect trip!"
    },
    {
-    "type": "st_faq",
-    "title": "Frequently Asked Questions (FAQs)",
-    "faqs": [
-     {
-      "q": "What is your cancellation policy?",
-      "a": "The deposit is non-refundable. If you cancel within 8 weeks of your arrival, a percentage of the trip cost will be charged."
-     },
-     {
-      "q": "When is the deposit due?",
-      "a": "The deposit is due when you make the reservation to secure your trip."
-     },
-     {
-      "q": "How many days should I spend in Ireland?",
-      "a": "We recommend 14 nights to explore the entire coastal route of Ireland. If you want to visit the islands, add an extra 4 to 5 days."
-     },
-     {
-      "q": "What happens if my chosen accommodation isn’t available?",
-      "a": "If your accommodation isn’t available, we’ll find a similar or better option for you and ask for your approval."
-     },
-     {
-      "q": "What’s the difference between a self-drive and private escorted tour?",
-      "a": "In a self-drive tour, you rent a car and drive yourself. In a private escorted tour, a guide will drive and show you around while sharing stories and local insights."
-     },
-     {
-      "q": "Are flights included in the cost?",
-      "a": "No, we only arrange your accommodation and transportation. We can help you find flight quotes if needed."
-     },
-     {
-      "q": "When is the last day I can change my itinerary?",
-      "a": "You can make changes to your itinerary up to 70 days before your arrival. After that, changes may have an extra cost."
-     },
-     {
-      "q": "Can I bring a service animal?",
-      "a": "Yes, you can bring a service animal with you on your trip."
-     },
-     {
-      "q": "Are the prices guaranteed or can they change after I pay the deposit?",
-      "a": "Prices are guaranteed if confirmed by your agent. However, prices may change after the deposit if there are events or busy dates affecting availability."
-     }
-    ]
-   },
-   {
+    "hidden": true,
     "type": "st_download",
     "title": "Download Our Free Travel Magazines",
     "text": "",
@@ -414,6 +452,35 @@
      "images/wp/2025/04/group-142-67fcbcc2f351a.webp"
     ],
     "button": "Download Now"
+   },
+   {
+    "hidden": true,
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Book with Dream Trips Ireland?",
+    "text": "",
+    "cards": [
+     {
+      "icon_image": "images/wp/2025/04/Frame-1000008837.webp",
+      "title": "50% Off for Group Organizers When Booking for 6 or More",
+      "text": "Organizing a trip? Get rewarded with 50% off your package!"
+     },
+     {
+      "icon_image": "images/wp/2025/04/Frame-1000008838.webp",
+      "title": "No Hidden Fees",
+      "text": "What you see is what you pay no surprises, just great value."
+     },
+     {
+      "icon_image": "images/wp/2025/04/Frame-1000008838-1.webp",
+      "title": "Best Price Guaranteed",
+      "text": "The best value at the most competitive rates."
+     },
+     {
+      "icon_image": "images/wp/2025/04/Frame-1000008838-2.webp",
+      "title": "Locally Crafted Itineraries",
+      "text": "Designed by experts who know Ireland inside and out"
+     }
+    ]
    }
   ]
  }

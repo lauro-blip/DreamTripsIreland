@@ -4,7 +4,7 @@
     <section class="e404" style="{{ bg_vars('images/wp/2026/06/moher.webp') }}">
         <div class="e404__box">
             <p class="eyebrow">Error 404</p>
-            <h1 class="e404__title">This page has wandered off the Wild Atlantic Way</h1>
+            <h1 class="e404__title">{{ accent('This page has wandered off the Wild Atlantic Way') }}</h1>
             <p class="e404__text">The page you were looking for doesn’t exist or has moved. Try one of these instead:</p>
             <ul class="e404__links">
                 <li><a href="{{ u('/') }}">Home</a></li>

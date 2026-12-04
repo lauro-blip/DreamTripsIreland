@@ -1,6 +1,6 @@
 <section class="stez" aria-labelledby="stez-{{ $i }}">
     <div class="st-wrap">
-        <h2 class="st-h2 stez__title" id="stez-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="st-h2 stez__title" id="stez-{{ $i }}">{{ accent($b['title']) }}</h2>
         <div class="carousel" x-data="carousel({ autoplay: 5000 })">
             <ul class="carousel__track stez__track" x-ref="track">
                 @foreach ($b['cards'] as $c)

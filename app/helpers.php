@@ -79,3 +79,32 @@ if (! function_exists('preload_bg')) {
             .'<link rel="preload" as="image" href="'.e($lg).'" media="(min-width: 768px)" fetchpriority="high">';
     }
 }
+
+if (! function_exists('accent')) {
+    /** Headline accent: the last two words (one word in headlines under four words) are coloured orange. */
+    function accent(?string $title): \Illuminate\Support\HtmlString
+    {
+        $title = trim((string) $title);
+        $parts = preg_split('/(\s+)/u', $title, -1, PREG_SPLIT_DELIM_CAPTURE);
+        $words = intdiv(count($parts) + 1, 2);
+        if ($words < 2) {
+            return new \Illuminate\Support\HtmlString(e($title));
+        }
+        $cut = count($parts) - ($words < 4 ? 1 : 3);
+        // never split the brand name: "Dream Trips Ireland" is coloured as a whole
+        if ($cut >= 2 && str_starts_with($parts[$cut], 'Trips') && $parts[$cut - 2] === 'Dream') {
+            $cut -= 2;
+        }
+        // a headline written on two or more lines accents its whole last line
+        foreach (array_reverse(array_keys($parts)) as $i) {
+            if (str_contains($parts[$i], "\n")) {
+                $cut = $i + 1;
+                break;
+            }
+        }
+        $head = implode('', array_slice($parts, 0, $cut));
+        $tail = implode('', array_slice($parts, $cut));
+
+        return new \Illuminate\Support\HtmlString(nl2br(e($head)).'<span class="hl-accent">'.nl2br(e($tail)).'</span>');
+    }
+}

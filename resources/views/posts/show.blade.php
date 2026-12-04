@@ -21,7 +21,7 @@
     @if ($related->isNotEmpty())
         <section class="guide sec-pad-x" aria-labelledby="related-title">
             <div class="wrap-wide">
-                <h2 class="h-caps guide__title" id="related-title">More Travel Guides</h2>
+                <h2 class="h-caps guide__title" id="related-title">{{ accent('More Travel Guides') }}</h2>
                 <ul class="blog__grid">@foreach ($related as $r)<li><x-post-card :post="$r" /></li>@endforeach</ul>
             </div>
         </section>

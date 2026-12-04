@@ -8,7 +8,7 @@
 @php $variant = $b['variant'] ?? 'cards'; @endphp
 <section class="lpk lpk--{{ $variant }} sec-pad-x" @if (! empty($b['title'])) aria-labelledby="lpk-{{ $i }}" @else aria-label="{{ $b['label'] ?? 'Destinations' }}" @endif>
     <div class="wrap-wide">
-        @if (! empty($b['title']))<h2 class="lp-h2" id="lpk-{{ $i }}">{{ $b['title'] }}</h2>@endif
+        @if (! empty($b['title']))<h2 class="lp-h2" id="lpk-{{ $i }}">{{ accent($b['title']) }}</h2>@endif
         @if (! empty($b['text']))<p class="lp-lead">{{ $b['text'] }}</p>@endif
 
         @if ($variant === 'info')

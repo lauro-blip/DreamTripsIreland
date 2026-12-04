@@ -16,7 +16,7 @@
 @endphp
 <section class="lpp sec-pad-x" aria-labelledby="lpp-{{ $i }}">
     <div class="wrap-wide">
-        <h2 class="lp-h2 {{ ! empty($b['title_small']) ? 'lp-h2--small' : '' }}" id="lpp-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="lp-h2 {{ ! empty($b['title_small']) ? 'lp-h2--small' : '' }}" id="lpp-{{ $i }}">{{ accent($b['title']) }}</h2>
         @if (! empty($b['text']))<p class="lp-lead">{{ $b['text'] }}</p>@endif
         <ul class="lpp__grid">
             @foreach ($items as $it)

@@ -5,7 +5,7 @@
             @foreach (array_slice($b['images'] ?? [], 0, 2) as $im)<x-img :src="$im" alt="Dream Trips Ireland travel magazine cover" sizes="300px" />@endforeach
         </div>
         <div>
-            <h2 class="stdl__title" id="stdl-{{ $i }}">{{ $b['title'] }}</h2>
+            <h2 class="stdl__title" id="stdl-{{ $i }}">{{ accent($b['title']) }}</h2>
             <p class="stdl__text">{{ $b['text'] }}</p>
             @if ($file = setting('magazine_pdf'))
                 <a href="{{ img_url($file) }}" class="stdl__btn" download>{{ $b['button'] }}</a>

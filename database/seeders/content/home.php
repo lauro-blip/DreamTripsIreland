@@ -47,6 +47,7 @@ return [
         'button' => 'Get a free quote',
     ],
     'experience' => [
+        'eyebrow' => 'Travel your way',
         'title' => 'Choose Your Irish Experience',
         'text' => 'Whether you crave independence or prefer the comfort of a guide, we have the perfect way for you to discover Ireland.',
         'cards' => [
@@ -59,6 +60,7 @@ return [
         ],
     ],
     'featured' => [
+        'eyebrow' => 'Handpicked itineraries',
         'title' => 'Featured Packages',
         'text' => 'Every journey is fully customizable. These are our most loved itineraries, perfected over years of delighting travellers.',
         'rows' => [
@@ -126,8 +128,10 @@ return [
             'button' => 'Let Us Handle It Instead',
         ],
     ],
-    'faq' => ['title' => 'Frequently Asked Questions'],
+    'faq' => [
+        'eyebrow' => 'Good to know','title' => 'Frequently Asked Questions'],
     'testimonials' => [
+        'eyebrow' => 'Traveler stories',
         'title' => 'What Our Travelers Say',
         'summary' => 'Excellent • 213+ Reviews on Google', // CONFIRM
         'image' => 'images/wp/2026/02/hero-clifss2.webp',
@@ -179,5 +183,6 @@ return [
             'images/wp/2026/05/Go-Irish-Tours-Logo-min-1-1-1-2-1.webp',
         ],
     ],
-    'blog' => ['title' => 'Explore Our Travel Guide'],
+    'blog' => [
+        'eyebrow' => 'Plan your trip','title' => 'Explore Our Travel Guide'],
 ];

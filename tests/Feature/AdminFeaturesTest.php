@@ -167,8 +167,8 @@ class AdminFeaturesTest extends TestCase
     public function test_new_page_duplicate_and_delete(): void
     {
         $this->actingAs(AdminUser::first(), 'admin');
-        $hero = collect(\App\Support\PageSchema::types('info'))->get('hero');
-        $this->post('/admin/pages', ['template' => 'info', 'title' => 'Winter in Ireland', 'is_published' => 1, 'blocks_json' => json_encode([['type' => 'hero', 'data' => $hero['example']]])])->assertRedirect();
+        $hero = collect(\App\Support\PageSchema::types('info'))->get('lp_hero');
+        $this->post('/admin/pages', ['template' => 'info', 'title' => 'Winter in Ireland', 'is_published' => 1, 'blocks_json' => json_encode([['type' => 'lp_hero', 'data' => $hero['example']]])])->assertRedirect();
         $page = Page::where('slug', 'winter-in-ireland')->firstOrFail();
         $this->assertFalse($page->is_system);
         $this->get('/winter-in-ireland/')->assertOk();

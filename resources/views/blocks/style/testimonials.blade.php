@@ -3,7 +3,7 @@
 @if ($reviews->isNotEmpty())
 <section class="stte" aria-labelledby="stte-{{ $i }}">
     <div class="st-wrap">
-        <h2 class="st-h2" id="stte-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="st-h2" id="stte-{{ $i }}">{{ accent($b['title']) }}</h2>
         <div class="carousel" x-data="carousel({ autoplay: 6000 })">
             <ul class="carousel__track stte__track" x-ref="track">
                 @foreach ($reviews as $r)

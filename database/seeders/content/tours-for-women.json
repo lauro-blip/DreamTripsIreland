@@ -11,14 +11,13 @@
     "type": "lp_hero",
     "badge": "",
     "review_badge": true,
-    "title": "Women’s Tours of",
-    "title_highlight": "Ireland",
-    "text": "Travel with Your Tribe. Rediscover Yourself.",
+    "title": "Discover the Best Value",
+    "title_highlight": "Women’s Tours in Ireland",
+    "text": "Ireland tours made for women, whether you are traveling solo, with friends, with family or as a group. We plan the details so you can enjoy the journey together.",
     "bullets": [
-     "Zero-Stress Planning",
-     "Comfort & Care First",
-     "Authentic Irish Encounters",
-     "A Pace That Fits You"
+     "Self-drive, chauffeur or coach",
+     "Itineraries shaped around you",
+     "Support 7 days a week"
     ],
     "quote": {
      "text": "“Dream Trips Ireland worked with me to plan our trip and they are amazing!! From the suggestions of places to see and things to do, booking all of our hotels and the rental car they went above and beyond. They stayed in touch with me from the time we started talking right up to the day of our arrival making sure that everything was set up and what we wanted! I highly recommend Dream Trips Ireland. We will definitely use them for our next trip back!”",
@@ -26,10 +25,129 @@
      "avatar": "images/wp/2025/05/Screenshot-2025-05-14-145231-1-1.webp"
     },
     "card_title": "Complete the Survey Below",
-    "card_note": "",
+    "card_note": "No credit card. No spam. Just expert route planning.",
     "image": "images/wp/2025/05/women-tour-hero-bg-68242570e6002.webp"
    },
    {
+    "type": "trustbar"
+   },
+   {
+    "type": "lp_intro",
+    "title": "Tours for Women\nin Ireland",
+    "paragraphs": [
+     "Explore coastlines, castles, villages and lively cities at a pace that suits you. Come for a girls’ getaway, a milestone birthday, a family trip or time just for yourself.",
+     "We help with accommodation, transport and sightseeing, so there is less to organize and more time to enjoy traditional music, local food and warm Irish welcomes."
+    ],
+    "image": "images/wp/2025/05/inisheer-island-co-social-media-1-680f65b12caff.webp",
+    "image_side": "left",
+    "button": "Get Free Quote",
+    "modal": "quote"
+   },
+   {
+    "type": "lp_packages",
+    "title": "Women’s Vacation Packages",
+    "text": "Choose a self-drive, chauffeur-driven or guided coach journey, then let us tailor the details for you and your travel companions.",
+    "packages": [
+     "historical-ireland-2",
+     "haunted-ireland",
+     "short-break-away",
+     "jewels-of-ireland",
+     "irish-adventure",
+     "irish-gold"
+    ],
+    "modal": "quote"
+   },
+   {
+    "type": "lp_cta",
+    "title": "Can’t Find the Perfect Women’s Tour?",
+    "text": "Tell us who is coming, what you love and how you like to travel. We will plan an Ireland itinerary around you.",
+    "chips": [
+     "Irish Owned",
+     "Local Experts",
+     "24/7 Support",
+     "Flexible Planning"
+    ],
+    "primary": "Build my custom tour",
+    "secondary": "talk to a travel expert"
+   },
+   {
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Women Choose Us",
+    "text": "Thoughtful planning, comfortable travel and a team you can reach while you are away.",
+    "cards": [
+     {
+      "icon": "svg:headphones-alt",
+      "title": "Support 7 Days\na Week",
+      "text": "Help is available during your trip whenever you need it."
+     },
+     {
+      "icon": "map1",
+      "title": "Planned Around\nYou",
+      "text": "Routes and pace shaped around your interests, whether you travel alone or together."
+     },
+     {
+      "icon": "shield",
+      "title": "Comfort &\nPeace of Mind",
+      "text": "Travel with your arrangements organized before you arrive."
+     },
+     {
+      "icon": "users",
+      "title": "Local Irish\nKnowledge",
+      "text": "Insider suggestions for places, food and music you might otherwise miss."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_payments",
+    "title": "Seamless Booking &\nEasy Payments",
+    "text": "Booking is straightforward, whether you are paying for yourself or organizing a group of friends.",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Complete your booking online with a simple process."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure &\nConvenient",
+      "text": "Pay safely for complete peace of mind."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Pay Separately",
+      "text": "Travelling as a group? Each woman can pay her own share."
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Ask us which payment options suit your booking."
+     }
+    ],
+    "button": "Get Quote Now!"
+   },
+   {
+    "type": "lp_plan",
+    "title": "Start Planning Your",
+    "title_highlight": "Dream Ireland Adventure",
+    "text": "Tell us how you would like to see Ireland and our team will put together your free, no-obligation quote.",
+    "button": "Get Free Quote",
+    "micro": [
+     "Free Quote",
+     "100% Free",
+     "24hr Response"
+    ],
+    "image": "images/wp/2026/06/selfdrive-scaled-1.webp"
+   },
+   {
+    "hidden": true,
     "type": "lp_stats",
     "items": [
      {
@@ -55,43 +173,7 @@
     ]
    },
    {
-    "type": "lp_why",
-    "eyebrow": "The Dream Trips Ireland Difference",
-    "title": "Why Women Choose Dream Trips Ireland",
-    "text": "",
-    "cards": [
-     {
-      "title": "Bring the Girls. Save Big.",
-      "text": "Gather your besties, sisters, or soul circle — and enquire today to save up to $1,000 on your unforgettable women’s getaway to Ireland.",
-      "icon_image": "images/wp/2025/04/Frame-1000008838.webp"
-     },
-     {
-      "title": "Best Trip, Best Value — Guaranteed",
-      "text": "We’re committed to giving you the best experience at the best price. Enquire now and lock in your dream journey before summer prices rise.",
-      "icon_image": "images/wp/2025/04/Frame-1000008837.webp"
-     },
-     {
-      "title": "No More Awkward Group Chats About Money",
-      "text": "We make it easy — each woman pays separately online. No stress, no awkward follow-ups, just smooth and simple booking for everyone.",
-      "icon_image": "images/wp/2025/04/Frame-1000008838-1.webp"
-     },
-     {
-      "title": "Curated for Women, Loved by All Ages",
-      "text": "Whether you're 25 or 75, planning a trip with your daughter, your closest friends, or flying solo to meet new ones — this is your time, your tribe, your adventure.",
-      "icon_image": "images/wp/2025/04/Frame-1000008838-2.webp"
-     }
-    ]
-   },
-   {
-    "type": "lp_intro",
-    "title": "Tailor-Made Tours for Women, by Women",
-    "paragraphs": [],
-    "image": "images/wp/2025/05/women-gallery-2-68209f748a8c9.webp",
-    "image_side": "left",
-    "button": "Get Your Exclusive Deal Now!",
-    "modal": "quote"
-   },
-   {
+    "hidden": true,
     "type": "lp_intro",
     "title": "Experience Ireland — Together, Your Way",
     "paragraphs": [
@@ -104,10 +186,13 @@
      "<strong class=\"lpi__lead\">Support from Locals, Every Step of the Way</strong><br>We’re based right here in Ireland — always close by, always ready to help throughout your trip."
     ],
     "image": "images/wp/2025/05/group-148-3-1-68256e38b8cd0.webp",
-    "image_side": "right",
-    "image_fit": "contain"
+    "image_side": "left",
+    "image_fit": "contain",
+    "button": "Get Free Quote",
+    "modal": "quote"
    },
    {
+    "hidden": true,
     "type": "lp_packages",
     "title": "Our Most Popular Women’s Travel Packages",
     "text": "Each of these tours is available as either a Self-Drive or Chauffeur-Driven experience—crafted for women seeking meaningful moments, comfort, and the freedom to explore Ireland at their own pace.",
@@ -144,6 +229,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_packages",
     "title": "Looking to connect with other women while exploring Ireland? Our fully guided Coach Tours are designed for shared discovery, laughter, and ease—ideal for solo travelers or groups of friends who want connection with comfort.",
     "text": "",
@@ -181,6 +267,7 @@
     "title_small": true
    },
    {
+    "hidden": true,
     "type": "lp_cta",
     "title": "Save up to $1,000 on Your Women’s Tour of Ireland",
     "text": "Let’s Plan Your Dream Journey — Your Way, With Your Tribe",
@@ -191,6 +278,123 @@
     "image": "images/wp/2025/04/group-147-67ff39ae3ccda.webp"
    },
    {
+    "hidden": true,
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Ireland Difference",
+    "title": "Why Women Choose Dream Trips Ireland",
+    "text": "",
+    "cards": [
+     {
+      "title": "Bring the Girls. Save Big.",
+      "text": "Gather your besties, sisters, or soul circle — and enquire today to save up to $1,000 on your unforgettable women’s getaway to Ireland.",
+      "icon_image": "images/wp/2025/04/Frame-1000008838.webp"
+     },
+     {
+      "title": "Best Trip, Best Value — Guaranteed",
+      "text": "We’re committed to giving you the best experience at the best price. Enquire now and lock in your dream journey before summer prices rise.",
+      "icon_image": "images/wp/2025/04/Frame-1000008837.webp"
+     },
+     {
+      "title": "No More Awkward Group Chats About Money",
+      "text": "We make it easy — each woman pays separately online. No stress, no awkward follow-ups, just smooth and simple booking for everyone.",
+      "icon_image": "images/wp/2025/04/Frame-1000008838-1.webp"
+     },
+     {
+      "title": "Curated for Women, Loved by All Ages",
+      "text": "Whether you're 25 or 75, planning a trip with your daughter, your closest friends, or flying solo to meet new ones — this is your time, your tribe, your adventure.",
+      "icon_image": "images/wp/2025/04/Frame-1000008838-2.webp"
+     }
+    ]
+   },
+   {
+    "hidden": true,
+    "type": "lp_testimonials",
+    "title": "What Our Women Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "hidden": true,
+    "type": "lp_payments",
+    "title": "Travel Made Easy — So You Can Focus on the Fun",
+    "text": "",
+    "button": "Get a Custom Quote Today",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "Safe & Stress-Free Booking",
+      "text": "Your peace of mind comes first — every trip is protected and confirmed instantly."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Instant Confirmation",
+      "text": "No waiting, no wondering — your group’s adventure is locked in the moment you book."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Flexible Payments That Fit Your Life",
+      "text": "Pay in full or split it into easy installments — we work with your timeline."
+     },
+     {
+      "icon": "wallet",
+      "title": "Each Woman Pays Separately",
+      "text": "No awkward convos or chasing payments — everyone books their spot, their way."
+     }
+    ]
+   },
+   {
+    "hidden": true,
+    "type": "st_faq",
+    "title": "FAQs: Women’s Tours with Dream Trips Ireland",
+    "faqs": [
+     {
+      "q": "How do I organize a women's tour?",
+      "a": "Easy! Fill out our form or call us — we’ll help build your dream group trip from scratch."
+     },
+     {
+      "q": "What should I pack?",
+      "a": "Layers, comfy walking shoes, and your favorite scarf for windswept selfies! We’ll send a curated packing guide for women."
+     },
+     {
+      "q": "Is Ireland safe for women travelers?",
+      "a": "Yes — Ireland is one of Europe’s safest countries. Plus, you’ll have a dedicated local support team and trusted female guides."
+     },
+     {
+      "q": "What if someone cancels?",
+      "a": "We offer flexible terms and travel insurance options so your plans stay worry-free."
+     },
+     {
+      "q": "Can we customize the itinerary for our group?",
+      "a": "Absolutely. We’ll tailor your women’s tour to match your interests — from wellness retreats to wine tastings."
+     }
+    ]
+   },
+   {
+    "hidden": true,
+    "type": "lp_plan",
+    "title": "Start Planning Your",
+    "title_highlight": "Dream Ireland Adventure",
+    "text": "Tell us how you would like to see Ireland and our team will put together your free, no-obligation quote.",
+    "button": "Get Free Quote",
+    "micro": [
+     "Free Quote",
+     "100% Free",
+     "24hr Response"
+    ],
+    "image": "images/wp/2026/06/selfdrive-scaled-1.webp"
+   },
+   {
+    "hidden": true,
+    "type": "lp_intro",
+    "title": "Tailor-Made Tours for Women, by Women",
+    "paragraphs": [],
+    "image": "images/wp/2025/05/women-gallery-2-68209f748a8c9.webp",
+    "image_side": "left",
+    "button": "Get Your Exclusive Deal Now!",
+    "modal": "quote"
+   },
+   {
+    "hidden": true,
     "type": "lp_discover",
     "title": "",
     "text": "",
@@ -225,6 +429,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_categories",
     "title": "Travel Styles — Designed for Women of All Ages",
     "text": "Self Drive",
@@ -268,6 +473,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_cta",
     "title": "Big Adventures, Even Bigger Savings",
     "text": "The Summer 2025 Flash Sale is ON!\nEnquire now about your 2025 Women’s Tour of Ireland and unlock savings of up to $1,000 on the journey of a lifetime.",
@@ -278,6 +484,7 @@
     "image": "images/wp/2025/05/Group-136-1.webp"
    },
    {
+    "hidden": true,
     "type": "lp_blog",
     "title": "Forge your own path",
     "text": "Every great journey begins with connection — to place, to purpose, and to the women who inspire you. There’s no better time to explore Ireland together, creating memories that last a lifetime.",
@@ -302,38 +509,7 @@
     ]
    },
    {
-    "type": "st_faq",
-    "title": "FAQs: Women’s Tours with Dream Trips Ireland",
-    "faqs": [
-     {
-      "q": "How do I organize a women's tour?",
-      "a": "Easy! Fill out our form or call us — we’ll help build your dream group trip from scratch."
-     },
-     {
-      "q": "What should I pack?",
-      "a": "Layers, comfy walking shoes, and your favorite scarf for windswept selfies! We’ll send a curated packing guide for women."
-     },
-     {
-      "q": "Is Ireland safe for women travelers?",
-      "a": "Yes — Ireland is one of Europe’s safest countries. Plus, you’ll have a dedicated local support team and trusted female guides."
-     },
-     {
-      "q": "What if someone cancels?",
-      "a": "We offer flexible terms and travel insurance options so your plans stay worry-free."
-     },
-     {
-      "q": "Can we customize the itinerary for our group?",
-      "a": "Absolutely. We’ll tailor your women’s tour to match your interests — from wellness retreats to wine tastings."
-     }
-    ]
-   },
-   {
-    "type": "lp_testimonials",
-    "title": "What Our Women Travelers Say",
-    "summary": "Excellent • 213+ Reviews on Google",
-    "image": "images/wp/2026/05/hero-clifss2.webp"
-   },
-   {
+    "hidden": true,
     "type": "lp_discover",
     "title": "Ireland Through Women’s Eyes",
     "text": "cliffs of Moher",
@@ -392,6 +568,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_cards",
     "variant": "info",
     "title": "Important Information",
@@ -409,6 +586,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_cta",
     "title": "Special Offers for Women’s Groups",
     "text": "Group Organizer? Travel at 50% Off",
@@ -421,34 +599,7 @@
     "image": ""
    },
    {
-    "type": "lp_payments",
-    "title": "Travel Made Easy — So You Can Focus on the Fun",
-    "text": "",
-    "button": "Get a Custom Quote Today",
-    "cards": [
-     {
-      "icon": "save-money",
-      "title": "Safe & Stress-Free Booking",
-      "text": "Your peace of mind comes first — every trip is protected and confirmed instantly."
-     },
-     {
-      "icon": "padlock-1",
-      "title": "Instant Confirmation",
-      "text": "No waiting, no wondering — your group’s adventure is locked in the moment you book."
-     },
-     {
-      "icon": "stopwatch",
-      "title": "Flexible Payments That Fit Your Life",
-      "text": "Pay in full or split it into easy installments — we work with your timeline."
-     },
-     {
-      "icon": "wallet",
-      "title": "Each Woman Pays Separately",
-      "text": "No awkward convos or chasing payments — everyone books their spot, their way."
-     }
-    ]
-   },
-   {
+    "hidden": true,
     "type": "lp_download",
     "title": "Download Our Free Travel Magazines",
     "text": "",

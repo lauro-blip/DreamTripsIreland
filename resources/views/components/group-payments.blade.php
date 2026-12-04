@@ -2,7 +2,7 @@
 @props(['data'])
 <section class="payments sec-pad-x" aria-labelledby="payments-title">
     <div class="wrap-wide">
-        <h2 class="h-caps payments__title" id="payments-title">{!! nl2br(e($data['title'])) !!}</h2>
+        <h2 class="h-caps payments__title" id="payments-title">{{ accent($data['title']) }}</h2>
         <p class="payments__text">{{ $data['text'] }}</p>
         <div class="carousel payments__carousel" x-data="carousel({ loop: false })">
         <div class="payments__grid carousel__track" x-ref="track">

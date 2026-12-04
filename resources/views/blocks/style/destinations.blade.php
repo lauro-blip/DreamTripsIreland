@@ -1,7 +1,7 @@
 <section class="stds" @if (! empty($b['title'])) aria-labelledby="stds-{{ $i }}" @else aria-label="Destinations" @endif>
     <div class="st-wrap">
         @if (! empty($b['title']))
-            <h2 class="st-h2" id="stds-{{ $i }}">{{ $b['title'] }}</h2>
+            <h2 class="st-h2" id="stds-{{ $i }}">{{ accent($b['title']) }}</h2>
             @if (! empty($b['text']))<p class="st-lead">{{ $b['text'] }}</p>@endif
         @endif
         <div class="stds__grid {{ count($b['tiles']) > 4 ? 'stds__grid--many' : '' }}">

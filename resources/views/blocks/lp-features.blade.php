@@ -2,7 +2,7 @@
 <section class="lpf {{ empty($b['image']) ? 'lpf--solo' : '' }} sec-pad-x" aria-labelledby="lpf-{{ $i }}">
     <div class="lpf__inner">
         <div class="lpf__body">
-            <h2 class="lpf__title" id="lpf-{{ $i }}">{{ $b['title'] }}</h2>
+            <h2 class="lpf__title" id="lpf-{{ $i }}">{{ accent($b['title']) }}</h2>
             @if (! empty($b['text']))<p class="lpf__text">{{ $b['text'] }}</p>@endif
             @if (! empty($b['subtitle']))<h3 class="lpf__sub">{{ $b['subtitle'] }}</h3>@endif
             <ul class="lpf__list">

@@ -1,7 +1,7 @@
 <section class="stfl" aria-labelledby="stfl-{{ $i }}">
     <div class="st-wrap stfl__inner">
         <div class="stfl__body">
-            <h2 class="stfl__title" id="stfl-{{ $i }}">{{ $b['title'] }}</h2>
+            <h2 class="stfl__title" id="stfl-{{ $i }}">{{ accent($b['title']) }}</h2>
             @if (! empty($b['text']))<p class="stfl__text">{{ $b['text'] }}</p>@endif
             @if (! empty($b['subtitle']))<h3 class="stfl__sub">{{ $b['subtitle'] }}</h3>@endif
             <ul class="stfl__list">

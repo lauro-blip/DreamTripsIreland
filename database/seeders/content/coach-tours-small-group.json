@@ -9,11 +9,18 @@
   "category": "small-coach-tours",
   "blocks": [
    {
-    "type": "home_hero",
+    "type": "lp_hero",
     "badge": "Ireland’s Top-Rated Tour Experts",
     "title": "Discover the Best Value",
-    "title_highlight": "Vacation to Ireland",
-    "subtitle": "Explore 100s of Deals Today",
+    "title_highlight": "Small Group Coach Tours",
+    "text": "Experience the best of Ireland with a small group coach tour designed for comfort, flexibility, and unforgettable shared experiences. Travel with like-minded explorers as you discover the country in a more personal and relaxed way.",
+    "bullets": [
+     "Expert local guide",
+     "Coach transport & luggage service",
+     "Support 7 days a week"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "No credit card. No spam. Just expert route planning.",
     "image": "images/wp/2026/06/moher.webp"
    },
    {
@@ -21,14 +28,15 @@
    },
    {
     "type": "lp_intro",
-    "title": "Small Group Coach Tours of Ireland",
+    "title": "Small Group\nCoach Tours of Ireland",
     "paragraphs": [
-     "Experience the best of Ireland with a small group coach tour designed for comfort, flexibility, and unforgettable shared experiences. Travel with like-minded explorers as you discover the country in a more personal and relaxed way.",
      "Enjoy comfortable coach travel while exploring Ireland’s most iconic landmarks, stunning landscapes, and charming towns. Our experienced guides take care of all the details, so you can focus on enjoying every moment of the journey.",
      "From accommodation and transport to sightseeing and local experiences, everything is carefully arranged to ensure a smooth and stress-free adventure. With expert guidance and a more intimate group setting, our small group coach tours offer a truly memorable way to experience Ireland."
     ],
-    "image": "images/wp/2026/06/day-71.webp",
-    "image_side": "right"
+    "image": "images/wp/2026/06/Small-Group-Escorted.webp",
+    "image_side": "left",
+    "button": "Get Free Quote",
+    "modal": "quote"
    },
    {
     "type": "lp_packages",
@@ -92,7 +100,7 @@
    },
    {
     "type": "lp_payments",
-    "title": "Seamless Booking & Easy Payments",
+    "title": "Seamless Booking &\nEasy Payments",
     "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
     "cards": [
      {
@@ -117,8 +125,20 @@
      }
     ],
     "button": "Get Quote Now!"
+   },
+   {
+    "type": "lp_plan",
+    "title": "Start Planning Your",
+    "title_highlight": "Dream Ireland Adventure",
+    "text": "Tell us how you would like to see Ireland and our team will put together your free, no-obligation quote.",
+    "button": "Get Free Quote",
+    "micro": [
+     "Free Quote",
+     "100% Free",
+     "24hr Response"
+    ],
+    "image": "images/wp/2026/06/selfdrive-scaled-1.webp"
    }
-  ],
-  "header": "home"
+  ]
  }
 }

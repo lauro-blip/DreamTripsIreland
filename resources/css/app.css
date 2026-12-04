@@ -5,35 +5,22 @@
 */
 @import 'tailwindcss';
 
-/* Self-hosted fonts (Latin subset, font-display: swap) */
-@import '@fontsource/lora/latin-400.css';
-@import '@fontsource/lora/latin-500.css';
-@import '@fontsource/lora/latin-600.css';
-@import '@fontsource/lora/latin-700.css';
-@import '@fontsource/lora/latin-400-italic.css';
+/* Self-hosted fonts (Latin subset, font-display: swap). Manrope, plus Playfair Display for titles (Inter stays available to Admin > Design) (client decision 2026-12-04). */
+@import '@fontsource/playfair-display/latin-700.css';
+@import '@fontsource/playfair-display/latin-700-italic.css';
 @import '@fontsource/manrope/latin-300.css';
 @import '@fontsource/manrope/latin-400.css';
 @import '@fontsource/manrope/latin-500.css';
 @import '@fontsource/manrope/latin-600.css';
 @import '@fontsource/manrope/latin-700.css';
-@import '@fontsource/source-sans-3/latin-400.css';
+@import '@fontsource/manrope/latin-800.css';
+@import '@fontsource/inter/latin-300.css';
 @import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-400-italic.css';
 @import '@fontsource/inter/latin-500.css';
 @import '@fontsource/inter/latin-600.css';
 @import '@fontsource/inter/latin-700.css';
 @import '@fontsource/inter/latin-800.css';
-@import '@fontsource/inter-tight/latin-300.css';
-@import '@fontsource/inter-tight/latin-400.css';
-@import '@fontsource/ibm-plex-sans/latin-400.css';
-@import '@fontsource/montserrat/latin-400.css';
-@import '@fontsource/montserrat/latin-500.css';
-@import '@fontsource/montserrat/latin-600.css';
-@import '@fontsource/montserrat/latin-700.css';
-@import '@fontsource/jost/latin-400.css';
-@import '@fontsource/roboto/latin-400.css';
-@import '@fontsource/roboto/latin-500.css';
-@import '@fontsource/roboto/latin-600.css';
-@import '@fontsource/poppins/latin-900.css';
 
 @import './icons.css';
 
@@ -68,16 +55,17 @@
     --color-brown-text: #5d5449;
 
     /* type */
+    --font-serif: 'Manrope', ui-sans-serif, system-ui, sans-serif; /* card titles follow the body font; Playfair titles are set in site/type.css */
     --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
-    --font-serif: 'Lora', Georgia, serif;
-    --font-intro: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
-    --font-ui: 'Inter', ui-sans-serif, system-ui, sans-serif;
-    --font-ui-tight: 'Inter Tight', 'Inter', ui-sans-serif, sans-serif;
-    --font-montserrat: 'Montserrat', ui-sans-serif, sans-serif;
-    --font-jost: 'Jost', ui-sans-serif, sans-serif;
-    --font-plex: 'IBM Plex Sans', ui-sans-serif, sans-serif;
-    --font-system: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
-    --font-arial: Arial, Helvetica, sans-serif;
+    /* the old per-section families all map to Inter now */
+    --font-intro: var(--font-sans);
+    --font-ui: var(--font-sans);
+    --font-ui-tight: var(--font-sans);
+    --font-montserrat: var(--font-sans);
+    --font-jost: var(--font-sans);
+    --font-plex: var(--font-sans);
+    --font-system: var(--font-sans);
+    --font-arial: var(--font-sans);
 
     /* layout (Elementor container widths) */
     --container-wide: 1390px;
@@ -102,3 +90,4 @@
 @import './site/group-payment.css';
 @import './site/blogs.css';
 @import './site/a11y.css';
+@import './site/type.css'; /* last: the site-wide type scale */

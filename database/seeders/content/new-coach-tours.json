@@ -9,11 +9,18 @@
   "category": "new-coach-tours",
   "blocks": [
    {
-    "type": "home_hero",
+    "type": "lp_hero",
     "badge": "Ireland’s Top-Rated Tour Experts",
     "title": "Discover the Best Value",
-    "title_highlight": "Vacation to Ireland",
-    "subtitle": "Explore 100s of Deals Today",
+    "title_highlight": "New Coach Tours in Ireland",
+    "text": "Discover Ireland the easy way with Dream Trips Ireland’s expertly crafted coach tour packages. Designed for travellers who want to experience the very best of the Emerald Isle without the stress of planning, our guided tours combine comfort, convenience, and unforgettable experiences.",
+    "bullets": [
+     "Expert local guide",
+     "Coach transport & luggage service",
+     "Support 7 days a week"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "No credit card. No spam. Just expert route planning.",
     "image": "images/wp/2026/06/moher.webp"
    },
    {
@@ -23,12 +30,13 @@
     "type": "lp_intro",
     "title": "Dream Trips Ireland\nCoach Tour Packages",
     "paragraphs": [
-     "Discover Ireland the easy way with Dream Trips Ireland’s expertly crafted coach tour packages. Designed for travellers who want to experience the very best of the Emerald Isle without the stress of planning, our guided tours combine comfort, convenience, and unforgettable experiences.",
      "Travel in comfort as you journey through Ireland’s iconic landmarks, breathtaking coastlines, charming villages, and vibrant cities. With knowledgeable guides leading the way, you’ll gain fascinating local insights while enjoying a relaxed and hassle-free travel experience.",
      "From carefully selected accommodations and seamless transportation to memorable sightseeing opportunities and authentic Irish experiences, every detail is thoughtfully arranged. Whether you’re travelling solo, as a couple, or with friends, our coach tour packages offer the perfect way to explore Ireland, create lasting memories, and experience the warmth of Irish hospitality."
     ],
-    "image": "images/wp/2026/06/day-71.webp",
-    "image_side": "right"
+    "image": "images/wp/2026/06/coach1-scaled-1.webp",
+    "image_side": "left",
+    "button": "Get Free Quote",
+    "modal": "quote"
    },
    {
     "type": "lp_packages",
@@ -94,7 +102,7 @@
    },
    {
     "type": "lp_payments",
-    "title": "Seamless Booking & Easy Payments",
+    "title": "Seamless Booking &\nEasy Payments",
     "text": "Booking your trip is simple, secure, and hassle-free, with a smooth payment process designed to give you confidence from start to finish.",
     "cards": [
      {
@@ -119,8 +127,20 @@
      }
     ],
     "button": "Get Quote Now!"
+   },
+   {
+    "type": "lp_plan",
+    "title": "Start Planning Your",
+    "title_highlight": "Dream Ireland Adventure",
+    "text": "Tell us how you would like to see Ireland and our team will put together your free, no-obligation quote.",
+    "button": "Get Free Quote",
+    "micro": [
+     "Free Quote",
+     "100% Free",
+     "24hr Response"
+    ],
+    "image": "images/wp/2026/06/selfdrive-scaled-1.webp"
    }
-  ],
-  "header": "home"
+  ]
  }
 }

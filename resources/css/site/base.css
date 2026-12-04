@@ -38,7 +38,7 @@
     .skip-link:focus { top: 1rem; }
 
     /* Section title system (Lora 800 caps, letter-spacing 2px) */
-    .h-caps { font-family: var(--font-serif); font-weight: 700; font-size: 48px; line-height: 45px; letter-spacing: 2px; text-transform: uppercase; }
+    .h-caps { font-family: var(--font-serif); font-weight: 600; font-size: 48px; line-height: 45px; letter-spacing: 1px; text-transform: uppercase; }
     @media (max-width: 767px) { .h-caps { font-size: 32px; line-height: 30px; } }
     .eyebrow { font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 14px; letter-spacing: 2px; text-transform: uppercase; color: var(--color-orange); }
     .lead { font-family: var(--font-sans); font-size: 18px; line-height: 27px; margin-bottom: 14px; } /* Elementor text-editor paragraph margin (.9rem) */
@@ -58,4 +58,36 @@
     /* Image helpers */
     .img-cover { width: 100%; height: 100%; object-fit: cover; }
     .bg-cover { background-size: cover; background-position: 50% 50%; background-repeat: no-repeat; }
+}
+
+/* Headline accent (client request 2026-12-04): italic Fraunces in orange over a rule, for accent() words and the
+   hand-set highlight spans alike. Unlayered so it wins over each section's own heading font. */
+.hl-accent, .lph__title span, .whybook__title span, .lpplan__title span, .compare__title span {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 600;
+    text-transform: none;
+    text-decoration: underline;
+    text-decoration-color: var(--color-orange);
+    text-decoration-thickness: .08em;
+    text-underline-offset: .18em;
+    text-decoration-skip-ink: none;
+}
+.hl-accent { color: var(--color-orange); }
+/* hero titles: the accented subject always takes its own line */
+.lph__title span { display: block; }
+/* the rest of an accented headline uses the same serif, so the italic reads as emphasis rather than a second typeface */
+:is(h1, h2, p):has(> .hl-accent), .lph__title, .lpplan__title { font-family: var(--font-serif); }
+
+/* One headline scale for the whole site (client request 2026-12-04). Unlayered so it wins over per-section sizes. */
+:root { --h1-size: 44px; --h2-size: 38px; }
+@media (max-width: 1024px) { :root { --h1-size: 36px; --h2-size: 32px; } }
+@media (max-width: 767px) { :root { --h1-size: 30px; --h2-size: 27px; } }
+.hero__title, .lph__title, .pkx-hero__title, .ithx-hero h1, .post__title, .sth__title, .e404__title {
+    font-family: var(--font-serif); font-weight: 700; font-size: var(--h1-size); line-height: 1.22;
+}
+.h-caps, .lp-h2, .st-h2, .st-h2--small, .lp-h2--small, .pkx-h2, .lpi__title, .lpcta__title, .lpplan__title, .lpdl__title, .lpf__title,
+.whybook__title, .stcd__title, .stdl__title, .stfl__title, .stin__title, .stob__title, .stpr__title, .sts__title, .pk-guide__title,
+.pk-reviews__title, .itt__title, .icontact__title, .ctoday__title, .gp__h2, .gp__steps-title, .pkgrow__title {
+    font-family: var(--font-serif); font-weight: 600; font-size: var(--h2-size); line-height: 1.22;
 }

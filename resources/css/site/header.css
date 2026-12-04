@@ -35,39 +35,40 @@
     @keyframes header-drop { from { transform: translateY(-100%); } to { transform: none; } }
     @media (prefers-reduced-motion: reduce) { .site-header.is-stuck { animation: none; } }
 
-    /* --- mega menus --- */
-    .mega { position: absolute; left: 0; right: 0; top: 100%; z-index: 70; }
+    .mainnav__link { white-space: nowrap; }
+    @media (min-width: 1025px) and (max-width: 1280px) {
+        .mainnav__link { padding: 0 10px; gap: 5px; font-size: 15px; }
+        .navrow__inner { padding-inline: 10px; }
+        .navrow__logo, .navrow__logo img { width: 124px; }
+    }
+
+    /* --- mega menus: one white panel style for all three --- */
+    .mega { position: absolute; left: 0; right: 0; top: 100%; z-index: 70; padding-inline: 16px; }
     .mega[hidden] { display: none; }
+    .mega__panel { max-width: 1180px; margin-inline: auto; padding: 22px; background: #fff; border-top: 3px solid var(--color-orange); border-radius: 0 0 14px 14px; box-shadow: 0 24px 48px rgba(0, 28, 37, .22); max-height: calc(100vh - 160px); overflow-y: auto; }
+    .mgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .mcard { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 8px 8px 12px; border-radius: 10px; transition: background-color .2s; }
+    .mcard:hover, .mcard:focus-visible, .mcard[aria-current] { background: var(--color-mint); }
+    .mcard__media { display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 8px; margin-bottom: 4px; }
+    .mcard__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s; }
+    .mcard:hover .mcard__media img { transform: scale(1.06); }
+    .mcard__title, .mrow__title { display: flex; align-items: center; justify-content: space-between; gap: 8px; font: 600 18px/23px var(--font-serif); color: var(--color-green-950); }
+    .mcard__arrow { color: var(--color-orange); font-family: var(--font-sans); opacity: 0; transform: translateX(-6px); transition: opacity .2s, transform .2s; }
+    :is(.mcard, .mrow):is(:hover, :focus-visible, [aria-current]) .mcard__arrow { opacity: 1; transform: none; }
+    .mcard__text, .mrow__text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font: 400 14px/20px var(--font-sans); color: var(--color-slate); }
 
-    .mega--coach { top: calc(100% - 5px); background: var(--color-mint); padding: 0 60px; }
-    .mega--coach .mega__inner { max-width: 1300px; margin-inline: auto; display: grid; grid-template-columns: 1fr 1fr; }
-    .mega-feature { padding: 20px 10px 30px 20px; }
-    .mega-feature__card { position: relative; height: 425px; padding: 45px; display: flex; flex-direction: column; justify-content: space-between; color: #fff; background-size: cover; background-position: 0% 50%; }
-    .mega-feature__card::before { content: ''; position: absolute; inset: 0; background: var(--color-green-700); opacity: .5; }
-    .mega-feature__card > * { position: relative; }
-    .mega-feature__title { font: 600 40px/40px var(--font-ui); }
-    .mega-feature__rule { width: 100px; height: 1px; background: var(--color-orange); margin: 25px 0 25px; }
-    .mega-feature__text { font: 300 18px/25px var(--font-ui-tight); }
-    .mega-feature__btn { align-self: flex-start; background: var(--color-orange); color: #fff; font: 400 18px/18px var(--font-ui); text-transform: uppercase; padding: 13px 20px; min-width: 220px; text-align: center; }
-    .mega-feature__btn:hover { background: #e68a00; }
-    .mega-cta-list { padding: 20px 20px 20px 10px; display: flex; flex-direction: column; gap: 15px; }
-    .mega-cta { display: grid; grid-template-columns: 190px 1fr; height: 132px; border: 1px solid var(--color-green-line); }
-    .mega-cta__img { background-size: cover; background-position: 50% 50%; transition: transform .4s; }
-    .mega-cta { overflow: hidden; }
-    .mega-cta:hover .mega-cta__img { transform: scale(1.05); }
-    .mega-cta__body { background: var(--color-mist); padding: 15px; display: flex; flex-direction: column; justify-content: center; gap: 10px; position: relative; }
-    .mega-cta__title { font: 600 20px/24px var(--font-ui); color: var(--color-green-800); }
-    .mega-cta__text { font: 300 13px/15.6px var(--font-ui-tight); color: #05140b; }
-
-    .mega--boxed .mega__inner { max-width: var(--container-boxed); margin-inline: auto; display: grid; grid-template-columns: 1fr 1fr; background: #fff; box-shadow: 0 8px 13px rgba(0, 0, 0, .18); }
-    .mega-box-col { padding: 10px; }
-    .mega-box { display: grid; grid-template-columns: 103px 1fr; gap: 15px; padding: 10px 10px 10px; align-items: center; min-height: 123px; }
-    .mega-box + .mega-box { border-top: 1px solid #dadada; margin-inline: 4px; }
-    .mega-box__img { width: 103px; height: 103px; object-fit: cover; }
-    .mega-box__img--wide { height: 57px; }
-    .mega-box__title { font: 600 18px/21.6px var(--font-ui); color: var(--color-navy-950); margin-bottom: 8px; display: block; }
-    .mega-box__title:hover { color: var(--color-orange); }
-    .mega-box__text { font: 400 14px/21px var(--font-ui); color: var(--color-slate); }
+    .mega__panel--split { display: grid; grid-template-columns: 1.05fr 1fr; gap: 20px; }
+    .mfeature { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 10px; min-height: 360px; padding: 28px; border-radius: 10px; overflow: hidden; color: #fff; background-size: cover; background-position: center; }
+    .mfeature::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(8, 30, 18, .92) 20%, rgba(8, 30, 18, .55) 55%, rgba(8, 30, 18, .08)); }
+    .mfeature__title { font: 600 32px/36px var(--font-serif); }
+    .mfeature__text { font: 400 15px/22px var(--font-sans); color: rgba(255, 255, 255, .9); }
+    .mfeature__btn { margin-top: 6px; padding: 12px 18px; border-radius: 6px; background: var(--color-orange); color: var(--color-green-950); font: 700 14px/16px var(--font-sans); transition: background-color .2s; }
+    .mfeature:hover .mfeature__btn { background: #fff; }
+    .mlist { display: grid; grid-auto-rows: 1fr; gap: 10px; }
+    .mrow { display: grid; grid-template-columns: 150px 1fr; gap: 16px; height: 100%; padding: 8px; border-radius: 10px; align-items: center; transition: background-color .2s; }
+    .mrow:hover, .mrow:focus-visible, .mrow[aria-current] { background: var(--color-mint); }
+    .mrow__media { align-self: stretch; min-height: 100px; border-radius: 8px; background-size: cover; background-position: center; }
+    .mrow__body { display: flex; flex-direction: column; gap: 6px; }
 
     /* --- mobile bar --- */
     .mobilebar { display: none; }

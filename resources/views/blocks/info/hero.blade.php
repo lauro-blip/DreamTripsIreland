@@ -9,7 +9,7 @@
         @if ($genericTitle)<h1 class="sr-only">{{ $page->title }}</h1>@endif
         <{{ $genericTitle ? 'p' : 'h1' }} class="ih__title" id="ih-{{ $i }}">{{ $b['title'] }}@if (! empty($b['title_highlight']))<br><span>{{ $b['title_highlight'] }}</span>@endif</{{ $genericTitle ? 'p' : 'h1' }}>
         @if (! empty($b['quiz']))
-            <p class="ih__sub">Explore 100s Of Deals Today</p>
+            <p class="quiz-flag"><span class="quiz-flag__text">Explore 100s Of Deals Today</span></p>
             <div class="ih__quiz">@include('home.hero-quiz')</div>
         @endif
     </div>

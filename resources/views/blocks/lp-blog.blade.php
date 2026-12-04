@@ -5,7 +5,7 @@
 @endphp
 <section class="lpb sec-pad-x" @if (! empty($b['title'])) aria-labelledby="lpb-{{ $i }}" @else aria-label="Travel guides" @endif>
     <div class="wrap-wide">
-        @if (! empty($b['title']))<h2 class="lp-h2" id="lpb-{{ $i }}">{{ $b['title'] }}</h2>@endif
+        @if (! empty($b['title']))<h2 class="lp-h2" id="lpb-{{ $i }}">{{ accent($b['title']) }}</h2>@endif
         @if (! empty($b['text']))<p class="lp-lead">{{ $b['text'] }}</p>@endif
         @if (! empty($b['cards']))
             <div class="lpb__feat lpb__feat--{{ count($b['cards']) }}">

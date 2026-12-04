@@ -4,7 +4,7 @@
 @endpush
 <section class="faq sec-pad-x" aria-labelledby="ifaq-{{ $i }}">
     <div class="wrap-wide">
-        <h2 class="h-caps faq__title" id="ifaq-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="h-caps faq__title" id="ifaq-{{ $i }}">{{ accent($b['title']) }}</h2>
         <x-faq-list :faqs="$faqs" />
     </div>
 </section>

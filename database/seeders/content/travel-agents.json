@@ -8,10 +8,59 @@
  "content": {
   "blocks": [
    {
-    "type": "hero",
-    "variant": "photo",
-    "title": "Meet The Team",
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Meet the Team",
+    "title_highlight": "Behind Your Trip",
+    "text": "Meet the people who plan your Ireland trip.",
+    "bullets": [
+     "Irish-owned since 2010",
+     "Local insider knowledge",
+     "Support 7 days a week"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "",
     "image": "images/wp/2025/10/day-1-69035c4de8472.webp"
+   },
+   {
+    "type": "home_trust",
+    "items": [
+     {
+      "icon": "map-marker1",
+      "title": "Prioritizing Your Safety",
+      "text": "Highest safety standards",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "badge",
+      "title": "Local Travel Experts",
+      "text": "Expert local knowledge",
+      "mobile": false,
+      "desktop": true
+     },
+     {
+      "icon": "badge",
+      "title": "Certified Guides",
+      "text": "First-aid trained & licensed",
+      "mobile": true,
+      "desktop": false
+     },
+     {
+      "icon": "clock-1",
+      "title": "15+ Years Experience",
+      "text": "Since 2010",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "svg:headset",
+      "title": "24/7 Support",
+      "text": "Always here for you",
+      "mobile": true,
+      "desktop": true
+     }
+    ]
    },
    {
     "type": "team",
@@ -20,71 +69,103 @@
       "name": "Jessica Murphy",
       "role": "Sales Manager",
       "image": "images/wp/2026/04/jessica.webp",
-      "bio": "I love helping people experience the best of Ireland in a way that feels effortless, personal, and genuinely memorable."
+      "bio": "I love helping people experience the best of Ireland in a way that feels effortless, personal, and genuinely memorable.",
+      "more": "My favourite place is Killarney – the scenery is unreal, and the atmosphere in the town is hard to beat, climbing torc waterfall is a must!",
+      "fun_fact": "I’ll always track down the best live music spot, no matter where you are in Ireland!"
      },
      {
       "name": "Saoirse",
       "role": "Senior Travel Advisor",
       "image": "images/wp/2026/04/Saoirse.webp",
-      "bio": "I love turning ideas into itineraries that feel effortless but still packed with the best of Ireland."
+      "bio": "I love turning ideas into itineraries that feel effortless but still packed with the best of Ireland.",
+      "more": "My favourite place is Cork—amazing food, great energy, and a gateway to some of the best coastal drives.",
+      "fun_fact": "I plan my days around food spots… and I rarely miss."
      },
      {
       "name": "Colin",
       "role": "Senior Travel Advisor",
       "image": "images/wp/2026/04/Colin.webp",
-      "bio": "I like to keep things simple and genuine, helping you experience Ireland the way locals do."
+      "bio": "I like to keep things simple and genuine, helping you experience Ireland the way locals do.",
+      "more": "My favourite place is Clara, Offaly—it’s where I’m from, so it’ll always mean a lot to me.",
+      "fun_fact": "Clara is also the hometown of Shane Lowry—so there must be something in the water."
      },
      {
       "name": "Kyron",
       "role": "Senior Travel Advisor",
       "image": "images/wp/2026/04/Kyron.webp",
-      "bio": "I focus on making every trip feel smooth, well-planned, and tailored exactly to what you’re looking for."
+      "bio": "I focus on making every trip feel smooth, well-planned, and tailored exactly to what you’re looking for.",
+      "more": "My favourite place is Limerick—it’s a city full of character, with great history, a lively atmosphere, and easy access to some of Ireland’s best experiences.",
+      "fun_fact": "I’m big on timing a trip just right—so you hit the best spots without the crowds."
      },
      {
       "name": "Yasmina",
       "role": "Senior Travel Advisor",
       "image": "images/wp/2026/04/Yasmina.webp",
-      "bio": "Paris is where my story began, but I moved to Ireland when I was young and grew up here—so this is home, sure! I’m lucky to have family in the US too, and get to see them often."
+      "bio": "Paris is where my story began, but I moved to Ireland when I was young and grew up here—so this is home, sure! I’m lucky to have family in the US too, and get to see them often.",
+      "more": "It’s lovely having a little piece of my life on both sides of the Atlantic.",
+      "fun_fact": "I bring a little Parisian flair to life in Ireland!"
      },
      {
       "name": "Brian",
       "role": "Senior Travel Advisor",
       "image": "images/wp/2026/04/Brian.webp",
-      "bio": "I love sharing the stories, scenery and local spots that make Ireland such a special place to explore."
+      "bio": "I love sharing the stories, scenery and local spots that make Ireland such a special place to explore.",
+      "more": "My favourite place is Galway – I was born and raised there, so it’ll always feel like home. The lively streets, traditional music and west coast charm make it hard to beat!",
+      "fun_fact": "I’m a Galway man through and through!"
      },
      {
       "name": "Thaila",
       "role": "Senior Travel Advisor",
       "image": "images/wp/2026/11/Thaila.webp",
-      "bio": "I love helping people find the places that make Ireland special, from its beautiful scenery to its welcoming towns."
+      "bio": "I love helping people find the places that make Ireland special, from its beautiful scenery to its welcoming towns.",
+      "more": "My favourite place is Westport – it has a lovely buzz, stunning scenery and Croagh Patrick right on its doorstep.",
+      "fun_fact": "Westport has a way of turning “just one more night” into a full-blown holiday!"
      },
      {
       "name": "Luke",
       "role": "Senior Travel Advisor",
       "image": "images/wp/2026/11/Luke.webp",
-      "bio": "I love showing people the wilder side of Ireland, where the scenery does all the talking and there’s always another beautiful spot around the corner."
+      "bio": "I love showing people the wilder side of Ireland, where the scenery does all the talking and there’s always another beautiful spot around the corner.",
+      "more": "My favourite place is Donegal – from the dramatic cliffs to the gorgeous beaches, it’s hard to beat for a proper escape.",
+      "fun_fact": "In Donegal, “just one more photo” can easily turn into a whole afternoon!"
      },
      {
       "name": "Lisa",
       "role": "Senior Travel Advisor",
       "image": "images/wp/2026/11/Lisa.webp",
-      "bio": "I love helping people get a real feel for Ireland, from its rich history to the warm welcome you’ll find along the way."
+      "bio": "I love helping people get a real feel for Ireland, from its rich history to the warm welcome you’ll find along the way.",
+      "more": "I’m from Kilkenny, a city full of character, medieval charm and great craic.",
+      "fun_fact": "Kilkenny is known as the Marble City—but the welcome is anything but chilly!!"
      }
     ]
    },
    {
+    "type": "home_testimonials",
+    "title": "What Our Travelers Say",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/02/hero-clifss2.webp"
+   },
+   {
+    "hidden": true,
     "type": "testimonials",
     "title": "Our Testimonials",
     "placement": "home",
     "layout": "carousel"
    },
    {
+    "type": "home_blog",
+    "title": "Explore Our Travel Guide"
+   },
+   {
+    "hidden": true,
     "type": "guide"
    },
    {
+    "hidden": true,
     "type": "band"
    },
    {
+    "hidden": true,
     "type": "reviews"
    }
   ]

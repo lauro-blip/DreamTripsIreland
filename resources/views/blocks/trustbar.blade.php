@@ -1,1 +1,2 @@
-{{-- The trust bar is rendered as part of the hero block on these pages (as on the reference). --}}
+{{-- Homepage trust bar, used where a page has no stat figures of its own. --}}
+@include('home.trustbar', ['trust' => \App\Models\Page::bySlug('home')?->c('trust.items', []) ?? []])

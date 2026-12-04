@@ -1,8 +1,8 @@
-@php $w = $page->c('why_choose'); @endphp
+@php $w = $blk ?? $page->c('why_choose'); @endphp
 <section class="whychoose sec-pad-x" aria-labelledby="whychoose-title">
     <div class="wrap-wide">
         <p class="eyebrow text-center">{{ $w['eyebrow'] }}</p>
-        <h2 class="h-caps whychoose__title" id="whychoose-title">{{ $w['title'] }}</h2>
+        <h2 class="h-caps whychoose__title" id="whychoose-title">{{ accent($w['title']) }}</h2>
         <p class="lead whychoose__text">{{ $w['text'] }}</p>
         <div class="carousel whychoose__carousel" x-data="carousel({ loop: false })">
         <div class="whychoose__grid carousel__track" x-ref="track">

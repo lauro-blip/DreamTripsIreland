@@ -11,8 +11,8 @@
     "type": "lp_hero",
     "badge": "",
     "review_badge": true,
-    "title": "Experience Ireland in Comfort —",
-    "title_highlight": "Crafted for Seniors",
+    "title": "Discover the Best Value",
+    "title_highlight": "Senior Tours in Ireland",
     "text": "Relaxed pace, rich culture, and exceptional care—designed with you in mind.",
     "bullets": [
      "Travel with Total Ease",
@@ -55,36 +55,8 @@
     ]
    },
    {
-    "type": "lp_why",
-    "eyebrow": "The Dream Trips Ireland Difference",
-    "title": "Why Senior Travelers Feel at Home with Dream Trips Ireland",
-    "text": "",
-    "cards": [
-     {
-      "title": "Rich Experiences, Your Way",
-      "text": "Whether you want to enjoy a traditional music session in a quiet pub, visit historic sites, or take a scenic drive with photo stops, we offer enriching experiences at a pace that suits you.",
-      "icon": "music-player"
-     },
-     {
-      "title": "Comfort Comes First",
-      "text": "You’ll stay in handpicked accommodations that combine Irish charm with real comfort—think walk-in showers, easily accessible rooms, and cozy lounges to relax in after a day of gentle exploring.",
-      "icon": "social-care"
-     },
-     {
-      "title": "Relaxed, Easy-going Travel",
-      "text": "Our tours are paced with care—no early-morning scrambles or long, exhausting drives. We believe in slow travel that lets you truly experience each place without feeling rushed.",
-      "icon": "car-1"
-     },
-     {
-      "title": "Safety, Clarity & Support",
-      "text": "From detailed itineraries to 7-day-a-week local support while you're in Ireland, we’re with you all the way. Need help? You’ll speak to a real person who genuinely cares—never a call center.",
-      "icon": "clock"
-     }
-    ]
-   },
-   {
     "type": "lp_intro",
-    "title": "GET OUR EXCLUSIVE SENIOR TRAVEL DEALS",
+    "title": "Get Our Exclusive\nSenior Travel Deals",
     "paragraphs": [
      "From peaceful spiritual retreats to breathtaking coastal drives and charming village stays, our senior tours are thoughtfully tailored to your pace and passions.",
      "Enjoy the perfect blend of comfort, companionship, and cultural discovery—while we handle every detail for a worry-free Irish experience."
@@ -93,22 +65,6 @@
     "image_side": "left",
     "button": "Get Your Exclusive Deal Now!",
     "modal": "quote"
-   },
-   {
-    "type": "lp_intro",
-    "title": "Why Seniors Love Private Chauffeur Tours",
-    "paragraphs": [
-     "At Dream Trips Ireland, we offer both self-drive and private chauffeur options—but many senior travelers find that having a personal driver makes all the difference. Here’s why:",
-     "<strong class=\"lpi__lead\">Travel with Total Ease</strong><br>No need to focus on the road or navigate unfamiliar places—just sit back, relax, and take in the stunning views. Your private chauffeur handles the details so you can enjoy every moment without a worry.",
-     "<strong class=\"lpi__lead\">Door-to-Door Comfort</strong><br>From hotel pickups to scenic photo stops, your driver takes you exactly where you want to go. No maps, no parking—just smooth, comfortable travel designed around your needs.",
-     "<strong class=\"lpi__lead\">Personal Insight from a Local</strong><br>Your chauffeur is more than a driver—they’re your storyteller, local expert, and cultural guide. Expect warm conversation, secret local spots, and a deeper connection to the places you visit.",
-     "<strong class=\"lpi__lead\">Flexible Days, Your Pace</strong><br>Want to linger at a castle, skip a stop, or enjoy an unplanned coffee with a view? With a private tour, the day is yours. Your driver adapts the schedule to suit your energy and interests.",
-     "<strong class=\"lpi__lead\">Care You Can Feel</strong><br>From handling luggage to opening doors or suggesting accessible options, our chauffeurs are trained to offer respectful, thoughtful assistance—so you feel looked after, not rushed.",
-     "<strong class=\"lpi__lead\">Perfect for Senior Travelers Who Want:</strong><br>Self-drive remains a great option for seniors who enjoy independence and setting their own pace. But for those who prefer comfort, care, and connection, a private chauffeur tour brings Ireland to life in the most relaxed and meaningful way."
-    ],
-    "image": "images/wp/2025/05/group-148-2-682592cb32b06-643x1024-2.webp",
-    "image_side": "right",
-    "image_fit": "contain"
    },
    {
     "type": "lp_packages",
@@ -190,9 +146,133 @@
     "primary": "Save Up to $1,000 Now",
     "primary_modal": "quote",
     "secondary": "",
-    "image": "images/wp/2025/04/group-147-67ff39ae3ccda.webp"
+    "image": "images/wp/2025/04/group-147-67ff39ae3ccda.webp",
+    "voucher": true,
+    "voucher_kicker": "Save up to",
+    "voucher_value": "$1,000",
+    "voucher_label": "Senior tours"
    },
    {
+    "type": "home_why_choose",
+    "eyebrow": "The Dream Trips Difference",
+    "title": "Why Choose Us",
+    "text": "Enjoy a seamless Irish getaway with expertly planned journeys, handpicked stays, and personalized service from start to finish.",
+    "cards": [
+     {
+      "icon": "svg:headphones",
+      "title": "7 Days a Week\nSupport",
+      "text": "Our team is available around the clock, ensuring seamless travel from departure to return."
+     },
+     {
+      "icon": "map1",
+      "title": "Customizable\nItineraries",
+      "text": "Every trip is tailored to your interests, pace, and budget — no cookie-cutter tours here."
+     },
+     {
+      "icon": "shield",
+      "title": "Safety-First\nApproach",
+      "text": "Your comfort and peace of mind guide every journey."
+     },
+     {
+      "icon": "users",
+      "title": "Experienced Local\nGuides",
+      "text": "Our Irish-born guides share insider knowledge you simply won’t find in any guidebook."
+     }
+    ],
+    "button": "Get Instant Quote"
+   },
+   {
+    "type": "lp_testimonials",
+    "title": "See What Our Groups Experienced",
+    "summary": "Excellent • 213+ Reviews on Google",
+    "image": "images/wp/2026/05/hero-clifss2.webp"
+   },
+   {
+    "type": "lp_payments",
+    "title": "Stress-Free Payments with Our Easy Online Booking System",
+    "text": "",
+    "button": "Get Quote Now!",
+    "cards": [
+     {
+      "icon": "save-money",
+      "title": "No More Payment Headaches",
+      "text": "Whether you're traveling solo, with a spouse, or in a group of friends—each traveler can pay individually online. No need to collect or manage payments for others."
+     },
+     {
+      "icon": "padlock-1",
+      "title": "Secure & Convenient",
+      "text": "Enjoy fast, reliable transactions with top-level security—so you can book with confidence."
+     },
+     {
+      "icon": "stopwatch",
+      "title": "Instant Booking Confirmation",
+      "text": "Once your trip details are set, your booking is confirmed right away. No delays, no confusion."
+     },
+     {
+      "icon": "wallet",
+      "title": "Flexible Payment Options",
+      "text": "Choose from a range of payment methods to suit your preferences—making it simple and stress-free for everyone."
+     }
+    ]
+   },
+   {
+    "type": "st_faq",
+    "title": "Frequently Asked Questions",
+    "faqs": [
+     {
+      "q": "How do I book a senior tour with Dream Trips Ireland?",
+      "a": "Simply reach out through our website or give us a call. Our travel experts will walk you through every step."
+     },
+     {
+      "q": "What should I pack for a senior-friendly tour?",
+      "a": "Comfortable walking shoes, layers for Ireland’s changing weather, and a sense of adventure. We'll send you a full packing guide once you're booked."
+     },
+     {
+      "q": "Are your tours suitable for travelers with limited mobility?",
+      "a": "es. We offer chauffeur and coach tours with minimal walking and can adjust itineraries to suit all mobility levels."
+     },
+     {
+      "q": "What if I need to cancel my tour?",
+      "a": "We offer flexible booking terms and travel insurance options to give you peace of mind."
+     },
+     {
+      "q": "Do you offer group discounts?",
+      "a": "Absolutely. Groups of 6 or more enjoy our exclusive 50% discount for organizers. Ask us about our group travel perks!"
+     }
+    ]
+   },
+   {
+    "type": "lp_plan",
+    "title": "Start Planning Your",
+    "title_highlight": "Dream Ireland Adventure",
+    "text": "Tell us how you would like to see Ireland and our team will put together your free, no-obligation quote.",
+    "button": "Get Free Quote",
+    "micro": [
+     "Free Quote",
+     "100% Free",
+     "24hr Response"
+    ],
+    "image": "images/wp/2026/06/selfdrive-scaled-1.webp"
+   },
+   {
+    "hidden": true,
+    "type": "lp_intro",
+    "title": "Why Seniors Love Private Chauffeur Tours",
+    "paragraphs": [
+     "At Dream Trips Ireland, we offer both self-drive and private chauffeur options—but many senior travelers find that having a personal driver makes all the difference. Here’s why:",
+     "<strong class=\"lpi__lead\">Travel with Total Ease</strong><br>No need to focus on the road or navigate unfamiliar places—just sit back, relax, and take in the stunning views. Your private chauffeur handles the details so you can enjoy every moment without a worry.",
+     "<strong class=\"lpi__lead\">Door-to-Door Comfort</strong><br>From hotel pickups to scenic photo stops, your driver takes you exactly where you want to go. No maps, no parking—just smooth, comfortable travel designed around your needs.",
+     "<strong class=\"lpi__lead\">Personal Insight from a Local</strong><br>Your chauffeur is more than a driver—they’re your storyteller, local expert, and cultural guide. Expect warm conversation, secret local spots, and a deeper connection to the places you visit.",
+     "<strong class=\"lpi__lead\">Flexible Days, Your Pace</strong><br>Want to linger at a castle, skip a stop, or enjoy an unplanned coffee with a view? With a private tour, the day is yours. Your driver adapts the schedule to suit your energy and interests.",
+     "<strong class=\"lpi__lead\">Care You Can Feel</strong><br>From handling luggage to opening doors or suggesting accessible options, our chauffeurs are trained to offer respectful, thoughtful assistance—so you feel looked after, not rushed.",
+     "<strong class=\"lpi__lead\">Perfect for Senior Travelers Who Want:</strong><br>Self-drive remains a great option for seniors who enjoy independence and setting their own pace. But for those who prefer comfort, care, and connection, a private chauffeur tour brings Ireland to life in the most relaxed and meaningful way."
+    ],
+    "image": "images/wp/2025/05/group-148-2-682592cb32b06-643x1024-2.webp",
+    "image_side": "right",
+    "image_fit": "contain"
+   },
+   {
+    "hidden": true,
     "type": "lp_discover",
     "title": "",
     "text": "",
@@ -227,6 +307,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_categories",
     "title": "Choose How You Want to Experience Ireland",
     "text": "Every senior traveler is unique—which is why we offer flexible travel styles to match your pace, preferences, and comfort level.",
@@ -270,6 +351,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_cta",
     "title": "Big Adventures, Even Bigger Savings",
     "text": "2025 Summer Flash Sale\nBook your Senior Tour of Ireland now and save up to $1,000 on easy, enriching travel made just for you.",
@@ -280,6 +362,7 @@
     "image": "images/wp/2025/05/Group-136-1.webp"
    },
    {
+    "hidden": true,
     "type": "lp_blog",
     "title": "Forge your own path",
     "text": "Slow travel, rich stories, and unforgettable Irish moments.",
@@ -310,38 +393,7 @@
     ]
    },
    {
-    "type": "st_faq",
-    "title": "Frequently Asked Questions",
-    "faqs": [
-     {
-      "q": "How do I book a senior tour with Dream Trips Ireland?",
-      "a": "Simply reach out through our website or give us a call. Our travel experts will walk you through every step."
-     },
-     {
-      "q": "What should I pack for a senior-friendly tour?",
-      "a": "Comfortable walking shoes, layers for Ireland’s changing weather, and a sense of adventure. We'll send you a full packing guide once you're booked."
-     },
-     {
-      "q": "Are your tours suitable for travelers with limited mobility?",
-      "a": "es. We offer chauffeur and coach tours with minimal walking and can adjust itineraries to suit all mobility levels."
-     },
-     {
-      "q": "What if I need to cancel my tour?",
-      "a": "We offer flexible booking terms and travel insurance options to give you peace of mind."
-     },
-     {
-      "q": "Do you offer group discounts?",
-      "a": "Absolutely. Groups of 6 or more enjoy our exclusive 50% discount for organizers. Ask us about our group travel perks!"
-     }
-    ]
-   },
-   {
-    "type": "lp_testimonials",
-    "title": "See What Our Groups Experienced",
-    "summary": "Excellent • 213+ Reviews on Google",
-    "image": "images/wp/2026/05/hero-clifss2.webp"
-   },
-   {
+    "hidden": true,
     "type": "lp_discover",
     "title": "Gallery",
     "text": "From majestic castles to breathtaking coastal views, vibrant cities to peaceful countryside, Ireland is the perfect place to celebrate special moments with your loved ones. Whether it’s a family getaway, a friend reunion, or a milestone celebration—Ireland is waiting!",
@@ -400,6 +452,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_cards",
     "variant": "info",
     "title": "Important Information",
@@ -417,6 +470,7 @@
     ]
    },
    {
+    "hidden": true,
     "type": "lp_cta",
     "title": "Special Offers for Senior Travelers",
     "text": "Senior Group Organizers Save 50% with 6+ Travelers",
@@ -429,6 +483,7 @@
     "image": ""
    },
    {
+    "hidden": true,
     "type": "lp_why",
     "eyebrow": "",
     "title": "Special Organizer Perks",
@@ -459,34 +514,7 @@
     "modal": "group"
    },
    {
-    "type": "lp_payments",
-    "title": "Stress-Free Payments with Our Easy Online Booking System",
-    "text": "",
-    "button": "Get Quote Now!",
-    "cards": [
-     {
-      "icon": "save-money",
-      "title": "No More Payment Headaches",
-      "text": "Whether you're traveling solo, with a spouse, or in a group of friends—each traveler can pay individually online. No need to collect or manage payments for others."
-     },
-     {
-      "icon": "padlock-1",
-      "title": "Secure & Convenient",
-      "text": "Enjoy fast, reliable transactions with top-level security—so you can book with confidence."
-     },
-     {
-      "icon": "stopwatch",
-      "title": "Instant Booking Confirmation",
-      "text": "Once your trip details are set, your booking is confirmed right away. No delays, no confusion."
-     },
-     {
-      "icon": "wallet",
-      "title": "Flexible Payment Options",
-      "text": "Choose from a range of payment methods to suit your preferences—making it simple and stress-free for everyone."
-     }
-    ]
-   },
-   {
+    "hidden": true,
     "type": "lp_download",
     "title": "Download Our Free Travel Magazines",
     "text": "",
@@ -494,6 +522,35 @@
      "images/wp/2025/04/group-142-67fcbcc2f351a.webp"
     ],
     "button": "Download Now"
+   },
+   {
+    "hidden": true,
+    "type": "lp_why",
+    "eyebrow": "The Dream Trips Ireland Difference",
+    "title": "Why Senior Travelers Feel at Home with Dream Trips Ireland",
+    "text": "",
+    "cards": [
+     {
+      "title": "Rich Experiences, Your Way",
+      "text": "Whether you want to enjoy a traditional music session in a quiet pub, visit historic sites, or take a scenic drive with photo stops, we offer enriching experiences at a pace that suits you.",
+      "icon": "music-player"
+     },
+     {
+      "title": "Comfort Comes First",
+      "text": "You’ll stay in handpicked accommodations that combine Irish charm with real comfort—think walk-in showers, easily accessible rooms, and cozy lounges to relax in after a day of gentle exploring.",
+      "icon": "social-care"
+     },
+     {
+      "title": "Relaxed, Easy-going Travel",
+      "text": "Our tours are paced with care—no early-morning scrambles or long, exhausting drives. We believe in slow travel that lets you truly experience each place without feeling rushed.",
+      "icon": "car-1"
+     },
+     {
+      "title": "Safety, Clarity & Support",
+      "text": "From detailed itineraries to 7-day-a-week local support while you're in Ireland, we’re with you all the way. Need help? You’ll speak to a real person who genuinely cares—never a call center.",
+      "icon": "clock"
+     }
+    ]
    }
   ]
  }

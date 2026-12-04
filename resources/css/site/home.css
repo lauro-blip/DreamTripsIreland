@@ -10,7 +10,7 @@
     .review-pill { display: flex; align-items: center; gap: 10px; width: 400px; max-width: 100%; justify-content: center; padding: 10px; border-radius: 90px; background: rgba(0, 0, 0, .18); border: 1px solid rgba(255, 176, 0, .22); }
     .review-pill .stars svg { width: 16px; height: 16px; }
     .review-pill__text { font: 400 16px/16px var(--font-sans); }
-    .hero__title { margin-top: 20px; max-width: 845px; text-align: center; font: 700 56px/56px var(--font-serif); letter-spacing: 3px; text-transform: uppercase; }
+    .hero__title { margin-top: 20px; max-width: 845px; text-align: center; font: 600 54px/56px var(--font-serif); letter-spacing: 1.5px; text-transform: uppercase; }
     .hero__title span { color: var(--color-orange); font-size: 46px; }
     .hero__sub { margin-top: 19px; font: 700 24px/30px var(--font-sans); text-transform: capitalize; }
     .hero__micro { display: flex; gap: 16px; justify-content: center; margin: 43px 0 29px; font: 400 13px/19.5px var(--font-jost); color: #f5f5f5; }
@@ -228,7 +228,10 @@
     .compare__col--diy { background: var(--color-mint); color: var(--color-navy-950); }
     .compare__bg { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: .08; }
     .compare__content { position: relative; max-width: 600px; display: flex; flex-direction: column; gap: 15px; }
+    /* both columns hug the centre line (client reference at 1905) */
+    .compare__col--with .compare__content { margin-left: auto; }
     .compare__col--diy .compare__content { margin-left: 0; }
+    @media (max-width: 1024px) { .compare__col .compare__content { margin-inline: auto; } }
     .compare__kicker { display: flex; align-items: center; gap: 5px; font: 600 14px/21px var(--font-sans); }
     .compare__kicker .icon { font-size: 14px; width: 18px; }
     .compare__col--diy .compare__kicker .icon { color: var(--color-orange); }
@@ -244,6 +247,7 @@
     .crow__title { margin-top: 8px; font: 600 16px/19.2px var(--font-serif); letter-spacing: 1px; }
     .crow__text { font: 400 15px/22.5px var(--font-sans); }
     .compare__btn { margin-top: 15px; width: 100%; font-size: 18px; letter-spacing: 1px; font-weight: 700; padding: 20px 30px; }
+    .compare__col--with .compare__btn { color: #fff; }
     .compare__btn--dark { font-family: var(--font-ui); }
     @media (max-width: 767px) {
         .easy-intro { padding: 60px 30px; }
@@ -307,7 +311,7 @@
     .steps__track > li { padding: 10px; }
     .scard { position: relative; height: 350px; padding: 30px; border-radius: 10px; background-color: var(--color-green-900); background-image: repeating-linear-gradient(45deg, rgba(255, 158, 13, 0), rgba(255, 158, 13, .03) 2px, transparent 2px, transparent 20px); color: #fff; display: flex; flex-direction: column; align-items: center; transition: transform .3s; }
     .scard:hover { transform: translateY(-15px); }
-    .scard__num { align-self: flex-start; font: 900 68px/68px 'Poppins', var(--font-ui); letter-spacing: 1px; color: rgba(255, 158, 13, .36); }
+    .scard__num { align-self: flex-start; font: 900 68px/68px var(--font-ui); letter-spacing: 1px; color: rgba(255, 158, 13, .36); }
     .scard__icon { font-size: 50px; line-height: 1; margin-top: 0; }
     .scard__title { margin-top: 26px; font: 700 22px/22px var(--font-serif); letter-spacing: 1px; text-transform: capitalize; }
     .scard__text { margin-top: 20px; font: 400 16px/20.8px var(--font-sans); max-width: 353px; }
@@ -361,7 +365,7 @@
     .paycard--dark .paycard__title { color: #fff; }
     .paycard__text { font: 400 16px/24px var(--font-sans); color: var(--color-ink); }
     .paycard--dark .paycard__text { color: #fff; }
-    .payments__btn { width: 343px; height: 55px; background: var(--color-orange); color: #fff; border: 0; font: 700 22px/1 'Roboto', var(--font-ui); }
+    .payments__btn { width: 343px; height: 55px; background: var(--color-orange); color: #fff; border: 0; font: 700 22px/1 var(--font-ui); }
     .payments__btn:hover { background: #e68a00; }
     @media (max-width: 1024px) { .payments { padding: 60px 30px; } .payments__grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 767px) {

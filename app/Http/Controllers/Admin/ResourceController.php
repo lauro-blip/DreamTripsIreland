@@ -200,6 +200,7 @@ class ResourceController extends Controller
                 foreach ($rows as $n => $r) {
                     $item->{$rel}()->create([
                         'day_number' => $n + 1,
+                        'day_label' => trim((string) ($r['day_label'] ?? '')) ?: null,
                         'title' => trim((string) ($r['title'] ?? '')),
                         'content_title' => trim((string) ($r['content_title'] ?? '')) ?: null,
                         'description' => $this->sanitizeHtml(trim((string) ($r['description'] ?? ''))) ?: null,
@@ -256,7 +257,7 @@ class ResourceController extends Controller
         $copy->save();
         if (method_exists($orig, 'itineraryDays')) {
             foreach ($orig->itineraryDays as $d) {
-                $copy->itineraryDays()->create($d->only(['day_number', 'title', 'content_title', 'description', 'overnight', 'image_one', 'image_two', 'is_show_first']));
+                $copy->itineraryDays()->create($d->only(['day_number', 'day_label', 'title', 'content_title', 'description', 'overnight', 'image_one', 'image_two', 'is_show_first']));
             }
         }
         if (method_exists($orig, 'categories')) {

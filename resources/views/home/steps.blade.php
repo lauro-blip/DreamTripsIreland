@@ -1,7 +1,7 @@
-@php $s = $page->c('steps'); @endphp
+@php $s = $blk ?? $page->c('steps'); @endphp
 <section class="steps sec-pad-x" aria-labelledby="steps-title">
     <div class="wrap-wide">
-        <h2 class="h-caps steps__title" id="steps-title">{!! nl2br(e($s['title'])) !!}</h2>
+        <h2 class="h-caps steps__title" id="steps-title">{{ accent($s['title']) }}</h2>
         <p class="lead steps__text">{{ $s['text'] }}</p>
         <div class="carousel steps__carousel" x-data="carousel()">
             <ol class="carousel__track steps__track" x-ref="track">

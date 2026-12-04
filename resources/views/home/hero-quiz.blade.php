@@ -11,6 +11,7 @@
     @csrf
     <input type="hidden" name="form_key" value="hero_quiz">
     <input type="hidden" name="page_url" value="{{ url()->current() }}" x-init="$el.value = location.href">
+    @if (! empty($quizPackage))<input type="hidden" name="package_id" value="{{ $quizPackage->id }}">@endif
 
     {{-- Back link sits in the card's top padding, so it adds no height --}}
     <button type="button" class="quiz__back" x-show="step > 1" x-cloak @click="back()"><span aria-hidden="true">&lsaquo;</span> Back</button>

@@ -1,7 +1,8 @@
 @php $x = $page->c('experience'); @endphp
 <section class="experience sec-pad-x" aria-labelledby="exp-title">
     <div class="wrap-wide experience__inner">
-        <h2 class="h-caps experience__title" id="exp-title">{{ $x['title'] }}</h2>
+        @if (! empty($x['eyebrow']))<p class="eyebrow eyebrow--mark">{{ $x['eyebrow'] }}</p>@endif
+        <h2 class="h-caps experience__title" id="exp-title">{{ accent($x['title']) }}</h2>
         <p class="lead experience__text">{{ $x['text'] }}</p>
         <div class="experience__carousel" x-data="carousel()">
         <div class="experience__grid" x-ref="track">

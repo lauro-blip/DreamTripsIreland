@@ -104,7 +104,7 @@
     .stfl__list { margin-top: 38px; display: grid; gap: 28px; }
     .stfl__list li { display: grid; grid-template-columns: 28px 1fr; column-gap: 20px; align-items: start; background: none; }
     .stfl__icon { display: block; color: #1f5fa8; font-size: 28px; line-height: 24px; background: none; }
-    .stfl__list strong { display: block; font: 600 20px/24px var(--font-roboto, 'Roboto'), sans-serif; color: #05140b; }
+    .stfl__list strong { display: block; font: 600 20px/24px var(--font-ui); color: #05140b; }
     .stfl__list p { margin-top: 10px; font: 400 18px/27px var(--font-ui); color: #3f3f3f; }
     .stfl__single { margin-top: 11px; }
     .stfl__single-img { display: block; width: 600px; height: auto; aspect-ratio: auto; }
@@ -217,7 +217,7 @@
     .stpo__card { background: #f9f9f9; box-shadow: 0 2px 10px rgba(0, 0, 0, .1); }
     .stpo__img { width: 100%; height: 250px; object-fit: cover; }
     .stpo__body { padding: 37px 35px 30px; }
-    .stpo__title { font: 600 19px/24px var(--font-roboto, 'Roboto'), sans-serif; color: #111; }
+    .stpo__title { font: 600 19px/24px var(--font-ui); color: #111; }
     .stpo hr { width: 64%; border: 0; border-top: 1px solid #777; margin: 26px 0 19px; }
     .stpo__more { font: 500 18px/20px var(--font-ui); color: #23a455; }
 

@@ -83,3 +83,43 @@ The QA measurements are in the final report. Known remaining deltas:
   - **Group Tours:** the "Cliffs of Moher" text block became the destination tiles (same layout as Small Group), each tile carrying the paragraph that described it, plus a Belfast tile for the seventh paragraph. The duplicated paragraphs from the reference were dropped.
   - Extra sections with no Small Group slot (second package grid, travel-styles cards, blog teasers, important information, offers, magazine download) stay on the Women and Seniors pages beside the closest matching section.
 
+## Inner-page hero copy (added 2026-12-04, please approve)
+New badge, one-line description and three points on About Us, Blogs, Contact Us, FAQs, Group Payment, Testimonials, Meet The Team, Solo Tours, the Group Trip page and the three coach sub-pages. Exact wording is in `database/migrations/2026_12_05_000300_inner_hero_badges_and_descriptions.php`; editable in Admin > Pages. Check in particular: "Irish-owned since 2010", "Support 7 days a week", "Offers for group organizers", and the badge "Ireland’s Top-Rated Tour Experts".
+
+
+## About Us rebuilt with homepage sections (client request 2026-12-04)
+- Deviation from live: story, why book, why choose, stats, steps and reviews now use the homepage layouts. The old story, "Why Choose Dream Trip Ireland?", testimonials, icon band and second review strip blocks are hidden, not deleted (the old story text is reused).
+- Confirm: the story says the company began "in the early 2000s" but other copy says "Irish-Owned Since 2010".
+- Confirm: the stats (copied from the homepage) are current.
+- Hidden copy not shown elsewhere on the page: "Sustainable Tourism", and "Safety First" which mentions COVID-19 precautions.
+- Later the same day: the safety/guides/offers strip, review summary and old guide cards were removed in favour of the homepage trust bar and travel guide carousel. The trust bar says "24/7 Support" while the hero says "Support 7 days a week": confirm which.
+- Same day: Testimonials, Meet The Team, FAQs, Contact, Blogs, Group Payment, Terms and Privacy now follow the About layout (split hero + homepage trust bar; travel guide carousel except Blogs and Group Payment). Icon strips and review summaries are hidden. Team "See More" opens a details popup (live site: enquiry popup).
+
+## Seven pages follow the Self Drive layout (client request 2026-12-04)
+- Small Group Tours, the three coach sub-pages, Group Trip, Tours for Women and Tours for Seniors. Sections outside that layout are hidden (not deleted): extra intros and calls-to-action, destination/gallery tiles, travel-style cards, blog cards, "Important Information", magazine download, and on the Group Trip page the offer bands, promo and perks.
+- The hidden promos referred to a "Summer 2025 Flash Sale" and an old summer 2026 sale.
+- Confirm still valid: "Book by December 22nd"/"Only 25 spots left" (hidden bands; the same line remains in the Group Trip intro), "50% off for organizers", "$1,000" offers.
+- No stat figures exist for the coach sub-pages or Group Trip, so they show the homepage trust bar instead.
+- New wording: planning-section text, and coach sub-page hero headlines.
+- Headline accent: last one or two words of section headlines are orange sitewide.
+- Later: split heroes show only title, description and tick list (badge, review badge, countdown and testimonial quote removed from view).
+- Tours for Women now matches Large Group Coach Tours with new copy (please approve), including "Each woman can pay her own share". Old sections, discounts and FAQ are hidden.
+- Inner hero titles rewritten to one two-line pattern (see migration 2026_12_05_001000; legal pages in pages/text.blade.php). Please approve.
+- Desktop dropdown menus redesigned (client request 2026-12-04): one panel style with photo cards; deviates from the live site.
+- Seniors and Group Trip: offer band restyled as a voucher; confirm "Save up to $1,000" (seniors) and "50% off for organizers, 6 or more" and any terms or expiry, none are stated. Why-choose is now the homepage section.
+- Package page redesigned (client request 2026-12-04; deviates from live): hero, section links, sticky price card, homepage reviews and travel guide; the old review summary and icon band are removed. One headline size scale applies sitewide.
+
+## Package details copied from WordPress (export of 2026-12-04)
+- Itinerary days, long package inclusions (package page only; cards keep the short category list), badges, and missing highlights/overnights/maps/short descriptions were imported. Existing values were not overwritten. "The Emerald & Highland Experience" was added.
+- Not imported, please confirm: Full Loop Ireland ("134", "Price go up in 3 days", reviews "183") and Southern Loop Ireland ("127", "Price go up in 5 days", reviews "171"). The countdown wording is static, so confirm it is true before showing it.
+- One WordPress route map pointed at a competitor's site (cietours.com) and was not used.
+- Itinerary and inclusion text is copied as written in WordPress; proofread before launch.
+- Single package pages show the homepage quiz in the hero (client request, 2026-12-04); "Plan This Trip" is new copy.
+
+- About Us story shortened and rewritten (founder story now in third person, year removed); new photo. Testimonials page rebuilt from homepage sections with new call-to-action copy. Please approve the wording.
+- Single package sections use a 1390px content width with 90/60px (desktop) and 45/15px (mobile) padding (client request, 2026-12-04).
+- Hero quiz headings sit above the quiz card with a pulse/shine animation, and every hero quiz has an orange border (client request, 2026-12-04).
+- Inner-page heroes are a single centred column using the homepage quiz (client request, 2026-12-04). Tick-list and card footnote are no longer shown; intro text is hidden on phones and short screens.
+- Typography changed to Inter only with a single type scale (resources/css/site/type.css), replacing Fraunces headings (client request, 2026-12-04).
+- Homepage (fonts later changed to Playfair Display + Manrope, accent underlined): Fraunces titles in mixed case, neutral eyebrows (new wording: Travel your way, Handpicked itineraries, Traveler stories, Good to know, Plan your trip) and a rounded quiz frame (client request, 2026-12-04). Please approve the labels.
+- The homepage look (Playfair Display + Manrope) now applies to every page; package cards use quiet star/badge/discount styling so Get A Quote stands out; payments heading is two lines (client request, 2026-12-04).

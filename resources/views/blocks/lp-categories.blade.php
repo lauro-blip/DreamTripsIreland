@@ -1,7 +1,7 @@
 {{-- Coach Tours: sub-category cards (Small / Large / New coach tours). --}}
 <section class="lpc sec-pad-x" aria-labelledby="lpc-{{ $i }}">
     <div class="wrap-wide">
-        <h2 class="lp-h2" id="lpc-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="lp-h2" id="lpc-{{ $i }}">{{ accent($b['title']) }}</h2>
         @if (! empty($b['text']))<p class="lp-lead">{{ $b['text'] }}</p>@endif
         <div class="lpc__grid">
             @foreach ($b['cards'] as $c)

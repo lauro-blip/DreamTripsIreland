@@ -6,7 +6,7 @@
 @endphp
 <section class="discover sec-pad-x" @if (! empty($b['title'])) aria-labelledby="lpd-{{ $i }}" @else aria-label="{{ $b['label'] ?? 'Destinations' }}" @endif>
     <div class="wrap-wide">
-        @if (! empty($b['title']))<h2 class="lp-h2" id="lpd-{{ $i }}">{{ $b['title'] }}</h2>@endif
+        @if (! empty($b['title']))<h2 class="lp-h2" id="lpd-{{ $i }}">{{ accent($b['title']) }}</h2>@endif
         @if (! empty($b['text']))<p class="lp-lead">{{ $b['text'] }}</p>@endif
         <div class="discover__grid discover__grid--{{ $mode }}">
             @foreach ($b['tiles'] as $k => $tile)

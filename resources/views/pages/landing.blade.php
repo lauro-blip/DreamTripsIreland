@@ -3,8 +3,11 @@
     // header: 'minimal' = logo only over the hero; 'home' = the homepage header (menu, transparent over the hero); default = solid bar above the hero
     $headerSetting = $page->c('header');
     $minimal = $headerSetting === 'minimal';
+    // pages that open with a hero use the homepage header (transparent, over the picture)
+    $first = collect($page->c('blocks', []))->first(fn ($blk) => empty($blk['hidden']));
+    $overHero = in_array($first['type'] ?? '', ['lp_hero', 'home_hero'], true);
 @endphp
-@extends('layouts.site', ['seo' => $seo, 'bodyClass' => 'page-landing'.($minimal ? ' is-minimal' : ''), 'headerVariant' => in_array($headerSetting, ['minimal', 'home'], true) ? 'home' : 'solid'])
+@extends('layouts.site', ['seo' => $seo, 'bodyClass' => 'page-landing'.($minimal ? ' is-minimal' : ''), 'headerVariant' => $overHero || in_array($headerSetting, ['minimal', 'home'], true) ? 'home' : 'solid'])
 
 @section('content')
     @foreach ($page->c('blocks', []) as $i => $block)

@@ -1,6 +1,7 @@
 <section class="guide sec-pad-x" aria-labelledby="guide-title">
     <div class="wrap-wide">
-        <h2 class="h-caps guide__title" id="guide-title">{!! nl2br(e($page->c('blog.title'))) !!}</h2>
+        @if (! empty(($blk['eyebrow'] ?? (isset($page) ? $page->c('blog.eyebrow') : null))))<p class="eyebrow eyebrow--mark">{{ ($blk['eyebrow'] ?? (isset($page) ? $page->c('blog.eyebrow') : null)) }}</p>@endif
+        <h2 class="h-caps guide__title" id="guide-title">{{ accent($blk['title'] ?? $page->c('blog.title')) }}</h2>
         <div class="carousel guide__carousel" x-data="carousel({ autoplay: 6000 })">
             <ul class="carousel__track guide__track" x-ref="track">
                 @foreach ($posts as $post)

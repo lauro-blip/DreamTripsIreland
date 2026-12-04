@@ -19,5 +19,5 @@ class PackageItineraryDay extends Model
         return $t === strip_tags($t) ? nl2br(e($t)) : $t;
     }
 
-    protected $fillable = ['package_id', 'day_number', 'title', 'description', 'overnight', 'content_title', 'image_one', 'image_two', 'is_show_first'];
+    protected $fillable = ['package_id', 'day_number', 'day_label', 'title', 'description', 'overnight', 'content_title', 'image_one', 'image_two', 'is_show_first'];
 }

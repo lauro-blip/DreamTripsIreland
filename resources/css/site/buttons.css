@@ -18,7 +18,7 @@
     /* Outline variants */
     .btn-outline-white { background: transparent; color: #fff; border-color: #fff; }
     .btn-outline-white:hover { background: #fff; color: var(--color-green-900); border-color: #fff; }
-    .btn-outline-gold { background: transparent; color: #fff; border-color: var(--color-orange-line); font-family: 'Roboto', var(--font-ui); font-weight: 500; font-size: 15px; letter-spacing: 0; text-transform: none; padding: 12px 24px; }
+    .btn-outline-gold { background: transparent; color: #fff; border-color: var(--color-orange-line); font-family: var(--font-ui); font-weight: 500; font-size: 15px; letter-spacing: 0; text-transform: none; padding: 12px 24px; }
     .btn-outline-gold:hover { background: var(--color-orange-line); border-color: var(--color-orange-line); }
 
     /* Dark CTA (LET US HANDLE IT INSTEAD) */
@@ -30,7 +30,7 @@
     .btn-enquire:hover { background: var(--color-orange); border-color: var(--color-orange); }
     .header--solid .btn-enquire { background: var(--color-orange); border-color: var(--color-orange); border-radius: 30px; color: var(--color-navy-950); }
 
-    .link-arrow { display: inline-flex; align-items: center; gap: 6px; font-family: 'Roboto', var(--font-ui); font-weight: 500; font-size: 15px; color: #fff; }
+    .link-arrow { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-ui); font-weight: 500; font-size: 15px; color: #fff; }
     .link-arrow .icon { font-size: 15px; transition: transform .3s; }
     .link-arrow:hover .icon { transform: translateX(4px); }
 }

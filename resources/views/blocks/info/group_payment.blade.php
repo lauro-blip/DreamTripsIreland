@@ -6,7 +6,7 @@
 <section class="gp" aria-labelledby="gp-{{ $i }}">
     <div class="gp__wrap">
         @foreach ($b['intro'] as $k => $sec)
-            <h2 class="gp__h2" @if ($k === 0) id="gp-{{ $i }}" @endif>{{ $sec['title'] }}</h2>
+            <h2 class="gp__h2" @if ($k === 0) id="gp-{{ $i }}" @endif>{{ accent($sec['title']) }}</h2>
             @foreach ($sec['paras'] as $para)<p class="gp__p">{{ $para }}</p>@endforeach
         @endforeach
 
@@ -14,21 +14,21 @@
         <p class="gp__p gp__p--after-banner">{{ $b['banner_text'] }}</p>
 
         <div class="gp__steps">
-            <h2 class="gp__steps-title">{{ $b['steps_title'] }}</h2>
+            <h2 class="gp__steps-title">{{ accent($b['steps_title']) }}</h2>
             <ol class="gp__steps-list">
                 @foreach ($b['steps'] as $s)<li>{{ $s }}</li>@endforeach
             </ol>
             <x-img :src="$b['steps_image']" alt="Paying online for a group trip" sizes="(max-width: 1023px) 100vw, 1000px" class="gp__steps-img" />
         </div>
 
-        <h2 class="gp__h2 gp__h2--account">{{ $b['account_title'] }}</h2>
+        <h2 class="gp__h2 gp__h2--account">{{ accent($b['account_title']) }}</h2>
         <ul class="gp__icons gp__icons--4">
             @foreach ($b['account_items'] as $it)
                 <li><span class="gp__circle">@if ($it['icon'])<x-icon :name="$it['icon']" />@endif</span><p>{{ $it['text'] }}</p></li>
             @endforeach
         </ul>
 
-        <h2 class="gp__h2 gp__h2--invitees">{{ $b['invitees_title'] }}</h2>
+        <h2 class="gp__h2 gp__h2--invitees">{{ accent($b['invitees_title']) }}</h2>
         @foreach ($b['invitees_paras'] as $para)<p class="gp__p">{{ $para }}</p>@endforeach
         <ul class="gp__icons gp__icons--3">
             @foreach ($b['invitee_items'] as $it)

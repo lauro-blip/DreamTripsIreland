@@ -1,7 +1,7 @@
 {{-- "Travel styles" — Self Drive / Coach / Chauffeur cards. Review counts from the reference are omitted (unverified). --}}
 <section class="stst" aria-labelledby="stst-{{ $i }}">
     <div class="st-wrap">
-        <h2 class="st-h2" id="stst-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="st-h2" id="stst-{{ $i }}">{{ accent($b['title']) }}</h2>
         @if (! empty($b['text']))<p class="st-lead">{{ $b['text'] }}</p>@endif
         <div class="stst__grid">
             @foreach ($b['cards'] as $c)

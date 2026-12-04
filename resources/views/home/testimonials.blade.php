@@ -1,7 +1,8 @@
-@php $t = $page->c('testimonials'); @endphp
+@php $t = $blk ?? $page->c('testimonials'); @endphp
 <section class="reviews sec-pad-x" style="--reviews-bg:url('{{ bg_url($t['image'], 1600) }}')" aria-labelledby="reviews-title">
     <div class="wrap-wide reviews__inner">
-        <h2 class="h-caps reviews__title" id="reviews-title">{{ $t['title'] }}</h2>
+        @if (! empty($t['eyebrow']))<p class="eyebrow eyebrow--mark">{{ $t['eyebrow'] }}</p>@endif
+        <h2 class="h-caps reviews__title" id="reviews-title">{{ accent($t['title']) }}</h2>
         <div class="reviews__summary">
             <span class="stars" aria-hidden="true">@for ($i = 0; $i < 5; $i++)<x-icon name="star" />@endfor</span>
             <p>{{ $t['summary'] }}</p>

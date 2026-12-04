@@ -13,7 +13,7 @@ class Package extends Model
     protected $fillable = [
         'tour_category_id', 'destination_id', 'title', 'slug', 'legacy_wp_id', 'duration_days', 'nights',
         'original_price', 'price', 'currency', 'discount_label', 'badge', 'people_booked', 'scarcity', 'reviews_text', 'review_link', 'show_original_price', 'rating',
-        'short_description', 'description', 'highlights', 'inclusions', 'exclusions', 'what_to_expect', 'overnights',
+        'short_description', 'description', 'highlights', 'inclusions', 'inclusions_detail', 'exclusions', 'what_to_expect', 'overnights',
         'card_image', 'hero_image', 'itinerary_image', 'map_image', 'image_alt',
         'seo_title', 'meta_description', 'og_image', 'is_published', 'is_featured', 'sort_order',
     ];
@@ -23,6 +23,7 @@ class Package extends Model
         return [
             'highlights' => 'array',
             'inclusions' => 'array',
+            'inclusions_detail' => 'array',
             'exclusions' => 'array',
             'what_to_expect' => 'array',
             'overnights' => 'array',

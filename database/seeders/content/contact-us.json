@@ -8,22 +8,75 @@
  "content": {
   "blocks": [
    {
-    "type": "hero",
-    "variant": "photo",
-    "title": "Discover the Best Value",
-    "title_highlight": "Vacation to Ireland",
-    "quiz": true,
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Get in Touch",
+    "title_highlight": "With Our Ireland Experts",
+    "text": "Talk to our Ireland experts about your trip.",
+    "bullets": [
+     "Call or email us",
+     "Free, no-obligation quote",
+     "Support 7 days a week"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "",
     "image": "images/wp/2023/12/rectangle-3067-686fbae9e8fd3.webp"
+   },
+   {
+    "type": "home_trust",
+    "items": [
+     {
+      "icon": "map-marker1",
+      "title": "Prioritizing Your Safety",
+      "text": "Highest safety standards",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "badge",
+      "title": "Local Travel Experts",
+      "text": "Expert local knowledge",
+      "mobile": false,
+      "desktop": true
+     },
+     {
+      "icon": "badge",
+      "title": "Certified Guides",
+      "text": "First-aid trained & licensed",
+      "mobile": true,
+      "desktop": false
+     },
+     {
+      "icon": "clock-1",
+      "title": "15+ Years Experience",
+      "text": "Since 2010",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "svg:headset",
+      "title": "24/7 Support",
+      "text": "Always here for you",
+      "mobile": true,
+      "desktop": true
+     }
+    ]
    },
    {
     "type": "contact",
     "text": ""
    },
    {
+    "hidden": true,
     "type": "band"
    },
    {
+    "hidden": true,
     "type": "reviews"
+   },
+   {
+    "type": "home_blog",
+    "title": "Explore Our Travel Guide"
    }
   ]
  }

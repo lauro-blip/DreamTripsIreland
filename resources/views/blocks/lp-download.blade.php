@@ -5,7 +5,7 @@
             <div class="lpdl__covers">@foreach (array_slice($b['images'], 0, 2) as $im)<x-img :src="$im" alt="Dream Trips Ireland travel magazine cover" sizes="300px" />@endforeach</div>
         @endif
         <div class="lpdl__body">
-            <h2 class="lpdl__title" id="lpdl-{{ $i }}">{{ $b['title'] }}</h2>
+            <h2 class="lpdl__title" id="lpdl-{{ $i }}">{{ accent($b['title']) }}</h2>
             @if (! empty($b['text']))<p class="lpdl__text">{{ $b['text'] }}</p>@endif
             @if ($file = setting('magazine_pdf'))
                 <a href="{{ img_url($file) }}" class="btn" download>{{ $b['button'] }}</a>

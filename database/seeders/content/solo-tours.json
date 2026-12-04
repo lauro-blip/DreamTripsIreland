@@ -8,9 +8,18 @@
  "content": {
   "blocks": [
    {
-    "type": "st_hero",
-    "title": "Solo Tours With Dream Trips Ireland",
-    "subtitle": "Your Journey. Your Way.",
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Discover the Best Value",
+    "title_highlight": "Solo Tours in Ireland",
+    "text": "Your Journey. Your Way.",
+    "bullets": [
+     "Tailor-made solo itineraries",
+     "From quiet escapes to culture",
+     "Support 7 days a week"
+    ],
+    "card_title": "Complete the Survey Below",
+    "card_note": "",
     "image": "images/wp/2025/05/26392-6819f4ff56611.webp",
     "quote": {
      "text": "“Dream Trips Ireland was great in planning my entire itinerary for a once-in-a-lifetime trip to Ireland. They were wonderful in offering suggestions and options, and they stayed in contact throughout the entire planning phase. They took a great deal of time and stress off my shoulders and organized an amazing vacation.”",
@@ -18,8 +27,7 @@
      "avatar": "images/wp/2025/05/screenshot-2025-05-16-200056-1-6827295006a07.webp"
     },
     "countdown": false,
-    "survey_subtitle": "",
-    "survey_title": "Complete the Survey Below"
+    "deadline": null
    },
    {
     "type": "st_features",

@@ -9,7 +9,7 @@
 @endphp
 <section class="stpk" aria-labelledby="stpk-{{ $i }}">
     <div class="st-wrap">
-        <h2 class="st-h2 {{ strlen($b['title']) > 80 ? 'st-h2--small' : '' }}" id="stpk-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="st-h2 {{ strlen($b['title']) > 80 ? 'st-h2--small' : '' }}" id="stpk-{{ $i }}">{{ accent($b['title']) }}</h2>
         @if (! empty($b['text']))<p class="st-lead">{{ $b['text'] }}</p>@endif
         <div class="stpk__grid">
             @foreach ($b['cards'] as $c)

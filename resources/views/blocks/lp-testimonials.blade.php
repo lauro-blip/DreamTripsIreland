@@ -3,7 +3,7 @@
 @if ($reviews->isNotEmpty())
 <section class="reviews reviews--inter sec-pad-x" style="--reviews-bg:url('{{ bg_url($b['image'] ?? 'images/wp/2026/02/hero-clifss2.webp', 1600) }}')" aria-labelledby="lpr-{{ $i }}">
     <div class="wrap-wide reviews__inner">
-        <h2 class="reviews__title lp-h2 lp-h2--white" id="lpr-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="reviews__title lp-h2 lp-h2--white" id="lpr-{{ $i }}">{{ accent($b['title']) }}</h2>
         <div class="reviews__summary">
             <span class="stars" aria-hidden="true">@for ($s = 0; $s < 5; $s++)<x-icon name="star" />@endfor</span>
             <p>{{ setting('review_summary') }}</p>

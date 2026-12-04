@@ -1,4 +1,4 @@
-@php $w = $page->c('why_book'); @endphp
+@php $w = $blk ?? $page->c('why_book'); @endphp
 <section class="whybook sec-pad-x" aria-labelledby="whybook-title">
     <div class="whybook__inner">
         <div class="whybook__media reveal">

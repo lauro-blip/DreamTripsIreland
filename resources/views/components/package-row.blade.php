@@ -5,7 +5,7 @@
         <div class="pkgrow__head">
             <div class="pkgrow__intro">
                 <p class="eyebrow">{{ $row['eyebrow'] }}</p>
-                <h2 class="pkgrow__title" id="pkgrow-{{ $row['category'] }}">{{ $row['title'] }}</h2>
+                <h2 class="pkgrow__title" id="pkgrow-{{ $row['category'] }}">{{ accent($row['title']) }}</h2>
                 <p class="pkgrow__text">{{ $row['text'] }}</p>
             </div>
             <dl class="pkgrow__stats">

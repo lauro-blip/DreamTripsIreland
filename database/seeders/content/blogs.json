@@ -8,12 +8,59 @@
  "content": {
   "blocks": [
    {
-    "type": "hero",
-    "variant": "photo",
-    "title": "Discover the Best Value",
-    "title_highlight": "Vacation to Ireland",
-    "quiz": true,
+    "type": "lp_hero",
+    "badge": "Ireland’s Top-Rated Tour Experts",
+    "title": "Explore Our",
+    "title_highlight": "Ireland Travel Guide",
+    "text": "Ideas and tips to help you plan your trip to Ireland.",
+    "bullets": [
+     "Destination ideas",
+     "Travel planning tips",
+     "Itinerary inspiration"
+    ],
+    "card_title": "Explore 100s of Deals Today",
+    "card_note": "",
     "image": "images/wp/2023/12/rectangle-3067-686fbae9e8fd3.webp"
+   },
+   {
+    "type": "home_trust",
+    "items": [
+     {
+      "icon": "map-marker1",
+      "title": "Prioritizing Your Safety",
+      "text": "Highest safety standards",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "badge",
+      "title": "Local Travel Experts",
+      "text": "Expert local knowledge",
+      "mobile": false,
+      "desktop": true
+     },
+     {
+      "icon": "badge",
+      "title": "Certified Guides",
+      "text": "First-aid trained & licensed",
+      "mobile": true,
+      "desktop": false
+     },
+     {
+      "icon": "clock-1",
+      "title": "15+ Years Experience",
+      "text": "Since 2010",
+      "mobile": true,
+      "desktop": true
+     },
+     {
+      "icon": "svg:headset",
+      "title": "24/7 Support",
+      "text": "Always here for you",
+      "mobile": true,
+      "desktop": true
+     }
+    ]
    },
    {
     "type": "blog_index",
@@ -23,16 +70,35 @@
      "text": "When it comes to family days out in Ireland, we certainly are spoilt for choice. We have a vast range of zoos, parks and family-oriented attractions for visitors to pick and choose from, ensuring that you and your brood are never bored…"
     },
     "list": [
-     {"post": "nine-best-castle-tours-in-ireland", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-1-1.webp"},
-     {"post": "touring-ireland-six-national-parks-3", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-2-1.webp"},
-     {"post": "historical-places-in-ireland-3", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-3-1.webp"},
-     {"post": "family-trip-to-ireland-5-fun-days-1", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-4.webp"}
+     {
+      "post": "nine-best-castle-tours-in-ireland",
+      "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-1-1.webp"
+     },
+     {
+      "post": "touring-ireland-six-national-parks-3",
+      "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-2-1.webp"
+     },
+     {
+      "post": "historical-places-in-ireland-3",
+      "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-3-1.webp"
+     },
+     {
+      "post": "family-trip-to-ireland-5-fun-days-1",
+      "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-4.webp"
+     }
     ],
     "categories": [
-     {"post": "food-drink", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-2.webp",
-      "text": "1. Galway City Seafood Selection Ireland’s cultural heart is Galway City. Offering a cornucopia of fresh, delicious seafood, the city has endless places to sample native mussels, crab, snapper and more. Make sure to snack on some of Galway’s locally-sourced, fresh seafood during our Irish Gold tour if you want a real taste of Ireland. …"},
-     {"post": "haunted-hotspots", "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-3.webp", "highlight": true,
-      "text": "1. Charleville Castle A Gothic castle hiding in the oak forests of Co. Offaly, Charleville is a favourite spot for ghost hunters and history fanatics everywhere. Tour the eerie halls and learn all the secrets of the fortification, which has a surprisingly spooky past. A chauffeur driven tour to Charleville is a must. 2. …"}
+     {
+      "post": "food-drink",
+      "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-2.webp",
+      "text": "1. Galway City Seafood Selection Ireland’s cultural heart is Galway City. Offering a cornucopia of fresh, delicious seafood, the city has endless places to sample native mussels, crab, snapper and more. Make sure to snack on some of Galway’s locally-sourced, fresh seafood during our Irish Gold tour if you want a real taste of Ireland. …"
+     },
+     {
+      "post": "haunted-hotspots",
+      "image": "images/wp/2023/11/troy-spoelma-LPBikXXgRZo-unsplash-3.webp",
+      "highlight": true,
+      "text": "1. Charleville Castle A Gothic castle hiding in the oak forests of Co. Offaly, Charleville is a favourite spot for ghost hunters and history fanatics everywhere. Tour the eerie halls and learn all the secrets of the fortification, which has a surprisingly spooky past. A chauffeur driven tour to Charleville is a must. 2. …"
+     }
     ]
    },
    {

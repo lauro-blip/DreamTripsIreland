@@ -2,7 +2,7 @@
 <section class="lpw sec-pad-x" aria-labelledby="lpw-{{ $i }}">
     <div class="wrap-wide">
         @if (! empty($b['eyebrow']))<p class="lpw__eyebrow">{{ $b['eyebrow'] }}</p>@endif
-        <h2 class="lp-h2" id="lpw-{{ $i }}">{{ $b['title'] }}</h2>
+        <h2 class="lp-h2" id="lpw-{{ $i }}">{{ accent($b['title']) }}</h2>
         @if (! empty($b['text']))<p class="lp-lead">{{ $b['text'] }}</p>@endif
         <div class="carousel" x-data="carousel({ loop: false })">
             <div class="lpw__grid carousel__track {{ count($b['cards']) === 3 ? 'lpw__grid--3' : '' }}" x-ref="track">

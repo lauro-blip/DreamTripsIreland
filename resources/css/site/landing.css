@@ -8,7 +8,7 @@
     .lph { position: relative; min-height: 720px; display: flex; align-items: center; background: var(--color-green-950); color: #fff; overflow: hidden; }
     .lph__bg { position: absolute; inset: 0; background-size: cover; background-position: 50% 50%; }
     .lph__bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0, 0, 0, .72) 0%, rgba(0, 0, 0, .45) 55%, rgba(0, 0, 0, .25) 100%); }
-    .lph__inner { position: relative; width: 100%; max-width: var(--container-wide); margin-inline: auto; display: grid; grid-template-columns: 675px 685px; gap: 30px; align-items: center; padding: 30px 0; }
+    .lph__inner { position: relative; width: 100%; max-width: var(--container-wide); margin-inline: auto; display: grid; grid-template-columns: minmax(0, 675fr) minmax(0, 685fr); gap: 30px; align-items: center; padding: 30px 0; }
     .lph__copy { display: flex; flex-direction: column; gap: 20px; }
     .lph__badge { align-self: flex-start; display: inline-flex; align-items: center; gap: 5px; padding: 4px 15px; border-radius: 100px; background: rgba(0, 0, 0, .18); border: 1px solid rgba(255, 176, 0, .22); font: 600 14px/21px var(--font-ui); }
     .lph__badge .icon { color: var(--color-orange-line); font-size: 14px; }
@@ -28,7 +28,7 @@
     .lph__card-foot ul { display: flex; justify-content: center; gap: 16px; font: 400 12px/18px var(--font-ui); color: #f5f5f5; }
     .lph__card-foot li { display: inline-flex; align-items: center; gap: 5px; }
     .lph__card-foot .icon { color: var(--color-orange); font-size: 12px; }
-    .lph__card-foot p { margin-top: 10px; font: 400 11px/11px 'Roboto', var(--font-ui); color: #f5f5f5; }
+    .lph__card-foot p { margin-top: 10px; font: 400 11px/11px var(--font-ui); color: #f5f5f5; }
 
     /* stat strip (93px) */
     .lps { background: var(--color-green-950); padding: 10px; }
@@ -43,8 +43,9 @@
     .lpi { background: #f5f5f5; padding-block: 90px; }
     .lpi__inner { max-width: 1320px; margin-inline: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; }
     .lpi--img-right .lpi__media { order: 2; }
-    .lpi__media { padding: 10px; height: 370px; }
-    .lpi__media img { border-radius: 0; }
+    /* the photo runs the full height of the text beside it */
+    .lpi__media { position: relative; align-self: stretch; min-height: 370px; }
+    .lpi__media img { position: absolute; top: 10px; left: 10px; width: calc(100% - 20px); height: calc(100% - 20px); object-fit: cover; border-radius: 0; }
     .lpi__body { padding: 10px; display: flex; flex-direction: column; gap: 20px; }
     .lpi__title { font: 600 38px/44px var(--font-ui); color: #152822; }
     .lpi__p { font: 300 18px/27px var(--font-ui-tight); color: var(--color-ink); }
@@ -61,7 +62,7 @@
     .lpc .xcard { box-shadow: 0 0 10px rgba(0, 0, 0, .25); }
     .lpc .xcard__title { font: 700 22px/28px var(--font-ui); letter-spacing: 0; }
     .lpc .xcard__text { font: 400 16px/20px var(--font-ui); }
-    .lpc .btn-card { text-transform: none; letter-spacing: 0; font: 500 15px/15px 'Roboto', var(--font-ui); }
+    .lpc .btn-card { text-transform: none; letter-spacing: 0; font: 500 15px/15px var(--font-ui); }
     .lpc__grid { margin-top: 54px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; color: #fff; }
     .lpc__bullets { display: grid; gap: 6px; }
     .lpc__bullets li { position: relative; padding-left: 22px; font: 400 15px/22px var(--font-sans); }
@@ -84,7 +85,7 @@
     .lpw__eyebrow { font: 400 18px/18px var(--font-ui); text-transform: uppercase; letter-spacing: 2px; color: var(--color-green-700); margin-bottom: 20px; }
     .lpw__grid { margin: 34px 0 56px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
     .lpw__card { min-height: 300px; }
-    .lpw__btn { text-transform: none; letter-spacing: 0; font: 700 22px/1 'Roboto', var(--font-ui); height: 49px; padding: 12px 30px; }
+    .lpw__btn { text-transform: none; letter-spacing: 0; font: 700 22px/1 var(--font-ui); height: 49px; padding: 12px 30px; }
     .lpw__ctitle { margin-top: 6px; font: 700 20px/20px var(--font-ui); color: var(--color-ink); }
     .lpw__ctext { font: 300 16px/24px var(--font-ui-tight); color: rgba(0, 0, 0, .77); }
 
@@ -129,7 +130,8 @@
         .lpi, .lpp, .lpc, .lpcta, .lpw, .lpplan { padding-block: 45px; }
         .lpi__inner { grid-template-columns: 1fr; }
         .lpi--img-right .lpi__media { order: 0; }
-        .lpi__media { height: 220px; padding: 0; }
+        .lpi__media { height: 220px; min-height: 0; }
+        .lpi__media img { inset: 0; width: 100%; height: 100%; }
         .lpi__body { padding: 10px 0 0; }
         .lpi__title { font-size: 30px; line-height: 36px; }
         .lpp__grid, .lpc__grid { grid-template-columns: 1fr; }
@@ -165,11 +167,11 @@
         .lph__inner { display: flex; flex-direction: column; gap: 14px; padding: 20px 15px 24px; }
         .lph__badge { order: 1; }
         .lph__title { order: 2; font-size: 28px; line-height: 34px; }
-        .lph__card { order: 3; }
+        .lph__side { order: 3; }
         .lph__text, .lph__bullets { display: none; } /* the intro text and tick-list are not shown on phones */
         .lph__inner { align-items: center; text-align: center; }
         .lph__badge { align-self: center; }
-        .lph__card { align-self: stretch; }
+        .lph__side { align-self: stretch; }
         .lph__card-head { padding: 14px 10px; }
         .lph__card-title { font-size: 20px; line-height: 26px; }
         .lph__card-review { padding: 6px; }
@@ -312,3 +314,79 @@
     .lpi__media--contain img { position: static; width: 100%; height: auto; object-fit: contain; }
     .lpi__p .lpi__lead { font-weight: 600; color: #152822; }
 }
+
+@layer components {
+    .lph__countdown { align-self: flex-start; margin-bottom: 18px; }
+    .lph-icons { padding-top: 40px; padding-bottom: 40px; }
+    .lph-icons .ih__icons { margin-top: 0; }
+    @media (max-width: 767px) { .lph__countdown { order: 1; align-self: center; margin-bottom: 10px; } }
+}
+
+
+/* Offer voucher (client request 2026-12-04): ticket with a dashed tear line and two punched notches */
+@layer components {
+    .lpv { background: var(--color-green-950); padding-block: 60px; }
+    .lpv__ticket { --stub: 300px; position: relative; max-width: 1040px; margin-inline: auto; display: grid; grid-template-columns: var(--stub) 1fr; background: #fffaf0; color: var(--color-green-950); border-radius: 18px; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .35));
+        -webkit-mask: radial-gradient(circle 18px at var(--stub) 0, #0000 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 18px at var(--stub) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+        mask: radial-gradient(circle 18px at var(--stub) 0, #0000 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 18px at var(--stub) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat; }
+    .lpv__stub { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 36px 20px; text-align: center; background: var(--color-orange); border-radius: 18px 0 0 18px; }
+    .lpv__kicker, .lpv__label { font: 700 13px/18px var(--font-sans); letter-spacing: 1.5px; text-transform: uppercase; }
+    .lpv__value { font: 700 58px/1 var(--font-serif); }
+    .lpv__body { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 36px 44px; border-left: 3px dashed rgba(19, 51, 30, .3); }
+    .lpv__title { font: 600 30px/38px var(--font-serif); }
+    .lpv__text { font: 400 16px/25px var(--font-sans); color: var(--color-ink); }
+    .lpv__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lpv__chips li { padding: 5px 14px; border: 1px dashed var(--color-orange); border-radius: 100px; font: 700 13px/18px var(--font-sans); }
+    .lpv__btn { margin-top: 4px; }
+    @media (max-width: 767px) {
+        .lpv { padding-block: 36px; }
+        .lpv__ticket { grid-template-columns: 1fr; -webkit-mask: none; mask: none; }
+        .lpv__stub { padding: 26px 16px; border-radius: 18px 18px 0 0; }
+        .lpv__value { font-size: 46px; }
+        .lpv__body { align-items: center; text-align: center; padding: 24px 18px 28px; border-left: 0; border-top: 3px dashed rgba(19, 51, 30, .3); }
+        .lpv__title { font-size: 24px; line-height: 31px; }
+        .lpv__btn { width: 100%; }
+    }
+}
+
+/* Quiz headline above the card with a gentle pulse, and an accent border on every hero quiz (client request 2026-12-04) */
+.quiz-flag { margin: 0 0 14px; text-align: center; }
+.quiz-flag__text { display: inline-block; max-width: 100%; background: linear-gradient(110deg, var(--color-orange) 40%, #fff 50%, var(--color-orange) 60%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; font: 800 28px/36px var(--font-ui); filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .6)); animation: quiz-flag-shine 3s linear infinite, quiz-flag-pulse 1.8s ease-in-out infinite; }
+@keyframes quiz-flag-shine { from { background-position: 100% 0; } to { background-position: -66% 0; } }
+@keyframes quiz-flag-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+@media (prefers-reduced-motion: reduce) { .quiz-flag__text { animation: none; } }
+@media (max-width: 767px) { .quiz-flag { margin-bottom: 10px; } .quiz-flag__text { font-size: 21px; line-height: 28px; } }
+.hero__content .quiz, .lph__side .lph__card, .pkx-hero__side .lph__card, .ih .ih__quiz { border: 4px solid var(--color-orange); }
+.lph__side { min-width: 0; }
+.lph__side .lph__card { margin-block: 0; }
+.lph__side .lph__card-review { margin-top: 0; }
+.hero__content > .quiz-flag { margin: 18px 0 14px; }
+
+/* Inner-page hero: one centred column with the homepage quiz, kept above the fold (client request 2026-12-04) */
+.lph.lph--center { display: block; min-height: 0; }
+.lph--center .hero__content { min-height: 0; padding: 22px 30px 34px; text-align: center; }
+.is-minimal .lph.lph--center { min-height: 0; padding-top: 137px; }
+.lph--center .lph__title { max-width: 1100px; margin-top: 12px; text-wrap: balance; }
+.lph--center .lph__text { max-width: 760px; margin-top: 8px; text-wrap: balance; }
+.lph--center .hero__content > .quiz-flag { margin: 14px 0 0; }
+.lph--center .hero__content .quiz { margin: 14px 0 0; padding-top: 22px; min-height: 0; }
+.lph--center .quiz__step { margin-bottom: 14px; }
+@media (min-width: 768px) and (max-height: 760px) { .lph--center .review-pill, .lph--center .lph__text { display: none; } .lph--center .hero__content { padding-top: 14px; } .lph--center .lph__title { margin-top: 0; } }
+@media (max-width: 1024px) { .is-minimal .lph.lph--center { padding-top: 71px; } }
+@media (max-width: 767px) {
+    .lph--center .hero__content { padding: 14px 15px 24px; }
+    .lph--center .lph__title { order: 0; margin-top: 10px; font-size: 26px; line-height: 31px; }
+    .lph--center .lph__text { display: none; }
+}
+@media (max-width: 767px) and (max-height: 760px) { .lph--center .review-pill { display: none; } }
+@media (max-width: 767px) and (max-height: 760px) { .lph--center .hero__content { padding-top: 8px; } .lph--center .hero__content > .quiz-flag { margin-top: 4px; } .lph--center .hero__content .quiz { margin-top: 10px; } }
+
+/* generous room around the quiz headline; the homepage header now sits over inner heroes (client request 2026-12-04) */
+.hero__content > .quiz-flag, .lph--center .hero__content > .quiz-flag { margin: 28px 0 6px; }
+.lph--center .hero__content { padding-top: 160px; }
+.lph--center .hero__content .quiz { margin-top: 18px; }
+@media (min-width: 1025px) and (max-height: 760px) { .lph--center .hero__content { padding-top: 148px; } .lph--center .hero__content > .quiz-flag { margin-top: 18px; } .lph--center .hero__content .quiz { margin-top: 14px; } }
+.is-minimal .lph.lph--center { padding-top: 0; }
+@media (max-width: 1024px) { .lph--center .hero__content { padding-top: 90px; } .is-minimal .lph.lph--center { padding-top: 0; } }
+@media (max-width: 767px) { .hero__content > .quiz-flag, .lph--center .hero__content > .quiz-flag { margin: 22px 0 4px; } .lph--center .hero__content { padding-top: 85px; } }
+@media (max-width: 767px) and (max-height: 760px) { .lph--center .hero__content { padding-top: 76px; } .lph--center .hero__content > .quiz-flag { margin: 8px 0 0; } .lph--center .hero__content .quiz { margin-top: 12px; } }

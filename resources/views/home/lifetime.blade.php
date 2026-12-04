@@ -1,7 +1,7 @@
-@php $l = $page->c('lifetime'); @endphp
+@php $l = $blk ?? $page->c('lifetime'); @endphp
 <section class="lifetime" style="{{ bg_vars($l['image']) }}" aria-labelledby="lifetime-title">
     <div class="lifetime__inner">
-        <h2 class="h-caps lifetime__title" id="lifetime-title">{{ $l['title'] }}</h2>
+        <h2 class="h-caps lifetime__title" id="lifetime-title">{{ accent($l['title']) }}</h2>
         <p class="lifetime__sub">{{ $l['subtitle'] }}</p>
         <div class="lifetime__grid">
             @foreach ($l['stats'] as $s)

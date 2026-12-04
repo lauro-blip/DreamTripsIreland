@@ -4,7 +4,7 @@
 @endphp
 @if ($list->isNotEmpty())
 <section class="itt {{ $layout === 'carousel' ? 'itt--carousel' : '' }}" aria-labelledby="itt-{{ $i }}">
-    <h2 class="itt__title" id="itt-{{ $i }}">{{ $b['title'] ?? 'Our Testimonials' }}</h2>
+    <h2 class="itt__title" id="itt-{{ $i }}">{{ accent($b['title'] ?? 'Our Testimonials') }}</h2>
     @if ($layout === 'carousel')
         {{-- reference: Google-review slider, 3 cards visible, text clamped with "Read more" --}}
         @if (! empty($b['badge']))
