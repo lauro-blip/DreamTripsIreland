@@ -10,7 +10,7 @@
 
     /* white text on orange -> dark text */
     .btn, .sticky-cta__btn, .cookie__btns button.is-primary, .payments__btn, .lpplan__btn,
-    .irich--split .st-btn-orange, .spcard__off { color: var(--color-ink-dark); }
+    .irich--split .st-btn-orange { color: var(--color-ink-dark); }
     .btn-dark, .btn-outline-white, .btn-outline-gold, .btn-enquire { color: #fff; }
     .btn-enquire:hover, .btn-outline-gold:hover { color: var(--color-ink-dark); }
     .btn-outline-white:hover { color: var(--color-green-900); }

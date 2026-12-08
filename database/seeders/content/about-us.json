@@ -2,8 +2,8 @@
  "page": {
   "title": "About Us",
   "template": "info",
-  "seo_title": "About us | DreamTripsIreland",
-  "meta_description": "Explore Ireland with DreamTripsIreland, crafting unforgettable journeys with personalized tours, hidden gems, and award-winning experiences. Welcome to your extraordinary Irish adventure!"
+  "seo_title": "About us | Dream Trips Ireland",
+  "meta_description": "Explore Ireland with Dream Trips Ireland, crafting unforgettable journeys with personalized tours, hidden gems, and award-winning experiences. Welcome to your extraordinary Irish adventure!"
  },
  "content": {
   "blocks": [
@@ -135,7 +135,7 @@
      {
       "icon": "car11",
       "value": 149,
-      "label": "Private Tours"
+      "label": "Tours"
      },
      {
       "icon": "svg:user-tie",

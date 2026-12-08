@@ -5,6 +5,20 @@
     $isNew = ! $item->exists;
     $title = $item->title ?? $item->name ?? $item->question ?? null;
     $cls = 'w-full rounded-lg border bg-white px-3 py-2.5 text-base';
+    // Forms with three or more headings (packages) become tabs: one short step at a time instead of one very long page.
+    $tabbed = $fields->where('type', 'heading')->count() >= 3;
+    $secs = [];
+    $cur = null;
+    foreach ($fields as $sf) {
+        if ($sf['type'] === 'heading') {
+            $cur = $sf['name'];
+            $secs[$cur] = ['label' => $sf['label'], 'err' => 0];
+        } elseif ($cur && collect($errors->keys())->contains(fn ($k) => $k === $sf['name'] || str_starts_with($k, $sf['name'].'.'))) {
+            $secs[$cur]['err']++;
+        }
+    }
+    $firstErr = collect($secs)->filter(fn ($x) => $x['err'])->keys()->first();
+    $wideTypes = ['text', 'textarea', 'lines', 'html', 'json', 'rows', 'children', 'image', 'relation_many', 'heading'];
 @endphp
 @section('title', $def['label'])
 @section('heading', $isNew ? 'New '.strtolower($def['singular']) : Str::limit($title ?: $def['singular'], 70))
@@ -14,10 +28,21 @@
 @endsection
 
 @section('content')
-<form method="POST" enctype="multipart/form-data" class="max-w-3xl space-y-5 rounded-xl border border-line bg-white p-6"
+<form method="POST" enctype="multipart/form-data" class="{{ $tabbed ? 'max-w-4xl' : 'max-w-3xl space-y-5' }} rounded-xl border border-line bg-white p-6"
+      @if ($tabbed) x-data="{ tab: @js($firstErr) || (@js(array_keys($secs)).includes(location.hash.slice(1)) ? location.hash.slice(1) : @js(array_key_first($secs))) }" @endif
       action="{{ $isNew ? route('admin.resource.store', $def['key']) : route('admin.resource.update', [$def['key'], $item->id]) }}">
     @csrf
     @unless ($isNew) @method('PUT') @endunless
+    @if ($tabbed)
+        <nav class="-mx-1 mb-6 flex flex-wrap gap-1 border-b border-line pb-3" role="tablist" aria-label="Sections">
+            @foreach ($secs as $key => $sec)
+                <button type="button" role="tab" id="tab_{{ $key }}" :aria-selected="tab === '{{ $key }}'" @click="tab = '{{ $key }}'; history.replaceState(null, '', '#{{ $key }}')"
+                        class="rounded-lg px-3.5 py-2 text-sm font-medium transition" :class="tab === '{{ $key }}' ? 'bg-brand text-white' : 'text-muted hover:bg-sand'">
+                    {{ $sec['label'] }}@if ($sec['err']) <span class="ml-1 inline-block rounded-full bg-red-700 px-1.5 text-xs text-white" title="{{ $sec['err'] }} to fix">!</span>@endif
+                </button>
+            @endforeach
+        </nav>
+    @endif
     @foreach ($fields as $f)
         @php
             $name = $f['name'];
@@ -44,7 +69,11 @@
             $err = $errors->first($name);
             $c = $cls.' '.($err ? 'border-red-700' : 'border-line');
         @endphp
-        <div>
+        @if ($tabbed && $f['type'] === 'heading')
+            @if (! $loop->first)</div>@endif
+            <div x-show="tab === '{{ $name }}'" role="tabpanel" aria-labelledby="tab_{{ $name }}" class="grid gap-x-6 gap-y-5 sm:grid-cols-2">
+        @endif
+        <div @class(['sm:col-span-2' => $tabbed && in_array($f['type'], $wideTypes, true)])>
             @switch($f['type'])
                 @case('checkbox')
                     <input type="hidden" name="{{ $name }}" value="0">
@@ -61,7 +90,7 @@
                     </fieldset>
                     @break
                 @case('heading')
-                    <h2 class="-mb-1 mt-3 border-b border-line pb-1 font-serif text-lg font-bold text-brand">{{ $f['label'] }}</h2>
+                    <h2 @class(['border-b border-line pb-1 font-serif text-lg font-bold text-brand', '-mb-1 mt-3' => ! $tabbed])>{{ $f['label'] }}</h2>
                     @break
                 @case('rows')
                     @php $cols = $f['columns']; $rowsInit = array_values((array) old($name, $raw ?? [])); @endphp
@@ -160,11 +189,12 @@
                             <input type="text" id="{{ $id }}" name="{{ $name }}" value="{{ $value }}" class="{{ $c }}" @required($required)>
                     @endswitch
             @endswitch
-            @if (! empty($f['help']) && ! in_array($f['type'], ['rows', 'children'], true))<p class="mt-1 text-xs text-muted">{{ $f['help'] }}</p>@endif
+            @if (! empty($f['help']) && ! in_array($f['type'], ['rows', 'children'], true))<p class="mt-1 {{ $f['type'] === 'heading' ? 'text-sm' : 'text-xs' }} text-muted">{{ $f['help'] }}</p>@endif
             @if ($err)<p class="mt-1 text-sm text-red-700" role="alert">{{ $err }}</p>@endif
         </div>
     @endforeach
-    <div class="flex gap-3 pt-2">
+    @if ($tabbed)</div>@endif
+    <div @class(['flex gap-3', 'pt-2' => ! $tabbed, 'sticky bottom-0 z-10 -mx-6 -mb-6 mt-6 rounded-b-xl border-t border-line bg-white/95 px-6 py-3 backdrop-blur' => $tabbed])>
         <x-admin.button type="submit" variant="secondary">{{ $isNew ? 'Create' : 'Save' }}</x-admin.button>
         <x-admin.button :href="route('admin.resource.index', $def['key'])" variant="outline">Cancel</x-admin.button>
     </div>

@@ -13,7 +13,7 @@
     .pcard__was { font: 500 14px/14px var(--font-sans); color: #f5f5f5; text-decoration: line-through; padding-bottom: 1px; }
     .pcard__now { font: 700 30px/30px var(--font-serif); }
     .pcard__now span { font: 600 14px/14px var(--font-serif); }
-    .pcard__off { align-self: center; padding: 5px 12px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 100px; font: 600 14px/14px var(--font-sans); color: #fff; }
+    .pcard__off { align-self: center; padding: 7px 14px; border-radius: 100px; background: #c8102e; box-shadow: 0 0 0 2px rgba(255, 255, 255, .85), 0 4px 14px rgba(0, 0, 0, .35); font: 800 15px/16px var(--font-sans); letter-spacing: .5px; text-transform: uppercase; color: #fff; } /* red, so the saving stands out without competing with the orange button */
     .pcard__rule { border: 0; border-top: 1px solid rgba(255, 255, 255, .38); margin: 25px 0 25px; }
     .pcard__inc-title { font: 700 15px/22.5px var(--font-sans); letter-spacing: 1.2px; text-transform: uppercase; }
     .pcard__inc { margin: 22px 0 24px 15px; }

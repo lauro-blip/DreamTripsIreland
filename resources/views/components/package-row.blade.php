@@ -10,8 +10,8 @@
             </div>
             <dl class="pkgrow__stats">
                 @foreach ($row['stats'] as $s)
-                    <div class="stat" x-data="counter({{ (int) $s['value'] }})" x-intersect.once="start()">
-                        <dd class="stat__num"><span x-text="value">{{ $s['value'] }}</span>{{ $s['suffix'] }}</dd>
+                    <div class="stat" @if (is_numeric($s['value'])) x-data="counter({{ (int) $s['value'] }})" x-intersect.once="start()" @endif>
+                        <dd class="stat__num"><span @if (is_numeric($s['value'])) x-text="value" @endif>{{ $s['value'] }}</span>{{ $s['suffix'] }}</dd>
                         <dt class="stat__label">{{ $s['label'] }}</dt>
                     </div>
                 @endforeach

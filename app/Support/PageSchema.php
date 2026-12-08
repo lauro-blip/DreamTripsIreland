@@ -140,7 +140,8 @@ class PageSchema
         if (is_bool($first) || $key === 'hide_mobile' || str_starts_with($key, 'is_') || str_starts_with($key, 'show_')) {
             return ['kind' => 'bool'];
         }
-        if (is_int($first) || is_float($first)) {
+        // a field holding both numbers and words (a stat reading "Bespoke") is edited as text, or saving would zero the word
+        if ((is_int($first) || is_float($first)) && collect($present)->every(fn ($v) => is_numeric($v))) {
             return ['kind' => 'number'];
         }
         if (is_array($first)) {

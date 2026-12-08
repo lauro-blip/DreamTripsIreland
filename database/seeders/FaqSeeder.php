@@ -11,7 +11,7 @@ class FaqSeeder extends Seeder
     public function run(): void
     {
         $faqs = [
-            ['What makes DreamTrips Ireland different from other tour companies?', 'We’re Irish-founded and Irish-run. Our team of local experts crafts bespoke itineraries that go beyond the tourist trail. With 15+ years of experience and 213+ five-star reviews, we offer authentic experiences you won’t find elsewhere.'],
+            ['What makes Dream Trips Ireland different from other tour companies?', 'We’re Irish-founded and Irish-run. Our team of local experts crafts bespoke itineraries that go beyond the tourist trail. With 15+ years of experience and 213+ Google Reviews, we offer authentic experiences you won’t find elsewhere.'],
             ['Can I customize my tour itinerary?', 'Absolutely! Every tour is fully customizable. Tell us your interests, pace, and budget, and we’ll design a tailor-made journey that’s perfect for you — from castle stays to coastal drives.'],
             ['What\'s included in the tour packages?', 'Our packages typically include accommodation, transport (chauffeur, rental car, or coach), curated activities, and 24/7 support. Flights and meals can be added based on your preference.'],
             ['How far in advance should I book?', 'We recommend booking 3-6 months in advance for peak season (May–September). However, we can often accommodate shorter notice bookings. Contact us and we’ll make it work!'],

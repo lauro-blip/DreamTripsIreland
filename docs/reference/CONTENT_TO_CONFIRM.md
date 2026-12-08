@@ -124,3 +124,17 @@ New badge, one-line description and three points on About Us, Blogs, Contact Us,
 - Homepage (fonts later changed to Playfair Display + Manrope, accent underlined): Fraunces titles in mixed case, neutral eyebrows (new wording: Travel your way, Handpicked itineraries, Traveler stories, Good to know, Plan your trip) and a rounded quiz frame (client request, 2026-12-04). Please approve the labels.
 - The homepage look (Playfair Display + Manrope) now applies to every page; package cards use quiet star/badge/discount styling so Get A Quote stands out; payments heading is two lines (client request, 2026-12-04).
 - Phones: landing stat strip is a carousel, image+text sections show the heading above the picture, call-to-action band tidied (client request, 2026-12-04). To confirm: the Self-Drive call-to-action text says "expertly planned Escorted Tours".
+- Client document "Testimonial Update" applied (2026-12-04): Kortnie Kent replaces Lisa Rochell-Kirk (unpublished); star rating set to 5 (not stated in the document, please confirm).
+
+## Wording changes from client documents (2026-12-04)
+- "149 Private Tours" is now "149 Tours" (homepage and About Us).
+- Self-drive stat "Popular Routes" is now "Routes Available".
+- The three "5-star" stats (self-drive, chauffeur, coach) are now "Bespoke / Handpicked Stays".
+- FAQ: "213+ five-star reviews" is now "213+ Google Reviews". The Google review count setting still says 105: confirm which figure is right.
+- "DreamTripsIreland" is written "Dream Trips Ireland" in page text, titles and FAQs. Domain names and customer reviews are unchanged.
+
+- Package card discounts (and the discount shield on style pages) are red (#c8102e), not the orange accent (client request 2026-12-04).
+
+- Homepage gallery: five photos replaced with client-supplied files (images/wp/2026/12/gallery-*). No new Ashford Castle photo was supplied, so it is unchanged. DIY column: "Expert Planning" is now "Hours of Planning" (2026-12-04).
+
+- Admin > Packages form is now seven tabs (Basics, Price, Package box, Images, Package page, Itinerary, Search and sharing) with a Save bar that stays in view. Any admin form with three or more headings uses tabs. Field names and saving are unchanged (2026-12-08).

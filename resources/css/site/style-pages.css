@@ -134,7 +134,7 @@
     .spcard { background: #fff; box-shadow: 0 2px 14px rgba(0, 0, 0, .12); border-radius: 4px; overflow: hidden; display: block; }
     .spcard__media { position: relative; height: 230px; }
     .spcard__off { position: absolute; right: 18px; bottom: 14px; width: 90px; height: 100px; padding-top: 20px; text-align: center; color: #fff; font: 700 19px/24px var(--font-ui);
-        background: var(--color-orange); clip-path: polygon(50% 0, 100% 22%, 100% 78%, 50% 100%, 0 78%, 0 22%); }
+        background: #c8102e; clip-path: polygon(50% 0, 100% 22%, 100% 78%, 50% 100%, 0 78%, 0 22%); }
     .spcard__body { display: block; padding: 31px 20px 30px; }
     .spcard__head { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: start; }
     .spcard__title { margin: 0; font: 700 22px/27px var(--font-montserrat); color: #05140b; }

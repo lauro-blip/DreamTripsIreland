@@ -66,13 +66,13 @@ return [
         'rows' => [
             ['category' => 'self-drive', 'eyebrow' => 'Drive Ireland Your Way', 'title' => 'Self-Drive Tours Packages', 'bg' => 'beige', 'modal' => 'self_drive_quote',
                 'text' => 'Experience Ireland on your own terms with a self-drive vacation. Enjoy the freedom to travel at your own pace, backed by expert support seven days a week for complete peace of mind.',
-                'stats' => [['value' => 15, 'suffix' => '+', 'label' => 'Popular Routes'], ['value' => 5, 'suffix' => '-star', 'label' => 'Handpicked Stays'], ['value' => 100, 'suffix' => '%', 'label' => 'Customizable']]],
+                'stats' => [['value' => 15, 'suffix' => '+', 'label' => 'Routes Available'], ['value' => 'Bespoke', 'suffix' => '', 'label' => 'Handpicked Stays'], ['value' => 100, 'suffix' => '%', 'label' => 'Customizable']]],
             ['category' => 'chauffeur-driven', 'eyebrow' => 'Luxury. Comfort. Effortless.', 'title' => 'Chauffeur Driven Packages', 'bg' => 'white', 'modal' => 'chauffeur_quote',
                 'text' => 'Explore Ireland without the hassle of driving. Our chauffeur-driven packages combine luxury, flexibility, and expert local knowledge for a truly effortless travel experience.',
-                'stats' => [['value' => 15, 'suffix' => '+', 'label' => 'Private Tours'], ['value' => 5, 'suffix' => '-star', 'label' => 'Luxury Stays'], ['value' => 100, 'suffix' => '%', 'label' => 'Customizable']]],
+                'stats' => [['value' => 15, 'suffix' => '+', 'label' => 'Private Tours'], ['value' => 'Bespoke', 'suffix' => '', 'label' => 'Handpicked Stays'], ['value' => 100, 'suffix' => '%', 'label' => 'Customizable']]],
             ['category' => 'coach-tours', 'eyebrow' => 'Guided. Comfortable. Memorable.', 'title' => 'Coach Tours Packages', 'bg' => 'beige', 'modal' => 'coach_quote',
                 'text' => 'Discover the best of Ireland on a fully guided coach tour. Travel in comfort, visit iconic landmarks and hidden gems, and enjoy a stress-free journey with expert guides and like-minded travelers.',
-                'stats' => [['value' => 20, 'suffix' => '+', 'label' => 'Tour Options'], ['value' => 5, 'suffix' => '-star', 'label' => 'Quality Hotels'], ['value' => 98, 'suffix' => '%', 'label' => 'Guest Satisfaction']]], // CONFIRM 98%
+                'stats' => [['value' => 20, 'suffix' => '+', 'label' => 'Tour Options'], ['value' => 'Bespoke', 'suffix' => '', 'label' => 'Handpicked Stays'], ['value' => 98, 'suffix' => '%', 'label' => 'Guest Satisfaction']]], // CONFIRM 98%
         ],
     ],
     'why_choose' => [
@@ -93,7 +93,7 @@ return [
         'image' => 'images/wp/2026/02/embark1.webp',
         'stats' => [ // CONFIRM all four figures
             ['icon' => 'map-marker1', 'value' => 214, 'label' => 'Irish Locations'],
-            ['icon' => 'car11', 'value' => 149, 'label' => 'Private Tours'],
+            ['icon' => 'car11', 'value' => 149, 'label' => 'Tours'],
             ['icon' => 'svg:user-tie', 'value' => 12, 'label' => 'Personal Advisors'],
             ['icon' => 'hours-support', 'value' => 7, 'label' => 'Days Support'],
         ],
@@ -105,7 +105,7 @@ return [
         'text' => 'Travel Ireland without the worry. Dream Trips Ireland handles the details, locks in great rates, and expertly arranges everything from transportation to accommodations—so you can focus on the moments that make the journey unforgettable.',
         'with' => [
             'kicker' => '213+ Satisfied Travelers', // CONFIRM
-            'title' => 'With DreamTripsIreland',
+            'title' => 'With Dream Trips Ireland',
             'image' => 'images/wp/2023/11/group-tour-photo-683996700c667.webp',
             'items' => [
                 ['title' => 'Expert Planning', 'text' => 'Carefully crafted itineraries by Ireland specialists'],
@@ -120,7 +120,7 @@ return [
             'title' => 'Doing it',
             'title_highlight' => 'Yourself',
             'items' => [
-                ['title' => 'Expert Planning', 'text' => 'Hours spent researching routes and availability'],
+                ['title' => 'Hours of Planning', 'text' => 'Hours spent researching routes and availability'],
                 ['title' => 'No Priority Access', 'text' => 'Miss out on pre-booked slots at popular sites'],
                 ['title' => 'Schedule Chaos', 'text' => 'Risk cramming too much into limited time'],
                 ['title' => 'Limited Connections', 'text' => 'Fewer options without supplier relationships'],
@@ -150,12 +150,12 @@ return [
         'title' => 'Discover the Best of Ireland',
         'text' => 'An inside look at the landscapes, culture, and unforgettable experiences that await you on our expertly guided journeys.',
         'tiles' => [
-            ['region' => 'CO. Clare', 'title' => 'Cliffs of Moher', 'image' => 'images/wp/2026/02/gallery1.webp'],
-            ['region' => 'West Coast', 'title' => 'Wild Atlantic Way', 'image' => 'images/wp/2026/02/gallery2.webp'],
-            ['region' => 'N. Ireland', 'title' => 'Giant\'s Causeway', 'image' => 'images/wp/2026/02/gallery3.webp'],
-            ['region' => 'CO. Kerry', 'title' => 'Ring of Kerry', 'image' => 'images/wp/2026/02/gallery4.webp'],
+            ['region' => 'CO. Clare', 'title' => 'Cliffs of Moher', 'image' => 'images/wp/2026/12/gallery-cliffs-of-moher.webp'],
+            ['region' => 'West Coast', 'title' => 'Wild Atlantic Way', 'image' => 'images/wp/2026/12/gallery-wild-atlantic-way.webp'],
+            ['region' => 'N. Ireland', 'title' => 'Giant\'s Causeway', 'image' => 'images/wp/2026/12/gallery-giants-causeway.webp'],
+            ['region' => 'CO. Kerry', 'title' => 'Ring of Kerry', 'image' => 'images/wp/2026/12/gallery-ring-of-kerry.webp'],
             ['region' => 'CO. Mayo', 'title' => 'Ashford Castle', 'image' => 'images/wp/2026/02/gallery5.webp'],
-            ['region' => 'Ireland', 'title' => 'Loughcrew Cairns', 'image' => 'images/wp/2025/05/loughcrew-cairns-22-1-68380e8d8f3d8.webp'],
+            ['region' => 'Ireland', 'title' => 'Loughcrew Cairns', 'image' => 'images/wp/2026/12/gallery-loughcrew-cairns.webp'],
         ],
     ],
     'payments' => [

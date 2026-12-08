@@ -15,10 +15,10 @@ class TestimonialSeeder extends Seeder
     public function run(): void
     {
         $reviews = [
-            ['LISA ROCHELL-KIRK', '4 months ago', 'images/wp/2026/11/LISA-ROCHELL-KIRK.webp',
-                'Kyron was awesome.Always a quick response with any questions we had.CIE tours is an excellent tour group and had every detail taken care off. Niall our tour guide was excellent. He was funny,knowledgeable and gave us a wonderful experience. Ireland is absolutely beautiful and the Irish people were super nice. We’ll worth the money! I was sad to leave!”'],
+            ['Kortnie Kent', '5 months ago', 'images/wp/2026/12/kortnie-kent.webp',
+                '“I’ll keep this short, because no one wants to read a novel of a review. We are very inexperienced world travelers, and without Christy, Colin, and the team at Dream Trips Ireland, our dream of visiting Ireland may never have happened. Ireland is a place I have longed to visit my entire life, and they helped make that dream feel possible from the very beginning.”'],
             ['Julian Mchalffey', '11 months ago', 'images/wp/2026/11/Julian-Mchalffey.webp',
-                "“Our Dream Trip\nWe decide to go to Ireland. Reviewed a lot of agencies and felt Dream Trips was the best. Kyron O’Donnell was so knowledgeable and fun to work with. He put together an unforgettable trip package for us. He was great at adjusting the itinerary to make the trip perfect. We had wonderful weather and no crowds. Kyron made this a trip of a life time!!!”"],
+                "“Our Dream Trip! We decide to go to Ireland. Reviewed a lot of agencies and felt Dream Trips was the best. Kyron O’Donnell was so knowledgeable and fun to work with. He put together an unforgettable trip package for us. He was great at adjusting the itinerary to make the trip perfect. We had wonderful weather and no crowds. Kyron made this a trip of a life time!!!”"],
             ['Fred Farley', '3 weeks ago', 'images/wp/2026/11/fred-farley.webp',
                 '“I recently planned a trip to Scotland and want to say just how pleased I was working with John Lee Cummins. I am traveling with my wife and two adult daughters and we all had specific requirements for our trip. John Lee offer really helpful advice that made our planning a breeze. He then followed up to put our wish lists into a well thought out trip. Thanks so much John Lee Cummins.”'],
         ];
