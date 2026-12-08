@@ -86,7 +86,7 @@ class ResourceController extends Controller
     protected function form(array $def, Model $item): View
     {
         $fields = collect($def['fields'])->map(fn ($f) => [
-            'name' => $f[0], 'type' => $f[1], 'label' => $f[2], 'rules' => $f[3] ?? '', 'help' => $f['help'] ?? null, 'columns' => $f['columns'] ?? [],
+            'name' => $f[0], 'type' => $f[1], 'label' => $f[2], 'rules' => $f[3] ?? '', 'help' => $f['help'] ?? null, 'zone' => $f['zone'] ?? null, 'columns' => $f['columns'] ?? [],
             'options' => isset($f['options']) ? $this->options($f['options']) : [],
         ]);
 

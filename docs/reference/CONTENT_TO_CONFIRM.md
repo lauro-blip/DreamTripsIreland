@@ -138,3 +138,5 @@ New badge, one-line description and three points on About Us, Blogs, Contact Us,
 - Homepage gallery: five photos replaced with client-supplied files (images/wp/2026/12/gallery-*). No new Ashford Castle photo was supplied, so it is unchanged. DIY column: "Expert Planning" is now "Hours of Planning" (2026-12-04).
 
 - Admin > Packages form is now seven tabs (Basics, Price, Package box, Images, Package page, Itinerary, Search and sharing) with a Save bar that stays in view. Any admin form with three or more headings uses tabs. Field names and saving are unchanged (2026-12-08).
+
+- Admin > Packages now follows the WordPress edit screen: title and URL on top, one card per section (images, price, package box, package page, itinerary, search), and a right-hand sidebar with Publish, categories and package details. HTML fields (description, day details) use a visual editor with an HTML-code switch; itinerary days are collapsible cards with picture previews (2026-12-08).

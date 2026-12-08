@@ -8,10 +8,12 @@ import collapse from '@alpinejs/collapse';
 import './admin/sortable';
 import pageBuilder from './admin/page-builder';
 import menuEditor from './admin/menu-editor';
+import richText from './admin/rich-text';
 
 window.Alpine = Alpine;
 Alpine.plugin(focus);
 Alpine.plugin(collapse);
 Alpine.data('pageBuilder', pageBuilder);
 Alpine.data('menuEditor', menuEditor);
+Alpine.data('rte', richText);
 Alpine.start();
