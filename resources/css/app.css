@@ -89,5 +89,6 @@
 @import './site/pages.css';
 @import './site/group-payment.css';
 @import './site/blogs.css';
+@import './site/page-layouts.css';
 @import './site/a11y.css';
 @import './site/type.css'; /* last: the site-wide type scale */

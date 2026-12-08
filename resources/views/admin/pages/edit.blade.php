@@ -126,6 +126,17 @@
             @else
                 <p class="text-sm text-muted">Address: <a class="text-brand underline" href="{{ $viewUrl }}" target="_blank" rel="noopener">{{ $page->slug === 'home' ? '/' : '/'.$page->slug.'/' }}</a> (built-in page)</p>
             @endif
+            <fieldset>
+                <legend class="mb-1 block text-sm font-medium">Page layout</legend>
+                <div class="space-y-2">
+                    @foreach (\App\Models\Page::LAYOUTS as $lk => [$ll, $ld])
+                        <label class="flex cursor-pointer items-start gap-3 rounded-lg border border-line p-3 has-[:checked]:border-brand has-[:checked]:bg-brand-soft">
+                            <input type="radio" name="layout" value="{{ $lk }}" class="mt-1 size-4 accent-brand" @checked(old('layout', $page->layout ?: 'default') === $lk)>
+                            <span><b class="block text-sm">{{ $ll }}</b><span class="block text-xs text-muted">{{ $ld }}</span></span>
+                        </label>
+                    @endforeach
+                </div>
+            </fieldset>
             @if ($page->slug !== 'home')
                 <label class="flex items-center gap-2 text-sm"><input type="checkbox" name="is_published" value="1" class="size-4 accent-brand" @checked(old('is_published', $page->is_published))> Published (visible on the site)</label>
             @endif

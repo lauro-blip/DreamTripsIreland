@@ -115,6 +115,7 @@ class PageAdminController extends Controller
         $p = $page ? $page->replicate() : new Page(['slug' => 'preview', 'template' => $request->input('template', 'info'), 'is_system' => false]);
         $p->title = (string) $request->input('title', $p->title ?? '');
         $p->is_published = true;
+        $p->layout = array_key_exists((string) $request->input('layout'), Page::LAYOUTS) ? $request->input('layout') : ($p->layout ?: 'default');
         $family = PageSchema::family($p);
         if ($family) {
             $raw = json_decode((string) $request->input('blocks_json', '[]'), true) ?: [];
@@ -184,6 +185,7 @@ class PageAdminController extends Controller
         $page->meta_description = $data['meta_description'] ?? null;
         $page->og_image = PageSchema::cleanImage($data['og_image'] ?? '') ?: null;
         $page->noindex = $request->boolean('noindex');
+        $page->layout = array_key_exists((string) $request->input('layout'), Page::LAYOUTS) ? $request->input('layout') : 'default';
         $page->is_published = $page->slug === 'home' ? true : $request->boolean('is_published');
 
         $family = PageSchema::family($page);

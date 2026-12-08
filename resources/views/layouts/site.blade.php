@@ -8,6 +8,9 @@
     $gtm = setting('gtm_id');
     $gtmValid = $gtm && preg_match('/^GTM-[A-Z0-9]{4,10}$/', $gtm);
     $headerVariant = $headerVariant ?? 'solid';
+    // Admin-chosen page layout: default | full_width | canvas (canvas hides the header, footer and call-to-action bar)
+    $pageLayout = $pageLayout ?? (isset($page) && $page instanceof \App\Models\Page ? $page->layout : null) ?: 'default';
+    $canvas = $pageLayout === 'canvas';
 @endphp
 <!DOCTYPE html>
 <html lang="en-US">
@@ -64,7 +67,7 @@
     @endisset
     @stack('schema')
 </head>
-<body class="{{ $bodyClass ?? '' }}">
+<body class="{{ trim(($bodyClass ?? '').' layout-'.str_replace('_', '-', $pageLayout)) }}">
 @if (setting('maintenance_mode') === 'on' && auth('admin')->check())
     <p style="margin:0;padding:6px 12px;background:#a34700;color:#fff;font:600 14px/20px system-ui,sans-serif;text-align:center">Maintenance mode is ON: visitors see a "back soon" page. You can see the site because you are signed in to the admin. <a href="{{ route('admin.settings.edit') }}" style="color:#fff;text-decoration:underline">Turn it off</a></p>
 @endif
@@ -76,15 +79,17 @@
     @endif
     <a class="skip-link" href="#main">Skip to content</a>
 
-    @include('partials.header', ['variant' => $headerVariant])
+    @unless ($canvas)@include('partials.header', ['variant' => $headerVariant])@endunless
 
     {{-- x-data gives every content block an Alpine scope, so @click="$store.modal.open(...)" works anywhere --}}
     <main id="main" x-data>
         @yield('content')
     </main>
 
-    @include('partials.footer')
-    @include('partials.sticky-cta')
+    @unless ($canvas)
+        @include('partials.footer')
+        @include('partials.sticky-cta')
+    @endunless
     @include('partials.modals')
     @include('partials.cookie-banner')
 

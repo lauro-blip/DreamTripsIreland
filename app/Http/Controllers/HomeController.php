@@ -27,6 +27,7 @@ class HomeController extends Controller
         return view('pages.home', [
             'editing' => $editing,
             'page' => $page,
+            'pageLayout' => $page->layout,
             'packageRows' => $packageRows,
             'faqs' => Faq::for('home')->get(),
             'testimonials' => Testimonial::visible('home')->get(),

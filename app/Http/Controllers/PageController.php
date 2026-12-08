@@ -38,6 +38,7 @@ class PageController extends Controller
         $data = [
             'editing' => $editing,
             'page' => $page,
+            'pageLayout' => $page->layout,
             'seo' => [
                 'title' => $page->seo_title ?: $page->title.' - '.setting('brand_name'),
                 'description' => $page->meta_description ?: setting('default_meta_description'),

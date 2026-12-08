@@ -1,0 +1,10 @@
+/* Page layouts chosen in Admin > Pages > Page layout (body.layout-full-width / body.layout-canvas). Default has no rules. */
+@layer components {
+    /* Full Width: content containers lose their maximum width and run edge to edge (side padding stays). */
+    .layout-full-width :is(.wrap, .wrap-wide, .textpage, .prose-dti) { max-width: none; }
+    .layout-full-width .textpage { padding-inline: 60px; }
+    @media (max-width: 767px) { .layout-full-width .textpage { padding-inline: 15px; } }
+
+    /* Canvas: nothing but the page's own sections. */
+    .layout-canvas main { min-height: 100vh; }
+}

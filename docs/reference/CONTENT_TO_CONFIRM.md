@@ -140,3 +140,5 @@ New badge, one-line description and three points on About Us, Blogs, Contact Us,
 - Admin > Packages form is now seven tabs (Basics, Price, Package box, Images, Package page, Itinerary, Search and sharing) with a Save bar that stays in view. Any admin form with three or more headings uses tabs. Field names and saving are unchanged (2026-12-08).
 
 - Admin > Packages now follows the WordPress edit screen: title and URL on top, one card per section (images, price, package box, package page, itinerary, search), and a right-hand sidebar with Publish, categories and package details. HTML fields (description, day details) use a visual editor with an HTML-code switch; itinerary days are collapsible cards with picture previews (2026-12-08).
+
+- Admin > Pages has a "Page layout" choice per page (Default, Full Width, Canvas), modelled on the WordPress templates. Canvas hides the header, footer and sticky call-to-action bar. All pages start as Default (2026-12-08).
